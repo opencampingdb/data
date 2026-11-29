@@ -1,12 +1,25 @@
 {
   "fact_sources": {
-    "fuel": "osm",
+    "address": "osm",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm"
   },
   "facts": {
-    "fuel": true,
+    "address": {
+      "housenumber": "104",
+      "street": "Princes Highway"
+    },
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_95",
+      "unleaded_98",
+      "lpg"
+    ],
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
@@ -20,23 +33,25 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Princes Highway"
-    }
+    },
+    "opening_hours": "Mo-Fr 05:00-22:00, Sa-Su 06:00-21:00",
+    "phone": "+61 3 5633 3131"
   },
   "group": "services",
   "id": "ocdb_01M66JPV3282JWSCPZQZFXVT31",
   "kind": "fuel",
   "location": {
-    "lat": -38.207442,
-    "lon": 146.155806
+    "lat": -38.207447,
+    "lon": 146.155788
   },
-  "name": "Caltex",
+  "name": "BP Trafalgar",
   "osm": {
     "id": 499208805,
-    "timestamp": "2025-08-09T12:30:13Z",
+    "timestamp": "2026-11-29T00:26:43Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-11-29T02:07:37Z"
 }

@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "caravans": "osm",
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "caravans": true,
+    "entry": "public",
     "lga": {
       "name": "Shire of Pyrenees",
       "osm_id": 3291903
@@ -24,7 +29,8 @@
       "distance_m": 50,
       "name": "Mountain Creek",
       "osm_id": 383369709
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9VY7SDN0WRPJJR1HBFH",
@@ -36,11 +42,11 @@
   "name": "Mountain Creek Picnic Area",
   "osm": {
     "id": 1808392005,
-    "timestamp": "2012-07-01T04:20:52Z",
+    "timestamp": "2026-11-28T10:35:52Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-11-29T02:07:37Z"
 }

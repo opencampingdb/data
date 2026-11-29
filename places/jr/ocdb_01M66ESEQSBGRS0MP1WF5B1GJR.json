@@ -1,10 +1,14 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -18,7 +22,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Napier Street"
-    }
+    },
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQSBGRS0MP1WF5B1GJR",
@@ -27,14 +33,14 @@
     "lat": -36.618025,
     "lon": 143.258838
   },
-  "name": null,
+  "name": "Queen Mary Botanic Gardens",
   "osm": {
     "id": 35979220,
-    "timestamp": "2017-06-11T12:50:58Z",
+    "timestamp": "2026-11-28T10:35:52Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-11-29T02:07:37Z"
 }
