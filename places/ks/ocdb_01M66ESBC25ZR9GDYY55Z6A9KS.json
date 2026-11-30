@@ -1,18 +1,23 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "opening_hours": "osm"
   },
   "facts": {
+    "entry": "public",
+    "hot_water": false,
     "lga": {
       "name": "District Council of Robe",
       "osm_id": 6738647
     },
     "locality": {
-      "distance_m": 480,
+      "distance_m": 490,
       "name": "Robe",
       "osm_id": 427927382,
       "type": "town"
@@ -22,7 +27,7 @@
       "name": "Town Beach"
     },
     "nearest_boat_ramp": {
-      "distance_m": 760
+      "distance_m": 750
     },
     "nearest_feature": {
       "distance_m": 30,
@@ -30,23 +35,24 @@
       "osm_id": 1133753266,
       "osm_type": "way",
       "type": "beach"
-    }
+    },
+    "opening_hours": "24/7"
   },
   "group": "utility",
   "id": "ocdb_01M66ESBC25ZR9GDYY55Z6A9KS",
   "kind": "public_shower",
   "location": {
-    "lat": -37.162829,
-    "lon": 139.757372
+    "lat": -37.162793,
+    "lon": 139.75726
   },
   "name": null,
   "osm": {
     "id": 4894705215,
-    "timestamp": "2017-06-04T06:04:53Z",
+    "timestamp": "2026-11-28T03:59:24Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-11-29T02:07:37Z"
 }
