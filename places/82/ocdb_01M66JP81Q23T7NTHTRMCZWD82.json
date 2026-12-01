@@ -1,11 +1,19 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "111-125",
+      "street": "Numurkah Road"
+    },
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -23,7 +31,10 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Numurkah Road"
-    }
+    },
+    "opening_hours": "24/7",
+    "phone": "+61 3 5821 5712",
+    "website": "https://apco.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JP81Q23T7NTHTRMCZWD82",
@@ -32,14 +43,14 @@
     "lat": -36.357955,
     "lon": 145.402552
   },
-  "name": "Apco Service Centre",
+  "name": "APCO Service Centre",
   "osm": {
     "id": 4396972290,
-    "timestamp": "2021-09-16T15:42:30Z",
+    "timestamp": "2026-11-30T07:23:29Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

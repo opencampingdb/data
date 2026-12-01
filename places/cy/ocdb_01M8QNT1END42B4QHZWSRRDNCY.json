@@ -1,0 +1,70 @@
+{
+  "fact_sources": {
+    "caravans": "osm",
+    "entry": "osm",
+    "fee": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_feature": "osm",
+    "nearest_major_road": "osm",
+    "pets": "osm",
+    "power": "osm",
+    "protected_area": "osm",
+    "tents": "osm"
+  },
+  "facts": {
+    "caravans": true,
+    "entry": "customers",
+    "fee": true,
+    "lga": {
+      "name": "Shire of Gannawarra",
+      "osm_id": 3363585
+    },
+    "locality": {
+      "distance_m": 18320,
+      "name": "Kerang",
+      "osm_id": 145478410,
+      "type": "town"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 310
+    },
+    "nearest_feature": {
+      "distance_m": 30,
+      "name": "Lake Meran",
+      "osm_id": 166802025,
+      "osm_type": "way",
+      "type": "water"
+    },
+    "nearest_major_road": {
+      "distance_m": 200,
+      "name": "Boort - Kerang Road"
+    },
+    "pets": "leashed",
+    "power": true,
+    "protected_area": {
+      "name": "Lake Meran W.R.",
+      "osm_id": 16348553,
+      "osm_type": "relation"
+    },
+    "tents": true
+  },
+  "group": "overnight",
+  "id": "ocdb_01M8QNT1END42B4QHZWSRRDNCY",
+  "kind": "reserve_campsite",
+  "location": {
+    "lat": -35.868562,
+    "lon": 143.803403
+  },
+  "name": "Lake Meran (with amenities)",
+  "osm": {
+    "id": 1586127188,
+    "timestamp": "2026-11-30T05:31:39Z",
+    "type": "way",
+    "version": 3
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-01T02:07:44Z"
+}

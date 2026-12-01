@@ -1,9 +1,17 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "471",
+      "street": "Upton Road"
+    },
     "lga": {
       "name": "Shire of Strathbogie",
       "osm_id": 3345839
@@ -13,7 +21,10 @@
       "name": "Avenel",
       "osm_id": 506471044,
       "type": "village"
-    }
+    },
+    "opening_hours": "Sa,Su 10:00-17:00; PH on; Aug off; Dec 24,25 off",
+    "phone": "+61 409 197 438",
+    "website": "https://www.avenelmaze.com.au/"
   },
   "group": "attraction",
   "id": "ocdb_01M66JPW02BFXB1PMF46J5JFQ2",
@@ -25,11 +36,11 @@
   "name": "Avenel Maze",
   "osm": {
     "id": 672637106,
-    "timestamp": "2019-02-24T11:26:15Z",
+    "timestamp": "2026-11-29T07:01:46Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

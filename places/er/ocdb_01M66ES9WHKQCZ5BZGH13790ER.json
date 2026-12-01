@@ -2,17 +2,26 @@
   "fact_sources": {
     "caravans": "osm",
     "drinking_water": "osm",
+    "entry": "osm",
+    "fee": "osm",
+    "kitchen": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "osm",
+    "power": "osm",
     "showers": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "caravans": true,
     "drinking_water": true,
+    "entry": "customers",
+    "fee": true,
+    "kitchen": true,
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
@@ -39,24 +48,27 @@
       "name": "Avoca River",
       "osm_id": 165529272
     },
-    "showers": false,
-    "tents": true
+    "phone": "+61 448 276 631",
+    "power": true,
+    "showers": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9WHKQCZ5BZGH13790ER",
-  "kind": "campground",
+  "kind": "paid_campground",
   "location": {
     "lat": -36.26639,
     "lon": 143.35028
   },
-  "name": "Gordon Park Camping Ground",
+  "name": "Travelers Rest North Caravan Park",
   "osm": {
     "id": 1808393381,
-    "timestamp": "2026-05-10T23:34:31Z",
+    "timestamp": "2026-11-29T06:51:00Z",
     "type": "node",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

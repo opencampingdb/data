@@ -1,11 +1,19 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "608-616",
+      "street": "Wyndham Street"
+    },
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -23,7 +31,10 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "Wyndham Street"
-    }
+    },
+    "opening_hours": "24/7",
+    "phone": "+61 447 395 160",
+    "website": "https://www.7eleven.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPZTF521BTCJ200DDE2AW",
@@ -35,11 +46,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1461830163,
-    "timestamp": "2025-12-26T12:46:01Z",
+    "timestamp": "2026-11-30T10:08:28Z",
     "type": "way",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

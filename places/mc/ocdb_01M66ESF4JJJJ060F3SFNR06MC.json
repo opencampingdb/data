@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Rural City of Wangaratta",
       "osm_id": 3351439
@@ -20,6 +24,8 @@
       "distance_m": 40,
       "name": "Hume Freeway"
     },
+    "picnic_tables": false,
+    "showers": false,
     "toilets": true
   },
   "group": "utility",
@@ -32,11 +38,11 @@
   "name": "Bentons Hill Rest Area",
   "osm": {
     "id": 369010247,
-    "timestamp": "2026-11-05T07:45:03Z",
+    "timestamp": "2026-11-29T07:47:05Z",
     "type": "way",
-    "version": 11
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

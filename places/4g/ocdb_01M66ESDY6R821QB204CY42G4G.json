@@ -7,7 +7,7 @@
     "nearest_major_road": "osm",
     "operator": "osm",
     "picnic_tables": "osm",
-    "playground": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
@@ -18,35 +18,41 @@
       "osm_id": 6247060
     },
     "locality": {
-      "distance_m": 18040,
+      "distance_m": 18030,
       "name": "Humula",
       "osm_id": 113722401,
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 10,
+      "distance_m": 20,
       "name": "Hume Highway"
     },
     "operator": "Transport for NSW",
-    "picnic_tables": false,
-    "playground": false,
-    "toilets": false
+    "picnic_tables": true,
+    "showers": false,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESDY6R821QB204CY42G4G",
   "kind": "rest_area",
   "location": {
-    "lat": -35.50556,
-    "lon": 147.564597
+    "lat": -35.505684,
+    "lon": 147.564653
   },
+  "merged_osm": [
+    {
+      "id": 12499239039,
+      "type": "node"
+    }
+  ],
   "name": "Kyeamba Gap Rest Area Southbound",
   "osm": {
-    "id": 12499239039,
-    "timestamp": "2026-06-03T00:26:56Z",
-    "type": "node",
-    "version": 4
+    "id": 1586243946,
+    "timestamp": "2026-11-29T10:48:10Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

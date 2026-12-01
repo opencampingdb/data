@@ -1,16 +1,19 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
     "picnic_tables": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
     "bins": true,
+    "drinking_water": false,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -26,29 +29,36 @@
       "name": "Hume Highway"
     },
     "nearest_waterway": {
-      "distance_m": 80,
+      "distance_m": 70,
       "name": "Kilgowla Creek",
       "osm_id": 448619484
     },
     "operator": "Transport for NSW",
     "picnic_tables": true,
+    "showers": false,
     "toilets": false
   },
   "group": "utility",
   "id": "ocdb_01M66ESDWESFMWQC63DMGZPHK7",
   "kind": "rest_area",
   "location": {
-    "lat": -35.353682,
-    "lon": 147.652146
+    "lat": -35.353663,
+    "lon": 147.652051
   },
+  "merged_osm": [
+    {
+      "id": 12392693967,
+      "type": "node"
+    }
+  ],
   "name": "Kilgowla Rest Area",
   "osm": {
-    "id": 12392693967,
-    "timestamp": "2025-03-27T03:09:09Z",
-    "type": "node",
+    "id": 430728800,
+    "timestamp": "2026-11-29T10:53:15Z",
+    "type": "way",
     "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

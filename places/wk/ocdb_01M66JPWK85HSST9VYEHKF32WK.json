@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "air": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "opening_hours": "osm"
   },
   "facts": {
+    "air": true,
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -28,7 +31,8 @@
       "distance_m": 150,
       "name": "Nowra Creek",
       "osm_id": 4951932
-    }
+    },
+    "opening_hours": "24/7"
   },
   "group": "services",
   "id": "ocdb_01M66JPWK85HSST9VYEHKF32WK",
@@ -40,11 +44,11 @@
   "name": "Ampol",
   "osm": {
     "id": 827732132,
-    "timestamp": "2026-05-25T01:25:17Z",
+    "timestamp": "2026-11-29T05:27:55Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

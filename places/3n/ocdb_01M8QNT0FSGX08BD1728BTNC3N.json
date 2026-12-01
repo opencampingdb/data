@@ -1,0 +1,58 @@
+{
+  "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
+    "hot_water": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_feature": "osm",
+    "nearest_major_road": "osm"
+  },
+  "facts": {
+    "entry": "public",
+    "fee": true,
+    "hot_water": false,
+    "lga": {
+      "name": "Shire of Gannawarra",
+      "osm_id": 3363585
+    },
+    "locality": {
+      "distance_m": 18500,
+      "name": "Kerang",
+      "osm_id": 145478410,
+      "type": "town"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 110
+    },
+    "nearest_feature": {
+      "distance_m": 20,
+      "name": "Lake Meran",
+      "osm_id": 166802025,
+      "osm_type": "way",
+      "type": "water"
+    },
+    "nearest_major_road": {
+      "distance_m": 120,
+      "name": "Boort - Kerang Road"
+    }
+  },
+  "group": "utility",
+  "id": "ocdb_01M8QNT0FSGX08BD1728BTNC3N",
+  "kind": "public_shower",
+  "location": {
+    "lat": -35.869151,
+    "lon": 143.801093
+  },
+  "name": "Lake Meran",
+  "osm": {
+    "id": 14429232670,
+    "timestamp": "2026-11-29T08:29:22Z",
+    "type": "node",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-01T02:07:44Z"
+}

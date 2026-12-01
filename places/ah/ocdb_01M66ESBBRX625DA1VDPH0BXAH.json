@@ -1,46 +1,60 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bbq": false,
     "bins": true,
+    "drinking_water": false,
     "lga": {
       "name": "Yass Valley Council",
       "osm_id": 6247446
     },
     "locality": {
-      "distance_m": 8030,
+      "distance_m": 8060,
       "name": "Murrumbateman",
       "osm_id": 113731832,
       "type": "town"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 40,
       "name": "Barton Highway"
     },
     "operator": "Transport for NSW",
+    "picnic_tables": false,
+    "showers": false,
     "toilets": false
   },
   "group": "utility",
   "id": "ocdb_01M66ESBBRX625DA1VDPH0BXAH",
   "kind": "rest_area",
   "location": {
-    "lat": -35.040633,
-    "lon": 149.023012
+    "lat": -35.040863,
+    "lon": 149.023821
   },
+  "merged_osm": [
+    {
+      "id": 4882705173,
+      "type": "node"
+    }
+  ],
   "name": "Jeir Truck Parking Bay Southbound",
   "osm": {
-    "id": 4882705173,
-    "timestamp": "2025-03-27T04:07:20Z",
-    "type": "node",
-    "version": 4
+    "id": 1586833997,
+    "timestamp": "2026-11-30T07:14:38Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "fee": false,
     "lga": {
       "name": "Shire of South Gippsland",
       "osm_id": 3335917
@@ -24,7 +27,8 @@
       "name": "Wilsons Promontory National Park",
       "osm_id": 554585,
       "osm_type": "relation"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES8Z2WNH236B1WQYDNRS1",
@@ -36,11 +40,11 @@
   "name": null,
   "osm": {
     "id": 302202552,
-    "timestamp": "2021-07-14T05:12:42Z",
+    "timestamp": "2026-11-29T03:41:46Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

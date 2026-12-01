@@ -1,10 +1,15 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -18,23 +23,32 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Sydney Street"
-    }
+    },
+    "picnic_tables": true,
+    "showers": false,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESB9RNKBFF3NHAS2779RG",
   "kind": "rest_area",
   "location": {
-    "lat": -35.275991,
-    "lon": 147.738795
+    "lat": -35.276049,
+    "lon": 147.738724
   },
+  "merged_osm": [
+    {
+      "id": 4839705222,
+      "type": "node"
+    }
+  ],
   "name": "Tarcutta Rest Area",
   "osm": {
-    "id": 4839705222,
-    "timestamp": "2017-05-07T10:37:07Z",
-    "type": "node",
+    "id": 1586264202,
+    "timestamp": "2026-11-29T11:33:39Z",
+    "type": "way",
     "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }
