@@ -1,8 +1,14 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "charge": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,9 +21,16 @@
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "2355",
+      "state": "NSW",
+      "street": "Selina St",
+      "suburb": "Bendemeer"
+    },
     "caravans": true,
     "charge": "5 AUD/night",
     "entry": "customers",
+    "facebook": "https://www.facebook.com/245058045829090",
     "fee": true,
     "lga": {
       "name": "Tamworth Regional Council",
@@ -60,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

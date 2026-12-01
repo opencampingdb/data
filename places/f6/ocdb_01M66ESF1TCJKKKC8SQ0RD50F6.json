@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "3677",
+      "state": "VIC",
+      "street": "Pinkerton Cres",
+      "suburb": "Wangaratta"
+    },
+    "facebook": "https://www.facebook.com/1211404895552589",
     "lga": {
       "name": "Rural City of Wangaratta",
       "osm_id": 3351439
@@ -28,7 +46,9 @@
       "distance_m": 150,
       "name": "Ovens River",
       "osm_id": 48486370
-    }
+    },
+    "phone": "+61357213380",
+    "website": "http://www.paintersisland.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF1TCJKKKC8SQ0RD50F6",
@@ -46,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

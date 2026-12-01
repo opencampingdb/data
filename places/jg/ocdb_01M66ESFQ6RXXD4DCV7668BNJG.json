@@ -1,15 +1,33 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "entry": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "127",
+      "postcode": "4306",
+      "state": "QLD",
+      "street": "Allawah Rd",
+      "suburb": "Brisbane"
+    },
     "entry": "permit",
+    "facebook": "https://www.facebook.com/322406461146840",
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -35,7 +53,9 @@
       "name": "Brisbane River",
       "osm_id": 593232187
     },
-    "operator": "Scouts Australia Queensland Branch - Moreton Region"
+    "operator": "Scouts Australia Queensland Branch - Moreton Region",
+    "phone": "+61429133250",
+    "website": "https://camping.scoutsqld.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFQ6RXXD4DCV7668BNJG",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

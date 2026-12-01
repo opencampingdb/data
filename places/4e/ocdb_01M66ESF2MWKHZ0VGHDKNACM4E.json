@@ -1,14 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "entry": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "8",
+      "postcode": "5222",
+      "state": "SA",
+      "street": "Frenchmans Terrace",
+      "suburb": "Penneshaw"
+    },
     "entry": "customers",
+    "facebook": "https://www.facebook.com/100720414630002",
     "lga": {
       "name": "Kangaroo Island Council",
       "osm_id": 6671370
@@ -28,7 +46,9 @@
     "nearest_major_road": {
       "distance_m": 180,
       "name": "Middle Terrace"
-    }
+    },
+    "phone": "+61885531028",
+    "website": "https://seafrontholidaypark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF2MWKHZ0VGHDKNACM4E",
@@ -46,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

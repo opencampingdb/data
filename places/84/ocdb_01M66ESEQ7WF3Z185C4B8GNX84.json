@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "11",
+      "postcode": "3730",
+      "state": "NSW",
+      "street": "Burley Rd",
+      "suburb": "Mulwala"
+    },
+    "facebook": "https://www.facebook.com/1449779175258721",
     "lga": {
       "name": "Shire of Moira",
       "osm_id": 3365119
@@ -36,7 +54,9 @@
       "distance_m": 200,
       "name": "Murray River",
       "osm_id": 173309632
-    }
+    },
+    "phone": "+61357443420",
+    "website": "http://www.yarrawongaholidaypark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQ7WF3Z185C4B8GNX84",
@@ -54,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

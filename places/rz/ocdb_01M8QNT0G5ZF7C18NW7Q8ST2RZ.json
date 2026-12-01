@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "49",
+      "postcode": "2480",
+      "state": "NSW",
+      "street": "Dawson St",
+      "suburb": "Lismore"
+    },
+    "facebook": "https://www.facebook.com/109083830548357",
     "lga": {
       "name": "Lismore City Council",
       "osm_id": 6168485
@@ -22,7 +40,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "B62;24"
-    }
+    },
+    "phone": "+61266217020",
+    "website": "http://lismoremechanics.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M8QNT0G5ZF7C18NW7Q8ST2RZ",

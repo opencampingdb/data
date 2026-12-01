@@ -1,9 +1,21 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "street": "Denham Hamelin Rd"
+    },
+    "facebook": "https://www.facebook.com/1709347489334220",
     "lga": {
       "name": "Shire of Shark Bay",
       "osm_id": 11689946
@@ -13,7 +25,8 @@
       "name": "Useless Loop",
       "osm_id": 6952999044,
       "type": "village"
-    }
+    },
+    "phone": "+61899481590"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA4NWCRG96KHH2GQD1W1",
@@ -31,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

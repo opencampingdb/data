@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2281",
+      "state": "NSW",
+      "street": "Dobinson Dr",
+      "suburb": "Swansea"
+    },
+    "facebook": "https://www.facebook.com/213567565334062",
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -29,7 +47,9 @@
       "osm_id": 1319504,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61249712869",
+    "website": "http://www.lakemacholidayparks.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEPYAWR3QWBHPNVKCFVP",
@@ -47,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

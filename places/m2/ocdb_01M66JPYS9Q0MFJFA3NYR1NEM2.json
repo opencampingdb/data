@@ -1,6 +1,12 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "charge": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,7 +17,15 @@
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "25",
+      "postcode": "2000",
+      "state": "NSW",
+      "street": "Harbour St",
+      "suburb": "Sydney"
+    },
     "charge": "7 AUD",
+    "facebook": "https://www.facebook.com/349545608809400",
     "fee": true,
     "lga": {
       "name": "City of Sydney",
@@ -59,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

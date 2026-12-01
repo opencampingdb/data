@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2346",
+      "state": "NSW",
+      "street": "Billys Hole Trail",
+      "suburb": "Warrabah"
+    },
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -21,11 +35,13 @@
       "name": "Namoi River",
       "osm_id": 207410349
     },
+    "phone": "+61267390700",
     "protected_area": {
       "name": "Warrabah National Park",
       "osm_id": 8275095,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/gum-hole-campground-and-picnic-area"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA9FTY3D6ZHCXKM2JZ4B",
@@ -43,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

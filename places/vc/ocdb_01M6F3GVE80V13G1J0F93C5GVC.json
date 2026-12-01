@@ -1,10 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "31",
+      "postcode": "3658",
+      "state": "VIC",
+      "street": "High St",
+      "suburb": "Broadford"
+    },
+    "facebook": "https://www.facebook.com/185291644849021",
     "lga": {
       "name": "Shire of Mitchell",
       "osm_id": 3327815
@@ -18,7 +34,8 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "High Street"
-    }
+    },
+    "phone": "+61468060999"
   },
   "group": "services",
   "id": "ocdb_01M6F3GVE80V13G1J0F93C5GVC",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

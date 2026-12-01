@@ -1,10 +1,16 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
     "address": {
@@ -14,6 +20,7 @@
       "street": "Stevenson Street",
       "suburb": "Murchison"
     },
+    "facebook": "https://www.facebook.com/203861079666009",
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -32,7 +39,8 @@
       "distance_m": 110,
       "name": "Goulburn River",
       "osm_id": 64883752
-    }
+    },
+    "phone": "+61358262443"
   },
   "group": "services",
   "id": "ocdb_01M832HHJWS3QY57E0TAEC7019",
@@ -50,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,16 +1,29 @@
 {
   "fact_dates": {
-    "dump_station": "2026-11-04T13:32:35Z"
+    "address": "2026-12-01T00:00:00Z",
+    "dump_station": "2026-11-04T13:32:35Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
     "dump_station": "contributed",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "opening_hours": "osm"
+    "opening_hours": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "Lot 1",
+      "postcode": "5501",
+      "state": "SA",
+      "street": "Port Wakefield Rds",
+      "suburb": "Dublin"
+    },
     "air": true,
     "dump_station": true,
     "lga": {
@@ -27,7 +40,9 @@
       "distance_m": 60,
       "name": "Port Wakefield Highway"
     },
-    "opening_hours": "24/7"
+    "opening_hours": "24/7",
+    "phone": "+61885292400",
+    "website": "https://www.mobil.com.au/en-AU/Find-Station"
   },
   "group": "services",
   "id": "ocdb_01M66JPX8D7DQ604PGZ75R0HBD",
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

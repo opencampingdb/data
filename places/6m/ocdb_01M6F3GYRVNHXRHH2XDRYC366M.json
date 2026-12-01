@@ -1,12 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "18512",
+      "postcode": "4805",
+      "state": "QLD",
+      "street": "Bruce Hwy",
+      "suburb": "Bowen"
+    },
     "lga": {
       "name": "Whitsunday Regional",
       "osm_id": 11676670
@@ -27,7 +42,9 @@
     "nearest_major_road": {
       "distance_m": 60,
       "name": "Bruce Highway"
-    }
+    },
+    "phone": "+61747862499",
+    "website": "http://www.bowenarrowmotel.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GYRVNHXRHH2XDRYC366M",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

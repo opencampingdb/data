@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "state": "QLD",
+      "street": "Bruce Hwy",
+      "suburb": "Kuttabul"
+    },
+    "facebook": "https://www.facebook.com/273023949379030",
     "lga": {
       "name": "Mackay Regional",
       "osm_id": 11677563
@@ -24,7 +40,9 @@
       "distance_m": 30,
       "name": "Jolimont Creek",
       "osm_id": 1211488147
-    }
+    },
+    "phone": "+61749540170",
+    "website": "http://www.caravanqld.com.au/parks/caravan-parks/region/park-details.aspx"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZPYRWXT5M01TDK8YTN",

@@ -1,14 +1,27 @@
 {
   "fact_dates": {
-    "fee": "2026-02-01T00:00:00Z"
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "fee": "2026-02-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "7210",
+      "state": "TAS",
+      "street": "Church St",
+      "suburb": "Campbell Town"
+    },
+    "facebook": "https://www.facebook.com/770856963079382",
     "fee": false,
     "lga": {
       "name": "Northern Midlands",
@@ -23,7 +36,8 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "High Street"
-    }
+    },
+    "phone": "+61363911303"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES90NMWS4ZKW4G50VHR1T",
@@ -41,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

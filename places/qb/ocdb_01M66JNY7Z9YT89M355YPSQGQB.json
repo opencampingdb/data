@@ -1,15 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "170",
+      "postcode": "2650",
+      "state": "NSW",
+      "street": "Fitzmaurice St",
+      "suburb": "Wagga Wagga"
+    },
     "air": true,
     "lga": {
       "name": "Wagga Wagga City Council",
@@ -42,7 +59,9 @@
       "distance_m": 140,
       "name": "Murrumbidgee River",
       "osm_id": 179754041
-    }
+    },
+    "phone": "+61269214199",
+    "website": "https://locations.ampol.com.au/en/ampol-foodary-northend-wagga-wagga"
   },
   "group": "services",
   "id": "ocdb_01M66JNY7Z9YT89M355YPSQGQB",
@@ -51,7 +70,7 @@
     "lat": -35.102725,
     "lon": 147.368019
   },
-  "name": null,
+  "name": "Ampol Foodary Northend Wagga Wagga",
   "osm": {
     "id": 367327227,
     "timestamp": "2022-06-11T05:08:18Z",
@@ -60,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

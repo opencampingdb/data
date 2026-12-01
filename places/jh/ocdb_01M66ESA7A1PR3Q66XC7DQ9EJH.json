@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2988",
+      "postcode": "3942",
+      "state": "VIC",
+      "street": "Point Nepean Rd",
+      "suburb": "Blairgowrie"
+    },
+    "facebook": "https://www.facebook.com/257786164340598",
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Point Nepean Road"
-    }
+    },
+    "phone": "+61359817100",
+    "website": "https://www.whitecliffs.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA7A1PR3Q66XC7DQ9EJH",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

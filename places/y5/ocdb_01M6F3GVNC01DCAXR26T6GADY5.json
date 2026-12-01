@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "111",
+      "postcode": "3610",
+      "state": "VIC",
+      "street": "High Rd",
+      "suburb": "Murchison East"
+    },
+    "facebook": "https://www.facebook.com/1554697111495638",
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -26,7 +44,8 @@
     "nearest_major_road": {
       "distance_m": 50,
       "name": "High Road"
-    }
+    },
+    "phone": "+61358262488"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GVNC01DCAXR26T6GADY5",
@@ -35,7 +54,7 @@
     "lat": -36.615226,
     "lon": 145.230752
   },
-  "name": null,
+  "name": "Murchison Motel",
   "osm": {
     "id": 2266724570,
     "timestamp": "2013-04-14T09:42:29Z",
@@ -44,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

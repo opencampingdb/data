@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "295",
+      "postcode": "4560",
+      "state": "QLD",
+      "street": "David Low Way",
+      "suburb": "Sunshine Coast"
+    },
+    "facebook": "https://www.facebook.com/252367564883002",
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "David Low Way"
-    }
+    },
+    "phone": "+61754485207",
+    "website": "http://riversideblibli.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFFZZ5BAPAGDZEHZWR6R",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,14 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "pets": "osm"
+    "pets": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "760",
+      "postcode": "4703",
+      "state": "QLD",
+      "street": "Scenic Highway",
+      "suburb": "Kinka Beach"
+    },
     "lga": {
       "name": "Livingstone Shire",
       "osm_id": 11677520
@@ -37,7 +52,9 @@
       "distance_m": 120,
       "name": "Yeppoon-Emu Park Road"
     },
-    "pets": "yes"
+    "pets": "yes",
+    "phone": "+61749218905",
+    "website": "http://www.discoveryholidayparks.com.au/qld/capricorn_coast/coolwaters_yeppoon"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES95MGCC027ANSTZV3SG5",
@@ -55,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

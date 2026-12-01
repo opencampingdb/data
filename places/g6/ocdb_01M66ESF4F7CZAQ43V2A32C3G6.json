@@ -1,9 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "90",
+      "postcode": "2705",
+      "state": "NSW",
+      "street": "Corbie Hill Rd",
+      "suburb": "Leeton"
+    },
+    "facebook": "https://www.facebook.com/365928110690250",
     "lga": {
       "name": "Leeton Shire Council",
       "osm_id": 6411154
@@ -13,7 +29,8 @@
       "name": "Leeton",
       "osm_id": 113685221,
       "type": "town"
-    }
+    },
+    "phone": "+61437042693"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF4F7CZAQ43V2A32C3G6",
@@ -31,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

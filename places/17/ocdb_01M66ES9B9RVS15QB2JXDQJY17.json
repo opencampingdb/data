@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1a",
+      "postcode": "3227",
+      "state": "VIC",
+      "street": "Horwood Dr",
+      "suburb": "Breamlea"
+    },
+    "facebook": "https://www.facebook.com/110737581542683",
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -26,7 +44,9 @@
       "osm_id": 843736696,
       "osm_type": "way",
       "type": "beach"
-    }
+    },
+    "phone": "+61352641352",
+    "website": "http://barwoncoastcaravanparks.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9B9RVS15QB2JXDQJY17",
@@ -44,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

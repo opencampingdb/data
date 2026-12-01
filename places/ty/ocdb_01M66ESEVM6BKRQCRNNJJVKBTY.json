@@ -1,15 +1,33 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "brand": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "16",
+      "postcode": "4740",
+      "state": "QLD",
+      "street": "Bourke St",
+      "suburb": "Mackay"
+    },
     "brand": "big4",
+    "facebook": "https://www.facebook.com/136097269889325",
     "lga": {
       "name": "Mackay Regional",
       "osm_id": 11677563
@@ -37,7 +55,9 @@
     "nearest_major_road": {
       "distance_m": 290,
       "name": "Blacks Beach Road"
-    }
+    },
+    "phone": "+61749549334",
+    "website": "http://www.mackayblacksbeachholidaypark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEVM6BKRQCRNNJJVKBTY",
@@ -55,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

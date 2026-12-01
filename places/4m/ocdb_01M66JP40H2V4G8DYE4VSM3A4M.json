@@ -1,13 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "opening_hours": "osm"
+    "opening_hours": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "167",
+      "postcode": "3666",
+      "state": "VIC",
+      "street": "Tarcombe St",
+      "suburb": "Euroa"
+    },
     "air": true,
+    "facebook": "https://www.facebook.com/265895233481255",
     "lga": {
       "name": "Shire of Strathbogie",
       "osm_id": 3345839
@@ -22,7 +38,8 @@
       "distance_m": 90,
       "name": "Euroa Main Road Offramp"
     },
-    "opening_hours": "24/7"
+    "opening_hours": "24/7",
+    "phone": "+61347000808"
   },
   "group": "services",
   "id": "ocdb_01M66JP40H2V4G8DYE4VSM3A4M",
@@ -40,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

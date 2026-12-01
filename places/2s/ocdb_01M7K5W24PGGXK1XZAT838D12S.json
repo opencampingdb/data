@@ -1,10 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "300",
+      "postcode": "2400",
+      "state": "NSW",
+      "street": "Warialda St",
+      "suburb": "Moree"
+    },
+    "facebook": "https://www.facebook.com/1402941306393677",
     "lga": {
       "name": "Moree Plains Shire Council",
       "osm_id": 6088821
@@ -18,7 +36,9 @@
     "nearest_major_road": {
       "distance_m": 120,
       "name": "Alice Street"
-    }
+    },
+    "phone": "+61267524033",
+    "website": "http://www.calicocourtmotel.com.au/index.php?pr=SPA_VILLAGE_TRAVEL_INN"
   },
   "group": "overnight",
   "id": "ocdb_01M7K5W24PGGXK1XZAT838D12S",
@@ -36,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

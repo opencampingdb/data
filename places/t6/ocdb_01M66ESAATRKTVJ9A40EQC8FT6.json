@@ -1,12 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2460",
+      "state": "NSW",
+      "street": "T-Ridge Road",
+      "suburb": "Jackadgery"
+    },
     "lga": {
       "name": "Clarence Valley Council",
       "osm_id": 6143220
@@ -26,11 +40,13 @@
       "name": "Nymboida River",
       "osm_id": 38172628
     },
+    "phone": "+61266411500",
     "protected_area": {
       "name": "Nymboida National Park",
       "osm_id": 5926113,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/nymboida-river-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESAATRKTVJ9A40EQC8FT6",
@@ -48,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

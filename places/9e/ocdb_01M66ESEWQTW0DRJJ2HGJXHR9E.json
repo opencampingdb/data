@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "8",
+      "postcode": "2472",
+      "state": "NSW",
+      "street": "Broadwater-Evans Head Rd",
+      "suburb": "Broadwater (North)"
+    },
+    "facebook": "https://www.facebook.com/153815968054897",
     "lga": {
       "name": "Richmond Valley Council",
       "osm_id": 6143221
@@ -32,7 +50,9 @@
       "distance_m": 200,
       "name": "Richmond River",
       "osm_id": 413308940
-    }
+    },
+    "phone": "+61266828388",
+    "website": "http://www.sunrisecaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWQTW0DRJJ2HGJXHR9E",
@@ -50,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

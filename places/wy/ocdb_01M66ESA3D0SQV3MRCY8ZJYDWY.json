@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "4872",
+      "state": "QLD",
+      "street": "School Point Access Road",
+      "suburb": "Danbulla"
+    },
+    "facebook": "https://www.facebook.com/389506971065242",
     "lga": {
       "name": "Tablelands Regional",
       "osm_id": 11677293
@@ -29,11 +46,13 @@
       "name": "Euramoo Creek",
       "osm_id": 712568961
     },
+    "phone": "+61137468",
     "protected_area": {
       "name": "Danbulla State Forest 1",
       "osm_id": 8465049,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://nprsr.qld.gov.au/parks/danbulla/camping.html#school_point_campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA3D0SQV3MRCY8ZJYDWY",
@@ -51,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

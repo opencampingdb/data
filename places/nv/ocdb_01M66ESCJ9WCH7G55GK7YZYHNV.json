@@ -1,11 +1,19 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
     "charge": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -17,6 +25,7 @@
     },
     "charge": "15.00 AUD",
     "entry": "public",
+    "facebook": "https://www.facebook.com/523859081119921",
     "fee": true,
     "lga": {
       "name": "Tenterfield Shire Council",
@@ -27,7 +36,9 @@
       "name": "Cotton Vale",
       "osm_id": 7209080353,
       "type": "village"
-    }
+    },
+    "phone": "+61459901538",
+    "website": "http://www.cullendore.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESCJ9WCH7G55GK7YZYHNV",
@@ -45,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

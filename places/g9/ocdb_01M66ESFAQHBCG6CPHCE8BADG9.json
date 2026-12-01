@@ -1,16 +1,34 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "brand": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "93",
+      "postcode": "2650",
+      "state": "NSW",
+      "street": "Hammond Ave",
+      "suburb": "Wagga Wagga"
+    },
     "brand": "big4",
+    "facebook": "https://www.facebook.com/1412818682294600",
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -42,7 +60,9 @@
       "distance_m": 200,
       "name": "Murrumbidgee River",
       "osm_id": 179754041
-    }
+    },
+    "phone": "+61269214287",
+    "website": "http://www.big4wagga.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFAQHBCG6CPHCE8BADG9",
@@ -60,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "17A",
+      "postcode": "2540",
+      "state": "NSW",
+      "street": "Beach St",
+      "suburb": "Huskisson"
+    },
+    "facebook": "https://www.facebook.com/686049551428361",
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 80,
       "name": "Burrill Street"
-    }
+    },
+    "phone": "+61244062040",
+    "website": "https://www.holidayhaven.com.au/huskisson-beach/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQEMT6BREVZFN9MPQPE",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

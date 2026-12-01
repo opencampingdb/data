@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2261",
+      "state": "NSW",
+      "street": "Koongara St",
+      "suburb": "Central Coast"
+    },
+    "facebook": "https://www.facebook.com/821925451313205",
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 130,
       "name": "Swadling Street"
-    }
+    },
+    "phone": "+61243322834",
+    "website": "https://www.nrmaparksandresorts.com.au/toowoon-bay/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWPNCXNCWYK2C7DR163",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

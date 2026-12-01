@@ -1,12 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "396",
+      "postcode": "2500",
+      "state": "NSW",
+      "street": "Keira St",
+      "suburb": "Wollongong"
+    },
+    "facebook": "https://www.facebook.com/2231874837102692",
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -27,7 +43,8 @@
     "nearest_major_road": {
       "distance_m": 50,
       "name": "Keira Street"
-    }
+    },
+    "phone": "+61242266477"
   },
   "group": "services",
   "id": "ocdb_01M832HHJKPZWP5QNQC4SE9EAE",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

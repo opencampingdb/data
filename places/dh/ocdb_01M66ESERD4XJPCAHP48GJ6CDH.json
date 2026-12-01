@@ -1,17 +1,33 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "dump_station": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "phone": "overture",
     "power": "osm",
     "website": "osm",
     "wifi": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2539",
+      "state": "NSW",
+      "street": "Waratah St",
+      "suburb": "Bendalong"
+    },
     "dump_station": true,
+    "facebook": "https://www.facebook.com/460432204062895",
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -36,6 +52,7 @@
       "osm_type": "way",
       "type": "beach"
     },
+    "phone": "+61244448860",
     "power": true,
     "website": "https://holidayhaven.com.au/bendalong",
     "wifi": true
@@ -56,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

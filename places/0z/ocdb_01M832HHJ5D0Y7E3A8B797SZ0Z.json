@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "97",
+      "postcode": "6224",
+      "state": "WA",
+      "street": "South West Highway",
+      "suburb": "Brunswick"
+    },
     "lga": {
       "name": "Shire of Harvey",
       "osm_id": 11690516
@@ -18,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Ommaney Road"
-    }
+    },
+    "phone": "+61897261913",
+    "website": "https://locations.ampol.com.au/en/ampol-brunswick"
   },
   "group": "services",
   "id": "ocdb_01M832HHJ5D0Y7E3A8B797SZ0Z",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,9 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "91",
+      "postcode": "2606",
+      "state": "ACT",
+      "street": "Prospect Ct",
+      "suburb": "Woden Valley"
+    },
+    "facebook": "https://www.facebook.com/125082424240961",
     "locality": {
       "distance_m": 520,
       "name": "Woden",
@@ -13,7 +31,9 @@
     "nearest_major_road": {
       "distance_m": 140,
       "name": "Athllon Drive"
-    }
+    },
+    "phone": "+61262810866",
+    "website": "http://www.mtaact.com.au"
   },
   "group": "services",
   "id": "ocdb_01M66JPRGRZ6NSRENJVGSMPE8Z",
@@ -31,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

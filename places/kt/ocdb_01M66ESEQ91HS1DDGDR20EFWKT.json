@@ -1,11 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2710",
+      "state": "NSW",
+      "street": "Morris St",
+      "suburb": "Mathoura"
+    },
+    "facebook": "https://www.facebook.com/143591719828911",
     "lga": {
       "name": "Murray River Council",
       "osm_id": 6134295
@@ -24,7 +39,8 @@
       "distance_m": 50,
       "name": "Gulpa Creek",
       "osm_id": 386099845
-    }
+    },
+    "phone": "+61358843450"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQ91HS1DDGDR20EFWKT",
@@ -42,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

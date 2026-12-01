@@ -1,20 +1,38 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "car_wash": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "tents": "osm"
+    "phone": "overture",
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "21",
+      "postcode": "3888",
+      "state": "VIC",
+      "street": "Marine Parade",
+      "suburb": "Marlo"
+    },
     "car_wash": true,
     "caravans": true,
     "drinking_water": true,
+    "facebook": "https://www.facebook.com/166530660087017",
     "fee": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -36,7 +54,9 @@
       "distance_m": 190,
       "name": "Marine Parade"
     },
-    "tents": true
+    "phone": "+61351548268",
+    "tents": true,
+    "website": "http://www.marlocamping.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZ32A072DJK89M3HCY3",
@@ -54,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

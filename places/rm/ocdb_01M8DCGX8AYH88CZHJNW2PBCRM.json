@@ -1,12 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "84",
+      "postcode": "6280",
+      "state": "WA",
+      "street": "Strelly St",
+      "suburb": "Busselton"
+    },
+    "facebook": "https://www.facebook.com/104120069440345",
     "lga": {
       "name": "City of Busselton",
       "osm_id": 11688682
@@ -27,7 +43,8 @@
     "nearest_major_road": {
       "distance_m": 80,
       "name": "Strelly Street"
-    }
+    },
+    "phone": "+61897522068"
   },
   "group": "services",
   "id": "ocdb_01M8DCGX8AYH88CZHJNW2PBCRM",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-27T02:13:56Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,15 +1,33 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "power": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "10",
+      "postcode": "2871",
+      "state": "NSW",
+      "street": "River Rd",
+      "suburb": "Forbes"
+    },
+    "facebook": "https://www.facebook.com/109111707451520",
     "fee": true,
     "lga": {
       "name": "Forbes Shire Council",
@@ -33,8 +51,10 @@
       "name": "Lachlan River",
       "osm_id": 198404333
     },
+    "phone": "+61268522694",
     "power": true,
-    "tents": true
+    "tents": true,
+    "website": "http://www.forbescaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFHZX0VNASTMWP5V2R6G",
@@ -52,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

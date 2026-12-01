@@ -1,9 +1,17 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -12,6 +20,7 @@
       "street": "Hicks Street",
       "suburb": "Lara"
     },
+    "facebook": "https://www.facebook.com/830969756757357",
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -25,7 +34,9 @@
     "nearest_major_road": {
       "distance_m": 160,
       "name": "Hicks Street"
-    }
+    },
+    "phone": "+61352110836",
+    "website": "http://laraautomotive.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPSJ38W7Z16VYR82WXP8C",
@@ -43,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

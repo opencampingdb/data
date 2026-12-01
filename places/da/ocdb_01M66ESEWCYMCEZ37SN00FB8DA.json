@@ -1,14 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2546",
+      "state": "NSW",
+      "street": "Noble Parade",
+      "suburb": "Dalmeny"
+    },
+    "facebook": "https://www.facebook.com/112416068372385",
     "lga": {
       "name": "Eurobodalla Shire Council",
       "osm_id": 6239661
@@ -41,7 +59,9 @@
       "distance_m": 130,
       "name": "Lawlers Creek",
       "osm_id": 444400101
-    }
+    },
+    "phone": "+61261239417",
+    "website": "http://dalmenycampground.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWCYMCEZ37SN00FB8DA",
@@ -65,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

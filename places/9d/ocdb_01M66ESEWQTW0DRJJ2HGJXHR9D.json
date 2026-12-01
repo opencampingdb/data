@@ -1,4 +1,8 @@
 {
+  "fact_dates": {
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
     "facebook": "osm",
@@ -8,8 +12,10 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "power": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -49,12 +55,14 @@
       "name": "Boort North Channel",
       "osm_id": 190401255
     },
+    "phone": "+61354552064",
     "power": true,
     "protected_area": {
       "name": "Little Lake Boort Recreation Area Park",
       "osm_id": 9210110,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.boortlakes.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWQTW0DRJJ2HGJXHR9D",
@@ -72,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

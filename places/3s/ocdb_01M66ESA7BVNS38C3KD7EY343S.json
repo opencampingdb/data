@@ -1,14 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2496",
+      "postcode": "3941",
+      "state": "VIC",
+      "street": "Point Nepean Rd",
+      "suburb": "Rye"
+    },
+    "facebook": "https://www.facebook.com/1293630487461082",
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -37,11 +55,13 @@
       "distance_m": 40,
       "name": "Point Nepean Road"
     },
+    "phone": "+61359501011",
     "protected_area": {
       "name": "Port Phillip Bay Coastal Reserve (COM)",
       "osm_id": 9278055,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.visitmorningtonpeninsula.org/PlanYourTrip/AccommodationByStyle/CaravansCamping/tabid/447/View/3738/Rye-Foreshore-Camping/Default.aspx"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA7BVNS38C3KD7EY343S",
@@ -59,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

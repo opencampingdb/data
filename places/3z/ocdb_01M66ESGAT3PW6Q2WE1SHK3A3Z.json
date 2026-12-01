@@ -1,18 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "booking_required": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
+    "phone": "overture",
     "power": "osm",
     "protected_area": "osm",
     "showers": "osm",
     "toilets": "osm",
+    "website": "overture",
     "wifi": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "2828",
+      "state": "NSW",
+      "street": "Burbie Trail",
+      "suburb": "Warrumbungle"
+    },
     "booking_required": true,
     "fee": true,
     "lga": {
@@ -31,6 +45,7 @@
       "osm_id": 296187866
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "phone": "+61268254364",
     "power": false,
     "protected_area": {
       "name": "Warrumbungle National Park",
@@ -39,6 +54,7 @@
     },
     "showers": false,
     "toilets": false,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/burbie-camp",
     "wifi": false
   },
   "group": "overnight",
@@ -57,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

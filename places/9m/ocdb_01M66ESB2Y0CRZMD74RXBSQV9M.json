@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "581",
+      "postcode": "2340",
+      "state": "NSW",
+      "street": "Armidale Rd",
+      "suburb": "Tamworth"
+    },
+    "facebook": "https://www.facebook.com/1487836331428203",
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -26,7 +44,9 @@
       "name": "Two Mile Gully",
       "osm_id": 1548810695
     },
-    "operator": "Top Tourist Parks"
+    "operator": "Top Tourist Parks",
+    "phone": "+61267662380",
+    "website": "http://www.austintouristpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB2Y0CRZMD74RXBSQV9M",
@@ -44,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,20 +1,36 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "fee": "osm",
     "lga": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6728",
+      "state": "WA",
+      "street": "Fairfield-Leopold Downs Road",
+      "suburb": "King Leopold Ranges"
+    },
     "fee": true,
     "lga": {
       "name": "Shire of Derby-West Kimberley",
       "osm_id": 11690291
     },
+    "phone": "+61891955500",
     "protected_area": {
       "name": "Bandilngan (Windjana Gorge) National Park",
       "osm_id": 8351352,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://exploreparks.dbca.wa.gov.au/site/windjana-gorge-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFA0H8BNDS2M3NPCFQZM",
@@ -32,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2474",
+      "street": "Iron Pot Loop",
+      "suburb": "Kyogle Council"
+    },
+    "facebook": "https://www.facebook.com/850370101739834",
     "lga": {
       "name": "Kyogle Council",
       "osm_id": 6163138
@@ -21,11 +37,13 @@
       "name": "Iron Pot Creek",
       "osm_id": 38956656
     },
+    "phone": "+61266320000",
     "protected_area": {
       "name": "Toonumbar National Park",
       "osm_id": 5948892,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.nationalparks.nsw.gov.au/toonumbar-national-park/iron-pot-creek-campground/camping"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB2MACH3H1N2KW3Q04PB",
@@ -43,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

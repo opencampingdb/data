@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "23-29",
+      "postcode": "2429",
+      "state": "NSW",
+      "street": "Isabella St",
+      "suburb": "Wingham"
+    },
+    "facebook": "https://www.facebook.com/393933660463357",
     "fuel": true,
     "lga": {
       "name": "Mid-Coast Council",
@@ -30,7 +48,9 @@
       "distance_m": 190,
       "name": "Cedar Party Creek",
       "osm_id": 550416914
-    }
+    },
+    "phone": "+61265534154",
+    "website": "http://www.manningsmashrepairs.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPVXTGW28Q31CG4JWZE8W",
@@ -48,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

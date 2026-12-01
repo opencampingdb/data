@@ -1,12 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1535",
+      "postcode": "3230",
+      "state": "VIC",
+      "street": "Great Ocean Rd",
+      "suburb": "Anglesea"
+    },
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -26,7 +41,9 @@
     "nearest_major_road": {
       "distance_m": 110,
       "name": "Great Ocean Road"
-    }
+    },
+    "phone": "+61352631512",
+    "website": "http://www.camps.ymca.org.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESAD4WDY1F019VMCJBJ8A",
@@ -44,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

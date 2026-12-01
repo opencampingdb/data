@@ -1,11 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3555",
+      "state": "VIC",
+      "street": "Victoria 3555",
+      "suburb": "Bendigo"
+    },
+    "facebook": "https://www.facebook.com/101445488829358",
     "lga": {
       "name": "City of Greater Bendigo",
       "osm_id": 3343791
@@ -24,7 +39,8 @@
       "distance_m": 110,
       "name": "Bendigo Creek",
       "osm_id": 179581149
-    }
+    },
+    "phone": "+61354415450"
   },
   "group": "services",
   "id": "ocdb_01M66JPSRVX6PX0PEDQHHARPJC",
@@ -42,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "196",
+      "postcode": "4812",
+      "state": "QLD",
+      "street": "Woolcock St",
+      "suburb": "Townsville"
+    },
+    "facebook": "https://www.facebook.com/729063707233457",
     "lga": {
       "name": "Townsville City",
       "osm_id": 11676862
@@ -33,7 +51,9 @@
     },
     "nearest_major_road": {
       "distance_m": 150
-    }
+    },
+    "phone": "+61747251577",
+    "website": "http://townsvillelakesholidaypark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFWRQTTS2BJ633JM7ZJ1",
@@ -51,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "153",
+      "postcode": "3584",
+      "state": "VIC",
+      "street": "Murray Valley Hwy",
+      "suburb": "Lake Boga"
+    },
+    "facebook": "https://www.facebook.com/1486245828285704",
     "lga": {
       "name": "Rural City of Swan Hill",
       "osm_id": 3345551
@@ -34,7 +52,9 @@
     "nearest_major_road": {
       "distance_m": 50,
       "name": "Murray Valley Highway"
-    }
+    },
+    "phone": "+61350372386",
+    "website": "http://www.lakeboga.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEY3D25B58BAKGKPG16F",
@@ -52,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1235",
+      "postcode": "3225",
+      "state": "VIC",
+      "street": "Swan Bay Rd",
+      "suburb": "Swan Bay"
+    },
+    "facebook": "https://www.facebook.com/220536951793891",
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -29,7 +47,9 @@
       "osm_id": 1221199,
       "osm_type": "relation",
       "type": "bay"
-    }
+    },
+    "phone": "+61352581481",
+    "website": "http://www.swanbayholidaypark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEYK8YAS419QAADE1MGW",
@@ -47,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

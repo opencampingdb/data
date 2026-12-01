@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "11",
+      "postcode": "3230",
+      "state": "VIC",
+      "street": "Camp Rd",
+      "suburb": "Anglesea"
+    },
+    "facebook": "https://www.facebook.com/852557008206243",
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -33,7 +51,9 @@
       "distance_m": 120,
       "name": "Anglesea River",
       "osm_id": 26944114
-    }
+    },
+    "phone": "+61352631362",
+    "website": "http://angleseanarambipark.placeweb.site"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEW9TPQDK7M7558RD3QZ",
@@ -51,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

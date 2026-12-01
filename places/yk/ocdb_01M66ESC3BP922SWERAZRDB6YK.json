@@ -1,17 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "2390",
+      "state": "NSW",
+      "street": "Wukawa St",
+      "suburb": "Narrabri"
+    },
     "caravans": true,
+    "facebook": "https://www.facebook.com/514135349063186",
     "fee": true,
     "lga": {
       "name": "Narrabri Shire Council",
@@ -31,6 +46,7 @@
       "name": "O'Briens Creek",
       "osm_id": 1134233654
     },
+    "phone": "+61417006865",
     "showers": true,
     "tents": true,
     "toilets": true
@@ -51,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "101",
+      "postcode": "2487",
+      "state": "NSW",
+      "street": "Anne Ln",
+      "suburb": "Chinderah"
+    },
+    "facebook": "https://www.facebook.com/121183251324697",
     "lga": {
       "name": "Tweed Shire Council",
       "osm_id": 6170302
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 370,
       "name": "Pacific Motorway"
-    }
+    },
+    "phone": "+61266741898",
+    "website": "http://www.chinderahvillage.com"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWKV91E6PS8S2J7RDST",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

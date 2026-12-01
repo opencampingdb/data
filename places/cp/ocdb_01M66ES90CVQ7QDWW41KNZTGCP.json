@@ -1,5 +1,11 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "charge": "osm",
     "entry": "osm",
@@ -9,12 +15,20 @@
     "max_stay": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
+    "phone": "overture",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2642",
+      "state": "NSW",
+      "street": "Geehi Campground Access",
+      "suburb": "Geehi"
+    },
     "caravans": true,
     "charge": "Variable/seasonal",
     "entry": "public",
@@ -36,6 +50,7 @@
       "osm_id": 745350395
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "phone": "+61260769373",
     "protected_area": {
       "name": "Kosciuszko National Park",
       "osm_id": 2363804,
@@ -43,7 +58,8 @@
     },
     "showers": false,
     "tents": true,
-    "toilets": true
+    "toilets": true,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/geehi-flats-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES90CVQ7QDWW41KNZTGCP",
@@ -61,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

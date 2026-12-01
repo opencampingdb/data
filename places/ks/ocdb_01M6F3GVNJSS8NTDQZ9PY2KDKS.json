@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "70-78",
+      "postcode": "6260",
+      "state": "WA",
+      "street": "Brockman St",
+      "suburb": "Pemberton"
+    },
     "lga": {
       "name": "Shire of Manjimup",
       "osm_id": 11690439
@@ -18,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Brockman Street"
-    }
+    },
+    "phone": "+61897761017",
+    "website": "http://www.pembertonhotel.com.au"
   },
   "group": "services",
   "id": "ocdb_01M6F3GVNJSS8NTDQZ9PY2KDKS",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,14 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "phone": "overture",
     "power": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "5607",
+      "state": "SA",
+      "street": "Lincoln Hwy",
+      "suburb": "North Shields"
+    },
+    "facebook": "https://www.facebook.com/370401740076227",
     "fuel": true,
     "lga": {
       "name": "The District Council of Lower Eyre Peninsula",
@@ -34,6 +49,7 @@
       "distance_m": 60,
       "name": "Lincoln Highway"
     },
+    "phone": "+61886843512",
     "power": true
   },
   "group": "overnight",
@@ -52,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

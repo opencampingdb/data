@@ -1,10 +1,23 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "77",
+      "postcode": "6220",
+      "state": "WA",
+      "street": "Uduc Road",
+      "suburb": "Harvey"
+    },
     "lga": {
       "name": "Shire of Harvey",
       "osm_id": 11690516
@@ -18,7 +31,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Uduc Road"
-    }
+    },
+    "phone": "+61482163903"
   },
   "group": "services",
   "id": "ocdb_01M832HHJ7BJRW1C7F3YM25Y9A",
@@ -36,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

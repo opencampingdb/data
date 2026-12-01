@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2030",
+      "postcode": "2469",
+      "state": "NSW",
+      "street": "Paddys Flat Road",
+      "suburb": "Tabulam"
+    },
     "lga": {
       "name": "Tenterfield Shire Council",
       "osm_id": 6163155
@@ -18,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 190,
       "name": "Paddys Flat Road"
-    }
+    },
+    "phone": "+61429498686",
+    "website": "https://lanikaicamping.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB2V1E25CZDY5XTYDRB0",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

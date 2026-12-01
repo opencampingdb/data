@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "300-360",
+      "postcode": "5110",
+      "state": "SA",
+      "street": "St Kilda Rd",
+      "suburb": "St Kilda"
+    },
+    "facebook": "https://www.facebook.com/337754346389724",
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -27,7 +45,9 @@
     "nearest_major_road": {
       "distance_m": 80,
       "name": "St Kilda Road"
-    }
+    },
+    "phone": "+61882808188",
+    "website": "http://adelaidetrammuseum.org.au/"
   },
   "group": "attraction",
   "id": "ocdb_01M6F3GZFV4RAVXE1H1E87E463",
@@ -45,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,12 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6707",
+      "state": "WA",
+      "street": "Yardie Creek Road",
+      "suburb": "CAPE RANGE NATIONAL PARK"
+    },
     "lga": {
       "name": "Shire of Exmouth",
       "osm_id": 11689997
@@ -28,11 +42,13 @@
       "osm_type": "node",
       "type": "locality"
     },
+    "phone": "+61899492808",
     "protected_area": {
       "name": "Cape Range National Park",
       "osm_id": 3490402,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://exploreparks.dbca.wa.gov.au/site/neds-campground-and-day-use-area"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG1H7KN2DGXZ0QC8CZG8",
@@ -50,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

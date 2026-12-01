@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "4739",
+      "state": "QLD",
+      "street": "Music St",
+      "suburb": "Carmila"
+    },
+    "facebook": "https://www.facebook.com/836369466700086",
     "lga": {
       "name": "Isaac Regional",
       "osm_id": 11676584
@@ -24,7 +42,9 @@
       "distance_m": 170,
       "name": "Carmila Creek",
       "osm_id": 216611519
-    }
+    },
+    "phone": "+61749502227",
+    "website": "https://carmilacaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEXMXAENH1Z1BJBX8F7P",

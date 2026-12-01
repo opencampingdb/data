@@ -1,8 +1,16 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -10,15 +18,25 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "phone": "overture",
     "power": "osm",
     "showers": "osm",
     "tents": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "28",
+      "postcode": "6330",
+      "state": "WA",
+      "street": "Flinders Pde",
+      "suburb": "Albany"
+    },
     "cabins": true,
     "drinking_water": true,
     "dump_station": true,
+    "facebook": "https://www.facebook.com/107573519272466",
     "fee": true,
     "lga": {
       "name": "City of Albany",
@@ -48,10 +66,12 @@
       "distance_m": 210,
       "name": "Middleton Road"
     },
+    "phone": "+611800644674",
     "power": true,
     "showers": true,
     "tents": true,
-    "toilets": true
+    "toilets": true,
+    "website": "https://www.big4middletonbeach.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEV5EGWQ3SQZ6BQEQZRB",
@@ -76,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

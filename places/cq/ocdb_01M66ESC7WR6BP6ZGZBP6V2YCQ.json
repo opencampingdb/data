@@ -1,9 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "4871",
+      "state": "QLD",
+      "street": "Cobb Rd",
+      "suburb": "Forsayth"
+    },
+    "facebook": "https://www.facebook.com/212794542074007",
     "lga": {
       "name": "Etheridge Shire",
       "osm_id": 11676973
@@ -13,7 +30,9 @@
       "name": "Cobbold Gorge Village",
       "osm_id": 6669906940,
       "type": "village"
-    }
+    },
+    "phone": "+61740625470",
+    "website": "http://www.cobboldgorge.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESC7WR6BP6ZGZBP6V2YCQ",
@@ -31,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2850",
+      "state": "NSW",
+      "street": "Spring Gully Road",
+      "suburb": "Mogo"
+    },
     "fee": false,
     "lga": {
       "name": "Mid-Western Regional Council",
@@ -25,11 +39,13 @@
       "osm_id": 922793514
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "phone": "+61263709000",
     "protected_area": {
       "name": "Goulburn River National Park",
       "osm_id": 5910254,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/spring-gully-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA3KAJ1MMTYXH3NDWTPQ",
@@ -47,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

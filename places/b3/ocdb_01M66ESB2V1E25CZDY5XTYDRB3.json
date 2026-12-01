@@ -1,14 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "718",
+      "postcode": "2775",
+      "state": "NSW",
+      "street": "Webbs Creek Rd",
+      "suburb": "Wisemans Ferry"
+    },
     "entry": "private",
     "lga": {
       "name": "Hawkesbury City Council",
@@ -38,7 +53,9 @@
       "distance_m": 100,
       "name": "Webb's Creek",
       "osm_id": 26493336
-    }
+    },
+    "phone": "+61245664614",
+    "website": "http://www.grovegatherings.com"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB2V1E25CZDY5XTYDRB3",

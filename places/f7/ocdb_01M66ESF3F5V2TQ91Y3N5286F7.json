@@ -1,10 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "3825",
+      "state": "VIC",
+      "street": "Mitchells Rd",
+      "suburb": "Moe"
+    },
+    "facebook": "https://www.facebook.com/165939546753625",
     "lga": {
       "name": "City of Latrobe",
       "osm_id": 3355071
@@ -18,7 +36,9 @@
     "nearest_major_road": {
       "distance_m": 280,
       "name": "Mitchells Road"
-    }
+    },
+    "phone": "+61351273072",
+    "website": "http://www.moegardenscaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF3F5V2TQ91Y3N5286F7",
@@ -36,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

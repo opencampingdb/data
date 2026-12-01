@@ -1,5 +1,12 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,10 +14,19 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "tents": "osm",
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "15",
+      "postcode": "4740",
+      "state": "QLD",
+      "street": "Malcomson St",
+      "suburb": "Mackay"
+    },
+    "facebook": "https://www.facebook.com/432781930234516",
     "lga": {
       "name": "Mackay Regional",
       "osm_id": 11677563
@@ -43,6 +59,7 @@
       "name": "Barnes Creek",
       "osm_id": 1210709631
     },
+    "phone": "+61749576141",
     "tents": true,
     "website": "https://www.centraltouristpark.com.au/"
   },
@@ -62,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

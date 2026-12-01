@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "373-391",
+      "postcode": "2481",
+      "state": "NSW",
+      "street": "Ewingsdale Rd",
+      "suburb": "Byron Bay"
+    },
+    "facebook": "https://www.facebook.com/108445255905784",
     "lga": {
       "name": "Byron Shire Council",
       "osm_id": 6170304
@@ -33,7 +51,9 @@
       "distance_m": 190,
       "name": "Belongil Creek",
       "osm_id": 307508618
-    }
+    },
+    "phone": "+61266808999",
+    "website": "http://www.belongilfields.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF4EB80E9AF9Y98D43QX",
@@ -51,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

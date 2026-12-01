@@ -1,9 +1,24 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3424",
+      "state": "VIC",
+      "street": "Railway St",
+      "suburb": "Rainbow"
+    },
+    "facebook": "https://www.facebook.com/1535046786800192",
     "lga": {
       "name": "Shire of Hindmarsh",
       "osm_id": 3345532
@@ -13,7 +28,8 @@
       "name": "Rainbow",
       "osm_id": 513051409,
       "type": "town"
-    }
+    },
+    "phone": "+61353951062"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES91MMSBY9PQKHD5VG50K",
@@ -31,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

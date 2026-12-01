@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "38",
+      "postcode": "4702",
+      "state": "QLD",
+      "street": "Taylor St",
+      "suburb": "Keppel Sands"
+    },
+    "facebook": "https://www.facebook.com/113069684921193",
     "lga": {
       "name": "Livingstone Shire",
       "osm_id": 11677520
@@ -29,7 +47,9 @@
       "osm_id": 246995413,
       "osm_type": "node",
       "type": "hamlet"
-    }
+    },
+    "phone": "+61749344899",
+    "website": "http://www.keppelsandscaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF2ZYRYAZXBZXH6SS10N",
@@ -47,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

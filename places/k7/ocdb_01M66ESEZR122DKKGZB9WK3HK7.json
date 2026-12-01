@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "power": "osm"
+    "phone": "overture",
+    "power": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2",
+      "postcode": "6346",
+      "state": "WA",
+      "street": "Elston St",
+      "suburb": "Ravensthorpe"
+    },
+    "facebook": "https://www.facebook.com/231044037078766",
     "lga": {
       "name": "Shire of Ravensthorpe",
       "osm_id": 11688994
@@ -20,7 +38,9 @@
       "distance_m": 180,
       "name": "Jamieson Street"
     },
-    "power": true
+    "phone": "+61898381050",
+    "power": true,
+    "website": "http://greenhaventouristpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZR122DKKGZB9WK3HK7",
@@ -38,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

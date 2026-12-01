@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "protected_area": "osm",
+    "website": "overture",
     "wifi": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "LOT 20",
+      "postcode": "2361",
+      "state": "NSW",
+      "street": "Apple Tree Flat Rd",
+      "suburb": "Atholwood"
+    },
+    "facebook": "https://www.facebook.com/994912953949698",
     "lga": {
       "name": "Inverell Shire Council",
       "osm_id": 6195194
@@ -22,11 +40,13 @@
       "name": "Severn River",
       "osm_id": 203782512
     },
+    "phone": "+61267364298",
     "protected_area": {
       "name": "Kwiambal National Park",
       "osm_id": 6014678,
       "osm_type": "relation"
     },
+    "website": "http://www.environment.nsw.gov.au/NationalParks/parkCamping.aspx",
     "wifi": false
   },
   "group": "overnight",
@@ -45,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

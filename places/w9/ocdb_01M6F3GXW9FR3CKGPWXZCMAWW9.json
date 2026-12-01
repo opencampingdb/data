@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2625",
+      "state": "NSW",
+      "street": "Friday Dr",
+      "suburb": "Thredbo"
+    },
+    "facebook": "https://www.facebook.com/717064248154630",
     "lga": {
       "name": "Snowy Monaro Regional Council",
       "osm_id": 6239422
@@ -26,11 +43,13 @@
       "name": "Thredbo River",
       "osm_id": 7693200
     },
+    "phone": "+61264594200",
     "protected_area": {
       "name": "Kosciuszko National Park",
       "osm_id": 2363804,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.thredbo.com.au/restaurants-bars/the-local-pub/"
   },
   "group": "services",
   "id": "ocdb_01M6F3GXW9FR3CKGPWXZCMAWW9",
@@ -48,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-19T02:09:46Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

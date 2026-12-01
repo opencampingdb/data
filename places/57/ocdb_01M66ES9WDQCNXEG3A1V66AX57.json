@@ -1,11 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3395",
+      "state": "VIC",
+      "street": "Lalor St",
+      "suburb": "Beulah"
+    },
+    "facebook": "https://www.facebook.com/1726535234319713",
     "lga": {
       "name": "Shire of Yarriambiack",
       "osm_id": 3345545
@@ -24,7 +39,8 @@
       "distance_m": 130,
       "name": "Yarriambiack Creek",
       "osm_id": 260383066
-    }
+    },
+    "phone": "+61353902200"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9WDQCNXEG3A1V66AX57",
@@ -42,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

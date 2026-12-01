@@ -1,9 +1,17 @@
 {
+  "fact_dates": {
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "name": "overture",
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "fuel": true,
@@ -20,7 +28,9 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Main Street"
-    }
+    },
+    "phone": "+61266280403",
+    "website": "https://locations.ampol.com.au/en/ampol-alstonville"
   },
   "group": "services",
   "id": "ocdb_01M7KMEXYPFJ75JNW89ZMTC4AY",
@@ -29,7 +39,7 @@
     "lat": -28.841154,
     "lon": 153.438873
   },
-  "name": null,
+  "name": "Ampol Alstonville",
   "osm": {
     "id": 1580056163,
     "timestamp": "2026-11-16T06:30:58Z",
@@ -38,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-17T02:12:31Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

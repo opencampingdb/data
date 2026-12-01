@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "5019",
+      "postcode": "2446",
+      "state": "NSW",
+      "street": "Oxley Hwy",
+      "suburb": "Long Flat"
+    },
+    "facebook": "https://www.facebook.com/466600456527450",
     "fuels": [
       "diesel",
       "unleaded_91"
@@ -23,7 +39,8 @@
     "nearest_major_road": {
       "distance_m": 10,
       "name": "Oxley Highway"
-    }
+    },
+    "phone": "+61265874420"
   },
   "group": "services",
   "id": "ocdb_01M66JPCXPGJ6F39ES7W553VRM",
@@ -41,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

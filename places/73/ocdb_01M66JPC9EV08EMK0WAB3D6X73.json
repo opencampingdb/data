@@ -1,13 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "5",
+      "postcode": "2146",
+      "state": "NSW",
+      "street": "Picasso Cres",
+      "suburb": "Sydney"
+    },
     "air": true,
+    "facebook": "https://www.facebook.com/103965641325713",
     "lga": {
       "name": "City of Parramatta Council",
       "osm_id": 6217262
@@ -24,7 +40,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Fitzwilliam Road"
-    }
+    },
+    "phone": "+61296311140"
   },
   "group": "services",
   "id": "ocdb_01M66JPC9EV08EMK0WAB3D6X73",
@@ -42,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

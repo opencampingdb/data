@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2422",
+      "state": "NSW",
+      "street": "Flood Detour Road",
+      "suburb": "Dewitt"
+    },
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -21,11 +35,13 @@
       "name": "Manning River",
       "osm_id": 38469625
     },
+    "phone": "+61265385300",
     "protected_area": {
       "name": "Woko National Park",
       "osm_id": 5761193,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/woko-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESC90CY82QYYG6AZ233MK",
@@ -43,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }
