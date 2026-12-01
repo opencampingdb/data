@@ -723,9 +723,11 @@ def test_a_matched_overture_place_is_never_a_candidate():
 
 
 def write_repo(repo, records):
-    for name in ("overture/categories.json", "overture/directory-hosts.json", "overture/do-not-match.json"):
+    for name in ("overture/categories.json", "overture/directory-hosts.json"):
         (repo / name).parent.mkdir(parents=True, exist_ok=True)
         (repo / name).write_bytes((REPO / name).read_bytes())
+    # Empty, not the repository's: the real list grows with each import.
+    (repo / "overture" / "do-not-match.json").write_text(json.dumps({"pairs": [], "gers": []}), encoding="utf-8")
     for record in records:
         path = place_path(repo, record["id"])
         path.parent.mkdir(parents=True, exist_ok=True)
