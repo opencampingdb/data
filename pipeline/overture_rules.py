@@ -109,6 +109,18 @@ STATES = {
 }
 
 
+def state_of(region: str | None) -> str | None:
+    """The state code for an Overture address region, or None.
+
+    Overture gave the bare code or name ("NSW", "New South Wales") until its
+    2026-11 releases, which give the ISO 3166-2 code ("AU-NSW"). All three map.
+    """
+    key = (region or "").strip().upper()
+    if key.startswith("AU-"):
+        key = key[3:]
+    return STATES.get(key)
+
+
 @dataclass(frozen=True)
 class KeptLists:
     """The lists kept in the repository.
@@ -230,7 +242,7 @@ def overture_address(addresses: list[dict]) -> dict | None:
 
     The street part is the last comma-separated piece of freeform, split into
     a house number (with "Lot") and the street. locality becomes the suburb
-    unless it is a council area, region the state, and a four digit postcode
+    unless it is a council area, region the state (state_of), and a four digit postcode
     is kept. A street Overture calls "Unnamed Rd" is no street.
     """
     for address in addresses:
@@ -251,7 +263,7 @@ def overture_address(addresses: list[dict]) -> dict | None:
         locality = (address.get("locality") or "").strip()
         if locality and not COUNCIL_AREA.match(locality):
             out["suburb"] = locality
-        state = STATES.get((address.get("region") or "").strip().upper())
+        state = state_of(address.get("region"))
         if state:
             out["state"] = state
         postcode = (address.get("postcode") or "").strip()

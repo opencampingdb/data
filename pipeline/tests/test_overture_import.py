@@ -253,6 +253,11 @@ def test_an_address_fills_from_the_overture_address():
      {"housenumber": "2/6", "street": "Council Ave", "suburb": "Rockingham", "postcode": "6168", "state": "WA"}),
     ({"freeform": "Princes Highway", "locality": None, "postcode": "33", "region": "Somewhere", "country": "AU"},
      {"street": "Princes Highway"}),
+    # Overture's region is an ISO 3166-2 code from its 2026-11 releases.
+    ({"freeform": "22-26 Pearl St", "locality": "Kingscliff", "postcode": "2487", "region": "AU-NSW", "country": "AU"},
+     {"housenumber": "22-26", "street": "Pearl St", "suburb": "Kingscliff", "postcode": "2487", "state": "NSW"}),
+    ({"freeform": "1 Esplanade", "locality": "Darwin", "postcode": "0800", "region": "au-nt ", "country": "AU"},
+     {"housenumber": "1", "street": "Esplanade", "suburb": "Darwin", "postcode": "0800", "state": "NT"}),
     # A council area is not a suburb.
     ({"freeform": "State Route 3", "locality": "Shire of Manjimup", "postcode": "6398", "region": None, "country": "AU"},
      {"street": "State Route 3", "postcode": "6398"}),
