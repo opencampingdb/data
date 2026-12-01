@@ -98,15 +98,28 @@ CELL_LAT = 0.002
 CELL_LON = 0.0025
 
 STATES = {
-    "NSW": "NSW", "NEW SOUTH WALES": "NSW",
-    "VIC": "VIC", "VICTORIA": "VIC",
-    "QLD": "QLD", "QUEENSLAND": "QLD",
+    "NSW": "NSW", "NEW SOUTH WALES": "NSW", "NS": "NSW",
+    "VIC": "VIC", "VICTORIA": "VIC", "VI": "VIC",
+    "QLD": "QLD", "QUEENSLAND": "QLD", "QL": "QLD",
     "SA": "SA", "SOUTH AUSTRALIA": "SA",
     "WA": "WA", "WESTERN AUSTRALIA": "WA",
-    "TAS": "TAS", "TASMANIA": "TAS",
+    "TAS": "TAS", "TASMANIA": "TAS", "TS": "TAS",
     "NT": "NT", "NORTHERN TERRITORY": "NT",
-    "ACT": "ACT", "AUSTRALIAN CAPITAL TERRITORY": "ACT",
+    "ACT": "ACT", "AUSTRALIAN CAPITAL TERRITORY": "ACT", "CT": "ACT",
 }
+
+
+def state_of(region: str | None) -> str | None:
+    """The state code for an Overture address region, or None.
+
+    Overture gives the code or name ("NSW", "New South Wales"), the ISO 3166-2
+    code ("AU-NSW", most rows from 2026-11-18.0) or an older two-letter code,
+    bare or prefixed ("NS", "AU-NS"). Each maps to the state.
+    """
+    key = (region or "").strip().upper()
+    if key.startswith("AU-"):
+        key = key[3:]
+    return STATES.get(key)
 
 
 @dataclass(frozen=True)
@@ -230,7 +243,7 @@ def overture_address(addresses: list[dict]) -> dict | None:
 
     The street part is the last comma-separated piece of freeform, split into
     a house number (with "Lot") and the street. locality becomes the suburb
-    unless it is a council area, region the state, and a four digit postcode
+    unless it is a council area, region the state (state_of), and a four digit postcode
     is kept. A street Overture calls "Unnamed Rd" is no street.
     """
     for address in addresses:
@@ -251,7 +264,7 @@ def overture_address(addresses: list[dict]) -> dict | None:
         locality = (address.get("locality") or "").strip()
         if locality and not COUNCIL_AREA.match(locality):
             out["suburb"] = locality
-        state = STATES.get((address.get("region") or "").strip().upper())
+        state = state_of(address.get("region"))
         if state:
             out["state"] = state
         postcode = (address.get("postcode") or "").strip()

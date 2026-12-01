@@ -18,7 +18,6 @@ from .common import KIND_GROUP, OVERTURE, dump_record, load_places, place_path, 
 from .overture_socials import page_key, social_page
 from .overture_rules import (
     DO_NOT_MATCH_FILE,
-    STATES,
     WIDE_MATCH_DISTANCE_M,
     WIDE_MATCH_KINDS,
     KeptLists,
@@ -32,6 +31,7 @@ from .overture_rules import (
     normalised_name,
     own_websites,
     phones_of,
+    state_of,
     values_from,
     write_links,
 )
@@ -74,7 +74,7 @@ def candidate_entry(row: dict, kind: str, release: str, lists: KeptLists) -> dic
         "taxonomy": row.get("taxonomy_primary"),
         "confidence": row.get("confidence"),
         "location": {"lat": round(row["lat"], 6), "lon": round(row["lon"], 6)},
-        "state": STATES.get((region or "").strip().upper()),
+        "state": state_of(region),
         "website": websites[0] if websites else None,
         "phone": phones[0] if phones else None,
         "release": release,
