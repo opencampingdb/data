@@ -3,6 +3,7 @@
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "toilet_type": "osm",
@@ -15,10 +16,17 @@
       "osm_id": 11689451
     },
     "locality": {
+      "distance_m": 6820,
+      "name": "Bakers Hill",
+      "osm_id": 3421293712,
+      "type": "town"
+    },
+    "nearest_feature": {
       "distance_m": 470,
       "name": "Clackline",
       "osm_id": 277656163,
-      "type": "town"
+      "osm_type": "node",
+      "type": "hamlet"
     },
     "nearest_major_road": {
       "distance_m": 60,
@@ -48,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

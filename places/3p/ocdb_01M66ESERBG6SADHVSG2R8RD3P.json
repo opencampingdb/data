@@ -1,5 +1,7 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,9 +10,14 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "toilet_type": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "address": {
+      "street": "Beach Street"
+    },
+    "entry": "public",
     "fee": false,
     "lga": {
       "name": "City of Fremantle",
@@ -44,6 +51,7 @@
       "name": "Swan River",
       "osm_id": 114940028
     },
+    "toilet_type": "flush",
     "wheelchair": true
   },
   "group": "utility",
@@ -56,11 +64,11 @@
   "name": null,
   "osm": {
     "id": 47432326,
-    "timestamp": "2026-11-28T14:16:04Z",
+    "timestamp": "2026-11-29T04:33:06Z",
     "type": "way",
-    "version": 6
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

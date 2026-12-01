@@ -1,54 +1,68 @@
 {
   "fact_sources": {
+    "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "power": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "caravans": true,
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
     },
     "locality": {
-      "distance_m": 14110,
+      "distance_m": 14050,
       "name": "Charlton",
       "osm_id": 266597469,
       "type": "town"
     },
+    "nearest_boat_ramp": {
+      "distance_m": 90
+    },
     "nearest_feature": {
-      "distance_m": 20,
+      "distance_m": 0,
       "name": "Wooroonook Lakes",
       "osm_id": 8377270,
       "osm_type": "relation",
       "type": "water"
     },
     "nearest_major_road": {
-      "distance_m": 40,
+      "distance_m": 80,
       "name": "Borung Highway"
     },
+    "power": true,
     "protected_area": {
       "name": "Western Wooroonook Lake Reserve",
       "osm_id": 1305859071,
       "osm_type": "way"
-    }
+    },
+    "showers": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFWDCFRADERD6FYCDZSG",
   "kind": "campground",
   "location": {
-    "lat": -36.261095,
-    "lon": 143.194734
+    "lat": -36.261284,
+    "lon": 143.195424
   },
   "name": "Wooroonook Lake",
   "osm": {
     "id": 1076970426,
-    "timestamp": "2026-09-18T09:21:28Z",
+    "timestamp": "2026-11-29T04:21:05Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

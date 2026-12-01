@@ -2,7 +2,8 @@
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
-    "nearest_beach": "osm"
+    "nearest_beach": "osm",
+    "nearest_feature": "osm"
   },
   "facts": {
     "lga": {
@@ -10,13 +11,20 @@
       "osm_id": 11690511
     },
     "locality": {
-      "distance_m": 770,
-      "name": "Preston Beach",
-      "osm_id": 1791370902,
+      "distance_m": 24790,
+      "name": "Yarloop",
+      "osm_id": 217712825,
       "type": "town"
     },
     "nearest_beach": {
       "distance_m": 150
+    },
+    "nearest_feature": {
+      "distance_m": 770,
+      "name": "Preston Beach",
+      "osm_id": 1791370902,
+      "osm_type": "node",
+      "type": "hamlet"
     }
   },
   "group": "overnight",
@@ -35,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-25T02:08:07Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

@@ -4,6 +4,7 @@
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
@@ -17,12 +18,19 @@
       "osm_id": 11689712
     },
     "locality": {
+      "distance_m": 17690,
+      "name": "New Norcia",
+      "osm_id": 5432378577,
+      "type": "village"
+    },
+    "max_stay": "48h",
+    "nearest_feature": {
       "distance_m": 630,
       "name": "Mogumber",
       "osm_id": 316904086,
-      "type": "town"
+      "osm_type": "node",
+      "type": "hamlet"
     },
-    "max_stay": "48h",
     "nearest_major_road": {
       "distance_m": 130,
       "name": "Bindoon Moora Road"
@@ -52,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

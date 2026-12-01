@@ -3,9 +3,11 @@
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "toilet_type": "osm"
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
@@ -19,6 +21,9 @@
       "osm_id": 145478410,
       "type": "town"
     },
+    "nearest_boat_ramp": {
+      "distance_m": 110
+    },
     "nearest_feature": {
       "distance_m": 20,
       "name": "Lake Meran",
@@ -30,7 +35,8 @@
       "distance_m": 120,
       "name": "Boort - Kerang Road"
     },
-    "toilet_type": "flush"
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG8AFFDH6DMEGJG39THJ",
@@ -42,11 +48,11 @@
   "name": "Lake Meran",
   "osm": {
     "id": 1419119309,
-    "timestamp": "2026-02-01T20:06:37Z",
+    "timestamp": "2026-11-29T06:51:00Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

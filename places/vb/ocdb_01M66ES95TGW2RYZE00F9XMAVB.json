@@ -2,16 +2,19 @@
   "fact_sources": {
     "entry": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "toilet_type": "osm",
     "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
     "fee": false,
+    "hot_water": false,
     "locality": {
       "distance_m": 2110,
       "name": "South Canberra",
@@ -22,7 +25,7 @@
       "distance_m": 560
     },
     "nearest_boat_ramp": {
-      "distance_m": 1530
+      "distance_m": 1520
     },
     "nearest_feature": {
       "distance_m": 20,
@@ -35,23 +38,24 @@
       "distance_m": 370,
       "name": "King Edward Terrace"
     },
+    "toilet_type": "flush",
     "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES95TGW2RYZE00F9XMAVB",
   "kind": "public_toilet",
   "location": {
-    "lat": -35.297451,
-    "lon": 149.135242
+    "lat": -35.297473,
+    "lon": 149.135237
   },
   "name": null,
   "osm": {
     "id": 433726288,
-    "timestamp": "2026-08-23T00:46:59Z",
+    "timestamp": "2026-11-30T07:32:52Z",
     "type": "node",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

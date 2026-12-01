@@ -11,6 +11,7 @@
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
     "phone": "overture",
@@ -27,12 +28,19 @@
       "osm_id": 11689046
     },
     "locality": {
+      "distance_m": 7330,
+      "name": "Shackleton",
+      "osm_id": 3301492258,
+      "type": "village"
+    },
+    "max_stay": "72h",
+    "nearest_feature": {
       "distance_m": 250,
       "name": "Kwolyin",
       "osm_id": 2242338237,
-      "type": "town"
+      "osm_type": "node",
+      "type": "locality"
     },
-    "max_stay": "72h",
     "nearest_major_road": {
       "distance_m": 200,
       "name": "York Merredin"
@@ -58,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

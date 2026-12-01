@@ -4,6 +4,7 @@
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
@@ -23,10 +24,17 @@
       "osm_id": 11676765
     },
     "locality": {
+      "distance_m": 48110,
+      "name": "Pentland",
+      "osm_id": 1789411259,
+      "type": "village"
+    },
+    "nearest_feature": {
       "distance_m": 180,
       "name": "Torrens Creek",
       "osm_id": 2214202433,
-      "type": "town"
+      "osm_type": "node",
+      "type": "hamlet"
     },
     "nearest_major_road": {
       "distance_m": 10,
@@ -49,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

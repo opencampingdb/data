@@ -12,6 +12,7 @@
     "locality": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
+    "pub": "osm",
     "website": "overture"
   },
   "facts": {
@@ -34,27 +35,33 @@
       "type": "town"
     },
     "nearest_major_road": {
-      "distance_m": 30,
-      "name": "Eileen Street"
+      "distance_m": 30
     },
     "phone": "+61746625020",
+    "pub": true,
     "website": "http://www.dalbyhotelmotel.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GTWQ5V2X1X8DP57C2ZZ1",
   "kind": "roofed_accommodation",
   "location": {
-    "lat": -27.179012,
-    "lon": 151.268821
+    "lat": -27.178917,
+    "lon": 151.268749
   },
+  "merged_osm": [
+    {
+      "id": 21293305,
+      "type": "node"
+    }
+  ],
   "name": "Dalby Hotel Motel",
   "osm": {
-    "id": 21293305,
-    "timestamp": "2012-07-25T16:03:24Z",
-    "type": "node",
-    "version": 3
+    "id": 1587161481,
+    "timestamp": "2026-12-01T00:25:21Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

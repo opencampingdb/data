@@ -1,7 +1,8 @@
 {
   "fact_sources": {
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "nearest_feature": "osm"
   },
   "facts": {
     "lga": {
@@ -9,10 +10,17 @@
       "osm_id": 11688780
     },
     "locality": {
+      "distance_m": 21890,
+      "name": "Manjimup",
+      "osm_id": 82404635,
+      "type": "town"
+    },
+    "nearest_feature": {
       "distance_m": 240,
       "name": "Donnelly River",
       "osm_id": 260193221,
-      "type": "village"
+      "osm_type": "node",
+      "type": "hamlet"
     }
   },
   "group": "utility",
@@ -31,5 +39,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

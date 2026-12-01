@@ -1,46 +1,58 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bbq": false,
     "bins": true,
+    "drinking_water": false,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
     },
     "locality": {
-      "distance_m": 19770,
+      "distance_m": 19750,
       "name": "Humula",
       "osm_id": 113722401,
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "Hume Highway"
     },
     "operator": "Transport for NSW",
+    "showers": false,
     "toilets": false
   },
   "group": "utility",
   "id": "ocdb_01M66ESDWH2ME34HRSA5PHQFMM",
   "kind": "rest_area",
   "location": {
-    "lat": -35.33748,
-    "lon": 147.647436
+    "lat": -35.337708,
+    "lon": 147.647536
   },
+  "merged_osm": [
+    {
+      "id": 12394980890,
+      "type": "node"
+    }
+  ],
   "name": "Keajura Rest Area Southbound",
   "osm": {
-    "id": 12394980890,
-    "timestamp": "2025-02-26T02:37:24Z",
-    "type": "node",
-    "version": 2
+    "id": 1586244721,
+    "timestamp": "2026-11-29T10:53:15Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

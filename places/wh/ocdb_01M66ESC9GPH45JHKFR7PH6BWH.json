@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
@@ -16,6 +20,9 @@
       "name": "Charlton",
       "osm_id": 266597469,
       "type": "town"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 90
     },
     "nearest_feature": {
       "distance_m": 60,
@@ -32,7 +39,8 @@
       "name": "Western Wooroonook Lake Reserve",
       "osm_id": 1305859071,
       "osm_type": "way"
-    }
+    },
+    "toilet_type": "flush"
   },
   "group": "utility",
   "id": "ocdb_01M66ESC9GPH45JHKFR7PH6BWH",
@@ -44,11 +52,11 @@
   "name": null,
   "osm": {
     "id": 8282191320,
-    "timestamp": "2021-01-02T00:53:51Z",
+    "timestamp": "2026-11-29T04:21:05Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

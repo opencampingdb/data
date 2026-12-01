@@ -5,6 +5,7 @@
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
@@ -24,6 +25,13 @@
     },
     "nearest_boat_ramp": {
       "distance_m": 40
+    },
+    "nearest_feature": {
+      "distance_m": 290,
+      "name": "The Pond",
+      "osm_id": 14428343114,
+      "osm_type": "node",
+      "type": "bay"
     },
     "nearest_major_road": {
       "distance_m": 30,
@@ -46,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-21T02:08:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

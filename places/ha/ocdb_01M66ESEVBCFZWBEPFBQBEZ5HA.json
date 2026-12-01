@@ -2,15 +2,19 @@
   "fact_sources": {
     "entry": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "showers": "osm",
     "toilet_type": "osm",
     "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
     "fee": false,
+    "hot_water": true,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -25,6 +29,8 @@
       "distance_m": 20,
       "name": "Sydney Street"
     },
+    "opening_hours": "24/7",
+    "showers": true,
     "toilet_type": "flush",
     "wheelchair": true
   },
@@ -32,17 +38,17 @@
   "id": "ocdb_01M66ESEVBCFZWBEPFBQBEZ5HA",
   "kind": "public_toilet",
   "location": {
-    "lat": -35.275698,
-    "lon": 147.738392
+    "lat": -35.275708,
+    "lon": 147.738409
   },
   "name": null,
   "osm": {
     "id": 176940998,
-    "timestamp": "2020-10-29T11:28:12Z",
+    "timestamp": "2026-11-29T11:33:39Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

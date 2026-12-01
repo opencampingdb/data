@@ -2,57 +2,65 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
     "picnic_tables": "osm",
-    "playground": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
     "bbq": false,
     "bins": true,
+    "drinking_water": false,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
     },
     "locality": {
-      "distance_m": 18100,
+      "distance_m": 18090,
       "name": "Humula",
       "osm_id": 113722401,
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 30,
+      "distance_m": 20,
       "name": "Hume Highway"
     },
     "nearest_waterway": {
-      "distance_m": 190,
+      "distance_m": 200,
       "name": "Teatree Creek",
       "osm_id": 448619526
     },
     "operator": "Transport for NSW",
     "picnic_tables": true,
-    "playground": false,
+    "showers": false,
     "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESDSST1DSKBTEJYNYF7KA",
   "kind": "rest_area",
   "location": {
-    "lat": -35.505764,
-    "lon": 147.563947
+    "lat": -35.505823,
+    "lon": 147.564012
   },
+  "merged_osm": [
+    {
+      "id": 12152995391,
+      "type": "node"
+    }
+  ],
   "name": "Kyeamba Gap Rest Area Northbound",
   "osm": {
-    "id": 12152995391,
-    "timestamp": "2026-06-03T00:25:43Z",
-    "type": "node",
+    "id": 430728802,
+    "timestamp": "2026-11-29T10:48:10Z",
+    "type": "way",
     "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

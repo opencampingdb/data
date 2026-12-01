@@ -3,6 +3,7 @@
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
@@ -16,10 +17,17 @@
       "osm_id": 11689712
     },
     "locality": {
+      "distance_m": 17740,
+      "name": "New Norcia",
+      "osm_id": 5432378577,
+      "type": "village"
+    },
+    "nearest_feature": {
       "distance_m": 640,
       "name": "Mogumber",
       "osm_id": 316904086,
-      "type": "town"
+      "osm_type": "node",
+      "type": "hamlet"
     },
     "nearest_major_road": {
       "distance_m": 90,
@@ -50,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

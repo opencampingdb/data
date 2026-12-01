@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Shire of Strathbogie",
       "osm_id": 3345839
@@ -20,6 +24,8 @@
       "distance_m": 130,
       "name": "Giffin Road"
     },
+    "picnic_tables": true,
+    "showers": false,
     "toilets": true
   },
   "group": "utility",
@@ -32,11 +38,11 @@
   "name": "Balmattum Rest Area",
   "osm": {
     "id": 335205090,
-    "timestamp": "2023-11-06T07:50:41Z",
+    "timestamp": "2026-11-29T07:11:25Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T02:07:44Z"
 }

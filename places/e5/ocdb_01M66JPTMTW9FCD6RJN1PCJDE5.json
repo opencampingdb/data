@@ -1,16 +1,17 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
-    "phone": "2026-11-15T00:00:00Z",
-    "website": "2026-11-15T00:00:00Z"
+    "address": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
     "address": "overture",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "phone": "overture",
-    "website": "overture"
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "address": {
@@ -19,6 +20,12 @@
       "street": "Hume Highway",
       "suburb": "Tarcutta"
     },
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_98",
+      "adblue"
+    ],
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -33,8 +40,10 @@
       "distance_m": 250,
       "name": "Sydney Street"
     },
-    "phone": "0269287177",
-    "website": "https://locations.ampol.com.au/en/ampol-tarcutta"
+    "opening_hours": "Mo 06:00-24:00; Tu-Fr 00:00-24:00; Sa 00:00-20:00; Su 06:00-21:00",
+    "phone": "+61 2 6928 7177",
+    "website": "https://locations.ampol.com.au/en/ampol-tarcutta",
+    "wheelchair": true
   },
   "group": "services",
   "id": "ocdb_01M66JPTMTW9FCD6RJN1PCJDE5",
@@ -46,11 +55,11 @@
   "name": "Ampol",
   "osm": {
     "id": 438923838,
-    "timestamp": "2022-05-31T03:39:52Z",
+    "timestamp": "2026-11-29T11:33:39Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-01T02:07:44Z"
 }
