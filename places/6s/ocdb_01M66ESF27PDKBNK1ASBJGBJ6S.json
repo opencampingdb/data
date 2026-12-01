@@ -1,13 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1784",
+      "postcode": "3701",
+      "state": "VIC",
+      "street": "Mitta N Rd",
+      "suburb": "Mitta Mitta"
+    },
     "facebook": "https://www.facebook.com/mittamittacp/",
     "lga": {
       "name": "Shire of Towong",
@@ -34,7 +47,8 @@
       "distance_m": 90,
       "name": "Mitta Mitta River",
       "osm_id": 239029200
-    }
+    },
+    "phone": "+61260723568"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF27PDKBNK1ASBJGBJ6S",
@@ -52,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

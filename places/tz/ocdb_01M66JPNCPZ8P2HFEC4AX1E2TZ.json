@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_major_road": "osm",
-    "opening_hours": "osm"
+    "opening_hours": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "137",
+      "postcode": "6770",
+      "state": "WA",
+      "street": "Cnr Duncan St And Flinders St",
+      "suburb": "Halls Creek"
+    },
+    "facebook": "https://www.facebook.com/498602943890601",
     "fuels": [
       "diesel"
     ],
@@ -24,7 +42,8 @@
       "distance_m": 40,
       "name": "Duncan Road"
     },
-    "opening_hours": "24/7"
+    "opening_hours": "24/7",
+    "phone": "+61894183206"
   },
   "group": "services",
   "id": "ocdb_01M66JPNCPZ8P2HFEC4AX1E2TZ",
@@ -33,7 +52,7 @@
     "lat": -18.225549,
     "lon": 127.672232
   },
-  "name": null,
+  "name": "BP",
   "osm": {
     "id": 12854806300,
     "timestamp": "2026-07-31T04:55:28Z",
@@ -42,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

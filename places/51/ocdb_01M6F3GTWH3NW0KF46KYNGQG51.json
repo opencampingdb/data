@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "789",
+      "postcode": "2000",
+      "state": "NSW",
+      "street": "George St",
+      "suburb": "Sydney"
+    },
+    "facebook": "https://www.facebook.com/150530275055021",
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Pitt Street"
-    }
+    },
+    "phone": "+61292110957",
+    "website": "http://www.palacehotelsydney.com.au/#"
   },
   "group": "services",
   "id": "ocdb_01M6F3GTWH3NW0KF46KYNGQG51",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

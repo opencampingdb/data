@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "146",
+      "postcode": "2795",
+      "state": "NSW",
+      "street": "William St",
+      "suburb": "Bathurst"
+    },
+    "facebook": "https://www.facebook.com/101132834912686",
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -25,7 +43,8 @@
     },
     "nearest_major_road": {
       "distance_m": 200
-    }
+    },
+    "phone": "+61272293925"
   },
   "group": "services",
   "id": "ocdb_01M66JPCXEP42RZ79N8R3CRXKE",
@@ -34,7 +53,7 @@
     "lat": -33.420519,
     "lon": 149.577641
   },
-  "name": null,
+  "name": "Pearl Energy Bathurst",
   "osm": {
     "id": 7704748652,
     "timestamp": "2020-07-11T10:47:47Z",
@@ -43,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

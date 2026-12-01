@@ -1,6 +1,12 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -8,7 +14,13 @@
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "4455",
+      "street": "Carnarvon Hwy",
+      "suburb": "Queensland"
+    },
     "caravans": true,
+    "facebook": "https://www.facebook.com/431656137208069",
     "lga": {
       "name": "Maranoa Regional",
       "osm_id": 11674862
@@ -46,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,10 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "8",
+      "postcode": "4310",
+      "state": "QLD",
+      "street": "Melbourne St",
+      "suburb": "Boonah"
+    },
+    "facebook": "https://www.facebook.com/103338847807538",
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -17,7 +35,9 @@
     },
     "nearest_major_road": {
       "distance_m": 340
-    }
+    },
+    "phone": "+61754634080",
+    "website": "http://www.boonahcaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9XPPAJ1R6A17KZWT34E",
@@ -35,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

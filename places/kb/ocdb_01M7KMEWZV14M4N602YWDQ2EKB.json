@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "8/10",
+      "postcode": "3039",
+      "state": "VIC",
+      "street": "Hinkins St",
+      "suburb": "Melbourne"
+    },
+    "facebook": "https://www.facebook.com/188082921209083",
     "lga": {
       "name": "City of Moonee Valley",
       "osm_id": 3329056
@@ -22,7 +40,9 @@
     "nearest_major_road": {
       "distance_m": 60,
       "name": "Mount Alexander Road"
-    }
+    },
+    "phone": "+61393752278",
+    "website": "http://www.gsdautomotive.com.au"
   },
   "group": "services",
   "id": "ocdb_01M7KMEWZV14M4N602YWDQ2EKB",
@@ -40,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-17T02:12:31Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

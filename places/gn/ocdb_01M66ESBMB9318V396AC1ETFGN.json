@@ -1,14 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
+    "phone": "overture",
     "protected_area": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2642",
+      "state": "NSW",
+      "street": "Kosciuszko National Park",
+      "suburb": "Geehi"
+    },
     "lga": {
       "name": "Snowy Valleys Council",
       "osm_id": 6239423
@@ -29,12 +43,14 @@
       "osm_id": 669261139
     },
     "operator": "Kosciuzko National Park Service",
+    "phone": "+61260708400",
     "protected_area": {
       "name": "Kosciuszko National Park",
       "osm_id": 2363804,
       "osm_type": "relation"
     },
-    "tents": true
+    "tents": true,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/geehi-horse-camp?utm_source=bing&utm_medium=organic&utm_campaign=Bing+Places&utm_content=Geehi+horse+camp&utm_term=plcid_14594988835308349557"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESBMB9318V396AC1ETFGN",
@@ -52,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

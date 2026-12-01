@@ -1,14 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "entry": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "31/35",
+      "postcode": "4306",
+      "state": "QLD",
+      "street": "Bunya St",
+      "suburb": "Brisbane"
+    },
     "entry": "private",
+    "facebook": "https://www.facebook.com/169486753102992",
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -27,7 +43,8 @@
       "name": "Kholo Creek",
       "osm_id": 447177604
     },
-    "operator": "Scouts Australia Queensland Branch INC"
+    "operator": "Scouts Australia Queensland Branch INC",
+    "phone": "+61404301603"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFV2FZRFN8JT4ARTY4AS",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

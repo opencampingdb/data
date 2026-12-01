@@ -1,11 +1,19 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -15,6 +23,7 @@
       "street": "New England Highway",
       "suburb": "Rutherford"
     },
+    "facebook": "https://www.facebook.com/607771615994465",
     "lga": {
       "name": "Maitland City Council",
       "osm_id": 6189782
@@ -38,7 +47,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "New England Highway"
-    }
+    },
+    "phone": "+61249328241",
+    "website": "https://www.therutherford.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M6F3GY9JFG1J9MW2V2C8PSN3",
@@ -56,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

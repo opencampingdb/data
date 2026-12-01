@@ -1,13 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2423",
+      "state": "NSW",
+      "street": "Ferny Creek Road",
+      "suburb": "Wootton"
+    },
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -34,11 +48,13 @@
       "name": "Ferny Creek",
       "osm_id": 922031974
     },
+    "phone": "+61265910300",
     "protected_area": {
       "name": "Wallingat National Park",
       "osm_id": 6014632,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/ferny-creek-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESBTXS1CJ5Q21VA3WE3KY",
@@ -56,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

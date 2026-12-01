@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "7",
+      "postcode": "5118",
+      "state": "SA",
+      "street": "Main N Rd",
+      "suburb": "Gawler"
+    },
+    "facebook": "https://www.facebook.com/1551354161548080",
     "lga": {
       "name": "Town of Gawler",
       "osm_id": 9106057
@@ -24,7 +42,9 @@
       "distance_m": 70,
       "name": "North Para River",
       "osm_id": 172973685
-    }
+    },
+    "phone": "+61885223805",
+    "website": "http://www.gawlercaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFBHJ2CNE6Y45WYW0CV6",
@@ -42,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "201",
+      "postcode": "2519",
+      "state": "NSW",
+      "street": "Pioneer Rd",
+      "suburb": "Wollongong"
+    },
+    "facebook": "https://www.facebook.com/100179836692844",
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -35,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 170,
       "name": "Pioneer Road"
-    }
+    },
+    "phone": "+61242836999",
+    "website": "http://www.wslr.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF927C46FEPHMYV8FQHE",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

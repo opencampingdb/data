@@ -1,5 +1,13 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,12 +15,20 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "phone": "overture",
     "power": "osm",
     "protected_area": "osm",
     "tents": "osm",
+    "website": "overture",
     "wifi": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "2423",
+      "street": "Resort Rd",
+      "suburb": "Mid-Coast Council"
+    },
+    "facebook": "https://www.facebook.com/904147563038952",
     "fee": true,
     "lga": {
       "name": "Mid-Coast Council",
@@ -39,6 +55,7 @@
       "type": "water"
     },
     "operator": "Top Tourist Parks",
+    "phone": "+61249974457",
     "power": true,
     "protected_area": {
       "name": "Myall Lakes National Park",
@@ -46,6 +63,7 @@
       "osm_type": "relation"
     },
     "tents": true,
+    "website": "https://www.nrmaparksandresorts.com.au/myall-shores",
     "wifi": false
   },
   "group": "overnight",
@@ -64,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

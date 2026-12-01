@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2749",
+      "postcode": "4285",
+      "state": "QLD",
+      "street": "Christmas Creek Rd",
+      "suburb": "Gold Coast"
+    },
+    "facebook": "https://www.facebook.com/175629922821017",
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -24,7 +40,8 @@
       "distance_m": 70,
       "name": "Christmas Creek",
       "osm_id": 161733412
-    }
+    },
+    "phone": "+61755448008"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESETYQQEQRKQJFEJS5RHY",
@@ -42,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "6",
+      "postcode": "6502",
+      "state": "WA",
+      "street": "Teatree Rd",
+      "suburb": "Bindoon"
+    },
+    "facebook": "https://www.facebook.com/315457828869742",
     "lga": {
       "name": "Shire of Chittering",
       "osm_id": 11689602
@@ -26,7 +44,9 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Great Northern Highway"
-    }
+    },
+    "phone": "+61895760655",
+    "website": "http://www.bindoonmuseum.com/"
   },
   "group": "attraction",
   "id": "ocdb_01M6F3GZ9SWFJQGFZH52S4H3D5",

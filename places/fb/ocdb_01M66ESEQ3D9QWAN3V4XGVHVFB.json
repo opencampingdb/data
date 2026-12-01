@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "24",
+      "postcode": "2280",
+      "state": "NSW",
+      "street": "Paley Cres",
+      "suburb": "Belmont"
+    },
+    "facebook": "https://www.facebook.com/116727808383617",
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -34,7 +52,9 @@
     "nearest_major_road": {
       "distance_m": 420,
       "name": "Pacific Highway"
-    }
+    },
+    "phone": "+61249454750",
+    "website": "https://lakemacholidayparks.com.au/belmont-lakeside-caravan-park"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQ3D9QWAN3V4XGVHVFB",
@@ -52,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

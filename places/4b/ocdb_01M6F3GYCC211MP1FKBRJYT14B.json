@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2",
+      "postcode": "2281",
+      "state": "NSW",
+      "street": "Wild Duck Dr",
+      "suburb": "Cams Wharf"
+    },
+    "facebook": "https://www.facebook.com/422294280978126",
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -30,7 +48,9 @@
       "osm_id": 1319504,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61249725555",
+    "website": "https://camswharftavern.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M6F3GYCC211MP1FKBRJYT14B",
@@ -48,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

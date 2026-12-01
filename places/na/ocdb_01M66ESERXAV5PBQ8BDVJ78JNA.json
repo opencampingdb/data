@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "4352",
+      "postcode": "3718",
+      "state": "VIC",
+      "street": "Goulburn Valley Hwy",
+      "suburb": "Molesworth"
+    },
+    "facebook": "https://www.facebook.com/116375241773537",
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -30,11 +48,13 @@
       "name": "Goulburn River",
       "osm_id": 56190248
     },
+    "phone": "+61357976278",
     "protected_area": {
       "name": "Goulburn River Heritage River",
       "osm_id": 16354539,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.molesworthreserve.com.au/contact.php"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESERXAV5PBQ8BDVJ78JNA",
@@ -52,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

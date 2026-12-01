@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "190",
+      "postcode": "3400",
+      "state": "VIC",
+      "street": "Firebrace St",
+      "suburb": "Horsham"
+    },
+    "facebook": "https://www.facebook.com/1600314850249208",
     "lga": {
       "name": "Rural City of Horsham",
       "osm_id": 3359337
@@ -37,7 +55,9 @@
       "distance_m": 120,
       "name": "Wimmera River",
       "osm_id": 165530272
-    }
+    },
+    "phone": "+61353823476",
+    "website": "http://www.horshamcaravanpark.ymca.org.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESETFYA2ZG8MVF8CCBA7K",
@@ -55,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

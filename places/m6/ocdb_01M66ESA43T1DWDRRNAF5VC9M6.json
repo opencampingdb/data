@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "94",
+      "postcode": "0852",
+      "state": "NT",
+      "street": "Victoria Hwy",
+      "suburb": "Timber Creek"
+    },
+    "facebook": "https://www.facebook.com/105097396227511",
     "lga": {
       "name": "Victoria Daly Region",
       "osm_id": 5514633
@@ -24,7 +42,9 @@
       "distance_m": 170,
       "name": "Timber Creek",
       "osm_id": 342290989
-    }
+    },
+    "phone": "+61889750722",
+    "website": "http://www.timbercreektr.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA43T1DWDRRNAF5VC9M6",
@@ -42,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

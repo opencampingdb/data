@@ -1,21 +1,37 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "charge": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "phone": "overture",
     "power": "osm",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "10",
+      "postcode": "4730",
+      "state": "QLD",
+      "street": "Stratford St",
+      "suburb": "Stonehenge (North)"
+    },
     "caravans": true,
     "charge": "Pay at Community Centre",
     "entry": "customers",
+    "facebook": "https://www.facebook.com/1702197603388422",
     "fee": true,
     "lga": {
       "name": "Barcoo Shire",
@@ -29,6 +45,7 @@
       "type": "hamlet"
     },
     "operator": "Barcoo Shire",
+    "phone": "+61746586930",
     "power": true,
     "showers": true,
     "tents": true,
@@ -50,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,5 +1,10 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "entry": "osm",
     "fee": "osm",
@@ -9,9 +14,15 @@
     "nearest_waterway": "osm",
     "protected_area": "osm",
     "showers": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "state": "NSW",
+      "street": "Khancoban Cabramurra Road",
+      "suburb": "Kosciuszko National Park"
+    },
     "caravans": true,
     "entry": "public",
     "fee": false,
@@ -40,7 +51,8 @@
       "osm_type": "relation"
     },
     "showers": false,
-    "toilets": true
+    "toilets": true,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/clover-flat-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9YG1GDB7Y590GHEASP1",
@@ -58,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "91",
+      "postcode": "4343",
+      "state": "QLD",
+      "street": "Railway St",
+      "suburb": "Gatton"
+    },
     "lga": {
       "name": "Lockyer Valley Regional",
       "osm_id": 11675710
@@ -18,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Railway Street"
-    }
+    },
+    "phone": "+61409625063",
+    "website": "http://www.shell.com.au"
   },
   "group": "services",
   "id": "ocdb_01M66JPTQZMG2PS85HD1DCTQQB",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

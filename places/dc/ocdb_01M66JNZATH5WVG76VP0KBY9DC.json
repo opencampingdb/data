@@ -1,16 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
+    "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_major_road": "osm",
     "opening_hours": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "621",
+      "postcode": "3150",
+      "state": "VIC",
+      "street": "Ferntree Gully Rd (Cnr Springvale Rd)",
+      "suburb": "Melbourne"
+    },
     "air": true,
+    "facebook": "https://www.facebook.com/228826647698868",
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -36,7 +52,8 @@
       "name": "Ferntree Gully Road"
     },
     "opening_hours": "24/7",
-    "operator": "Reddy Express"
+    "operator": "Reddy Express",
+    "phone": "+61375043620"
   },
   "group": "services",
   "id": "ocdb_01M66JNZATH5WVG76VP0KBY9DC",
@@ -54,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

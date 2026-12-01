@@ -1,5 +1,11 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "facebook": "osm",
     "fee": "osm",
@@ -7,11 +13,19 @@
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "showers": "osm",
     "tents": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "5483",
+      "state": "SA",
+      "street": "Joes Rd",
+      "suburb": "Melrose"
+    },
     "caravans": true,
     "facebook": "https://www.facebook.com/melrosecampground/",
     "fee": true,
@@ -34,9 +48,11 @@
       "name": "Willochra Creek",
       "osm_id": 601883951
     },
+    "phone": "+61886662060",
     "showers": true,
     "tents": true,
-    "toilets": true
+    "toilets": true,
+    "website": "http://Melrosecaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF8W5NASBYFX6HN75TCJ",
@@ -60,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

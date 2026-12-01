@@ -1,10 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "870-886",
+      "postcode": "4702",
+      "state": "QLD",
+      "street": "Yaamba Rd",
+      "suburb": "Rockhampton"
+    },
+    "facebook": "https://www.facebook.com/2155661581332003",
     "lga": {
       "name": "Rockhampton Regional",
       "osm_id": 11676441
@@ -18,7 +34,8 @@
     "nearest_major_road": {
       "distance_m": 150,
       "name": "Yaamba Road (Bruce Highway)"
-    }
+    },
+    "phone": "+61749361022"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESET4KKF3GC6CDS9PPBX0",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2180",
+      "postcode": "2250",
+      "state": "NSW",
+      "street": "Wisemans Ferry Rd",
+      "suburb": "Mangrove Mountain"
+    },
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -18,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 150,
       "name": "Wisemans Ferry Road"
-    }
+    },
+    "phone": "+61243741488",
+    "website": "http://www.wesleymission.org.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB2JE7W2AQ6WBS9QGQV9",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

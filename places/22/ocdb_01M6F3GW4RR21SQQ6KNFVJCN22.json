@@ -1,13 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "instagram": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
+    "instagram": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2-6",
+      "postcode": "2714",
+      "state": "NSW",
+      "street": "Deniliquin St",
+      "suburb": "Tocumwal"
+    },
+    "facebook": "https://www.facebook.com/105159558661945",
+    "instagram": "https://www.instagram.com/tattshoteltocumwal/",
     "lga": {
       "name": "Berrigan Shire Council",
       "osm_id": 6230406
@@ -35,7 +54,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Deniliquin Street"
-    }
+    },
+    "phone": "+61358742016"
   },
   "group": "services",
   "id": "ocdb_01M6F3GW4RR21SQQ6KNFVJCN22",
@@ -53,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,16 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "booking_required": "osm",
     "caravans": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
+    "phone": "overture",
     "power": "osm",
     "protected_area": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2551",
+      "state": "NSW",
+      "street": "Bittangabee Road",
+      "suburb": "Green Cape"
+    },
     "booking_required": true,
     "caravans": true,
     "fee": true,
@@ -27,13 +41,15 @@
     "nearest_beach": {
       "distance_m": 240
     },
+    "phone": "+611300072757",
     "power": false,
     "protected_area": {
       "name": "Beowa National Park",
       "osm_id": 5719126,
       "osm_type": "relation"
     },
-    "tents": true
+    "tents": true,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/bittangabee-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG65GFEV8V655N4FZFXY",
@@ -51,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

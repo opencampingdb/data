@@ -1,13 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "16",
+      "postcode": "4810",
+      "state": "QLD",
+      "street": "Kings Rd",
+      "suburb": "Townsville"
+    },
+    "facebook": "https://www.facebook.com/206165213377743",
     "lga": {
       "name": "Townsville City",
       "osm_id": 11676862
@@ -34,7 +50,8 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Kings Road"
-    }
+    },
+    "phone": "+61747721487"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9PMYXBS5GAHSKGPRVD2",
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

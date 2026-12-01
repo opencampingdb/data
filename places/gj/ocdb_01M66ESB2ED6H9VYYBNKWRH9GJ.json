@@ -1,9 +1,15 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
@@ -11,6 +17,12 @@
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "2846",
+      "state": "NSW",
+      "street": "Capertee River Trail",
+      "suburb": "Glen Davis"
+    },
     "caravans": false,
     "lga": {
       "name": "Lithgow City Council",
@@ -27,6 +39,7 @@
       "name": "Capertee River",
       "osm_id": 843093504
     },
+    "phone": "+61263709000",
     "protected_area": {
       "name": "Wollemi National Park",
       "osm_id": 5901253,
@@ -53,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

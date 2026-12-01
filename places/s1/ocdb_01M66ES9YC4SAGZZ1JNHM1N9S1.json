@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2365",
+      "state": "NSW",
+      "street": "Misty Creek Road",
+      "suburb": "The Gulf"
+    },
     "lga": {
       "name": "Clarence Valley Council",
       "osm_id": 6143220
@@ -21,11 +35,13 @@
       "name": "Chaelundi Creek",
       "osm_id": 445611969
     },
+    "phone": "+61266572309",
     "protected_area": {
       "name": "Guy Fawkes River National Park",
       "osm_id": 5925953,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/chaelundi-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9YC4SAGZZ1JNHM1N9S1",
@@ -43,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

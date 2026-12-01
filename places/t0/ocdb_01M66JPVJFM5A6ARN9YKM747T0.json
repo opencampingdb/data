@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "7174",
+      "state": "TAS",
+      "street": "A9",
+      "suburb": "Copping"
+    },
+    "facebook": "https://www.facebook.com/257653390983364",
     "lga": {
       "name": "Sorell",
       "osm_id": 10624975
@@ -32,7 +49,9 @@
       "distance_m": 120,
       "name": "Ravenscroft Rivulet",
       "osm_id": 646144410
-    }
+    },
+    "phone": "+61362535168",
+    "website": "http://www.bennettspetrol.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPVJFM5A6ARN9YKM747T0",
@@ -50,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

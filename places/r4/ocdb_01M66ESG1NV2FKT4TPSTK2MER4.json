@@ -1,9 +1,15 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "charge": "osm",
     "dump_station": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,10 +24,17 @@
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "4488",
+      "state": "QLD",
+      "street": "William St",
+      "suburb": "Bollon"
+    },
     "caravans": true,
     "charge": "Donation Box",
     "dump_station": true,
     "entry": "public",
+    "facebook": "https://www.facebook.com/231786760521003",
     "fee": true,
     "lga": {
       "name": "Balonne Shire",
@@ -66,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,12 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "3-5",
+      "postcode": "4800",
+      "state": "QLD",
+      "street": "Horsford Pl",
+      "suburb": "Proserpine"
+    },
     "lga": {
       "name": "Whitsunday Regional",
       "osm_id": 11676670
@@ -28,7 +43,9 @@
       "distance_m": 40,
       "name": "Bruce Highway"
     },
-    "operator": "Mobil"
+    "operator": "Mobil",
+    "phone": "+61721117806",
+    "website": "https://www.exxon.com"
   },
   "group": "services",
   "id": "ocdb_01M66JPXKK8AQ4W0QWTYV4A5ZK",
@@ -46,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

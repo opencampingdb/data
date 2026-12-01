@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3284",
+      "state": "VIC",
+      "street": "James St",
+      "suburb": "Port Fairy"
+    },
+    "facebook": "https://www.facebook.com/214830941951229",
     "lga": {
       "name": "Shire of Moyne",
       "osm_id": 3347615
@@ -31,7 +48,9 @@
       "osm_id": 764498602,
       "osm_type": "way",
       "type": "beach"
-    }
+    },
+    "phone": "+61355682677",
+    "website": "https://www.southcombecaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESER7FXSAYBAD5KQZ6WCV",
@@ -49,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

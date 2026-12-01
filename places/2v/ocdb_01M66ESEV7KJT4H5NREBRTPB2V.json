@@ -1,14 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "cabins": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "phone": "overture",
     "power": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6383",
+      "state": "WA",
+      "street": "McLennan St",
+      "suburb": "Quairading"
+    },
     "cabins": true,
+    "facebook": "https://www.facebook.com/238243610244838",
     "lga": {
       "name": "Shire of Quairading",
       "osm_id": 11689474
@@ -23,8 +40,10 @@
       "distance_m": 320,
       "name": "York Merredin"
     },
+    "phone": "+61438213042",
     "power": true,
-    "tents": true
+    "tents": true,
+    "website": "https://book.roommanager.com.au/quairading-caravan-park-and-cabins/accommodation/138198"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEV7KJT4H5NREBRTPB2V",
@@ -42,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

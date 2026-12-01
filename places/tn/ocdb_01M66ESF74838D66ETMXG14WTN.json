@@ -1,14 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "4-28",
+      "postcode": "4872",
+      "state": "QLD",
+      "street": "Tinaroo Falls Dam Rd",
+      "suburb": "Tinaroo"
+    },
+    "facebook": "https://www.facebook.com/114519775833493",
     "fee": true,
     "lga": {
       "name": "Tablelands Regional",
@@ -34,7 +52,9 @@
       "distance_m": 130,
       "name": "Tinaroo Falls Dam Road"
     },
-    "operator": "Discovery Holiday Parks"
+    "operator": "Discovery Holiday Parks",
+    "phone": "+61740958232",
+    "website": "http://www.discoveryholidayparks.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF74838D66ETMXG14WTN",
@@ -52,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

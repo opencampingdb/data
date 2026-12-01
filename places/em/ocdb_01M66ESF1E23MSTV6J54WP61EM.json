@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2233",
+      "state": "NSW",
+      "street": "Princes Hwy",
+      "suburb": "Sydney"
+    },
+    "facebook": "https://www.facebook.com/163998996961115",
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -29,7 +46,9 @@
       "name": "Heathcote Creek",
       "osm_id": 109817658
     },
-    "operator": "Scouts Australia"
+    "operator": "Scouts Australia",
+    "phone": "+61295704525",
+    "website": "http://au.localize123.com/camp-coutts-in-waterfall-nsw"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF1E23MSTV6J54WP61EM",
@@ -47,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

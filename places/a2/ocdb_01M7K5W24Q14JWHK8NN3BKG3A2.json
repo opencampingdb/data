@@ -1,10 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "314",
+      "postcode": "2400",
+      "state": "NSW",
+      "street": "Warialda St",
+      "suburb": "Moree"
+    },
+    "facebook": "https://www.facebook.com/123094207743604",
     "lga": {
       "name": "Moree Plains Shire Council",
       "osm_id": 6088821
@@ -18,7 +34,8 @@
     "nearest_major_road": {
       "distance_m": 160,
       "name": "Lou Swan Way"
-    }
+    },
+    "phone": "+61450053100"
   },
   "group": "overnight",
   "id": "ocdb_01M7K5W24Q14JWHK8NN3BKG3A2",
@@ -36,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "901",
+      "postcode": "3314",
+      "state": "VIC",
+      "street": "Hynes Rd",
+      "suburb": "Glenisla"
+    },
+    "facebook": "https://www.facebook.com/413934868957400",
     "fee": true,
     "lga": {
       "name": "Shire of Southern Grampians",
@@ -23,7 +39,8 @@
       "osm_id": 17231100,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61438561772"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9VSN4DJ5G7FVA3CQ0PD",
@@ -41,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

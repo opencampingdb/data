@@ -1,7 +1,13 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,8 +19,16 @@
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2408",
+      "state": "NSW",
+      "street": "Wilby St",
+      "suburb": "North Star"
+    },
     "caravans": true,
     "entry": "customers",
+    "facebook": "https://www.facebook.com/207778586693156",
     "fee": true,
     "lga": {
       "name": "Gwydir Shire Council",
@@ -49,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

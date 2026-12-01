@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "entry": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "21",
+      "postcode": "3824",
+      "state": "VIC",
+      "street": "Cemetery Rd",
+      "suburb": "Trafalgar East"
+    },
     "entry": "private",
+    "facebook": "https://www.facebook.com/1968158046732260",
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
@@ -28,7 +46,9 @@
     "nearest_major_road": {
       "distance_m": 290,
       "name": "Princes Highway"
-    }
+    },
+    "phone": "+61356333236",
+    "website": "http://www.thesummit.net.au/schools/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESDVSWTNN5FG7943J16ZW",
@@ -46,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2487",
+      "state": "NSW",
+      "street": "Unit 200/25 Chinderah Bay Dr",
+      "suburb": "Chinderah"
+    },
+    "facebook": "https://www.facebook.com/167231896653414",
     "lga": {
       "name": "Tweed Shire Council",
       "osm_id": 6170302
@@ -35,7 +52,9 @@
     "nearest_major_road": {
       "distance_m": 120,
       "name": "Chinderah Bay Drive"
-    }
+    },
+    "phone": "+61266741824",
+    "website": "http://www.homesteadcp.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEWMBRN1R9TJT6ZD0VMP",
@@ -53,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,12 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "14",
+      "postcode": "6210",
+      "state": "WA",
+      "street": "Guava Way",
+      "suburb": "Halls Head"
+    },
     "lga": {
       "name": "City of Mandurah",
       "osm_id": 11690490
@@ -27,7 +44,9 @@
     "nearest_major_road": {
       "distance_m": 50,
       "name": "Old Coast Road"
-    }
+    },
+    "phone": "+61895698826",
+    "website": "https://find.shell.com/au/fuel/10111614-shell-reddy-express-halls-head/en_AU"
   },
   "group": "services",
   "id": "ocdb_01M66JPXGHH1WMFHHHGTRKRD6J",
@@ -36,7 +55,7 @@
     "lat": -32.550115,
     "lon": 115.702615
   },
-  "name": null,
+  "name": "Shell",
   "osm": {
     "id": 1020867700,
     "timestamp": "2026-06-30T14:31:08Z",
@@ -45,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

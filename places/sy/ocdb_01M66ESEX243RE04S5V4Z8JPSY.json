@@ -1,15 +1,31 @@
 {
   "fact_dates": {
-    "fee": "2026-08-01T00:00:00Z"
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "fee": "2026-08-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "111",
+      "postcode": "3898",
+      "state": "VIC",
+      "street": "Old Omeo Hwy",
+      "suburb": "Omeo"
+    },
+    "facebook": "https://www.facebook.com/112621878080908",
     "fee": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -29,7 +45,9 @@
       "distance_m": 60,
       "name": "Livingstone Creek",
       "osm_id": 198098519
-    }
+    },
+    "phone": "+61351525646",
+    "website": "http://www.omeoholidaypark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEX243RE04S5V4Z8JPSY",
@@ -47,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

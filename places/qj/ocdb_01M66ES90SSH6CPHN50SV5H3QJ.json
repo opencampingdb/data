@@ -1,12 +1,20 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -16,6 +24,7 @@
       "street": "Johnsons Beach Road",
       "suburb": "Penguin"
     },
+    "facebook": "https://www.facebook.com/107987937290755",
     "lga": {
       "name": "Central Coast",
       "osm_id": 10590161
@@ -44,7 +53,9 @@
     "nearest_major_road": {
       "distance_m": 220,
       "name": "Mission Hill Road"
-    }
+    },
+    "phone": "+61364372785",
+    "website": "http://www.penguincaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES90SSH6CPHN50SV5H3QJ",
@@ -62,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

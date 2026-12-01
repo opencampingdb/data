@@ -1,11 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3518",
+      "state": "VIC",
+      "street": "Wilson St",
+      "suburb": "Wedderburn"
+    },
+    "facebook": "https://www.facebook.com/102482799913466",
     "lga": {
       "name": "Shire of Loddon",
       "osm_id": 3344106
@@ -26,7 +43,9 @@
     "nearest_major_road": {
       "distance_m": 490,
       "name": "High Street"
-    }
+    },
+    "phone": "+61354943489",
+    "website": "https://www.wedderburn.vic.au/things-to-do/hard-hill-tourist-reserve"
   },
   "group": "overnight",
   "id": "ocdb_01M71BXFTX2KS2ZZ5MYB4RV8B1",
@@ -44,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

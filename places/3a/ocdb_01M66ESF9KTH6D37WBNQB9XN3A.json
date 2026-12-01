@@ -1,11 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "0822",
+      "state": "NT",
+      "street": "Crab Claw Road",
+      "suburb": "Bynoe"
+    },
+    "facebook": "https://www.facebook.com/193503970683822",
     "locality": {
       "distance_m": 530,
       "name": "Crab Claw Island",
@@ -25,7 +42,9 @@
       "osm_id": 3788114918,
       "osm_type": "node",
       "type": "cape"
-    }
+    },
+    "phone": "+61889782313",
+    "website": "http://www.crabclawisland.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF9KTH6D37WBNQB9XN3A",
@@ -43,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

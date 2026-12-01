@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "110",
+      "postcode": "2486",
+      "state": "NSW",
+      "street": "Minjungbal Dr",
+      "suburb": "Tweed Heads"
+    },
+    "facebook": "https://www.facebook.com/106486951011217",
     "lga": {
       "name": "Tweed Shire Council",
       "osm_id": 6170302
@@ -27,7 +45,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Minjungbal Drive"
-    }
+    },
+    "phone": "+61414341128",
+    "website": "http://www.stasmash.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPQA7A9MVFZAAVF194MVD",
@@ -45,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

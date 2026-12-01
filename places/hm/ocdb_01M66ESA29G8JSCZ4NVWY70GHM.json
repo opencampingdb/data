@@ -1,12 +1,24 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "street": "Landsborough Hwy"
+    },
+    "facebook": "https://www.facebook.com/227281351196492",
     "lga": {
       "name": "Longreach Regional",
       "osm_id": 11676693
@@ -26,7 +38,8 @@
       "name": "Newstead Creek",
       "osm_id": 172889978
     },
-    "toilets": false
+    "toilets": false,
+    "website": "https://wikicamps.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA29G8JSCZ4NVWY70GHM",
@@ -44,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

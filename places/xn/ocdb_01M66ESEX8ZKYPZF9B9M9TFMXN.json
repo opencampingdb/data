@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "4565",
+      "state": "QLD",
+      "street": "Esplanade",
+      "suburb": "Boreen Point"
+    },
+    "facebook": "https://www.facebook.com/338397366310186",
     "lga": {
       "name": "Noosa Shire",
       "osm_id": 11676212
@@ -30,7 +48,9 @@
       "osm_id": 202757344,
       "osm_type": "way",
       "type": "beach"
-    }
+    },
+    "phone": "+61754853244",
+    "website": "http://www.noosaholidayparks.com.au/boreen-point"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEX8ZKYPZF9B9M9TFMXN",
@@ -48,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

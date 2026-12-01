@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "390",
+      "postcode": "3960",
+      "state": "VIC",
+      "street": "Foley Rd",
+      "suburb": "Yanakie"
+    },
+    "facebook": "https://www.facebook.com/120321581370864",
     "lga": {
       "name": "Shire of South Gippsland",
       "osm_id": 3335917
@@ -23,11 +41,13 @@
     "nearest_boat_ramp": {
       "distance_m": 180
     },
+    "phone": "+61356871295",
     "protected_area": {
       "name": "Corner Inlet Marine and Coastal Park",
       "osm_id": 9212405,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.yanakiecaravanpark.com.au"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF136MN3C3NX3FJJYGHB",
@@ -45,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

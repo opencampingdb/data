@@ -1,11 +1,17 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
     "address": {
@@ -14,6 +20,7 @@
       "street": "King William Street",
       "suburb": "Adelaide"
     },
+    "facebook": "https://www.facebook.com/301379059923275",
     "lga": {
       "name": "Adelaide City Council",
       "osm_id": 3093825
@@ -37,7 +44,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "King William Street"
-    }
+    },
+    "phone": "+61882315467"
   },
   "group": "services",
   "id": "ocdb_01M6F3GVZ9TK99Y5B8JAN0JP8Q",
@@ -55,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

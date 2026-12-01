@@ -1,12 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "48",
+      "postcode": "3660",
+      "state": "VIC",
+      "street": "Emily St",
+      "suburb": "Seymour"
+    },
     "lga": {
       "name": "Shire of Mitchell",
       "osm_id": 3327815
@@ -29,7 +44,9 @@
       "distance_m": 140,
       "name": "Goulburn River",
       "osm_id": 146991147
-    }
+    },
+    "phone": "+61357921003",
+    "website": "https://theprinceseymour.com.au"
   },
   "group": "services",
   "id": "ocdb_01M6F3GV4402BV0GE5W8WD08TJ",
@@ -47,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

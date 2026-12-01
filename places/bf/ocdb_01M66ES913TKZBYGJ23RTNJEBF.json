@@ -1,9 +1,24 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6701",
+      "state": "WA",
+      "street": "Rocky Pool Rd",
+      "suburb": "Inggarda"
+    },
+    "facebook": "https://www.facebook.com/1717069561839732",
     "lga": {
       "name": "Shire of Carnarvon",
       "osm_id": 11689991
@@ -14,7 +29,8 @@
       "osm_id": 4241168535,
       "osm_type": "node",
       "type": "locality"
-    }
+    },
+    "phone": "+61899410000"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES913TKZBYGJ23RTNJEBF",
@@ -32,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

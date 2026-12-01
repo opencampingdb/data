@@ -1,12 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "name": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
+    "name": "overture",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "88",
+      "postcode": "0800",
+      "state": "NT",
+      "street": "Mitchell St",
+      "suburb": "Darwin"
+    },
+    "facebook": "https://www.facebook.com/102456021342612",
     "lga": {
       "name": "City of Darwin",
       "osm_id": 5515884
@@ -26,7 +46,9 @@
     "nearest_major_road": {
       "distance_m": 180,
       "name": "Daly Street"
-    }
+    },
+    "phone": "+61423263114",
+    "website": "http://www.darwinhostel.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GYYHNMMD3FJSNNWFCDKF",
@@ -35,7 +57,7 @@
     "lat": -12.459397,
     "lon": 130.836827
   },
-  "name": null,
+  "name": "Darwin Hostel",
   "osm": {
     "id": 372705260,
     "timestamp": "2020-10-31T08:50:13Z",
@@ -44,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

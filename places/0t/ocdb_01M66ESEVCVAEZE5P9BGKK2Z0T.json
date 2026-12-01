@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "60",
+      "postcode": "5062",
+      "state": "SA",
+      "street": "Brown Hill Creek Rd",
+      "suburb": "Adelaide"
+    },
+    "facebook": "https://www.facebook.com/140077286052076",
     "lga": {
       "name": "City of Mitcham",
       "osm_id": 9102859
@@ -26,11 +44,13 @@
       "name": "Brownhill Creek",
       "osm_id": 23408659
     },
+    "phone": "+61882714824",
     "protected_area": {
       "name": "Brownhill Creek Recreation Park",
       "osm_id": 9179727,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://www.brownhillcreektouristpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEVCVAEZE5P9BGKK2Z0T",
@@ -48,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

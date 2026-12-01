@@ -1,15 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "brand": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "4",
+      "postcode": "2711",
+      "state": "NSW",
+      "street": "Nailor St",
+      "suburb": "Hay South"
+    },
     "brand": "big4",
+    "facebook": "https://www.facebook.com/202042223171975",
     "lga": {
       "name": "Hay Shire Council",
       "osm_id": 6092948
@@ -36,7 +52,8 @@
     "nearest_major_road": {
       "distance_m": 180,
       "name": "Moama Street"
-    }
+    },
+    "phone": "+61269931875"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF6ZQB3VX2JJJ73VZQX4",
@@ -54,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,22 +1,28 @@
 {
   "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
     "campfires": "2026-10-01T00:00:00Z",
     "drinking_water": "2026-10-01T00:00:00Z",
     "dump_station": "2026-10-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
     "power": "2026-10-01T00:00:00Z"
   },
   "fact_sources": {
+    "address": "overture",
     "booking_required": "osm",
     "campfires": "community_report",
     "caravans": "osm",
     "drinking_water": "community_report",
     "dump_station": "community_report",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "power": "community_report",
     "showers": "osm",
     "tents": "osm",
@@ -24,11 +30,19 @@
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "1273",
+      "postcode": "2330",
+      "state": "NSW",
+      "street": "Milbrodale Rd",
+      "suburb": "Broke"
+    },
     "booking_required": false,
     "campfires": true,
     "caravans": true,
     "drinking_water": false,
     "dump_station": false,
+    "facebook": "https://www.facebook.com/235389603206089",
     "fee": false,
     "lga": {
       "name": "Singleton Council",
@@ -50,6 +64,7 @@
       "name": "Wollombi Brook",
       "osm_id": 423602957
     },
+    "phone": "+61265787560",
     "power": false,
     "showers": false,
     "tents": true,
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

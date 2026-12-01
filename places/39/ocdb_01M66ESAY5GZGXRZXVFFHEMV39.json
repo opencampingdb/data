@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "23",
+      "postcode": "6282",
+      "state": "WA",
+      "street": "Yallingup Beach Rd",
+      "suburb": "Yallingup"
+    },
+    "facebook": "https://www.facebook.com/417911071404153",
     "lga": {
       "name": "City of Busselton",
       "osm_id": 11688682
@@ -32,7 +50,9 @@
       "distance_m": 180,
       "name": "Yallingup Brook",
       "osm_id": 547579313
-    }
+    },
+    "phone": "+61897552196",
+    "website": "https://tasmanholidayparks.com/western-australia/south-west/yallingup-caves/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESAY5GZGXRZXVFFHEMV39",
@@ -50,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

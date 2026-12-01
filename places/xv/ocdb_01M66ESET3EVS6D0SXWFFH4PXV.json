@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "4",
+      "postcode": "5214",
+      "state": "SA",
+      "street": "Madsen St",
+      "suburb": "Hindmarsh Island"
+    },
+    "facebook": "https://www.facebook.com/123077804435873",
     "lga": {
       "name": "Alexandrina Council",
       "osm_id": 7231567
@@ -29,7 +47,9 @@
       "osm_id": 1668744,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61885552234",
+    "website": "http://www.hicaravanpark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESET3EVS6D0SXWFFH4PXV",
@@ -47,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

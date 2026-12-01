@@ -1,19 +1,27 @@
 {
+  "fact_dates": {
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
     "address": "osm",
     "booking_required": "osm",
     "campfires": "osm",
     "caravans": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "phone": "overture",
     "protected_area": "osm",
     "showers": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -25,6 +33,7 @@
     "campfires": true,
     "caravans": true,
     "entry": "public",
+    "facebook": "https://www.facebook.com/149725385418374",
     "fee": true,
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -48,13 +57,15 @@
       "type": "water"
     },
     "operator": "NPWS",
+    "phone": "+611300072757",
     "protected_area": {
       "name": "Bournda National Park",
       "osm_id": 2105810,
       "osm_type": "relation"
     },
     "showers": true,
-    "tents": true
+    "tents": true,
+    "website": "http://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/hobart-beach-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFTTA5TQNCSARHN7KX7Q",
@@ -72,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

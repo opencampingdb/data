@@ -1,5 +1,11 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
@@ -10,13 +16,21 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "phone": "overture",
     "power": "osm",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6225",
+      "state": "WA",
+      "street": "Wellington Dam Road",
+      "suburb": "WORSLEY"
+    },
     "caravans": true,
     "drinking_water": false,
     "dump_station": true,
@@ -43,6 +57,7 @@
       "type": "water"
     },
     "operator": "DBCA",
+    "phone": "+61897351988",
     "power": false,
     "protected_area": {
       "name": "Wellington National Park",
@@ -51,7 +66,8 @@
     },
     "showers": false,
     "tents": true,
-    "toilets": true
+    "toilets": true,
+    "website": "https://exploreparks.dbca.wa.gov.au/site/potters-gorge"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFYXY2PT5AWWB24M3R2X",
@@ -69,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

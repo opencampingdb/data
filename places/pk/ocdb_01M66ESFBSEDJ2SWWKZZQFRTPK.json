@@ -3,20 +3,26 @@
     "booking_required": "2026-10-01T00:00:00Z",
     "drinking_water": "2026-10-01T00:00:00Z",
     "dump_station": "2026-10-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
     "fee": "2026-10-01T00:00:00Z",
     "max_stay": "2026-10-01T00:00:00Z",
-    "pets": "2026-10-01T00:00:00Z"
+    "pets": "2026-10-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
     "address": "osm",
     "booking_required": "community_report",
     "drinking_water": "community_report",
     "dump_station": "community_report",
+    "facebook": "overture",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
     "max_stay": "community_report",
-    "pets": "community_report"
+    "pets": "community_report",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "address": {
@@ -29,6 +35,7 @@
     "booking_required": false,
     "drinking_water": true,
     "dump_station": true,
+    "facebook": "https://www.facebook.com/2175802209302415",
     "fee": false,
     "lga": {
       "name": "Whitsunday Regional",
@@ -41,7 +48,9 @@
       "type": "town"
     },
     "max_stay": "48h",
-    "pets": "yes"
+    "pets": "yes",
+    "phone": "+61749450490",
+    "website": "https://www.whitsundayholidayparks.com.au/proserpine"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFBSEDJ2SWWKZZQFRTPK",
@@ -66,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

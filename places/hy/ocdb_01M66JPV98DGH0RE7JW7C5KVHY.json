@@ -1,10 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "372",
+      "postcode": "3075",
+      "state": "VIC",
+      "street": "Station St",
+      "suburb": "Melbourne"
+    },
+    "facebook": "https://www.facebook.com/158600317542174",
     "lga": {
       "name": "City of Whittlesea",
       "osm_id": 3327768
@@ -18,7 +36,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Station Street"
-    }
+    },
+    "phone": "+61394652598",
+    "website": "http://www.domjohn.com.au"
   },
   "group": "services",
   "id": "ocdb_01M66JPV98DGH0RE7JW7C5KVHY",
@@ -36,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

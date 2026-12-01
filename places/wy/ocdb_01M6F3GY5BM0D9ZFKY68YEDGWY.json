@@ -1,10 +1,28 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "6",
+      "postcode": "2835",
+      "state": "NSW",
+      "street": "Barton St",
+      "suburb": "Cobar"
+    },
+    "facebook": "https://www.facebook.com/117472194957511",
     "lga": {
       "name": "Cobar Shire Council",
       "osm_id": 6083910
@@ -18,7 +36,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Barton Street"
-    }
+    },
+    "phone": "+61268364245",
+    "website": "http://publocation.com.au/pubs/nsw/cobar/empire-hotel"
   },
   "group": "services",
   "id": "ocdb_01M6F3GY5BM0D9ZFKY68YEDGWY",
@@ -36,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,9 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2834",
+      "state": "NSW",
+      "street": "Lorne Rd",
+      "suburb": "Lightning Ridge"
+    },
+    "facebook": "https://www.facebook.com/1042125272500909",
     "lga": {
       "name": "Walgett Shire Council",
       "osm_id": 6079201
@@ -13,7 +30,9 @@
       "name": "Lightning Ridge",
       "osm_id": 113365384,
       "type": "town"
-    }
+    },
+    "phone": "+61268291869",
+    "website": "http://www.lornestation.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA1CMD7A3BF773BYTQYD",
@@ -31,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

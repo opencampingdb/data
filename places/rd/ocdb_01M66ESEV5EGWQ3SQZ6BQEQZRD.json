@@ -1,11 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "410",
+      "postcode": "3523",
+      "state": "VIC",
+      "street": "Moorabbee Foreshore Rd",
+      "suburb": "Knowsley"
+    },
     "lga": {
       "name": "City of Greater Bendigo",
       "osm_id": 3343791
@@ -25,7 +40,9 @@
       "osm_id": 1299249,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61354391231",
+    "website": "https://www.moorabbeelodge.com"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEV5EGWQ3SQZ6BQEQZRD",
@@ -43,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

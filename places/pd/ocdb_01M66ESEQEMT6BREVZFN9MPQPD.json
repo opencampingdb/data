@@ -1,14 +1,32 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "2",
+      "postcode": "2540",
+      "state": "NSW",
+      "street": "Beach St",
+      "suburb": "Huskisson"
+    },
+    "facebook": "https://www.facebook.com/236864996476308",
     "fee": true,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -37,7 +55,9 @@
     "nearest_major_road": {
       "distance_m": 350,
       "name": "Hawke Street"
-    }
+    },
+    "phone": "+61244062045",
+    "website": "http://www.holidayhaven.com.au/Huskisson-White-Sands.html"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQEMT6BREVZFN9MPQPD",
@@ -55,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

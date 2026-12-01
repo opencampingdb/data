@@ -1,12 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "21",
+      "postcode": "2430",
+      "state": "NSW",
+      "street": "Main Rd",
+      "suburb": "Manning Point"
+    },
+    "facebook": "https://www.facebook.com/393952077357076",
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -30,7 +48,9 @@
       "osm_id": 1164818,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "phone": "+61265532635",
+    "website": "http://www.weeroona.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEY1JDAPQBBNCHF9PXBF",
@@ -48,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

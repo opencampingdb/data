@@ -1,10 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "132-136",
+      "postcode": "2803",
+      "state": "NSW",
+      "street": "Bendick Murrell Rd",
+      "suburb": "Bendick Murrell"
+    },
+    "facebook": "https://www.facebook.com/609335972461825",
     "lga": {
       "name": "Hilltops Council",
       "osm_id": 6256597
@@ -21,7 +37,8 @@
       "osm_id": 113731257,
       "osm_type": "node",
       "type": "hamlet"
-    }
+    },
+    "phone": "+61263837203"
   },
   "group": "services",
   "id": "ocdb_01M6F3GVCXV9XSEHTK56VKKCEN",
@@ -39,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3685",
+      "street": "Police Paddocks Rd",
+      "suburb": "Victoria"
+    },
+    "facebook": "https://www.facebook.com/147046582116769",
     "lga": {
       "name": "Shire of Indigo",
       "osm_id": 3365369
@@ -25,7 +39,8 @@
       "name": "Proposed Murray River Park (part)",
       "osm_id": 5539963,
       "osm_type": "relation"
-    }
+    },
+    "website": "http://parkweb.vic.gov.au/explore/parks/dandenong-police-paddocks-reserve"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9W2DKXSJEZ0MEGJNYM8",
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

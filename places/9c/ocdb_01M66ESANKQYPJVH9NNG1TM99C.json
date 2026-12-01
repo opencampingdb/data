@@ -1,10 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "6728",
+      "street": "Derby-Gibb River Rd"
+    },
+    "facebook": "https://www.facebook.com/167895833335238",
     "lga": {
       "name": "Shire of Derby-West Kimberley",
       "osm_id": 11690291
@@ -21,7 +36,9 @@
       "osm_id": 3114677529,
       "osm_type": "node",
       "type": "locality"
-    }
+    },
+    "phone": "+61891911275",
+    "website": "http://www.birdwooddowns.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESANKQYPJVH9NNG1TM99C",
@@ -39,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

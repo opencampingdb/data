@@ -1,9 +1,16 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "charge": "osm",
     "dump_station": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,13 +19,21 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "opening_hours": "osm",
+    "phone": "overture",
     "tents": "osm"
   },
   "facts": {
+    "address": {
+      "postcode": "7331",
+      "state": "TAS",
+      "street": "Marine Esplanade",
+      "suburb": "Stanley"
+    },
     "caravans": true,
     "charge": "$15 per night or $70 per week",
     "dump_station": true,
     "entry": "public",
+    "facebook": "https://www.facebook.com/174953356191977",
     "fee": true,
     "lga": {
       "name": "Circular Head",
@@ -50,6 +65,7 @@
       "name": "Main Road"
     },
     "opening_hours": "24/7",
+    "phone": "+61364581330",
     "tents": false
   },
   "group": "overnight",
@@ -68,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,13 +1,31 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "341",
+      "postcode": "2324",
+      "state": "NSW",
+      "street": "Mungo Brush Rd",
+      "suburb": "Hawks Nest"
+    },
+    "facebook": "https://www.facebook.com/212605092611847",
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -36,7 +54,9 @@
       "distance_m": 130,
       "name": "Myall River",
       "osm_id": 192530774
-    }
+    },
+    "phone": "+61409836828",
+    "website": "http://myallrivercamp.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA7C3ENCATWFJ2CGVZ6T",
@@ -60,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

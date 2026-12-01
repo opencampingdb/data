@@ -1,10 +1,26 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "781",
+      "postcode": "4570",
+      "state": "QLD",
+      "street": "Glen Echo Rd",
+      "suburb": "Glen Echo"
+    },
+    "facebook": "https://www.facebook.com/267282853453213",
     "lga": {
       "name": "Gympie Regional",
       "osm_id": 11675079
@@ -21,7 +37,8 @@
       "osm_id": 6035839373,
       "osm_type": "node",
       "type": "locality"
-    }
+    },
+    "website": "http://fernhillpk.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESB14K0GAVW25FX90GB1Z",
@@ -39,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

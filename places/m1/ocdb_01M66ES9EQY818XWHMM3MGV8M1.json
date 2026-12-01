@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2820",
+      "state": "NSW",
+      "street": "Federal St",
+      "suburb": "Wellington"
+    },
+    "facebook": "https://www.facebook.com/101807329084905",
     "lga": {
       "name": "Dubbo Regional Council",
       "osm_id": 6268489
@@ -24,7 +42,9 @@
       "distance_m": 100,
       "name": "Macquarie River",
       "osm_id": 173728178
-    }
+    },
+    "phone": "+61268451370",
+    "website": "https://www.wellingtonriversidepark.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9EQY818XWHMM3MGV8M1",
@@ -42,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

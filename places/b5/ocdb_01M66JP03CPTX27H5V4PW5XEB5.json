@@ -1,6 +1,13 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "air": "osm",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,10 +15,19 @@
     "nearest_major_road": "osm",
     "opening_hours": "osm",
     "operator": "osm",
+    "phone": "overture",
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "56",
+      "postcode": "2430",
+      "state": "NSW",
+      "street": "Victoria St",
+      "suburb": "Taree"
+    },
     "air": true,
+    "facebook": "https://www.facebook.com/105128822906711",
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -38,6 +54,7 @@
     },
     "opening_hours": "Mo-Su,PH 01:00+",
     "operator": "United",
+    "phone": "+61265521581",
     "website": "https://servicestations.unitedpetroleum.com.au/location/united-taree"
   },
   "group": "services",
@@ -56,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

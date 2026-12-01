@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2422",
+      "state": "NSW",
+      "street": "Devils Hole Access",
+      "suburb": "Barrington Tops"
+    },
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -17,11 +31,13 @@
       "type": "village"
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "phone": "+61265385300",
     "protected_area": {
       "name": "Barrington Tops State Conservation Area",
       "osm_id": 6112244,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/devils-hole-campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9FYRGQ4SYNZ3NMXKK8C",
@@ -39,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

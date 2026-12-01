@@ -1,21 +1,37 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "drinking_water": "osm",
     "entry": "osm",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
+    "phone": "overture",
     "power": "osm",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "11",
+      "postcode": "2669",
+      "state": "NSW",
+      "street": "Cargelligo St",
+      "suburb": "Tullibigeal"
+    },
     "caravans": true,
     "drinking_water": false,
     "entry": "public",
+    "facebook": "https://www.facebook.com/275803563330861",
     "fee": false,
     "lga": {
       "name": "Lachlan Shire Council",
@@ -28,6 +44,7 @@
       "type": "village"
     },
     "operator": "Lauchlan Shire Council",
+    "phone": "+61269729176",
     "power": true,
     "showers": true,
     "tents": false,
@@ -49,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

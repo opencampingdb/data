@@ -1,11 +1,25 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "phone": "overture",
+    "protected_area": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "2453",
+      "state": "NSW",
+      "street": "Platypus Flat Road",
+      "suburb": "Wild Cattle Creek"
+    },
     "lga": {
       "name": "Clarence Valley Council",
       "osm_id": 6143220
@@ -21,11 +35,13 @@
       "name": "Nymboida River",
       "osm_id": 171381467
     },
+    "phone": "+611300072757",
     "protected_area": {
       "name": "Nymboi-Binderay National Park",
       "osm_id": 5925721,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/platypus-flat-campground?utm_source=bing&utm_medium=organic&utm_campaign=Bing+Places&utm_term=plcid_7529208508909335281&utm_content=Platypus+Flat+campground+-+Wild+Cattle+Creek"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA2TSRE3MAEKZ9MR3CK0",
@@ -43,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,14 +1,30 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "phone": "overture",
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "143",
+      "postcode": "2546",
+      "state": "NSW",
+      "street": "Mystery Bay Rd",
+      "suburb": "Mystery Bay"
+    },
+    "facebook": "https://www.facebook.com/100380832927411",
     "fee": true,
     "lga": {
       "name": "Eurobodalla Shire Council",
@@ -34,6 +50,7 @@
       "osm_type": "way",
       "type": "beach"
     },
+    "phone": "+61261239457",
     "website": "https://mysterybaycampground.com.au/"
   },
   "group": "overnight",
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

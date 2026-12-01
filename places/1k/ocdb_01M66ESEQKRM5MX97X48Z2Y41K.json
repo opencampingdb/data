@@ -1,8 +1,13 @@
 {
   "fact_dates": {
-    "fee": "2026-07-01T00:00:00Z"
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "fee": "2026-07-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -10,9 +15,18 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "phone": "overture",
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "10",
+      "postcode": "4225",
+      "state": "QLD",
+      "street": "Charlotte St",
+      "suburb": "Gold Coast"
+    },
+    "facebook": "https://www.facebook.com/203580089663065",
     "fee": true,
     "lga": {
       "name": "Gold Coast City",
@@ -42,6 +56,7 @@
       "distance_m": 220,
       "name": "Gold Coast Highway"
     },
+    "phone": "+61756672740",
     "website": "https://goldcoasttouristparks.com.au/kirrabeach-parkhome"
   },
   "group": "overnight",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

@@ -1,11 +1,27 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "49",
+      "postcode": "3723",
+      "state": "VIC",
+      "street": "The Avenue",
+      "suburb": "Mount Buller"
+    },
+    "facebook": "https://www.facebook.com/165839617232500",
     "lga": {
       "name": "Mount Buller Alpine Resort",
       "osm_id": 16918862
@@ -27,7 +43,8 @@
       "distance_m": 190,
       "name": "Cow Camp Creek",
       "osm_id": 1414383204
-    }
+    },
+    "phone": "+61357776737"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GYN6JT8KBXS4CR471D6J",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

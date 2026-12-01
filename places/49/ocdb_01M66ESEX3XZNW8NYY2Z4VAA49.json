@@ -1,15 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
     "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "phone": "overture",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
-    "toilets": "osm"
+    "toilets": "osm",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "postcode": "3885",
+      "state": "VIC",
+      "street": "Willis Loop Track",
+      "suburb": "Suggan Buggan"
+    },
     "caravans": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -26,6 +40,7 @@
       "name": "Snowy River",
       "osm_id": 446944019
     },
+    "phone": "+611300072757",
     "protected_area": {
       "name": "Snowy River Heritage River",
       "osm_id": 16487232,
@@ -33,7 +48,8 @@
     },
     "showers": false,
     "tents": true,
-    "toilets": true
+    "toilets": true,
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/willis-campground?utm_source=bing&utm_medium=organic&utm_campaign=Bing+Places&utm_term=plcid_5489073823800536132&utm_content=Willis+campground+-+Suggan+Buggan"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEX3XZNW8NYY2Z4VAA49",
@@ -51,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }

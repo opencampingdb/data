@@ -1,11 +1,29 @@
 {
+  "fact_dates": {
+    "address": "2026-12-01T00:00:00Z",
+    "facebook": "2026-12-01T00:00:00Z",
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-12-01T00:00:00Z"
+  },
   "fact_sources": {
+    "address": "overture",
+    "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
+    "address": {
+      "housenumber": "880",
+      "postcode": "4309",
+      "state": "QLD",
+      "street": "Lake Moogerah Rd",
+      "suburb": "Moogerah"
+    },
+    "facebook": "https://www.facebook.com/118375641557227",
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -25,7 +43,9 @@
       "osm_id": 37814704,
       "osm_type": "way",
       "type": "water"
-    }
+    },
+    "phone": "+61478802772",
+    "website": "https://linktr.ee/campmoogerah"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFC2Y32FER1Y88N42YHZ",
@@ -43,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-01T00:00:00Z"
 }
