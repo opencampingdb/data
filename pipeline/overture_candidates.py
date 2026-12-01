@@ -27,11 +27,11 @@ from .overture_rules import (
     load_kept_lists,
     load_links,
     metres_apart,
-    state_of,
     names_agree,
     normalised_name,
     own_websites,
     phones_of,
+    state_of,
     values_from,
     write_links,
 )

@@ -98,22 +98,23 @@ CELL_LAT = 0.002
 CELL_LON = 0.0025
 
 STATES = {
-    "NSW": "NSW", "NEW SOUTH WALES": "NSW",
-    "VIC": "VIC", "VICTORIA": "VIC",
-    "QLD": "QLD", "QUEENSLAND": "QLD",
+    "NSW": "NSW", "NEW SOUTH WALES": "NSW", "NS": "NSW",
+    "VIC": "VIC", "VICTORIA": "VIC", "VI": "VIC",
+    "QLD": "QLD", "QUEENSLAND": "QLD", "QL": "QLD",
     "SA": "SA", "SOUTH AUSTRALIA": "SA",
     "WA": "WA", "WESTERN AUSTRALIA": "WA",
-    "TAS": "TAS", "TASMANIA": "TAS",
+    "TAS": "TAS", "TASMANIA": "TAS", "TS": "TAS",
     "NT": "NT", "NORTHERN TERRITORY": "NT",
-    "ACT": "ACT", "AUSTRALIAN CAPITAL TERRITORY": "ACT",
+    "ACT": "ACT", "AUSTRALIAN CAPITAL TERRITORY": "ACT", "CT": "ACT",
 }
 
 
 def state_of(region: str | None) -> str | None:
     """The state code for an Overture address region, or None.
 
-    Overture gave the bare code or name ("NSW", "New South Wales") until its
-    2026-11 releases, which give the ISO 3166-2 code ("AU-NSW"). All three map.
+    Overture gives the code or name ("NSW", "New South Wales"), the ISO 3166-2
+    code ("AU-NSW", most rows from 2026-11-18.0) or an older two-letter code,
+    bare or prefixed ("NS", "AU-NS"). Each maps to the state.
     """
     key = (region or "").strip().upper()
     if key.startswith("AU-"):

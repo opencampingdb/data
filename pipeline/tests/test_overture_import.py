@@ -256,6 +256,8 @@ def test_an_address_fills_from_the_overture_address():
     # Overture's region is an ISO 3166-2 code from its 2026-11 releases.
     ({"freeform": "22-26 Pearl St", "locality": "Kingscliff", "postcode": "2487", "region": "AU-NSW", "country": "AU"},
      {"housenumber": "22-26", "street": "Pearl St", "suburb": "Kingscliff", "postcode": "2487", "state": "NSW"}),
+    ({"freeform": "5 Bay Rd", "locality": "Eden", "postcode": "2551", "region": "AU-NS", "country": "AU"},
+     {"housenumber": "5", "street": "Bay Rd", "suburb": "Eden", "postcode": "2551", "state": "NSW"}),
     ({"freeform": "1 Esplanade", "locality": "Darwin", "postcode": "0800", "region": "au-nt ", "country": "AU"},
      {"housenumber": "1", "street": "Esplanade", "suburb": "Darwin", "postcode": "0800", "state": "NT"}),
     # A council area is not a suburb.

@@ -639,8 +639,7 @@ def test_an_approved_candidate_whose_name_agrees_with_a_camping_place_within_500
     assert outcome["published"] == [] and outcome["near"] == [G2]
 
 
-
-@pytest.mark.parametrize("region,state", [("VIC", "VIC"), ("Victoria", "VIC"), ("AU-VIC", "VIC"), ("AU-XX", None), (None, None)])
+@pytest.mark.parametrize("region,state", [("VIC", "VIC"), ("Victoria", "VIC"), ("AU-VIC", "VIC"), ("AU-VI", "VIC"), ("VI", "VIC"), ("AU-XX", None), (None, None)])
 def test_a_candidates_state_comes_from_the_region_in_any_form_overture_gives(region, state):
     row = far(confidence=0.95, addresses=[{"freeform": "Hut Rd", "locality": "Bright", "postcode": "3741", "region": region, "country": "AU"}])
     [entry] = [e for tier in candidates([place()], [row]).candidates.values() for e in tier]
