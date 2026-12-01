@@ -229,9 +229,11 @@ RUN = "2026-11-15T00:00:00Z"
 
 
 def kept_repo(repo):
-    for name in ("categories.json", "directory-hosts.json", "do-not-match.json", "chains.json"):
+    """The kept lists from the repository, with an empty do-not-match list: the real one grows with each import."""
+    for name in ("categories.json", "directory-hosts.json", "chains.json"):
         (repo / "overture").mkdir(exist_ok=True)
         (repo / "overture" / name).write_bytes((REPO / "overture" / name).read_bytes())
+    (repo / "overture" / "do-not-match.json").write_text(json.dumps({"pairs": [], "gers": []}), encoding="utf-8")
     return repo
 
 
