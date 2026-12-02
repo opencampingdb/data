@@ -6,6 +6,7 @@ dataset. Run them from the repository root after installing what they need:
 ```sh
 python -m pip install -r requirements.txt
 npm ci --ignore-scripts --prefix tools/oh-check   # opening_hours.js, for the out of spec check
+npm ci --ignore-scripts --prefix tools/types      # quicktype-core, for the Swift and Kotlin types
 ```
 
 The nightly sync runs Extract, Sync and MapRoulette in that order, the
@@ -39,8 +40,8 @@ release and Tile upload (see "Geometry workflow").
 | Overture run | `python -m pipeline.overture_run check --listing releases.xml --root . [--release R]`, `applied <release> --root .`, or `body --report overture-report.md --summary overture-summary.json --merges merges.json --out pr-body.md` | the bucket listing, `overture/release.json`, the import report and summary, the merges | the release to run and whether to skip, `overture/release.json`, the PR body and whether it merges itself (see "Monthly Overture workflow") |
 
 Tests: `python -m pytest`. The out of spec tests skip without
-`tools/oh-check` installed as above. CI installs it and sets `REQUIRE_NODE=1`
-so they cannot skip there.
+`tools/oh-check` installed as above, and the type tests without `tools/types`.
+CI installs both and sets `REQUIRE_NODE=1` so they cannot skip there.
 
 ## Extract
 

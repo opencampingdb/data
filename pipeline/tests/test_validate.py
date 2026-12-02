@@ -3,7 +3,9 @@
 import json
 
 import pytest
+from jsonschema import Draft202012Validator
 
+from pipeline import connecting
 from pipeline.common import dump_line, dump_record, place_path
 from pipeline.extract import extract_file
 from pipeline.sync import sync
@@ -620,3 +622,86 @@ def test_charges_from_osm_pass_in_or_out_of_spec_with_check_dates(synced):
     rec["osm"]["check_dates"] = {"charge_powered": "2026-11-03"}
     write_place(path, rec)
     assert validate_repo(synced) != []
+
+
+# The served schemas and the Connecting-app place schema (pipeline.connecting).
+
+
+def schema_nodes(node):
+    """Every dict in a schema, depth first."""
+    if isinstance(node, dict):
+        yield node
+        for value in node.values():
+            yield from schema_nodes(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from schema_nodes(value)
+
+
+def connecting_validator():
+    schema = connecting.connecting_schema()
+    Draft202012Validator.check_schema(schema)
+    return Draft202012Validator(schema)
+
+
+def strict_validator():
+    return Draft202012Validator(connecting.load_schema(connecting.STRICT_PLACE_SCHEMA))
+
+
+def test_every_schema_id_is_its_served_url():
+    assert "place.schema.json" in connecting.SCHEMA_FILES
+    for name in connecting.SCHEMA_FILES:
+        assert connecting.load_schema(name)["$id"] == "https://opencampingdb.github.io/schema/" + name
+    assert connecting.connecting_schema()["$id"] == (
+        "https://opencampingdb.github.io/schema/place.connecting.schema.json"
+    )
+
+
+def test_connecting_schema_allows_unknown_properties_at_every_object_level():
+    strict = connecting.load_schema(connecting.STRICT_PLACE_SCHEMA)
+    closed = [node for node in schema_nodes(strict) if node.get("additionalProperties") is False]
+    assert len(closed) > 10
+    assert not [
+        node for node in schema_nodes(connecting.connecting_schema())
+        if node.get("additionalProperties") is False
+    ]
+
+
+def test_connecting_schema_is_made_from_the_strict_one():
+    strict = connecting.load_schema(connecting.STRICT_PLACE_SCHEMA)
+    strict["properties"]["facts"]["properties"]["new_fact"] = {"type": "boolean"}
+    made = connecting.connecting_schema(strict)
+    assert made["properties"]["facts"]["properties"]["new_fact"] == {"type": "boolean"}
+    assert made["required"] == strict["required"]
+    # The strict schema it was made from is left as it was.
+    assert strict["additionalProperties"] is False
+
+
+def test_connecting_schema_accepts_unknown_fields_the_strict_one_refuses(synced):
+    _, rec = first_place(synced)
+    assert not list(strict_validator().iter_errors(rec))
+    rec["new_field"] = {"anything": [1, 2]}
+    rec["facts"]["new_fact"] = "yes"
+    rec["fact_sources"]["new_fact"] = "osm"
+    rec["location"]["accuracy_m"] = 5
+    rec["kind"] = "glamping_site"
+    rec["facts"]["toilets"] = True
+    rec["fact_sources"]["toilets"] = "rule"
+    rec["fact_rules"] = {"toilets": "kind:glamping_site"}
+    assert not list(connecting_validator().iter_errors(rec))
+    assert list(strict_validator().iter_errors(rec))
+
+
+def test_connecting_schema_still_checks_the_fields_it_knows(synced):
+    _, rec = first_place(synced)
+    for change in (
+        lambda r: r["location"].update(lat="north"),
+        lambda r: r.pop("id"),
+        lambda r: r["facts"].update(power="yes"),
+        lambda r: r["fact_sources"].update(new_fact="a rumour"),
+        lambda r: r.update(group="somewhere"),
+        lambda r: r.update(kind=""),
+    ):
+        changed = json.loads(json.dumps(rec))
+        change(changed)
+        assert list(connecting_validator().iter_errors(changed)), change

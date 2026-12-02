@@ -3,10 +3,22 @@
 import gzip
 import hashlib
 import json
+import os
 
+import pytest
+
+from pipeline import database
 from pipeline.common import dump_line, dump_record, place_path
+from pipeline.connecting import (
+    CONNECTING_SCHEMA_FILE,
+    KOTLIN_FILE,
+    SCHEMA_FILES,
+    SWIFT_FILE,
+    generator_ready,
+    write_types,
+)
 from pipeline.extract import extract_file
-from pipeline.release import build_release
+from pipeline.release import build_release, main, release_assets
 from pipeline.sync import sync
 from pipeline.validate import validate_repo
 
@@ -43,7 +55,7 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
     out = tmp_path / "dist"
     manifest = build(repo, out)
 
-    assert sorted(p.name for p in out.iterdir()) == [
+    assert sorted(p.name for p in out.iterdir()) == sorted([
         "LICENSE",
         "LICENSE-APACHE-2.0",
         "LICENSE-CDLA-PERMISSIVE-2.0",
@@ -55,7 +67,21 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
         "place-index.ndjson.gz",
         "places.ndjson.gz",
         "reviews.ndjson.gz",
-    ]
+        "blocked_contributors.schema.json",
+        "commons.schema.json",
+        "commons_do_not_match.schema.json",
+        "distinct_places.schema.json",
+        "locality.schema.json",
+        "place.schema.json",
+        "removed_reviews.schema.json",
+        "review.schema.json",
+        "place.connecting.schema.json",
+    ])
+    # The manifest lists the data files only, as before.
+    assert set(manifest) == {
+        "format_version", "format_minor", "data_version", "release", "generated",
+        "places", "reviews", "merged", "commons", "licence", "attribution",
+    }
     places_bytes = (out / "places.ndjson.gz").read_bytes()
     lines = gzip.decompress(places_bytes).decode("utf-8").splitlines()
     assert [json.loads(line)["id"] for line in lines] == place_ids
@@ -261,3 +287,79 @@ def test_commons_pairs_on_the_do_not_match_list_are_left_out(tmp_path, v1_osm):
         {"place": place_ids[0], "files": [{"file": "Right.jpg"}]},
         {"place": place_ids[1], "files": [{"file": "Wrong.jpg"}]},
     ]
+
+
+# The Swift and Kotlin types are generated with quicktype-core through node.
+# Without node or `npm ci` in tools/types, the tests that need them skip
+# locally. CI sets REQUIRE_NODE=1, which makes that a failure instead.
+if not generator_ready() and os.environ.get("REQUIRE_NODE") == "1":
+    raise RuntimeError("REQUIRE_NODE=1 but node or tools/types/node_modules is missing: run npm ci --ignore-scripts there")
+needs_generator = pytest.mark.skipif(
+    not generator_ready(), reason="needs node and `npm ci --ignore-scripts` in tools/types (quicktype-core)"
+)
+
+
+def full_release(repo, v1_osm, out):
+    """A release directory as the workflow has it before generating the types."""
+    sync(repo, extract_file(v1_osm), now="2026-10-01T16:00:00Z")
+    build(repo, out)
+    database.build(out)
+
+
+@needs_generator
+def test_release_attaches_the_swift_and_kotlin_types(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    manifest = (out / "manifest.json").read_bytes()
+    assert write_types(out) == [SWIFT_FILE, KOTLIN_FILE]
+
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE in names and KOTLIN_FILE in names
+    assert CONNECTING_SCHEMA_FILE in names and set(SCHEMA_FILES) <= set(names)
+    assert names[:6] == [
+        "manifest.json", "places.ndjson.gz", "reviews.ndjson.gz", "merged.ndjson.gz",
+        "commons.ndjson.gz", "ocdb.sqlite.gz",
+    ]
+    assert "place-index.ndjson.gz" not in names
+    assert len(names) == len(set(names))
+    # Generating the types leaves the manifest as it was.
+    assert (out / "manifest.json").read_bytes() == manifest
+
+    swift = (out / SWIFT_FILE).read_text(encoding="utf-8")
+    assert "public struct Place: Codable" in swift
+    assert "public let kind: String" in swift
+    kotlin = (out / KOTLIN_FILE).read_text(encoding="utf-8")
+    assert "package io.github.opencampingdb" in kotlin
+    assert "@Serializable\ndata class Place" in kotlin
+    assert "val kind: String" in kotlin
+    # A field mixing true, false and a string is untyped in Kotlin, which quicktype
+    # cannot otherwise decode.
+    assert "val fee: JsonElement? = null" in kotlin
+
+    assert main(["--list-assets", str(out)]) == 0
+    assert capsys.readouterr().out.splitlines() == [str(path) for path in release_assets(out)]
+
+
+@needs_generator
+def test_generated_types_are_byte_identical_on_rerun(repo, v1_osm, tmp_path):
+    full_release(repo, v1_osm, tmp_path / "a")
+    full_release(repo, v1_osm, tmp_path / "b")
+    write_types(tmp_path / "a")
+    write_types(tmp_path / "b")
+    for name in (SWIFT_FILE, KOTLIN_FILE):
+        assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
+
+
+def test_release_assets_refuses_a_release_without_the_types(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    with pytest.raises(FileNotFoundError, match=f"{SWIFT_FILE}, {KOTLIN_FILE}"):
+        release_assets(out)
+    assert main(["--list-assets", str(out)]) == 1
+    assert SWIFT_FILE in capsys.readouterr().err
+
+
+def test_write_types_without_node_says_how_to_install(monkeypatch, tmp_path):
+    monkeypatch.setenv("TYPES_NODE", "no-such-node-binary")
+    with pytest.raises(RuntimeError, match="npm ci --ignore-scripts in tools/types"):
+        write_types(tmp_path)

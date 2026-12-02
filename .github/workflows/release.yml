@@ -4,7 +4,9 @@ name: Release
 # sometimes drops scheduled runs), if main has changed since the newest
 # release, builds the release files and publishes them as a new release
 # tagged data-<YYYYMMDDTHHMMSSZ> (the commit time), marked as the
-# repository's Latest release. The stable URL
+# repository's Latest release. The release also attaches the schema files,
+# which the organisation's GitHub Pages site serves at their $id URLs, and
+# Swift and Kotlin place types (pipeline/connecting.py). The stable URL
 # https://github.com/opencampingdb/data/releases/latest/download/manifest.json
 # therefore always serves the newest manifest, and the url fields in that
 # manifest point at the files in the same release. Only the newest 60 dated
@@ -148,6 +150,28 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: python -m pipeline.validate --root . --release-dir dist
 
+      # The Swift and Kotlin place types, generated from the Connecting-app
+      # place schema the build wrote into dist (pipeline/connecting.py), with
+      # the quicktype-core pinned in tools/types/package-lock.json.
+      - name: Set up Node for the type generator
+        if: steps.check.outputs.changed == 'true'
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: tools/types/.node-version
+          cache: npm
+          cache-dependency-path: tools/types/package-lock.json
+
+      - name: Generate the Swift and Kotlin types
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          for try in 1 2 3; do
+            npm ci --ignore-scripts --prefix tools/types && break
+            [ "$try" = 3 ] && exit 1
+            sleep 30
+          done
+          python -m pipeline.connecting --out dist --types
+
       # ocdb.sqlite.gz, the release as an SQLite database, and changesets to it
       # from the databases of the release just before and of the last release
       # of the previous UTC day (pipeline/database.py). A release without a
@@ -207,8 +231,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          shopt -s nullglob
-          changesets=(dist/changeset-*.bin.gz)
+          # Every file to attach, from pipeline.release; it fails when one is missing.
+          list="$(python -m pipeline.release --list-assets dist)"
+          mapfile -t assets <<<"$list"
           tag="$(python -c 'import json; print(json.load(open("dist/manifest.json"))["release"])')"
           version="$(python -c 'import json; print(json.load(open("dist/manifest.json"))["data_version"])')"
           if gh release view "$tag" >/dev/null 2>&1; then
@@ -216,9 +241,7 @@ jobs:
             exit 0
           fi
           notes="Open Camping DB data version ${version}. Licence: ODbL 1.0 (database), DbCL 1.0 (contents). Attribution: © OpenStreetMap contributors, Open Camping DB."
-          gh release create "$tag" dist/manifest.json dist/places.ndjson.gz dist/reviews.ndjson.gz dist/merged.ndjson.gz dist/commons.ndjson.gz \
-            dist/ocdb.sqlite.gz "${changesets[@]}" \
-            dist/LICENSE dist/LICENSE-CONTENTS dist/LICENSE-APACHE-2.0 dist/LICENSE-CDLA-PERMISSIVE-2.0 dist/NOTICE \
+          gh release create "$tag" "${assets[@]}" \
             --target "$(git rev-parse HEAD)" --title "$tag" --notes "$notes" --latest
 
       - name: Keep only the newest dated releases

@@ -5,8 +5,13 @@ around the Grampians, Victoria (-37.5,142.2,-36.9,142.7), with the nodes of
 every way included. OSM data, © OpenStreetMap contributors, ODbL 1.0.
 """
 
+import gzip
+import json
 from pathlib import Path
 
+from jsonschema import Draft202012Validator
+
+from pipeline.connecting import CONNECTING_SCHEMA_FILE, STRICT_PLACE_SCHEMA
 from pipeline.extract import extract_file
 from pipeline.release import build_release
 from pipeline.sync import sync
@@ -32,3 +37,29 @@ def test_real_sample_end_to_end(repo, tmp_path):
 
     manifest = build_release(repo, tmp_path / "dist", "20261030T160000Z-test", "2026-10-30T16:00:00Z")
     assert manifest["places"]["count"] == len(records)
+
+
+def test_real_sample_against_the_connecting_app_schema(repo, tmp_path):
+    """Released records from real data, with fields a later version might add."""
+    sync(repo, extract_file(SAMPLE), now="2026-10-30T16:00:00Z")
+    out = tmp_path / "dist"
+    build_release(repo, out, "20261030T160000Z-test", "2026-10-30T16:00:00Z")
+    # The release carries both schemas, and the build checks against those copies.
+    connecting = Draft202012Validator(json.loads((out / CONNECTING_SCHEMA_FILE).read_text(encoding="utf-8")))
+    strict = Draft202012Validator(json.loads((out / STRICT_PLACE_SCHEMA).read_text(encoding="utf-8")))
+
+    records = [json.loads(line) for line in gzip.decompress((out / "places.ndjson.gz").read_bytes()).splitlines()]
+    assert len(records) > 100
+    for record in records:
+        assert not list(connecting.iter_errors(record)), record["id"]
+        assert not list(strict.iter_errors(record)), record["id"]
+
+    for record in records:
+        record["added_later"] = {"nested": True}
+        record["facts"]["added_later"] = 1
+        record["fact_sources"]["added_later"] = "osm"
+        record["location"]["added_later"] = "x"
+        if record["osm"] is not None:
+            record["osm"]["added_later"] = None
+        assert not list(connecting.iter_errors(record)), record["id"]
+        assert list(strict.iter_errors(record)), record["id"]

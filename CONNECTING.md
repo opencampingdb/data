@@ -96,7 +96,13 @@ manifest, records left out of a release, or a new kind (see section 4). It
 goes back to 0 when `format_version` rises. To stay readable through these
 changes, ignore fields, facts and manifest entries your app does not know.
 The schemas in [schema/](schema/) reject unknown fields, which is right for
-checking this repository but wrong for reading a release.
+checking this repository but wrong for reading a release. To check a release,
+use the Connecting-app place schema,
+[place.connecting.schema.json](https://opencampingdb.github.io/schema/place.connecting.schema.json),
+made from the strict one: it allows unknown fields at every level and any
+`kind`. Each schema is served at the URL its `$id` names, and every release
+attaches the schemas and Swift (Codable) and Kotlin (kotlinx.serialization)
+place types generated from the Connecting-app schema.
 
 `layout_version` is the version of the SQLite tables (section 3), and rises
 separately.
