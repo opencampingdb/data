@@ -1,0 +1,112 @@
+# Licences for Connecting apps
+
+What the licences ask of an app that reads Open Camping DB releases, in plain
+words, for the common cases. This page is not legal advice. The licence
+texts are what bind, and where this page and a licence text differ, the
+licence text wins. For a case this page does not cover, read the licence
+texts or ask a lawyer.
+
+## Which licence covers what
+
+| What | Licence | Text |
+|---|---|---|
+| The database: the places, reviews, merged ids, Commons matches and the SQLite database of each release | Open Database License (ODbL) 1.0 | [LICENSE](../../LICENSE), [opendatacommons.org/licenses/odbl/1-0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| Any rights in the individual contents of the database | Database Contents License (DbCL) 1.0 | [LICENSE-CONTENTS](../../LICENSE-CONTENTS), [opendatacommons.org/licenses/dbcl/1-0](https://opendatacommons.org/licenses/dbcl/1-0/) |
+| The OpenStreetMap data inside it | ODbL 1.0, © OpenStreetMap contributors | [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright) |
+| Values whose fact source is `overture` | The licences of their Overture Maps sources: CDLA Permissive 2.0, the Apache License 2.0 (Foursquare) and CC0 1.0 | [LICENSE-CDLA-PERMISSIVE-2.0](../../LICENSE-CDLA-PERMISSIVE-2.0), [LICENSE-APACHE-2.0](../../LICENSE-APACHE-2.0), [NOTICE](../../NOTICE) |
+| The kind codes, labels and groups in `schema/kinds.json` with `"origin": "otwd"` | Apache License 2.0 | [LICENSE-APACHE-2.0](../../LICENSE-APACHE-2.0), [NOTICE](../../NOTICE) |
+| Photos linked from `commons.ndjson.gz` | Each photo's own licence (CC0, public domain, CC BY or CC BY-SA), named in its `licence` field. The photos stay on Wikimedia Commons and are not part of the database | each photo's `licence_url` |
+
+[NOTICE](../../NOTICE) holds every notice the sources ask to be kept. Each
+release carries `LICENSE`, `LICENSE-CONTENTS`, `LICENSE-CDLA-PERMISSIVE-2.0`,
+`LICENSE-APACHE-2.0` and `NOTICE` beside its data files.
+
+You may use, share and adapt the data, commercially too, as long as you meet
+the conditions below.
+
+## What every app must show
+
+Wherever the data appears, show the attribution line, linked to the
+OpenStreetMap copyright page and to this repository:
+
+```
+© OpenStreetMap contributors, Open Camping DB
+```
+
+[Attribution](attribution.md) says where on each kind of screen. Beside a
+Commons photo, also show its `credit` and `licence`.
+
+The line meets the notice the ODbL asks for when a work made from the
+database is shown to the public (section 4.3 of the ODbL): it names where
+the data came from, and the pages it links to name the licence.
+
+## Shipping a copy of the data
+
+An app that passes on the database itself, for example by shipping a
+release inside the app, offering it for download or serving it from an API,
+is sharing the database (section 4.2 of the ODbL). Then:
+
+- Keep it under the ODbL, and keep the copyright and licence notices with it.
+- Include the licence texts and NOTICE, or links to them, with the copy and
+  in the app's documentation or licences screen. Shipping the five licence
+  files from the release does this.
+- Do not lock the copy away in a way that stops people using it under the
+  ODbL, such as encryption or terms that forbid reuse, unless you also give
+  the same people a copy without those limits that is just as easy for them
+  to get (section 4.7).
+
+The CDLA Permissive 2.0 and the Apache License 2.0 ask the same when the
+`overture` values are passed on: include their licence texts, and keep the
+Foursquare notice in NOTICE.
+
+## When share-alike reaches your own data
+
+The ODbL separates two things an app makes.
+
+A **produced work** is what the app shows or makes from the data: a map, a
+list of places, a place page, a route, a screenshot, a printed guide. A
+produced work needs only the attribution line. You may license it however
+you like, and share-alike does not apply to it (sections 4.3 and 4.5 b).
+
+A **derivative database** is the database adapted: places or facts added,
+changed or corrected, records merged with your own, or a substantial part of
+the data taken into a new database. If you use a derivative database in
+public, or show the public a produced work made from one, share-alike
+applies to that derivative database (sections 4.4 and 4.6):
+
+- It must be under the ODbL (or a compatible licence).
+- You must offer anyone who receives it, or sees a produced work made from
+  it, either the whole derivative database or a file of every change you
+  made to this one, in a machine readable form, free of charge online.
+
+Share-alike reaches the adapted database only. Your app's code, design,
+text, photos and other content that is not that database stay yours.
+
+Common cases, as this project reads the licence:
+
+| What the app does | Share-alike? |
+|---|---|
+| Shows places from a release on a map, in lists and on place pages | No: these are produced works. Show the attribution line |
+| Keeps a traveller's favourites, notes or trips that point at place ids | No: personal data linked by id does not adapt the database |
+| Keeps its own places in a separate table or database, never mixed into the release's records, and shows both side by side | Usually no: the two stay separate databases shown together (a collective database, section 4.5 a). The release part stays under the ODbL |
+| Changes, corrects or adds facts to released places, or merges its own places into the release's records, and shows the result to the public | Yes: offer the adapted database, or a file of the changes, under the ODbL |
+| Adapts the data for use inside one organisation only, never shown to the public | No: internal use is not public use (section 4.5 c) |
+| Sends corrections back as feedback | The corrections become part of Open Camping DB under the ODbL and DbCL, which every traveller agrees to before their first report (see [sending feedback](feedback.md)) |
+
+[The SQLite database and changesets](sqlite-and-changesets.md) shows how to
+keep an app's own data in tables of its own, apart from the release tables.
+For more cases, the OpenStreetMap Foundation's
+[community guidelines](https://osmfoundation.org/wiki/Licence/Community_Guidelines)
+explain how the OpenStreetMap community reads the same licence.
+
+## Licence texts
+
+- Open Database License 1.0: [LICENSE](../../LICENSE) and
+  [opendatacommons.org/licenses/odbl/1-0](https://opendatacommons.org/licenses/odbl/1-0/)
+- Database Contents License 1.0: [LICENSE-CONTENTS](../../LICENSE-CONTENTS)
+  and [opendatacommons.org/licenses/dbcl/1-0](https://opendatacommons.org/licenses/dbcl/1-0/)
+- Community Data License Agreement Permissive 2.0:
+  [LICENSE-CDLA-PERMISSIVE-2.0](../../LICENSE-CDLA-PERMISSIVE-2.0) and
+  [cdla.dev/permissive-2-0](https://cdla.dev/permissive-2-0/)
+- Apache License 2.0: [LICENSE-APACHE-2.0](../../LICENSE-APACHE-2.0)
+- Notices: [NOTICE](../../NOTICE)

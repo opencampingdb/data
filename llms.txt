@@ -1,0 +1,38 @@
+# Open Camping DB
+
+> A free, open dataset of the places travellers camp and stop at in Australia, built from OpenStreetMap every night and published as GitHub releases under the ODbL 1.0. A Connecting app is an app that reads its releases and may send feedback to it.
+
+Start from the release manifest at https://github.com/opencampingdb/data/releases/latest/download/manifest.json and download each file from its `url`, checking `bytes` and `sha256`. Do not clone the data repository: it holds about 98,000 files an app never needs. Releases are on GitHub only, so cache what you download and ship a copy with the app. Show "© OpenStreetMap contributors, Open Camping DB" wherever the data appears.
+
+## Start here
+
+- [Quickstart](https://raw.githubusercontent.com/opencampingdb/data/main/CONNECTING.md): from nothing to places near a point, the attribution and staying current
+- [Rules for AI agents building a Connecting app](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/for-agents.md): the rules to follow without being asked
+
+## Reference
+
+- [Format versions and updates](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/format-and-updates.md): the manifest, format versions and their changelog, checking files, staying current, merged places, caching
+- [The SQLite database and changesets](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/sqlite-and-changesets.md): every table and index of ocdb.sqlite.gz and updating it with changesets
+- [Facts reference](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/facts.md): every field and fact, its type, its meaning and its OSM tag
+- [Owners and kinds](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/owners-and-kinds.md): verified owners, private property, kinds and groups
+- [Attribution](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/attribution.md): what to show and where
+- [Sending feedback](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/feedback.md): the feedback SDK and intake
+- [Licences](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/licence.md): what the licences ask of an app, and when share-alike applies (not legal advice)
+
+## Schemas
+
+- [Place](https://raw.githubusercontent.com/opencampingdb/data/main/schema/place.schema.json): the contract for a line of places.ndjson.gz
+- [Review](https://raw.githubusercontent.com/opencampingdb/data/main/schema/review.schema.json): a line of reviews.ndjson.gz
+- [Commons photos](https://raw.githubusercontent.com/opencampingdb/data/main/schema/commons.schema.json): a line of commons.ndjson.gz
+- [Kinds](https://raw.githubusercontent.com/opencampingdb/data/main/schema/kinds.json): every kind with its group and label
+- [Fact rules](https://raw.githubusercontent.com/opencampingdb/data/main/schema/fact_rules.json): the rules behind facts whose source is rule
+
+## Packages
+
+- [Feedback SDK, @opencampingdb/feedback](https://github.com/opencampingdb/feedback-engine): sends reports, reviews and checks from JavaScript, TypeScript, React Native and web apps, and keeps the SQLite database current. Its integration guide is https://raw.githubusercontent.com/opencampingdb/feedback-engine/main/docs/integration.md
+
+## Optional
+
+- [Licence texts and notices](https://raw.githubusercontent.com/opencampingdb/data/main/NOTICE): the notices every copy of the data keeps
+- [Pipeline](https://raw.githubusercontent.com/opencampingdb/data/main/pipeline/README.md): how the data is built from OpenStreetMap, for readers who want the details
+- [Owner pages](https://opencampingdb.github.io/owners/): where the people who run a place claim and update it
