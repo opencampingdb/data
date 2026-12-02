@@ -67,9 +67,26 @@ only data- tags made before data_version, one per line. The release workflow
 takes the first that it made from main as the release just before.
 
 SQLite comes from apsw, which bundles its own SQLite built with the session
-extension (https://rogerbinns.github.io/apsw/session.html), so the SQLite
-version is pinned in requirements.txt and the same input gives a
+extension (https://rogerbinns.github.io/apsw/session.html) and FTS5, so the
+SQLite version is pinned in requirements.txt and the same input gives a
 byte-identical database on any machine.
+
+Search tables. places_cells is an ordinary table, a grid of 0.1 degree cells
+over places, for bounding-box queries on its B-tree. places_search is an
+FTS5 table over each place's name, label, town and description. The session
+extension never records a virtual table, but FTS5 keeps its index in
+ordinary shadow tables (places_search_data, _idx, _content, _docsize and
+_config), and a changeset carries those as it carries every other table in
+TABLES. So applying a changeset leaves the index exactly as this release
+built it, and an SQLite without FTS5 applies the same rows to plain tables.
+There are no triggers.
+
+A shadow table changeset is only small if most of the index is the same
+from one release to the next. So each place's FTS5 rowid comes from its id
+(search_rowids), not from its position, and the places are indexed in
+SEARCH_SEGMENTS fixed groups, one transaction and so one FTS5 segment each,
+with automatic merging off. A changed place rewrites only its group's
+segment.
 
 LAYOUT_VERSION is the version of the tables below. Raise it by hand whenever
 a table, column or index changes: no changeset is made across a change, so
@@ -78,6 +95,7 @@ apps download the whole database once and refuse a layout they cannot read.
 
 import argparse
 import gzip
+import hashlib
 import json
 import shutil
 import sys
@@ -94,7 +112,8 @@ from .states import StateLookup
 
 # 1: the first layout. 2: the fees table is gone (release format 13).
 # 3: the localities table (release format 13.1).
-LAYOUT_VERSION = 3
+# 4: the search tables places_cells (grid cells) and places_search (FTS5, with its shadow tables).
+LAYOUT_VERSION = 4
 DATABASE_FILE = "ocdb.sqlite.gz"
 PAGE_SIZE = 4096
 DEFAULT_REPOSITORY = "opencampingdb/data"
@@ -154,7 +173,28 @@ CREATE TABLE localities (
     lon REAL NOT NULL,
     population INTEGER
 );
+CREATE TABLE places_cells (
+    cell INTEGER NOT NULL,
+    place TEXT NOT NULL,
+    PRIMARY KEY (cell, place)
+) WITHOUT ROWID;
+CREATE VIRTUAL TABLE places_search USING fts5(
+    id UNINDEXED, name, label, town, description,
+    tokenize = 'unicode61 remove_diacritics 2'
+);
 """
+
+# A place's grid cell, in SQL over its lat and lon: 0.1 degree rows from
+# 90 S and 0.1 degree columns from 180 W, CELL_COLUMNS to a row. CONNECTING.md
+# gives the bounding-box query, which works the cells out the same way.
+CELL_COLUMNS = 3600
+CELL = f"CAST((lat + 90) * 10 AS INTEGER) * {CELL_COLUMNS} + CAST((lon + 180) * 10 AS INTEGER)"
+
+# The places are indexed for full-text search in this many groups, one FTS5
+# segment each, so a changed place changes one segment of the index.
+SEARCH_SEGMENTS = 256
+# FTS5 rowids are this many bits of a hash of the place id.
+SEARCH_ROWID_BITS = 48
 
 INDEXES = """
 CREATE INDEX places_kind ON places (kind);
@@ -166,7 +206,8 @@ CREATE INDEX localities_state ON localities (state);
 CREATE INDEX localities_lga ON localities (lga);
 """
 
-# Every table, with the column it is keyed and ordered by.
+# Every table a changeset carries, with the columns it is keyed and ordered
+# by, as SQL. The places_search_ tables are FTS5's shadow tables.
 TABLES = {
     "release": "id",
     "places": "id",
@@ -174,6 +215,12 @@ TABLES = {
     "reviews": "id",
     "commons": "place",
     "localities": "osm_id",
+    "places_cells": "cell, place",
+    "places_search_data": "id",
+    "places_search_idx": "segid, term, pgno",
+    "places_search_content": "id",
+    "places_search_docsize": "id",
+    "places_search_config": "k",
 }
 
 
@@ -187,6 +234,54 @@ def read_lines(path: Path) -> list[tuple[dict, str]]:
         return [(json.loads(line), line.rstrip("\n")) for line in f if line.strip()]
 
 
+def search_rowids(place_ids: list[str]) -> dict[str, int]:
+    """A stable FTS5 rowid for each place id: SEARCH_ROWID_BITS bits of its SHA-256.
+
+    The ids are taken in sorted order, and one whose rowid is already taken
+    takes the next free one, so the same ids always give the same rowids and
+    a place keeps its rowid from release to release.
+    """
+    size = 1 << SEARCH_ROWID_BITS
+    taken: dict[str, int] = {}
+    used: set[int] = set()
+    for place_id in sorted(place_ids):
+        rowid = int.from_bytes(hashlib.sha256(place_id.encode("utf-8")).digest()[:8], "big") % size
+        while rowid in used:
+            rowid = (rowid + 1) % size
+        used.add(rowid)
+        taken[place_id] = rowid
+    return taken
+
+
+def fill_search(con: apsw.Connection) -> None:
+    """Fill places_cells and places_search from places, outside any transaction.
+
+    places_search is filled in SEARCH_SEGMENTS groups by rowid, each in its
+    own transaction, which FTS5 writes as one segment. Automatic merging is
+    off and crisis merging is above the number of groups, so the segments
+    stay as written.
+    """
+    with con:
+        con.execute(f"INSERT INTO places_cells SELECT {CELL}, id FROM places ORDER BY 1, 2")
+        con.execute("INSERT INTO places_search (places_search, rank) VALUES ('automerge', 0)")
+        con.execute("INSERT INTO places_search (places_search, rank) VALUES ('crisismerge', ?)", (SEARCH_SEGMENTS + 1,))
+    rows = con.execute(
+        "SELECT id, name, json_extract(record, '$.label.text'), json_extract(record, '$.facts.locality.name'),"
+        " json_extract(record, '$.description') FROM places ORDER BY id"
+    ).fetchall()
+    rowids = search_rowids([row[0] for row in rows])
+    groups: dict[int, list[tuple]] = {}
+    for row in rows:
+        rowid = rowids[row[0]]
+        groups.setdefault(rowid % SEARCH_SEGMENTS, []).append((rowid, *row))
+    for group in sorted(groups):
+        with con:
+            con.executemany(
+                "INSERT INTO places_search (rowid, id, name, label, town, description) VALUES (?, ?, ?, ?, ?, ?)",
+                sorted(groups[group]),
+            )
+
+
 def build_database(
     release_dir: Path, out_path: Path, states: StateLookup | None = None, localities: list[dict] = ()
 ) -> None:
@@ -194,9 +289,10 @@ def build_database(
 
     localities holds the rows of the localities file (pipeline.localities).
 
-    Rows go in in key order, indexes are made after the rows, and the file is
-    written by VACUUM INTO with a fixed page size, so the same release gives
-    a byte-identical file.
+    Rows go in in key order, indexes are made after the rows, the search
+    tables after those (fill_search), and the file is written by VACUUM
+    INTO with a fixed page size, so the same release gives a byte-identical
+    file.
     """
     release_dir, out_path = Path(release_dir), Path(out_path)
     states = states or StateLookup()
@@ -259,6 +355,7 @@ def build_database(
             )
             con.execute(INDEXES)
             con.execute(f"PRAGMA user_version = {LAYOUT_VERSION}")
+        fill_search(con)
         con.execute("VACUUM INTO ?", (str(out_path),))
         con.close()
 
@@ -267,7 +364,7 @@ def table_rows(db_path: Path, table: str):
     """Every row of one table, in key order."""
     con = apsw.Connection(str(db_path), flags=apsw.SQLITE_OPEN_READONLY)
     try:
-        yield from con.execute(f'SELECT * FROM "{table}" ORDER BY "{TABLES[table]}"')
+        yield from con.execute(f'SELECT * FROM "{table}" ORDER BY {TABLES[table]}')
     finally:
         con.close()
 
@@ -299,7 +396,11 @@ def layout_version(db_path: Path) -> int:
 
 
 def make_changeset(old_db: Path, new_db: Path) -> bytes:
-    """The changeset that turns old_db into new_db, from sqlite3session_diff on every table."""
+    """The changeset that turns old_db into new_db, from sqlite3session_diff on every table.
+
+    FTS5's shadow tables are among them, so the changeset carries the
+    full-text index row by row.
+    """
     con = apsw.Connection(str(new_db), flags=apsw.SQLITE_OPEN_READONLY | apsw.SQLITE_OPEN_URI)
     try:
         con.execute("ATTACH ? AS old", (f"file:{Path(old_db).resolve()}?mode=ro",))
@@ -334,6 +435,13 @@ def checked_changeset(old_db: Path, new_db: Path) -> bytes:
         except apsw.Error as error:
             raise ChangesetError(f"the changeset does not apply cleanly to {old_db}: {error}") from error
         differ = same_rows(copy, new_db)
+        con = apsw.Connection(str(copy))
+        try:
+            con.execute("INSERT INTO places_search (places_search) VALUES ('integrity-check')")
+        except apsw.Error as error:
+            differ.append(f"places_search ({error})")
+        finally:
+            con.close()
         if differ:
             raise ChangesetError(f"applying the changeset to {old_db} leaves {', '.join(differ)} different")
     return changeset

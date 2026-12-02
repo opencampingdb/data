@@ -73,7 +73,7 @@ def rows(db_path):
     con = apsw.Connection(str(db_path), flags=apsw.SQLITE_OPEN_READONLY)
     try:
         return {
-            table: con.execute(f'SELECT * FROM "{table}" ORDER BY "{key}"').fetchall()
+            table: con.execute(f'SELECT * FROM "{table}" ORDER BY {key}').fetchall()
             for table, key in database.TABLES.items()
         }
     finally:
@@ -108,7 +108,7 @@ def test_manifest_lists_the_database_and_changeset(releases):
     manifest = database.build(second, previous=[first])
     assert manifest == json.loads((second / "manifest.json").read_text(encoding="utf-8"))
 
-    assert manifest["layout_version"] == database.LAYOUT_VERSION == 3
+    assert manifest["layout_version"] == database.LAYOUT_VERSION == 4
     packed = (second / "ocdb.sqlite.gz").read_bytes()
     assert manifest["database"] == {
         "file": "ocdb.sqlite.gz",
@@ -150,11 +150,11 @@ def test_database_tables_hold_the_release(releases, tmp_path):
     manifest = json.loads((second / "manifest.json").read_text(encoding="utf-8"))
     assert db["release"] == [(
         1, SECOND, "data-20261031T020000Z", "2026-10-31T02:00:00Z",
-        manifest["format_version"], manifest["format_minor"], 3,
+        manifest["format_version"], manifest["format_minor"], 4,
         "ODbL-1.0", "© OpenStreetMap contributors, Open Camping DB",
     )]
     con = apsw.Connection(str(tmp_path / "new.sqlite"))
-    assert con.execute("PRAGMA user_version").get == 3
+    assert con.execute("PRAGMA user_version").get == 4
     assert con.execute("PRAGMA page_size").get == 4096
     indexes = {row[0] for row in con.execute("SELECT name FROM sqlite_master WHERE type = 'index' AND sql IS NOT NULL")}
     assert indexes == {
@@ -163,6 +163,246 @@ def test_database_tables_hold_the_release(releases, tmp_path):
     }
     # No localities file in the repository: the table is there and empty.
     assert db["localities"] == []
+
+
+def search(db_path, query, *params):
+    con = apsw.Connection(str(db_path), flags=apsw.SQLITE_OPEN_READONLY)
+    try:
+        return con.execute(query, params).fetchall()
+    finally:
+        con.close()
+
+
+def match(db_path, text):
+    """The ids of the places a full-text search for text finds, best first."""
+    return [row[0] for row in search(
+        db_path, "SELECT id FROM places_search WHERE places_search MATCH ? ORDER BY rank, id", text,
+    )]
+
+
+# The bounding-box query CONNECTING.md gives: the grid rows of the box, each
+# row's run of cells on the places_cells B-tree, then the exact box on places.
+BOX = """
+WITH RECURSIVE box(south, west, north, east) AS (SELECT ?, ?, ?, ?),
+rows(row) AS (
+    SELECT CAST((south + 90) * 10 AS INTEGER) FROM box
+    UNION ALL
+    SELECT row + 1 FROM rows, box WHERE row < CAST((north + 90) * 10 AS INTEGER)
+)
+SELECT p.id FROM rows, box
+JOIN places_cells c ON c.cell BETWEEN row * 3600 + CAST((west + 180) * 10 AS INTEGER)
+                                  AND row * 3600 + CAST((east + 180) * 10 AS INTEGER)
+JOIN places p ON p.id = c.place
+WHERE p.lat BETWEEN south AND north AND p.lon BETWEEN west AND east
+ORDER BY p.id
+"""
+
+
+def in_box(db_path, south, west, north, east):
+    """The ids of the places in a bounding box, by the query CONNECTING.md gives."""
+    return [row[0] for row in search(db_path, BOX, south, west, north, east)]
+
+
+def edit_places(folder, change):
+    """Rewrite the places file of a release folder, passing each record through change."""
+    path = folder / "places.ndjson.gz"
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        records = [json.loads(line) for line in f]
+    with gzip.open(path, "wt", encoding="utf-8", newline="\n") as f:
+        for record in records:
+            f.write(dump_line(change(record)) + "\n")
+
+
+def all_rows(db_path):
+    """Every row of every ordinary table, FTS5's shadow tables among them, by table name."""
+    con = apsw.Connection(str(db_path), flags=apsw.SQLITE_OPEN_READONLY)
+    try:
+        names = [row[0] for row in con.execute(
+            "SELECT name FROM sqlite_schema WHERE type = 'table' AND sql NOT LIKE 'CREATE VIRTUAL%' ORDER BY name"
+        )]
+        return {name: sorted(con.execute(f'SELECT * FROM "{name}"').fetchall(), key=repr) for name in names}
+    finally:
+        con.close()
+
+
+def test_search_finds_a_place_by_its_name(releases, tmp_path):
+    _, second = releases
+    database.build(second)
+    db = unpack(second, tmp_path, "new.sqlite")
+    [(creek,)] = search(db, "SELECT id FROM places WHERE name = 'Fixture Creek Bush Camp'")
+    assert match(db, "bush") == [creek]
+    assert match(db, "bush camp") == [creek]
+    assert match(db, "name: bus*") == [creek]
+    assert creek in match(db, "fixture")
+    assert match(db, "nowhere") == []
+    # Every place has one row in each search table, and no other row is there.
+    places = search(db, "SELECT id FROM places ORDER BY id")
+    assert search(db, "SELECT id FROM places_search ORDER BY id") == places
+    assert search(db, "SELECT place FROM places_cells ORDER BY place") == places
+
+
+def test_search_covers_label_town_and_description(releases, tmp_path):
+    _, second = releases
+    first_id = None
+
+    def change(record):
+        nonlocal first_id
+        if first_id is None:
+            first_id = record["id"]
+            record["label"] = {"text": "Campground by Example Creek", "from": "nearest_waterway"}
+            record.setdefault("facts", {})["locality"] = {
+                "name": "Exampletown", "osm_id": 30, "type": "town", "distance_m": 4200,
+            }
+            record["description"] = "Shady sites beside the water, with a café."
+        return record
+
+    edit_places(second, change)
+    out = tmp_path / "described.sqlite"
+    database.build_database(second, out)
+    assert match(out, "label: example") == [first_id]
+    assert match(out, "town: exampletown") == [first_id]
+    assert match(out, "description: shady") == [first_id]
+    # Accents are folded, so cafe finds café.
+    assert match(out, "cafe") == [first_id]
+    assert search(out, "SELECT label, town, description FROM places_search WHERE id = ?", first_id) == [
+        ("Campground by Example Creek", "Exampletown", "Shady sites beside the water, with a café."),
+    ]
+
+
+def test_a_bounding_box_finds_the_places_inside_it(releases, tmp_path):
+    _, second = releases
+    database.build(second)
+    db = unpack(second, tmp_path, "new.sqlite")
+    places = search(db, "SELECT id, lat, lon FROM places ORDER BY id")
+    assert len(places) > 2
+    # The query runs on the places_cells key, not a scan of places.
+    plan = " ".join(str(row) for row in search(db, "EXPLAIN QUERY PLAN " + BOX, -38, 142, -37, 143))
+    assert "SEARCH c USING PRIMARY KEY (cell>? AND cell<?)" in plan
+    assert "SCAN p" not in plan
+    # A small box around one place.
+    pid, lat, lon = places[0]
+    near = sorted(p[0] for p in places if abs(p[1] - lat) <= 0.0001 and abs(p[2] - lon) <= 0.0001)
+    assert pid in near
+    assert in_box(db, lat - 0.0001, lon - 0.0001, lat + 0.0001, lon + 0.0001) == near
+    # A box around every place finds all of them, and one far away finds none.
+    south, north = min(p[1] for p in places), max(p[1] for p in places)
+    west, east = min(p[2] for p in places), max(p[2] for p in places)
+    assert in_box(db, south, west, north, east) == [p[0] for p in places]
+    assert in_box(db, -12.5, 130.8, -12.4, 130.9) == []
+    # Boxes cut through the places match a plain filter on lat and lon.
+    for cut_lat in (south + (north - south) / 3, (south + north) / 2):
+        for cut_lon in (west + (east - west) / 3, (west + east) / 2):
+            expected = [p[0] for p in places if p[1] <= cut_lat and p[2] >= cut_lon]
+            assert in_box(db, south - 1, cut_lon, cut_lat, east + 1) == expected
+    # Each place's cell is the one the query works out from its own lat and lon.
+    assert search(db, "SELECT count(*) FROM places p JOIN places_cells c ON c.place = p.id"
+                      " WHERE c.cell != CAST((p.lat + 90) * 10 AS INTEGER) * 3600 + CAST((p.lon + 180) * 10 AS INTEGER)") == [(0,)]
+
+
+def test_a_changeset_gives_every_table_of_the_next_release_and_its_search_answers(releases, tmp_path):
+    first, second = releases
+    database.build(first)
+    database.build(second, previous=[first])
+    old = unpack(first, tmp_path, "old.sqlite")
+    new = unpack(second, tmp_path, "new.sqlite")
+    assert match(old, "bush") == []
+    assert all_rows(old) != all_rows(new)
+
+    con = apsw.Connection(str(old))
+    # A connection that has searched before the changeset sees the new index after it.
+    assert con.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 0
+    [entry] = json.loads((second / "manifest.json").read_text(encoding="utf-8"))["changesets"]
+    apsw.Changeset.apply(gzip.decompress((second / entry["file"]).read_bytes()), con)
+    assert con.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 1
+    con.execute("INSERT INTO places_search (places_search) VALUES ('integrity-check')")
+    assert con.execute("PRAGMA integrity_check").get == "ok"
+    con.close()
+
+    # Every ordinary table, FTS5's shadow tables among them, holds exactly the second release's rows.
+    assert all_rows(old) == all_rows(new)
+    assert {"places_search_data", "places_search_idx", "places_search_content",
+            "places_search_docsize", "places_search_config", "places_cells"} <= set(all_rows(new))
+    for text in ("bush", "fixture", "caravan", "camp*", "rest"):
+        assert match(old, text) == match(new, text)
+    assert match(old, "bush") != []
+
+
+def test_an_sqlite_without_fts5_applies_the_changeset_as_plain_tables(releases, tmp_path):
+    first, second = releases
+    database.build(first)
+    database.build(second, previous=[first])
+    old = unpack(first, tmp_path, "old.sqlite")
+    new = unpack(second, tmp_path, "new.sqlite")
+    # Name a module no SQLite has, as an SQLite built without FTS5 sees places_search.
+    con = apsw.Connection(str(old))
+    con.execute("PRAGMA writable_schema = ON")
+    con.execute("UPDATE sqlite_schema SET sql = replace(sql, 'USING fts5(', 'USING missing(') WHERE name = 'places_search'")
+    con.close()
+    con = apsw.Connection(str(old))
+    with pytest.raises(apsw.SQLError, match="no such module"):
+        con.execute("SELECT * FROM places_search").fetchall()
+    [entry] = json.loads((second / "manifest.json").read_text(encoding="utf-8"))["changesets"]
+    apsw.Changeset.apply(gzip.decompress((second / entry["file"]).read_bytes()), con)
+    con.close()
+    assert all_rows(old) == all_rows(new)
+    assert in_box(old, -90, -180, 90, 180) == in_box(new, -90, -180, 90, 180) != []
+
+
+def test_a_changed_place_changes_one_segment_of_the_index(releases, tmp_path):
+    _, second = releases
+    a, b = tmp_path / "a.sqlite", tmp_path / "b.sqlite"
+    database.build_database(second, a)
+    renamed = None
+
+    def change(record):
+        nonlocal renamed
+        if renamed is None and record.get("name"):
+            renamed = record["id"]
+            record["name"] = "Example Renamed Camp"
+        return record
+
+    edit_places(second, change)
+    database.build_database(second, b)
+    assert match(b, "renamed") == [renamed]
+    before, after = all_rows(a), all_rows(b)
+    # The other places keep their rowids, and the index's other segments are untouched.
+    assert [row for row in before["places_search_content"] if row[1] != renamed] == \
+        [row for row in after["places_search_content"] if row[1] != renamed]
+    # A places_search_data row of a segment has the segment id above bit 37;
+    # rows 1 and 10 are the index's averages and structure.
+    segments = {row[0] >> 37 for row in before["places_search_data"] if row[0] >> 37}
+    changed = {row[0] >> 37 for row in set(before["places_search_data"]) ^ set(after["places_search_data"]) if row[0] >> 37}
+    assert len(segments) > 1
+    assert len(changed) == 1
+
+
+def test_search_rowids_are_stable_and_unique(monkeypatch):
+    ids = [f"pl_{n:04d}" for n in range(500)]
+    rowids = database.search_rowids(ids)
+    assert database.search_rowids(list(reversed(ids))) == rowids
+    assert database.search_rowids(ids[:10])["pl_0003"] == rowids["pl_0003"]
+    # In a space this small most ids collide, and each still gets its own rowid.
+    monkeypatch.setattr(database, "SEARCH_ROWID_BITS", 8)
+    small = database.search_rowids(ids[:200])
+    assert len(set(small.values())) == 200
+    assert all(0 <= rowid < 256 for rowid in small.values())
+
+
+def test_a_changeset_that_leaves_the_index_wrong_never_ships(releases, monkeypatch):
+    first, second = releases
+    database.build(first)
+    applied = database.apply_changeset
+
+    def without_one_document(db_path, changeset):
+        applied(db_path, changeset)
+        con = apsw.Connection(str(db_path))
+        con.execute("DELETE FROM places_search_docsize WHERE id = (SELECT min(id) FROM places_search_docsize)")
+        con.close()
+
+    monkeypatch.setattr(database, "apply_changeset", without_one_document)
+    with pytest.raises(database.ChangesetError, match="places_search_docsize"):
+        database.build(second, previous=[first])
+    assert not list(second.glob("changeset-*"))
 
 
 def test_localities_table_holds_the_localities_file(releases, tmp_path):
@@ -194,9 +434,9 @@ def test_build_reads_the_localities_file_from_the_root(repo, releases, tmp_path)
 def test_no_changeset_across_a_layout_change(releases, monkeypatch):
     first, second = releases
     database.build(first)
-    monkeypatch.setattr(database, "LAYOUT_VERSION", 4)
+    monkeypatch.setattr(database, "LAYOUT_VERSION", 5)
     manifest = database.build(second, previous=[first])
-    assert manifest["layout_version"] == 4
+    assert manifest["layout_version"] == 5
     assert manifest["changesets"] == []
     assert not list(second.glob("changeset-*"))
 
@@ -375,7 +615,7 @@ def test_a_layout_change_resets_the_list(repo, v1_osm, tmp_path, monkeypatch):
     sync(repo, extract_file(v1_osm), now="2026-10-01T16:00:00Z")
     built = chain(repo, tmp_path, 3)
     assert len(built[-1][2]["changesets"]) == 2
-    monkeypatch.setattr(database, "LAYOUT_VERSION", 4)
+    monkeypatch.setattr(database, "LAYOUT_VERSION", 5)
     folder, version = release_folder(repo, tmp_path, 3)
     assert database.build(folder, previous=[built[-1][0]])["changesets"] == []
     folder2, version2 = release_folder(repo, tmp_path, 4)
