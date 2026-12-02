@@ -417,10 +417,17 @@ apply changesets, and FTS5 (`SQLITE_ENABLE_FTS5`, in most builds) only to
 query `places_search`. Without FTS5, a query of `places_search` fails with
 "no such module: fts5", and nothing else changes: the five tables above are
 plain tables to that SQLite, changesets apply to them as to any other, and
-`places_cells` works. There are no triggers and no R*Tree. Apply
-changesets with defensive mode off (`SQLITE_DBCONFIG_DEFENSIVE`, off by
-default): it makes FTS5's tables read only, so the apply fails and leaves
-the database as it was.
+`places_cells` works. There are no triggers and no R*Tree. The tokeniser
+option `remove_diacritics 2` needs SQLite 3.27 or later.
+
+Apply changesets on a connection of their own, opened for the apply and
+closed after it. FTS5 keeps what it read of its index in each connection,
+and a connection does not see its own writes to FTS5's tables, so a
+connection that searched `places_search` before applying a changeset can
+go on giving the old answers. Other connections see the change. Apply with
+defensive mode off (`SQLITE_DBCONFIG_DEFENSIVE`, off by default): it makes
+FTS5's tables read only, so the apply fails and leaves the database as it
+was.
 
 `layout_version` (in the manifest, in the `release` table and as `PRAGMA
 user_version`) is the version of these tables, columns and indexes. It

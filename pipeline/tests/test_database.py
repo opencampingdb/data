@@ -308,15 +308,17 @@ def test_a_changeset_gives_every_table_of_the_next_release_and_its_search_answer
     assert match(old, "bush") == []
     assert all_rows(old) != all_rows(new)
 
-    con = apsw.Connection(str(old))
-    # A connection that has searched before the changeset sees the new index after it.
-    assert con.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 0
+    # An app's connection that searched before the changeset, applied on a connection of its own.
+    reader = apsw.Connection(str(old))
+    assert reader.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 0
     [entry] = json.loads((second / "manifest.json").read_text(encoding="utf-8"))["changesets"]
+    con = apsw.Connection(str(old))
     apsw.Changeset.apply(gzip.decompress((second / entry["file"]).read_bytes()), con)
-    assert con.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 1
-    con.execute("INSERT INTO places_search (places_search) VALUES ('integrity-check')")
-    assert con.execute("PRAGMA integrity_check").get == "ok"
     con.close()
+    assert reader.execute("SELECT count(*) FROM places_search WHERE places_search MATCH 'bush'").get == 1
+    reader.execute("INSERT INTO places_search (places_search) VALUES ('integrity-check')")
+    assert reader.execute("PRAGMA integrity_check").get == "ok"
+    reader.close()
 
     # Every ordinary table, FTS5's shadow tables among them, holds exactly the second release's rows.
     assert all_rows(old) == all_rows(new)
@@ -374,6 +376,58 @@ def test_a_changed_place_changes_one_segment_of_the_index(releases, tmp_path):
     changed = {row[0] >> 37 for row in set(before["places_search_data"]) ^ set(after["places_search_data"]) if row[0] >> 37}
     assert len(segments) > 1
     assert len(changed) == 1
+
+
+def search_database(path, numbers):
+    """A database of places p<n> named "common word<n>", each in FTS5 group n, filled as the build fills it."""
+    con = apsw.Connection(str(path))
+    con.execute(database.SCHEMA)
+    con.executemany(
+        "INSERT INTO places VALUES (?, ?, 'campsite', 'overnight', -37.0, 142.0, 'open', NULL, NULL, NULL, NULL, '2026-12-01', '{}')",
+        [(f"p{n:02d}", f"common word{n}") for n in numbers],
+    )
+    database.fill_search(con)
+    con.close()
+
+
+def test_a_reader_open_before_a_changeset_that_moves_segments_sees_the_new_index(tmp_path, monkeypatch):
+    # Group n holds place p<n>. The new database fills groups 0 to 9 below the
+    # old database's 10 to 20, so every old segment moves to a new segment id.
+    monkeypatch.setattr(database, "search_rowids", lambda ids: {place: int(place[1:]) for place in ids})
+    old, new = tmp_path / "old.sqlite", tmp_path / "new.sqlite"
+    search_database(old, range(10, 21))
+    search_database(new, range(0, 21))
+    changeset = database.make_changeset(old, new)
+
+    reader = apsw.Connection(str(old))
+    count = "SELECT count(*) FROM places_search WHERE places_search MATCH ?"
+    assert reader.execute(count, ("common",)).get == 11
+    con = apsw.Connection(str(old))
+    apsw.Changeset.apply(changeset, con)
+    con.close()
+    assert reader.execute(count, ("common",)).get == 21
+    assert reader.execute(count, ("word20",)).get == 1
+    assert reader.execute(count, ("word5",)).get == 1
+    reader.execute("INSERT INTO places_search (places_search) VALUES ('integrity-check')")
+    reader.close()
+    assert all_rows(old) == all_rows(new)
+
+
+def test_each_group_is_one_segment_however_much_text_it_holds(tmp_path, monkeypatch):
+    # Past FTS5's default in-memory table of about 1 MB, a group would be
+    # flushed as several segments, moving every later group's segment id.
+    monkeypatch.setattr(database, "search_rowids", lambda ids: {place: n * database.SEARCH_SEGMENTS for n, place in enumerate(sorted(ids))})
+    path = tmp_path / "long.sqlite"
+    con = apsw.Connection(str(path))
+    con.execute(database.SCHEMA)
+    con.executemany(
+        "INSERT INTO places VALUES (?, ?, 'campsite', 'overnight', -37.0, 142.0, 'open', NULL, NULL, NULL, NULL, '2026-12-01', ?)",
+        [(f"p{n:04d}", f"place {n}", json.dumps({"description": " ".join(f"w{n}x{k}" for k in range(150))}))
+         for n in range(1500)],
+    )
+    database.fill_search(con)
+    assert con.execute("SELECT count(DISTINCT id >> 37) FROM places_search_data WHERE id >> 37 > 0").get == 1
+    con.close()
 
 
 def test_search_rowids_are_stable_and_unique(monkeypatch):

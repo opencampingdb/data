@@ -195,6 +195,8 @@ CELL = f"CAST((lat + 90) * 10 AS INTEGER) * {CELL_COLUMNS} + CAST((lon + 180) * 
 SEARCH_SEGMENTS = 256
 # FTS5 rowids are this many bits of a hash of the place id.
 SEARCH_ROWID_BITS = 48
+# FTS5 flushes its in-memory table to a new segment past this many bytes.
+SEARCH_HASH_BYTES = 1 << 30
 
 INDEXES = """
 CREATE INDEX places_kind ON places (kind);
@@ -238,8 +240,9 @@ def search_rowids(place_ids: list[str]) -> dict[str, int]:
     """A stable FTS5 rowid for each place id: SEARCH_ROWID_BITS bits of its SHA-256.
 
     The ids are taken in sorted order, and one whose rowid is already taken
-    takes the next free one, so the same ids always give the same rowids and
-    a place keeps its rowid from release to release.
+    takes the next free one, so the same ids always give the same rowids,
+    and a place keeps its rowid from release to release unless a new id
+    takes its hash first, which costs only a larger changeset.
     """
     size = 1 << SEARCH_ROWID_BITS
     taken: dict[str, int] = {}
@@ -258,13 +261,17 @@ def fill_search(con: apsw.Connection) -> None:
 
     places_search is filled in SEARCH_SEGMENTS groups by rowid, each in its
     own transaction, which FTS5 writes as one segment. Automatic merging is
-    off and crisis merging is above the number of groups, so the segments
-    stay as written.
+    off, crisis merging is above the number of groups and the in-memory
+    table FTS5 flushes is far larger than a group, so each group stays one
+    segment, or none when its places have no words to index. FTS5 gives a
+    new segment the lowest free segment id, so a group written as two
+    segments would move every later group's rows: that fails the build.
     """
     with con:
         con.execute(f"INSERT INTO places_cells SELECT {CELL}, id FROM places ORDER BY 1, 2")
         con.execute("INSERT INTO places_search (places_search, rank) VALUES ('automerge', 0)")
         con.execute("INSERT INTO places_search (places_search, rank) VALUES ('crisismerge', ?)", (SEARCH_SEGMENTS + 1,))
+        con.execute("INSERT INTO places_search (places_search, rank) VALUES ('hashsize', ?)", (SEARCH_HASH_BYTES,))
     rows = con.execute(
         "SELECT id, name, json_extract(record, '$.label.text'), json_extract(record, '$.facts.locality.name'),"
         " json_extract(record, '$.description') FROM places ORDER BY id"
@@ -274,12 +281,19 @@ def fill_search(con: apsw.Connection) -> None:
     for row in rows:
         rowid = rowids[row[0]]
         groups.setdefault(rowid % SEARCH_SEGMENTS, []).append((rowid, *row))
+    # A segment's rows in places_search_data have its segment id above bit 37.
+    count = "SELECT count(DISTINCT id >> 37) FROM places_search_data WHERE id >> 37 > 0"
+    segments = 0
     for group in sorted(groups):
         with con:
             con.executemany(
                 "INSERT INTO places_search (rowid, id, name, label, town, description) VALUES (?, ?, ?, ?, ?, ?)",
                 sorted(groups[group]),
             )
+        # A group with no words to index writes no segment.
+        before, segments = segments, con.execute(count).get
+        if segments > before + 1:
+            raise ValueError(f"places_search group {group} was written as {segments - before} segments")
 
 
 def build_database(
