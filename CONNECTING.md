@@ -163,8 +163,8 @@ In JavaScript, TypeScript or React Native, the feedback SDK's
 
 ## Where the old sections went
 
-This guide used to hold every detail in six numbered sections. Links to
-them still land here, and each now lives on its own page:
+Links to the numbered sections of the earlier guide land here. Each
+section now lives on its own page:
 
 | Old section | Now |
 |---|---|

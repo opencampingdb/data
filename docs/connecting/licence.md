@@ -36,15 +36,17 @@ OpenStreetMap copyright page and to this repository:
 [Attribution](attribution.md) says where on each kind of screen. Beside a
 Commons photo, also show its `credit` and `licence`.
 
-The line meets the notice the ODbL asks for when a work made from the
-database is shown to the public (section 4.3 of the ODbL): it names where
-the data came from, and the pages it links to name the licence.
+This project reads the line, shown with its two links, as meeting the
+notice the ODbL asks for when a work made from the database is shown to the
+public (section 4.3 of the ODbL): it names where the data came from, and the
+pages it links to name the licence. Where a link is not possible, show the
+two addresses as text beside the line.
 
 ## Shipping a copy of the data
 
 An app that passes on the database itself, for example by shipping a
-release inside the app, offering it for download or serving it from an API,
-is sharing the database (section 4.2 of the ODbL). Then:
+release inside the app, offering it for download or handing it out in bulk
+from an API, is sharing the database (section 4.2 of the ODbL). Then:
 
 - Keep it under the ODbL, and keep the copyright and licence notices with it.
 - Include the licence texts and NOTICE, or links to them, with the copy and
@@ -52,8 +54,9 @@ is sharing the database (section 4.2 of the ODbL). Then:
   files from the release does this.
 - Do not lock the copy away in a way that stops people using it under the
   ODbL, such as encryption or terms that forbid reuse, unless you also give
-  the same people a copy without those limits that is just as easy for them
-  to get (section 4.7).
+  the same people a copy without those limits, free of charge and just as
+  easy for them to get (section 4.7). As this project reads it, packing an
+  unchanged release file inside an app is not such a lock in itself.
 
 The CDLA Permissive 2.0 and the Apache License 2.0 ask the same when the
 `overture` values are passed on: include their licence texts, and keep the
@@ -76,8 +79,11 @@ applies to that derivative database (sections 4.4 and 4.6):
 
 - It must be under the ODbL (or a compatible licence).
 - You must offer anyone who receives it, or sees a produced work made from
-  it, either the whole derivative database or a file of every change you
-  made to this one, in a machine readable form, free of charge online.
+  it, a machine readable copy of one of these: the whole derivative
+  database, a file of every change you made to this one, or the method that
+  makes those changes (such as the algorithm, for changes made by rule).
+  Online it must be free of charge. A physical copy may cost no more than a
+  reasonable production cost.
 
 Share-alike reaches the adapted database only. Your app's code, design,
 text, photos and other content that is not that database stay yours.

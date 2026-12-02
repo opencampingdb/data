@@ -20,7 +20,8 @@ It must be visible without the user going looking for it, for example in the
 map corner or at the foot of a place page, and it should link to
 `https://www.openstreetmap.org/copyright` and
 `https://github.com/opencampingdb/data`. Where a link is not possible, such
-as in a printed page or a video, show the two addresses as text.
+as on a share card, a screenshot, a printed page or a video, show the two
+addresses as text beside the line.
 
 | Where the data appears | Where to show the line |
 |---|---|
