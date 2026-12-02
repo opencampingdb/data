@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Writes the table of every fact in docs/connecting/facts.md from
+schema/place.schema.json, between the facts-table markers.
+
+Usage: python3 -I tools/facts-table [--check]
+With --check it writes nothing and exits 1 when the table is out of date.
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA = ROOT / "schema" / "place.schema.json"
+PAGE = ROOT / "docs" / "connecting" / "facts.md"
+START = "<!-- facts-table:start (written by tools/facts-table) -->"
+END = "<!-- facts-table:end -->"
+
+
+def cell(text):
+    """Escapes what Markdown would read as a table edge, HTML or emphasis."""
+    text = str(text).replace("\n", " ")
+    for char, escaped in (("|", "\\|"), ("<", "&lt;"), (">", "&gt;"), ("*", "\\*")):
+        text = text.replace(char, escaped)
+    return text
+
+
+def value_type(spec):
+    if "enum" in spec:
+        return ", ".join(f"`{json.dumps(v)}`" for v in spec["enum"])
+    kind = spec.get("type", "")
+    if kind == "array":
+        items = spec.get("items", {})
+        if "enum" in items:
+            return "list of " + value_type(items)
+        return f"list of {items.get('type', 'values')}"
+    return kind
+
+
+def table():
+    facts = json.loads(SCHEMA.read_text())["properties"]["facts"]["properties"]
+    rows = ["| Fact | Value | Class | OSM | Meaning |", "|---|---|---|---|---|"]
+    for name, spec in facts.items():
+        rows.append(
+            "| `{}` | {} | {} | {} | {} |".format(
+                name,
+                cell(value_type(spec)),
+                cell(spec.get("x-ocdb-class", "")),
+                cell(spec.get("x-osm", "")),
+                cell(spec.get("description", "")),
+            )
+        )
+    return "\n".join(rows)
+
+
+def main():
+    page = PAGE.read_text()
+    head, rest = page.split(START, 1)
+    _, tail = rest.split(END, 1)
+    new = f"{head}{START}\n{table()}\n{END}{tail}"
+    if "--check" in sys.argv[1:]:
+        if new != page:
+            print(f"{PAGE.relative_to(ROOT)} is out of date: run tools/facts-table")
+            return 1
+        return 0
+    PAGE.write_text(new)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
