@@ -12,7 +12,8 @@ needs. Every release is a handful of files listed in one small manifest.
 **In JavaScript, TypeScript or React Native, use the places package.** It
 does steps 1 to 3 and step 5 for you: it downloads and checks the release,
 keeps a copy, updates it when a new release is out and finds places near a
-point. On iOS and Android it reads the SQLite database.
+point. In Node it reads the NDJSON files as below. On iOS and Android, use
+its SQLite backend instead, as its README shows.
 
 ```sh
 npm install @opencampingdb/places
@@ -28,6 +29,7 @@ const camping = ["free_camp", "paid_campground", "caravan_park", "national_park_
 
 const places = await openPlaces({ storage: nodeFileStorage("./ocdb") });
 for (const { place, distanceKm } of places.near(-37.1, 142.4, { radiusKm: 30, kinds: camping, limit: 10 })) {
+  if (place.status === "closed") continue;
   console.log(`${distanceKm.toFixed(1)} km`, places.displayName(place).text, place.standing === "shown" ? "(not checked yet)" : "");
 }
 console.log(places.attribution);
@@ -121,8 +123,9 @@ What to know about each record:
   added in an app, or one found only in another open dataset (Overture).
   Its name or location may be wrong, and it can duplicate a checked place
   nearby. Show it with a "not checked yet" label and let people hide such
-  places. A place without `standing`, or with `confirmed`, has been checked
-  or comes from OpenStreetMap.
+  places. `confirmed` means two travellers near it have found it there. A
+  place without `standing` is from OpenStreetMap, contributed, from
+  community reports or checked by a person.
 - About half of all places, and about one place to stay in nine, have no
   `name`. Most places to stay without one have a `label`, such as
   "Campground by Black Bobs Creek": show its `text` in place of a name, but
@@ -164,8 +167,8 @@ checked yet.
   [latest release](https://github.com/opencampingdb/data/releases/latest).
   A release built on a night the generator could not run has none: take
   them from an earlier release.
-- Any language: `place.connecting.schema.json`, attached to every release
-  and served at https://opencampingdb.github.io/schema/place.connecting.schema.json,
+- Any language: `place.connecting.schema.json`, attached to recent
+  releases and served at https://opencampingdb.github.io/schema/place.connecting.schema.json,
   checks a record and allows fields your app does not know yet.
 
 ## 4. Show the attribution
