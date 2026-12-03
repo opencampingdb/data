@@ -12,26 +12,16 @@ app, open an issue with the **App key** form in
 
 ## Install the SDK
 
-The SDK is not published to npm. Build it from the feedback-engine
-repository and install the package file it makes, as in
-[section 2 of the integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#2-install):
+Install it from npm:
 
 ```sh
-git clone https://github.com/opencampingdb/feedback-engine.git
-cd feedback-engine
-npm ci
-npm run build -w packages/sdk
-npm pack -w packages/sdk   # writes opencampingdb-feedback-<version>.tgz
+npm install @opencampingdb/feedback
 ```
 
-Then, in your app:
-
-```sh
-npm install /path/to/opencampingdb-feedback-<version>.tgz
-```
-
-Keep the `.tgz` where every build can reach it, so every build installs the
-same version.
+Each version is published from a tagged commit of feedback-engine with npm
+provenance, so npm shows the commit and the workflow that built it. To build
+it from source instead, see
+[section 2 of the integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#2-install).
 
 ## The intake
 
