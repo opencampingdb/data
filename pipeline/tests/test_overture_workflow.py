@@ -240,6 +240,24 @@ def test_decision_lines_that_were_skipped_are_listed_for_a_person():
     assert body.index("## Decision lines that need a person") < body.index("# Overture import report")
 
 
+def test_candidates_held_for_a_same_named_place_are_listed_and_the_pr_still_merges_itself(repo, tmp_path):
+    held = {"gers": "08f2b1a0c4d5e6f70321a1b2c3d4e502", "name": "Trephina Gorge Campground",
+            "place": "ocdb_01M66CKP2X55A8CVGR95ZFJ1A0", "place_name": "Trephina Gorge Campground", "distance_m": 56_462}
+    report, summary, decided = tmp_path / "report.md", tmp_path / "summary.json", tmp_path / "decided.json"
+    body, out = tmp_path / "body.md", tmp_path / "output"
+    report.write_text("# Overture import report\n", encoding="utf-8")
+    summary.write_text(json.dumps({"auto_merge": True, "wait_reasons": []}), encoding="utf-8")
+    decided.write_text(json.dumps({"published": 0, "same_name": 1, "same_name_lines": [held]}), encoding="utf-8")
+    assert main(["body", "--report", str(report), "--summary", str(summary), "--decided", str(decided),
+                 "--out", str(body), "--output", str(out)]) == 0
+    assert out.read_text(encoding="utf-8") == "auto_merge=true\n"  # holding a candidate changes no place
+    text = body.read_text(encoding="utf-8")
+    assert "## Candidates held for a person" in text
+    assert ("| 08f2b1a0c4d5e6f70321a1b2c3d4e502 | Trephina Gorge Campground | ocdb_01M66CKP2X55A8CVGR95ZFJ1A0 "
+            "| Trephina Gorge Campground | 56.5 km |") in text
+    assert text.index("## Candidates held for a person") < text.index("# Overture import report")
+
+
 def test_the_body_command_lists_the_skipped_decision_lines(repo, tmp_path):
     report, summary, decided = tmp_path / "report.md", tmp_path / "summary.json", tmp_path / "decided.json"
     body, out = tmp_path / "body.md", tmp_path / "output"
