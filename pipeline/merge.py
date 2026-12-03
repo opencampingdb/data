@@ -31,7 +31,9 @@ What it does:
 place under Overture's mailing address or town-centre point: its Overture
 values (address, website, phone and the rest) do not move, its Overture link
 is removed rather than moved, and its GERS id goes on
-overture/do-not-match.json so it is never a candidate again. Values from
+overture/do-not-match.json so it is never a candidate again. A candidate
+with no line in the link file is refused, since its GERS id is known only
+from there. Values from
 other sources still move. The kept record's location is never changed.
 
 A pair on moderation/distinct_places.json is refused: a person or
@@ -88,7 +90,7 @@ def move_overture_link(root: Path, keep_id: str, drop_id: str) -> None:
 def drop_overture_duplicate(root: Path, drop_id: str) -> str | None:
     """Take the dropped candidate's Overture link out of the link file and put
     its GERS id on the do-not-match list. Returns the GERS id, or None when it
-    had no link."""
+    had no link (merge refuses that case before it gets here)."""
     links = load_links(root)
     link = links.pop(drop_id, None)
     if link is None:
@@ -168,6 +170,12 @@ def merge(
     kept = copy.deepcopy(places[keep_id])
     if overture_duplicate and not is_candidate(dropped):
         raise MergeError(f"{drop_id} is not a published Overture candidate (it has an OSM link or its own location)")
+    if overture_duplicate and drop_id not in load_links(root):
+        # A place record does not carry its GERS id: only the link file does.
+        raise MergeError(
+            f"{drop_id} has no line in overture/links.ndjson, so its GERS id cannot go on overture/do-not-match.json"
+            " (add the link back, or merge without --overture-duplicate and list the GERS id by hand)"
+        )
     movable = tuple(source for source in MOVABLE_SOURCES if not (overture_duplicate and source == OVERTURE))
 
     # OSM links. The kept record's own link is not repeated in merged_osm.
