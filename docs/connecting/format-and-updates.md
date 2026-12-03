@@ -17,7 +17,7 @@ GET https://github.com/opencampingdb/data/releases/latest/download/manifest.json
 {
   "format_version": 13,
   "format_minor": 5,
-  "layout_version": 3,
+  "layout_version": 4,
   "data_version": "20261030T160000Z-abc1234",
   "release": "data-20261030T160000Z",
   "generated": "2026-10-30T16:00:00Z",
