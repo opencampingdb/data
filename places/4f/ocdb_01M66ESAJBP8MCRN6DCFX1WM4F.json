@@ -1,40 +1,53 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "74",
+      "street": "Condamine Street"
+    },
     "lga": {
       "name": "Western Downs Regional",
       "osm_id": 11674821
     },
     "locality": {
-      "distance_m": 350,
+      "distance_m": 310,
       "name": "Dalby",
       "osm_id": 21292397,
       "type": "town"
     },
     "nearest_major_road": {
-      "distance_m": 110,
+      "distance_m": 100,
       "name": "Drayton Street"
-    }
+    },
+    "website": "https://www.wdrc.qld.gov.au/Community-Recreation/Parks-Outdoors/Parks/Thomas-Jack-Park"
   },
   "group": "utility",
   "id": "ocdb_01M66ESAJBP8MCRN6DCFX1WM4F",
   "kind": "rest_area",
   "location": {
-    "lat": -27.181562,
-    "lon": 151.259941
+    "lat": -27.181884,
+    "lon": 151.260274
   },
+  "merged_osm": [
+    {
+      "id": 2791842894,
+      "type": "node"
+    }
+  ],
   "name": "Thomas Jack Park",
   "osm": {
-    "id": 2791842894,
-    "timestamp": "2025-05-28T22:28:32Z",
-    "type": "node",
-    "version": 3
+    "id": 31247879,
+    "timestamp": "2026-12-01T02:03:37Z",
+    "type": "way",
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-03T02:18:36Z"
 }

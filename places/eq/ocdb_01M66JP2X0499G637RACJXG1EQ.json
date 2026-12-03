@@ -1,9 +1,35 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
-    "website": "https://www.7eleven.com.au/"
+    "address": {
+      "housenumber": "170",
+      "street": "Old Pacific Highway"
+    },
+    "lga": {
+      "name": "Gold Coast City",
+      "osm_id": 11675459
+    },
+    "locality": {
+      "distance_m": 12700,
+      "name": "Jacobs Well",
+      "osm_id": 1439977403,
+      "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 950
+    },
+    "nearest_major_road": {
+      "distance_m": 40,
+      "name": "Old Pacific Highway"
+    },
+    "website": "https://www.mobil.com.au/en-au/find-station/mobil-oxenford-qld-7elevenoxenford-6174128"
   },
   "group": "services",
   "id": "ocdb_01M66JP2X0499G637RACJXG1EQ",
@@ -12,14 +38,14 @@
     "lat": -27.886217,
     "lon": 153.313487
   },
-  "name": "7-Eleven",
+  "name": "Mobil",
   "osm": {
     "id": 1861423496,
-    "timestamp": "2020-04-25T23:20:26Z",
+    "timestamp": "2026-12-01T08:09:57Z",
     "type": "node",
-    "version": 6
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-10-30T14:16:00Z"
+  "updated": "2026-12-03T02:18:36Z"
 }
