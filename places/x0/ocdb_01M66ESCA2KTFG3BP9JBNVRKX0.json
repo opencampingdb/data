@@ -5,6 +5,7 @@
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "tents": "osm"
@@ -18,10 +19,17 @@
       "osm_id": 11688861
     },
     "locality": {
+      "distance_m": 42210,
+      "name": "Rocky Gully",
+      "osm_id": 2586470827,
+      "type": "village"
+    },
+    "nearest_feature": {
       "distance_m": 720,
       "name": "Tonebridge",
       "osm_id": 5786926986,
-      "type": "village"
+      "osm_type": "node",
+      "type": "hamlet"
     },
     "nearest_major_road": {
       "distance_m": 60,
@@ -50,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-03T02:18:36Z"
 }

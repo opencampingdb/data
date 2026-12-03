@@ -4,7 +4,8 @@
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "nearest_waterway": "osm"
   },
   "facts": {
     "lga": {
@@ -30,6 +31,11 @@
     "nearest_major_road": {
       "distance_m": 160,
       "name": "Main Street"
+    },
+    "nearest_waterway": {
+      "distance_m": 90,
+      "name": "Manning River",
+      "osm_id": 82984693
     }
   },
   "group": "attraction",
@@ -48,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-03T02:18:36Z"
 }

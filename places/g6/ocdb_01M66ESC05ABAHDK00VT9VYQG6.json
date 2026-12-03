@@ -1,36 +1,46 @@
 {
   "fact_sources": {
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "website": "osm",
+    "wifi": "osm"
   },
   "facts": {
+    "fee": true,
     "lga": {
       "name": "Shire of Shark Bay",
       "osm_id": 11689946
     },
     "locality": {
-      "distance_m": 26260,
+      "distance_m": 26350,
       "name": "Useless Loop",
       "osm_id": 6952999044,
       "type": "village"
     },
     "nearest_feature": {
-      "distance_m": 270,
+      "distance_m": 360,
       "name": "Dirk Hartog",
       "osm_id": 3894405748,
       "osm_type": "node",
       "type": "locality"
-    }
+    },
+    "website": "https://www.dirkhartogisland.com/homestead-camping/",
+    "wifi": false
   },
   "group": "overnight",
   "id": "ocdb_01M66ESC05ABAHDK00VT9VYQG6",
-  "kind": "campground",
+  "kind": "paid_campground",
   "location": {
-    "lat": -26.001825,
-    "lon": 113.196571
+    "lat": -26.00164,
+    "lon": 113.195633
   },
   "merged_osm": [
+    {
+      "id": 6818819048,
+      "type": "node"
+    },
     {
       "id": 727629810,
       "type": "way"
@@ -42,12 +52,12 @@
   ],
   "name": "Salty's Camp Kitchen",
   "osm": {
-    "id": 6818819048,
-    "timestamp": "2019-09-24T03:30:43Z",
-    "type": "node",
+    "id": 1587544723,
+    "timestamp": "2026-12-01T16:55:40Z",
+    "type": "way",
     "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-03T02:18:36Z"
 }
