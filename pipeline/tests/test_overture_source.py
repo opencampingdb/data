@@ -369,6 +369,7 @@ def test_an_overture_duplicate_merge_leaves_its_overture_values_and_link_behind(
 
 def test_an_overture_duplicate_merge_still_moves_a_travellers_value(repo):
     write(repo, osm_record(A, 1))
+    write_links(repo, {CANDIDATE: {"gers": "g-dup", "release": "2026-11-18.0"}})
     dup = mailing_address_candidate()
     dup["facts"]["fee"] = True
     dup["fact_sources"]["fee"] = "feedback"
@@ -395,3 +396,29 @@ def test_the_merge_command_takes_overture_duplicate(repo):
     assert record(repo, CANDIDATE)["merged_into"] == A
     assert "address" not in record(repo, A)["facts"]
     assert json.loads((repo / "overture" / "do-not-match.json").read_text(encoding="utf-8"))["gers"] == ["g-dup"]
+
+
+def test_an_overture_duplicate_merge_refuses_a_candidate_with_no_link(repo):
+    write(repo, osm_record(A, 1))
+    write(repo, mailing_address_candidate())
+    write_links(repo, {})
+    with pytest.raises(MergeError, match="no line in overture/links.ndjson"):
+        merge(repo, A, CANDIDATE, now=T2, overture_duplicate=True)
+    assert record(repo, CANDIDATE)["status"] == "open" and record(repo, A)["updated"] == FILLED
+    assert not (repo / "overture" / "do-not-match.json").exists()
+
+
+def test_an_overture_duplicate_merges_into_another_candidate_and_keeps_its_link(repo):
+    twin = "ocdb_01JBX0000000000000000000V2"
+    write(repo, mailing_address_candidate())
+    second = mailing_address_candidate(id=twin)
+    second["location"] = {"lat": -35.51, "lon": 145.0}
+    write(repo, second)
+    write_links(repo, {CANDIDATE: {"gers": "g-keep", "release": "2026-11-18.0"},
+                       twin: {"gers": "g-dup", "release": "2026-11-18.0"}})
+    merge(repo, CANDIDATE, twin, now=T2, overture_duplicate=True)
+    assert load_links(repo) == {CANDIDATE: {"gers": "g-keep", "release": "2026-11-18.0"}}
+    assert json.loads((repo / "overture" / "do-not-match.json").read_text(encoding="utf-8"))["gers"] == ["g-dup"]
+    assert record(repo, twin)["merged_into"] == CANDIDATE
+    assert record(repo, CANDIDATE)["fact_sources"]["location"] == "overture"
+    assert validate_repo(repo) == []

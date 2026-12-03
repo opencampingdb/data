@@ -985,7 +985,9 @@ place. A person runs it and opens a PR with the result:
   than moved, and its GERS id goes on the `gers` list of
   `overture/do-not-match.json`, so it is never a candidate again. Values
   from other sources still move. A dropped record that is not a published
-  candidate is refused.
+  candidate, or has no line in the link file (its GERS id is known only
+  from there), is refused. The kept record may itself be a published
+  candidate: its own link stays.
 - The dropped record stays as a tombstone: `status: "merged"` and
   `merged_into: <keep_id>`, nothing else changed. Older tombstones that
   pointed at the dropped record now point at the kept one.
