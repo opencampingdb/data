@@ -27,6 +27,15 @@ What it does:
 - Older tombstones that pointed at the dropped record now point at the kept
   one, so every redirect takes one step.
 
+--overture-duplicate is for a published Overture candidate that is the kept
+place under Overture's mailing address or town-centre point: its Overture
+values (address, website, phone and the rest) do not move, its Overture link
+is removed rather than moved, and its GERS id goes on
+overture/do-not-match.json so it is never a candidate again. A candidate
+with no line in the link file is refused, since its GERS id is known only
+from there. Values from
+other sources still move. The kept record's location is never changed.
+
 A pair on moderation/distinct_places.json is refused: a person or
 pipeline.split found them to be separate places. With --part it is allowed,
 for two parts of one place that a road runs between, such as the two
@@ -59,7 +68,7 @@ from .common import (
 )
 from .duplicates import automatic_merge, distance_m, find_duplicates, has_name, tidy_name
 from .geometry import Geometry, load_geometry, osm_ref
-from .overture_rules import load_links, write_links
+from .overture_rules import DO_NOT_MATCH_FILE, is_candidate, load_links, write_links
 
 # Sources whose facts move to the kept record, where it has none.
 MOVABLE_SOURCES = ("feedback", "contributed", "community_report", OVERTURE)
@@ -76,6 +85,22 @@ def move_overture_link(root: Path, keep_id: str, drop_id: str) -> None:
     link = links.pop(drop_id)
     links.setdefault(keep_id, link)
     write_links(root, links)
+
+
+def drop_overture_duplicate(root: Path, drop_id: str) -> str | None:
+    """Take the dropped candidate's Overture link out of the link file and put
+    its GERS id on the do-not-match list. Returns the GERS id, or None when it
+    had no link (merge refuses that case before it gets here)."""
+    links = load_links(root)
+    link = links.pop(drop_id, None)
+    if link is None:
+        return None
+    write_links(root, links)
+    path = Path(root) / DO_NOT_MATCH_FILE
+    saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"pairs": []}
+    saved["gers"] = sorted(set(saved.get("gers", [])) | {link["gers"]})
+    write_text(path, json.dumps(saved, indent=2) + "\n")
+    return link["gers"]
 
 
 class MergeError(Exception):
@@ -107,12 +132,21 @@ def part_links(record: dict) -> set[tuple[str, int]]:
 
 
 def merge(
-    root: Path, keep_id: str, drop_id: str, now: str | None = None, part: bool = False, places: dict | None = None
+    root: Path,
+    keep_id: str,
+    drop_id: str,
+    now: str | None = None,
+    part: bool = False,
+    places: dict | None = None,
+    overture_duplicate: bool = False,
 ) -> dict:
     """Merge drop_id into keep_id. Returns the kept record.
 
     places, when given, is every record already loaded (load_places). It is
     used instead of reading places/ again, and updated with what is written.
+    overture_duplicate: drop_id is a published Overture candidate. Its
+    Overture values stay behind, its link is removed and its GERS id goes on
+    the do-not-match list (see the module docstring).
     """
     root = Path(root)
     now = now or utc_now()
@@ -134,6 +168,15 @@ def merge(
 
     dropped = places[drop_id]
     kept = copy.deepcopy(places[keep_id])
+    if overture_duplicate and not is_candidate(dropped):
+        raise MergeError(f"{drop_id} is not a published Overture candidate (it has an OSM link or its own location)")
+    if overture_duplicate and drop_id not in load_links(root):
+        # A place record does not carry its GERS id: only the link file does.
+        raise MergeError(
+            f"{drop_id} has no line in overture/links.ndjson, so its GERS id cannot go on overture/do-not-match.json"
+            " (add the link back, or merge without --overture-duplicate and list the GERS id by hand)"
+        )
+    movable = tuple(source for source in MOVABLE_SOURCES if not (overture_duplicate and source == OVERTURE))
 
     # OSM links. The kept record's own link is not repeated in merged_osm.
     own = {(kept["osm"]["type"], kept["osm"]["id"])} if kept.get("osm") else set()
@@ -153,7 +196,7 @@ def merge(
         replaceable = key not in kept["facts"] or (
             kept["fact_sources"].get(key) == OVERTURE and source != OVERTURE
         )
-        if key in FACT_KEYS and source in MOVABLE_SOURCES and replaceable:
+        if key in FACT_KEYS and source in movable and replaceable:
             if key in dropped["facts"]:
                 kept["facts"][key] = dropped["facts"][key]
                 kept["fact_sources"][key] = source
@@ -176,7 +219,10 @@ def merge(
     if moved:
         review_path(root, drop_id).unlink()
 
-    move_overture_link(root, keep_id, drop_id)
+    if overture_duplicate:
+        drop_overture_duplicate(root, drop_id)
+    else:
+        move_overture_link(root, keep_id, drop_id)
 
     kept["updated"] = now
     write_text(place_path(root, keep_id), dump_record(kept))
@@ -317,14 +363,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("drop_id", nargs="?")
     parser.add_argument("--root", type=Path, default=Path("."), help="data repository root")
     parser.add_argument("--part", action="store_true", help="the OSM objects are parts of one place, not double mapping")
+    parser.add_argument(
+        "--overture-duplicate", action="store_true",
+        help="drop_id is a published Overture candidate: its Overture values and link stay behind, its GERS id is not matched again",
+    )
     parser.add_argument("--auto", action="store_true", help="merge every pair the automatic merge rule accepts")
     parser.add_argument("--geometry", type=Path, help="with --auto: the sidecar pipeline.extract --geometry wrote (needed for the road test)")
     parser.add_argument("--group", action="append", help="with --auto: a group to merge in (default overnight; repeat for more)")
     parser.add_argument("--summary", type=Path, help="with --auto: also write the merges made as JSON here")
     args = parser.parse_args(argv)
     if args.auto:
-        if args.keep_id or args.part:
-            parser.error("--auto takes no ids and no --part")
+        if args.keep_id or args.part or args.overture_duplicate:
+            parser.error("--auto takes no ids, no --part and no --overture-duplicate")
         if args.geometry is None:
             parser.error("--auto needs --geometry: without roads the rule cannot tell opposite sides of a road apart")
         merges = merge_batch(args.root, load_geometry(args.geometry), groups=tuple(args.group or ["overnight"]))
@@ -335,7 +385,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.keep_id or not args.drop_id:
         parser.error("give keep_id and drop_id, or --auto")
     try:
-        kept = merge(args.root, args.keep_id, args.drop_id, part=args.part)
+        kept = merge(args.root, args.keep_id, args.drop_id, part=args.part, overture_duplicate=args.overture_duplicate)
     except MergeError as exc:
         print(f"Not merged: {exc}", file=sys.stderr)
         return 1
