@@ -9,8 +9,11 @@ link) never reaches OSM either.
 import json
 from datetime import datetime, timezone
 
+import pytest
+
 from pipeline.common import NOT_FOR_OSM, SOURCES, dump_record, load_places, place_path
-from pipeline.merge import merge
+from pipeline.merge import MergeError, merge
+from pipeline.merge import main as merge_main
 from pipeline.overture_rules import load_links, write_links
 from pipeline.maproulette import DOUBLE_MAPPING, REPORT_SOURCES, TRAVELLER_REPORTS, write_challenges
 from pipeline.sync import sync
@@ -331,3 +334,64 @@ def test_a_merge_keeps_the_kept_places_own_link(repo):
     write_links(repo, {A: {"gers": "g-a", "release": "2026-10-21.0"}, B: {"gers": "g-b", "release": "2026-10-21.0"}})
     merge(repo, A, B, now=T2)
     assert load_links(repo) == {A: {"gers": "g-a", "release": "2026-10-21.0"}}
+
+
+def mailing_address_candidate(**changes):
+    """A published candidate that is place A under Overture's mailing address in town, 56 km away."""
+    return candidate(
+        name="Lake Camp", location={"lat": -35.5, "lon": 145.0},
+        facts={"website": "https://lakecamp.example.au/", "phone": "+61 2 5550 0100",
+               "address": {"street": "Lake Rd", "suburb": "Town", "postcode": "2600", "state": "NSW"}},
+        fact_sources={"name": "overture", "location": "overture", "website": "overture", "phone": "overture",
+                      "address": "overture"},
+        fact_dates={"name": FILLED, "location": FILLED, "website": FILLED, "phone": FILLED, "address": FILLED},
+        **changes,
+    )
+
+
+def test_an_overture_duplicate_merge_leaves_its_overture_values_and_link_behind(repo):
+    write(repo, osm_record(A, 1))
+    write(repo, mailing_address_candidate())
+    write_links(repo, {CANDIDATE: {"gers": "g-dup", "release": "2026-11-18.0"}})
+    (repo / "overture").mkdir(exist_ok=True)
+    (repo / "overture" / "do-not-match.json").write_text(json.dumps({"pairs": [], "gers": ["g-old"]}), encoding="utf-8")
+    merge(repo, A, CANDIDATE, now=T2, overture_duplicate=True)
+    kept = record(repo, A)
+    assert kept["location"] == {"lat": -35.0, "lon": 145.0}
+    assert kept["facts"] == {} and kept["fact_sources"] == {} and "fact_dates" not in kept
+    assert load_links(repo) == {}
+    saved = json.loads((repo / "overture" / "do-not-match.json").read_text(encoding="utf-8"))
+    assert saved == {"pairs": [], "gers": ["g-dup", "g-old"]}
+    tombstone = record(repo, CANDIDATE)
+    assert tombstone["status"] == "merged" and tombstone["merged_into"] == A
+    assert validate_repo(repo) == []
+
+
+def test_an_overture_duplicate_merge_still_moves_a_travellers_value(repo):
+    write(repo, osm_record(A, 1))
+    dup = mailing_address_candidate()
+    dup["facts"]["fee"] = True
+    dup["fact_sources"]["fee"] = "feedback"
+    dup["fact_dates"]["fee"] = T1
+    write(repo, dup)
+    merge(repo, A, CANDIDATE, now=T2, overture_duplicate=True)
+    kept = record(repo, A)
+    assert kept["facts"] == {"fee": True} and kept["fact_sources"] == {"fee": "feedback"}
+
+
+def test_an_overture_duplicate_merge_refuses_a_record_that_is_not_a_candidate(repo):
+    write(repo, osm_record(A, 1))
+    write(repo, filled(B, 2))
+    with pytest.raises(MergeError):
+        merge(repo, A, B, now=T2, overture_duplicate=True)
+    assert record(repo, B)["status"] == "open"
+
+
+def test_the_merge_command_takes_overture_duplicate(repo):
+    write(repo, osm_record(A, 1))
+    write(repo, mailing_address_candidate())
+    write_links(repo, {CANDIDATE: {"gers": "g-dup", "release": "2026-11-18.0"}})
+    assert merge_main([A, CANDIDATE, "--root", str(repo), "--overture-duplicate"]) == 0
+    assert record(repo, CANDIDATE)["merged_into"] == A
+    assert "address" not in record(repo, A)["facts"]
+    assert json.loads((repo / "overture" / "do-not-match.json").read_text(encoding="utf-8"))["gers"] == ["g-dup"]

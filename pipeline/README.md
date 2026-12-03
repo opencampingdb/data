@@ -978,6 +978,14 @@ place. A person runs it and opens a PR with the result:
 - The kept record takes the newer `last_confirmed` of the two.
 - The dropped record's reviews move to the kept record, and the kept record's
   rating is recalculated from its visible reviews.
+- With `--overture-duplicate`, the dropped record is a published Overture
+  candidate that is the kept place under Overture's mailing address or
+  town-centre point. Its Overture values (address, website, phone and the
+  rest) do not move, its line in `overture/links.ndjson` is removed rather
+  than moved, and its GERS id goes on the `gers` list of
+  `overture/do-not-match.json`, so it is never a candidate again. Values
+  from other sources still move. A dropped record that is not a published
+  candidate is refused.
 - The dropped record stays as a tombstone: `status: "merged"` and
   `merged_into: <keep_id>`, nothing else changed. Older tombstones that
   pointed at the dropped record now point at the kept one.
