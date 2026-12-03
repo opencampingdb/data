@@ -21,14 +21,18 @@ Start from the release manifest at https://github.com/opencampingdb/data/release
 
 ## Schemas
 
-- [Place](https://raw.githubusercontent.com/opencampingdb/data/main/schema/place.schema.json): the contract for a line of places.ndjson.gz
-- [Review](https://raw.githubusercontent.com/opencampingdb/data/main/schema/review.schema.json): a line of reviews.ndjson.gz
-- [Commons photos](https://raw.githubusercontent.com/opencampingdb/data/main/schema/commons.schema.json): a line of commons.ndjson.gz
+The `.schema.json` files of the latest release are served at the URL their `$id` names.
+
+- [Connecting-app place schema](https://opencampingdb.github.io/schema/place.connecting.schema.json): checks a line of places.ndjson.gz and allows fields and kinds your app does not know yet. Use this one to check a release
+- [Place](https://opencampingdb.github.io/schema/place.schema.json): the strict contract for a place record, which rejects unknown fields
+- [Review](https://opencampingdb.github.io/schema/review.schema.json): a line of reviews.ndjson.gz
+- [Commons photos](https://opencampingdb.github.io/schema/commons.schema.json): a line of commons.ndjson.gz
 - [Kinds](https://raw.githubusercontent.com/opencampingdb/data/main/schema/kinds.json): every kind with its group and label
 - [Fact rules](https://raw.githubusercontent.com/opencampingdb/data/main/schema/fact_rules.json): the rules behind facts whose source is rule
 
 ## Packages
 
+- [Places package, @opencampingdb/places](https://github.com/opencampingdb/places-js): reads releases in Node, browsers and React Native. It downloads and checks the files, keeps a stored copy current, finds places near a point and follows merged ids
 - [Feedback SDK, @opencampingdb/feedback](https://github.com/opencampingdb/feedback-engine): sends reports, reviews and checks from JavaScript, TypeScript, React Native and web apps, and keeps the SQLite database current. Its integration guide is https://raw.githubusercontent.com/opencampingdb/feedback-engine/main/docs/integration.md
 
 ## Optional

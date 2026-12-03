@@ -44,7 +44,8 @@ were built from. The newest is marked as the repository's Latest release,
 which is what the stable URL above serves. The newest 60 releases are kept
 and older ones are deleted.
 
-Read [CONNECTING.md](CONNECTING.md) before downloading anything. It covers
+Read the quickstart, [CONNECTING.md](CONNECTING.md), before downloading
+anything. Its reference pages in [docs/connecting/](docs/connecting/) cover
 checking the files, staying current, the record format and its changelog,
 the attribution and sending feedback.
 
@@ -74,9 +75,9 @@ A place can carry many more facts than this one: site features such as
 carries what it lies in or beside (`protected_area`, `nearest_waterway`,
 `nearest_feature`), and one with no name of its own gets a `label` built
 from them, such as "Campground by Black Bobs Creek": a description, never a
-name. Section 4 of
-[CONNECTING.md](CONNECTING.md) describes them, and section 1 has the format
-changelog. The current format is 13.
+name. The [facts reference](docs/connecting/facts.md) describes them, and
+[Format versions](docs/connecting/format-and-updates.md#format-versions) has
+the format changelog. The current format is 13.
 
 The full contract is [schema/place.schema.json](schema/place.schema.json)
 and [schema/review.schema.json](schema/review.schema.json). The kinds and
@@ -308,6 +309,7 @@ this repository, so they use the default `GITHUB_TOKEN`.
   the status check `Tests, validate and build` is required. Without a
   required check, auto-merge has nothing to wait for.
 - The labels `needs-review` (for the `feedback/review` PRs) and
-  `format-change` (for the announcements in CONNECTING.md, section 1).
+  `format-change` (for the announcements described in "Format versions" in
+  [docs/connecting/format-and-updates.md](docs/connecting/format-and-updates.md#format-versions)).
 - The first OSM sync changes every record (100%), so its PR waits for a
   maintainer to merge it.
