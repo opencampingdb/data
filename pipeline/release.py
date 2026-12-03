@@ -98,8 +98,9 @@ from .common import (
 # at least as large unpacked as the database is not listed (pipeline.database).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
-# existing field. Announce it in an issue first (CONNECTING.md section 1). An
-# additive change (a new optional field or file, records left out, a new kind)
+# existing field. Announce it in an issue first ("Format versions" in
+# docs/connecting/format-and-updates.md). An additive change (a new optional
+# field or file, records left out, a new kind)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
 FORMAT_MINOR = 5

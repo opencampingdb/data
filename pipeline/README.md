@@ -232,7 +232,8 @@ Each fact in `schema/place.schema.json` except `near_road` is marked
 OSM tag, the suggested form, or for a retired fact where its information now
 lives, in `x-osm`).
 The facts below and the nearby facts are mapped. The extensions are listed
-in "Mapped facts and extensions" in [CONNECTING.md](../CONNECTING.md).
+in "Mapped facts and extensions" in
+[docs/connecting/facts.md](../docs/connecting/facts.md#mapped-facts-and-extensions).
 
 | OSM tag | Fact | Mapping |
 |---|---|---|
@@ -1369,7 +1370,8 @@ workflow also picks the earlier releases only from releases it published
 itself (author `github-actions[bot]`, not a draft), made before this one,
 whose tag is on `main`'s history, so a release or tag made another way is
 never read. The layout, the changesets and the
-manifest entries are described in [CONNECTING.md](../CONNECTING.md), section 3.
+manifest entries are described in
+[docs/connecting/sqlite-and-changesets.md](../docs/connecting/sqlite-and-changesets.md).
 
 SQLite comes from apsw (in `requirements.txt`), whose wheels bundle SQLite
 built with the session extension. A changeset is what
@@ -1401,7 +1403,7 @@ byte-identical database, gzipped like the other files.
 
 `LAYOUT_VERSION` in `pipeline/database.py` is the version of the tables. Raise
 it by hand whenever a table, column or index changes, and say so in
-CONNECTING.md. No changeset is made from a database with another layout, so
+[docs/connecting/sqlite-and-changesets.md](../docs/connecting/sqlite-and-changesets.md). No changeset is made from a database with another layout, so
 apps download the whole database once and can refuse a layout they cannot
 read.
 

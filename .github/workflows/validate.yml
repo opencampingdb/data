@@ -49,6 +49,9 @@ jobs:
           REQUIRE_NODE: "1"
         run: python -m pytest
 
+      - name: Check the facts table in docs/connecting/facts.md
+        run: python -I tools/facts-table --check
+
       - name: Validate place and review files
         run: python -m pipeline.validate --root .
 
