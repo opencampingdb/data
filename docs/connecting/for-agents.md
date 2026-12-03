@@ -12,8 +12,9 @@ If you are changing the Open Camping DB repositories themselves, follow
 
 - In JavaScript, TypeScript or React Native, use `@opencampingdb/places`
   (npm) rather than writing the steps below yourself. It follows the rules
-  in this section, once you pass it a `storage` and a `bundled` copy of a
-  release to ship with the app. On iOS and Android, use its SQLite backend.
+  in this section once it can keep a copy and start from one shipped with
+  the app: on iOS and Android, its SQLite backend with a bundled database,
+  and elsewhere a `storage` and a `bundled` release.
   ([places-js](https://github.com/opencampingdb/places-js#readme))
 - In Swift or Kotlin, use the `OpenCampingDBPlace.swift` or
   `OpenCampingDBPlace.kt` attached to the release for the record types.
