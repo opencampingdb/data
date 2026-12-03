@@ -723,3 +723,12 @@ def test_a_candidates_state_comes_from_the_region_in_any_form_overture_gives(reg
     row = far(confidence=0.95, addresses=[{"freeform": "Hut Rd", "locality": "Bright", "postcode": "3741", "region": region, "country": "AU"}])
     [entry] = [e for tier in candidates([place()], [row]).candidates.values() for e in tier]
     assert entry["state"] == state
+
+
+def test_only_a_login_shaped_reviewer_counts_as_a_person():
+    from pipeline.overture_candidates import approved_by_a_person
+
+    assert approved_by_a_person({"reviewer": "shanelord01"})
+    assert approved_by_a_person({"reviewer": "some-maintainer"})
+    for reviewer in ["ai:@cf/meta/llama", "AI:model", " ai:model", "shane lord", "", "   ", None, 7, "-x", "a" * 40]:
+        assert not approved_by_a_person({"reviewer": reviewer}), reviewer

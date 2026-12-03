@@ -178,11 +178,17 @@ def same_name_place(
     return nearest
 
 
+# A GitHub login: letters, digits and single hyphens, at most 39 characters.
+GITHUB_LOGIN = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}")
+
+
 def approved_by_a_person(entry: dict) -> bool:
     """True when a person, not the AI reviewer, approved the candidate: the
-    reviewer is a GitHub login rather than ai:<model>."""
+    reviewer is a GitHub login rather than ai:<model>. Anything that is not
+    shaped like a login (a colon, a space, a different case of ai:) is not a
+    person."""
     reviewer = entry.get("reviewer")
-    return isinstance(reviewer, str) and bool(reviewer.strip()) and not reviewer.startswith("ai:")
+    return isinstance(reviewer, str) and GITHUB_LOGIN.fullmatch(reviewer) is not None
 
 
 def junk_rule(row: dict, grid: dict, lists: KeptLists, camping: dict | None = None) -> str | None:
