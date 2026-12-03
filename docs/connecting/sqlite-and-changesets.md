@@ -120,9 +120,10 @@ The indexes are `places_kind` on `places (kind)`, `places_group` on
 `places ("group")`, `places_state` on `places (state)`, `places_lat_lon` on
 `places (lat, lon)`, `reviews_place` on `reviews (place)`,
 `localities_state` on `localities (state)` and `localities_lga` on
-`localities (lga)`. For a map
-area, filter on `lat BETWEEN ? AND ? AND lon BETWEEN ? AND ?`. An app that
-needs an R*Tree can build one from `places` in a table of its own.
+`localities (lga)`. [Places in a map area](#places-in-a-map-area) shows
+the query that uses `places_lat_lon`, and [search on the
+device](#search-on-the-device) builds a full-text index in a table of the
+app's own.
 
 `layout_version` (in the manifest, in the `release` table and as `PRAGMA
 user_version`) is the version of these tables, columns and indexes. It
@@ -136,6 +137,42 @@ be exactly as the release left them. Keep your app's own data, such as places
 a traveller added or edits laid over released places, in tables of your own
 or in an attached database, and read both together through a view. Add no
 triggers to the release tables.
+
+## Places in a map area
+
+Filter on a box of latitude and longitude. SQLite answers it from the
+`places_lat_lon` index:
+
+```sql
+SELECT id, name, kind, lat, lon FROM places
+WHERE lat BETWEEN :south AND :north AND lon BETWEEN :west AND :east
+```
+
+`EXPLAIN QUERY PLAN` shows `SEARCH places USING INDEX places_lat_lon (lat>?
+AND lat<?)`: the index narrows the rows by latitude and SQLite checks the
+longitude on each of them. On a desktop it returns the places of a town-sized
+box in well under a millisecond, and a box of 5 by 10 degrees over
+south-east Australia (about 27,600 places) in about 25 ms. A phone is slower.
+
+For places within a distance of a point, take the box that holds the circle,
+then work out the true distance of each row in your app (the haversine
+formula in the [quickstart](../../CONNECTING.md) does) and drop the rows
+beyond it. With the distance `d` in kilometres, the box is the point's
+latitude plus and minus `d / 111.32`, and its longitude plus and minus
+`d / (111.32 * cos(latitude))`.
+
+A box that crosses longitude 180 has a west edge larger than its east edge.
+Ask for both sides of the line, which still uses the index:
+
+```sql
+SELECT id, name, kind, lat, lon FROM places
+WHERE lat BETWEEN :south AND :north AND (lon >= :west OR lon <= :east)
+```
+
+Every place in the data is in Australia and its external territories,
+between longitudes 96 and 168 east, so a box across 180 finds only the ones
+on its west side. Keep longitudes between -180 and 180 when you work out a
+box.
 
 ## Changesets
 
@@ -212,3 +249,65 @@ over your SQLite library, falls back to the whole database, and says why when
 an update fails. See
 [Keeping the data current](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#10-keeping-the-data-current)
 in the integration guide.
+
+## Search on the device
+
+The database has no full-text index. An app that searches places by words
+builds its own with SQLite's FTS5, from the `places` table, in a table of its
+own: never one in the released tables, so changesets still apply. Put it in a
+database of the app's own attached to the release (as here), or in the
+release file under a name no release uses.
+
+The index covers each place's `name`, the `text` of its `label`, its town
+(`facts.locality.name`) and its `description`. It is contentless (`content =
+''`): it holds the words and each place's `rowid`, not a copy of the text,
+and a search joins back to `places`. Rebuild it whole:
+
+```sql
+ATTACH 'search.sqlite' AS own;
+BEGIN;
+DROP TABLE IF EXISTS own.place_search;
+CREATE VIRTUAL TABLE own.place_search USING fts5(
+  name, label, town, description,
+  content = '', tokenize = 'unicode61 remove_diacritics 2'
+);
+INSERT INTO own.place_search (rowid, name, label, town, description)
+  SELECT rowid, name,
+         json_extract(record, '$.label.text'),
+         json_extract(record, '$.facts.locality.name'),
+         json_extract(record, '$.description')
+  FROM places;
+COMMIT;
+```
+
+Run it after downloading a whole database, and after each update by
+changesets, before the next search. A `rowid` of `places` is only stable
+until the next update (a changeset gives a new row a new `rowid`), so a
+search on an index older than the table can join to the wrong place.
+`remove_diacritics 2` lets "cafe" find "Café".
+
+Search it, with a name match ranked above a town or description match:
+
+```sql
+SELECT p.id, coalesce(p.name, json_extract(p.record, '$.label.text'), p.kind) AS title
+FROM own.place_search s JOIN places p ON p.rowid = s.rowid
+WHERE place_search MATCH :words
+ORDER BY bm25(place_search, 10.0, 5.0, 1.0, 1.0)
+LIMIT 20
+```
+
+`:words` uses FTS5's query syntax: `broome` finds every place with that
+word in any of the four columns, `broo*` matches the start of a word,
+`town:broome` looks only at the town and `"cable beach"` matches the phrase.
+Quote what a traveller types, or strip FTS5's operators from it, before
+passing it as `:words`.
+
+On a desktop, the rebuild for the release of 3 December 2026 (96,951 places)
+takes about 0.2 seconds and the index file is about 2.7 MB. A search takes
+well under a millisecond. A phone is slower: run the rebuild off the screen's
+thread, after the update finishes.
+
+FTS5 is in most SQLite builds, including Python's. expo-sqlite includes it on
+iOS and Android unless the app sets the `enableFTS` option of its config
+plugin to `false`. Its web build has no full-text search. The `sqlite3`
+command that comes with macOS has no FTS5.

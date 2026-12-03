@@ -30,8 +30,10 @@ If you are changing the Open Camping DB repositories themselves, follow
 - Releases are on GitHub only. Keep the last good copy, ship a copy of a
   recent release with the app, and treat a failed fetch as "no update".
   ([Cache and ship a copy](format-and-updates.md#cache-and-ship-a-copy))
-- Treat the tables of `ocdb.sqlite.gz` as read only. Keep the app's own data
-  in tables of its own. ([The SQLite database](sqlite-and-changesets.md#the-sqlite-database))
+- Treat the tables of `ocdb.sqlite.gz` as read only. Keep the app's own data,
+  and any search index it builds, in tables of its own.
+  ([The SQLite database](sqlite-and-changesets.md#the-sqlite-database),
+  [search on the device](sqlite-and-changesets.md#search-on-the-device))
 
 ## Reading the records
 
