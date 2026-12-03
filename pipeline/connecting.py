@@ -127,24 +127,40 @@ def generator_ready() -> bool:
 
 
 def write_types(out_dir: Path) -> list[str]:
-    """Generate TYPE_FILES in out_dir from the CONNECTING_SCHEMA_FILE there. Returns the file names."""
+    """Generate TYPE_FILES in out_dir from the CONNECTING_SCHEMA_FILE there. Returns the file names.
+
+    The generator writes to temporary files, which are renamed to TYPE_FILES
+    only when it succeeds and both are non-empty. On any failure every type
+    file is removed, including any from an earlier run, so a partial or stale
+    file is never attached to a release.
+    """
     out_dir = Path(out_dir)
-    if not generator_ready():
-        raise RuntimeError(
-            "node or quicktype-core is not installed: run npm ci --ignore-scripts in tools/types"
+    final = [out_dir / name for name in TYPE_FILES]
+    temporary = [out_dir / f".{name}.tmp" for name in TYPE_FILES]
+    try:
+        if not generator_ready():
+            raise RuntimeError(
+                "node or quicktype-core is not installed: run npm ci --ignore-scripts in tools/types"
+            )
+        node = shutil.which(os.environ.get(NODE_ENV, "node"))
+        for path in temporary:
+            path.unlink(missing_ok=True)
+        run = subprocess.run(
+            [node, str(TYPES_SCRIPT), str(out_dir / CONNECTING_SCHEMA_FILE), *map(str, temporary)],
+            capture_output=True,
+            text=True,
         )
-    node = shutil.which(os.environ.get(NODE_ENV, "node"))
-    run = subprocess.run(
-        [node, str(TYPES_SCRIPT), str(out_dir / CONNECTING_SCHEMA_FILE),
-         str(out_dir / SWIFT_FILE), str(out_dir / KOTLIN_FILE)],
-        capture_output=True,
-        text=True,
-    )
-    if run.returncode != 0:
-        raise RuntimeError(f"tools/types failed: {run.stderr.strip()[:2000]}")
-    for name in TYPE_FILES:
-        if not (out_dir / name).is_file() or not (out_dir / name).stat().st_size:
-            raise RuntimeError(f"tools/types wrote no {name}")
+        if run.returncode != 0:
+            raise RuntimeError(f"tools/types failed: {run.stderr.strip()[:2000]}")
+        for name, path in zip(TYPE_FILES, temporary):
+            if not path.is_file() or not path.stat().st_size:
+                raise RuntimeError(f"tools/types wrote no {name}")
+        for source, target in zip(temporary, final):
+            os.replace(source, target)
+    except BaseException:
+        for path in (*temporary, *final):
+            path.unlink(missing_ok=True)
+        raise
     return list(TYPE_FILES)
 
 

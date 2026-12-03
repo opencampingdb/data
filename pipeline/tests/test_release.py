@@ -393,3 +393,59 @@ def test_write_types_without_node_says_how_to_install(monkeypatch, tmp_path):
     monkeypatch.setenv("TYPES_NODE", "no-such-node-binary")
     with pytest.raises(RuntimeError, match="npm ci --ignore-scripts in tools/types"):
         write_types(tmp_path)
+
+
+def fake_generator(monkeypatch, tmp_path, body):
+    """Points write_types at a shell script standing in for node and tools/types/generate.mjs.
+
+    The script gets the same arguments node would: the script path, the schema,
+    the Swift file and the Kotlin file ($1 to $4).
+    """
+    node = tmp_path / "fake-node"
+    node.write_text("#!/bin/sh\n" + body, encoding="utf-8")
+    node.chmod(0o755)
+    monkeypatch.setenv("TYPES_NODE", str(node))
+    monkeypatch.setattr("pipeline.connecting.generator_ready", lambda: True)
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        # Stops half way through the Swift file.
+        'printf "public struct Place: Cod" > "$3"\nexit 1\n',
+        # Writes the Swift file and an empty Kotlin file, and exits 0.
+        'printf "public struct Place: Codable {}\\n" > "$3"\n: > "$4"\n',
+        # Writes both, then fails.
+        'printf "swift\\n" > "$3"\nprintf "kotlin\\n" > "$4"\nexit 3\n',
+    ],
+)
+def test_write_types_leaves_no_type_file_when_generation_fails(monkeypatch, tmp_path, body):
+    out = tmp_path / "dist"
+    out.mkdir()
+    (out / CONNECTING_SCHEMA_FILE).write_text("{}\n", encoding="utf-8")
+    # Files from an earlier run are removed too, so they cannot be attached with a newer schema.
+    (out / SWIFT_FILE).write_text("old swift\n", encoding="utf-8")
+    (out / KOTLIN_FILE).write_text("old kotlin\n", encoding="utf-8")
+    fake_generator(monkeypatch, tmp_path, body)
+
+    with pytest.raises(RuntimeError):
+        write_types(out)
+    assert sorted(path.name for path in out.iterdir()) == [CONNECTING_SCHEMA_FILE]
+
+
+def test_write_types_renames_both_files_only_on_success(monkeypatch, tmp_path):
+    out = tmp_path / "dist"
+    out.mkdir()
+    (out / CONNECTING_SCHEMA_FILE).write_text("{}\n", encoding="utf-8")
+    fake_generator(
+        monkeypatch, tmp_path,
+        # Each file is written somewhere other than its final name.
+        'case "$3" in */OpenCampingDBPlace.swift) exit 9;; esac\n'
+        'case "$4" in */OpenCampingDBPlace.kt) exit 9;; esac\n'
+        'printf "swift\\n" > "$3"\nprintf "kotlin\\n" > "$4"\n',
+    )
+
+    assert write_types(out) == [SWIFT_FILE, KOTLIN_FILE]
+    assert sorted(path.name for path in out.iterdir()) == sorted([CONNECTING_SCHEMA_FILE, SWIFT_FILE, KOTLIN_FILE])
+    assert (out / SWIFT_FILE).read_text(encoding="utf-8") == "swift\n"
+    assert (out / KOTLIN_FILE).read_text(encoding="utf-8") == "kotlin\n"
