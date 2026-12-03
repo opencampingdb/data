@@ -10,6 +10,13 @@ If you are changing the Open Camping DB repositories themselves, follow
 
 ## Getting the data
 
+- In JavaScript, TypeScript or React Native, use `@opencampingdb/places`
+  (npm) rather than writing the steps below yourself. It follows every rule
+  in this section. On iOS and Android, use its SQLite backend.
+  ([places-js](https://github.com/opencampingdb/places-js#readme))
+- In Swift or Kotlin, use the `OpenCampingDBPlace.swift` or
+  `OpenCampingDBPlace.kt` attached to the release for the record types.
+  ([Types for your language](../../CONNECTING.md#types-for-your-language))
 - Start from the manifest at
   `https://github.com/opencampingdb/data/releases/latest/download/manifest.json`.
   Never clone the data repository to get the data, and never read place
@@ -52,7 +59,13 @@ If you are changing the Open Camping DB repositories themselves, follow
 - Show every farm stay, and every place with `entry` `private`, as private
   property with a prompt to book with the owner first.
   ([Owners and private property](owners-and-kinds.md#owners-and-private-property))
-- Show `standing` `shown` places with a "not checked yet" label.
+- Show `standing` `shown` places with a "not checked yet" label, and let
+  people hide them. They have not been checked: the name or location may be
+  wrong, and one may duplicate a checked place nearby.
+- `group` `overnight` includes `backpacker_hostel` and
+  `roofed_accommodation` (cabins and motels). When the app is about camping,
+  leave those two kinds out.
+  ([Kinds and groups](owners-and-kinds.md#kinds-and-groups))
 
 All of these are explained in the [facts reference](facts.md).
 

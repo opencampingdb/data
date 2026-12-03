@@ -6,9 +6,14 @@ repository holds the intake and a client SDK for JavaScript, TypeScript,
 React Native and the web (`@opencampingdb/feedback`). Its
 [integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md) is the full reference: what each submission
 holds, how the client queues and retries, App Attest and Play Integrity, and
-the release updater. For an app key, the intake host, or help connecting your
-app, open an issue with the **App key** form in
-[feedback-engine](https://github.com/opencampingdb/feedback-engine/issues/new/choose).
+the release updater.
+
+The intake is at `https://ocdb-feedback-intake.scrytch.workers.dev`. Sending feedback needs an app key: open an
+issue with the **App key** form in
+[feedback-engine](https://github.com/opencampingdb/feedback-engine/issues/new/choose),
+which is also the place to ask for help connecting your app. Reading
+[recent places and changes](#recent-places-and-changes) needs no key, so you
+can try the intake before you have one.
 
 ## Install the SDK
 
@@ -28,7 +33,7 @@ it from source instead, see
 Without the SDK, send each submission as JSON:
 
 ```
-POST https://<intake host>/v1/feedback
+POST https://ocdb-feedback-intake.scrytch.workers.dev/v1/feedback
 X-App-Key: <your app key>
 Content-Type: application/json
 ```
@@ -110,7 +115,7 @@ New places and changes that went live are served before they reach a
 release, within about 30 seconds of their report:
 
 ```
-GET https://<intake host>/v1/places/recent?bbox=<west>,<south>,<east>,<north>
+GET https://ocdb-feedback-intake.scrytch.workers.dev/v1/places/recent?bbox=<west>,<south>,<east>,<north>
 ```
 
 It needs no app key, and `bbox` is optional. Lay `places` and `changes` over

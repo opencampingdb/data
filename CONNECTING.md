@@ -9,6 +9,35 @@ the details.
 about 98,000 files and the pipeline that builds them, which an app never
 needs. Every release is a handful of files listed in one small manifest.
 
+**In JavaScript, TypeScript or React Native, use the places package.** It
+does steps 1 to 3 and step 5 for you: it downloads and checks the release,
+keeps a copy, updates it when a new release is out and finds places near a
+point. On iOS and Android it reads the SQLite database.
+
+```sh
+npm install @opencampingdb/places
+```
+
+```ts
+import { openPlaces } from "@opencampingdb/places";
+import { nodeFileStorage } from "@opencampingdb/places/node";
+
+// Places to stay, less hostels, cabins and motels
+const camping = ["free_camp", "paid_campground", "caravan_park", "national_park_campsite", "state_forest_campsite",
+  "reserve_campsite", "showground", "campground", "farm_stay"] as const;
+
+const places = await openPlaces({ storage: nodeFileStorage("./ocdb") });
+for (const { place, distanceKm } of places.near(-37.1, 142.4, { radiusKm: 30, kinds: camping, limit: 10 })) {
+  console.log(`${distanceKm.toFixed(1)} km`, places.displayName(place).text, place.standing === "shown" ? "(not checked yet)" : "");
+}
+console.log(places.attribution);
+```
+
+Its [README](https://github.com/opencampingdb/places-js#readme) covers
+storage, shipping a copy with the app and the Expo setup, and
+[examples/expo](https://github.com/opencampingdb/places-js/tree/main/examples/expo)
+is a working app. In any other language, follow the steps below.
+
 ## 1. Fetch the manifest
 
 ```
@@ -56,12 +85,15 @@ def km(lat1, lon1, lat2, lon2):
     return 6371.0 * 2 * math.asin(math.sqrt(a))
 
 lat, lon = -37.1, 142.4  # the point to search near
-stays = [p for p in places if p["group"] == "overnight" and p["status"] != "closed"]
+NOT_CAMPING = {"backpacker_hostel", "roofed_accommodation"}  # hostels, cabins and motels
+stays = [p for p in places
+         if p["group"] == "overnight" and p["kind"] not in NOT_CAMPING and p["status"] != "closed"]
 for p in stays:
     p["km"] = km(lat, lon, p["location"]["lat"], p["location"]["lon"])
 for p in sorted(stays, key=lambda p: p["km"])[:10]:
     title = p.get("name") or (p.get("label") or {}).get("text") or p["kind"]
-    print(f"{p['km']:5.1f} km  {title}  ({p['kind']}, {p['id']})")
+    note = "  [not checked yet]" if p.get("standing") == "shown" else ""
+    print(f"{p['km']:5.1f} km  {title}  ({p['kind']}, {p['id']}){note}")
 print(manifest["attribution"])
 ```
 
@@ -80,7 +112,17 @@ What to know about each record:
   trips) to it.
 - `group` is the family of place: `overnight` (places to stay), `utility`,
   `services`, `attraction`, `emergency` or `transport`. `kind` says what
-  the place is. Show a kind you do not know under its group.
+  the place is. Show a kind you do not know under its group. `overnight`
+  also holds `backpacker_hostel` and `roofed_accommodation` (cabins and
+  motels): leave those two kinds out to show camping only, as the script
+  does. [Kinds and groups](docs/connecting/owners-and-kinds.md#kinds-and-groups)
+  lists every kind.
+- `standing` `shown` marks a place nobody has checked yet: one a traveller
+  added in an app, or one found only in another open dataset (Overture).
+  Its name or location may be wrong, and it can duplicate a checked place
+  nearby. Show it with a "not checked yet" label and let people hide such
+  places. A place without `standing`, or with `confirmed`, has been checked
+  or comes from OpenStreetMap.
 - About half of all places, and about one place to stay in nine, have no
   `name`. Most places to stay without one have a `label`, such as
   "Campground by Black Bobs Creek": show its `text` in place of a name, but
@@ -109,7 +151,22 @@ sqlite3 ocdb.sqlite "SELECT id, coalesce(name, json_extract(record, '$.label.tex
 ```
 
 The `ORDER BY` sorts roughly by distance. Work out the true distance in your
-app if you show it.
+app if you show it. Add `AND kind NOT IN ('backpacker_hostel', 'roofed_accommodation')`
+for camping only, and read the `standing` column to label places not
+checked yet.
+
+### Types for your language
+
+- TypeScript: the places package includes the types of a place record.
+- Swift and Kotlin: releases attach `OpenCampingDBPlace.swift` (Codable)
+  and `OpenCampingDBPlace.kt` (kotlinx.serialization), generated from the
+  Connecting-app schema below. Download them from the
+  [latest release](https://github.com/opencampingdb/data/releases/latest).
+  A release built on a night the generator could not run has none: take
+  them from an earlier release.
+- Any language: `place.connecting.schema.json`, attached to every release
+  and served at https://opencampingdb.github.io/schema/place.connecting.schema.json,
+  checks a record and allows fields your app does not know yet.
 
 ## 4. Show the attribution
 
