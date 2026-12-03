@@ -17,7 +17,8 @@ feedback.
 
 This repository holds the records, the pipeline that builds them and the
 workflows that publish them. App developers should start with
-[CONNECTING.md](CONNECTING.md).
+[CONNECTING.md](CONNECTING.md) and download the releases: there is no need
+to clone this repository, which holds nearly 100,000 files.
 
 ## Download
 

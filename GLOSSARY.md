@@ -2,6 +2,12 @@
 
 An open dataset of places to camp and stop, built from OpenStreetMap and from what travellers, owners and contributors report.
 
+## Using the data
+
+**Connecting app**:
+An app that reads Open Camping DB releases, and may send feedback through the SDK.
+_Avoid_: consumer, client, integrator
+
 ## Places
 
 **Place to stay**:
