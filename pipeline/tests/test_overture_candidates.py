@@ -728,7 +728,7 @@ def test_a_candidates_state_comes_from_the_region_in_any_form_overture_gives(reg
 def test_only_a_login_shaped_reviewer_counts_as_a_person():
     from pipeline.overture_candidates import approved_by_a_person
 
-    assert approved_by_a_person({"reviewer": "shanelord01"})
+    assert approved_by_a_person({"reviewer": "octocat"})
     assert approved_by_a_person({"reviewer": "some-maintainer"})
-    for reviewer in ["ai:@cf/meta/llama", "AI:model", " ai:model", "shane lord", "", "   ", None, 7, "-x", "a" * 40]:
+    for reviewer in ["ai:@cf/meta/llama", "AI:model", " ai:model", "two words", "", "   ", None, 7, "-x", "a" * 40]:
         assert not approved_by_a_person({"reviewer": reviewer}), reviewer
