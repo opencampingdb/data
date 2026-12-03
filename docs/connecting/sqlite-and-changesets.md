@@ -151,8 +151,10 @@ WHERE lat BETWEEN :south AND :north AND lon BETWEEN :west AND :east
 `EXPLAIN QUERY PLAN` shows `SEARCH places USING INDEX places_lat_lon (lat>?
 AND lat<?)`: the index narrows the rows by latitude and SQLite checks the
 longitude on each of them. On a desktop it returns the places of a town-sized
-box in well under a millisecond, and a box of 5 by 10 degrees over
-south-east Australia (about 27,600 places) in about 25 ms. A phone is slower.
+box in well under a millisecond. The box from latitude -39 to -34 and
+longitude 141 to 151, over Victoria and southern New South Wales, holds
+28,404 places in the release `data-20261203T022548Z` and takes about 27 ms.
+A phone is slower.
 
 For places within a distance of a point, take the box that holds the circle,
 then work out the true distance of each row in your app (the haversine
@@ -309,5 +311,4 @@ thread, after the update finishes.
 
 FTS5 is in most SQLite builds, including Python's. expo-sqlite includes it on
 iOS and Android unless the app sets the `enableFTS` option of its config
-plugin to `false`. Its web build has no full-text search. The `sqlite3`
-command that comes with macOS has no FTS5.
+plugin to `false`. Its web build has no full-text search.
