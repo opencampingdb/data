@@ -180,8 +180,9 @@ def match(db_path, text):
     )]
 
 
-# The bounding-box query CONNECTING.md gives: the grid rows of the box, each
-# row's run of cells on the places_cells B-tree, then the exact box on places.
+# The bounding-box query docs/connecting/sqlite-and-changesets.md gives: the
+# grid rows of the box, each row's run of cells on the places_cells B-tree,
+# then the exact box on places.
 BOX = """
 WITH RECURSIVE box(south, west, north, east) AS (SELECT ?, ?, ?, ?),
 rows(row) AS (
@@ -199,7 +200,7 @@ ORDER BY p.id
 
 
 def in_box(db_path, south, west, north, east):
-    """The ids of the places in a bounding box, by the query CONNECTING.md gives."""
+    """The ids of the places in a bounding box, by the query the SQLite docs page gives."""
     return [row[0] for row in search(db_path, BOX, south, west, north, east)]
 
 

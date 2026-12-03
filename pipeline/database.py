@@ -185,8 +185,9 @@ CREATE VIRTUAL TABLE places_search USING fts5(
 """
 
 # A place's grid cell, in SQL over its lat and lon: 0.1 degree rows from
-# 90 S and 0.1 degree columns from 180 W, CELL_COLUMNS to a row. CONNECTING.md
-# gives the bounding-box query, which works the cells out the same way.
+# 90 S and 0.1 degree columns from 180 W, CELL_COLUMNS to a row.
+# docs/connecting/sqlite-and-changesets.md gives the bounding-box query, which
+# works the cells out the same way.
 CELL_COLUMNS = 3600
 CELL = f"CAST((lat + 90) * 10 AS INTEGER) * {CELL_COLUMNS} + CAST((lon + 180) * 10 AS INTEGER)"
 
