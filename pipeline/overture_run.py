@@ -16,7 +16,7 @@ step outputs. carry brings the reviewer's decisions and rejections from the
 last overture-sync branch into the rebuilt one. applied records the release
 in overture/release.json, which the PR commits. body writes the PR body
 (whether the PR merges itself, any decision lines skipped for a person,
-then the import report) and the auto_merge
+any candidates held for a same-named place, then the import report) and the auto_merge
 output. See pipeline/README.md "Monthly Overture workflow".
 """
 
@@ -117,10 +117,32 @@ def skipped_section(skipped: list) -> str:
     )
 
 
-def pr_body(report: str, summary: dict, published: int = 0, skipped: list | None = None) -> str:
+def same_name_section(same_name: list) -> str:
+    """The PR body's table of approved candidates held because a camping place
+    whose name agrees with theirs is within 100 km."""
+    from .overture_report import md_cell  # overture_report imports this module
+
+    rows = [
+        f"| {md_cell(h['gers'])} | {md_cell(h['name'])} | {md_cell(h['place'])} | {md_cell(h['place_name'])} "
+        f"| {h['distance_m'] / 1000:.1f} km |"
+        for h in same_name
+    ]
+    return (
+        "## Candidates held for a person\n\n"
+        "The AI reviewer approved these, but a camping place whose name agrees is within 100 km. "
+        "Overture often places a remote park at its mailing address in town. A person publishes one by "
+        "setting the decision line's reviewer to their GitHub login, or rejects it.\n\n"
+        "| GERS id | Candidate | Place | Its name | Apart |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n\n"
+    )
+
+
+def pr_body(report: str, summary: dict, published: int = 0, skipped: list | None = None,
+            same_name: list | None = None) -> str:
     """The PR body: whether the PR merges itself and why not, any skipped
-    decision lines, then the import report."""
+    decision lines, any candidates held for a same-named place, then the
+    import report."""
     skipped = list(skipped or [])
+    same_name = list(same_name or [])
     if should_auto_merge(summary, published, skipped):
         decision = "Only gap fills, under the limit: the PR merges itself once CI passes."
     else:
@@ -130,7 +152,10 @@ def pr_body(report: str, summary: dict, published: int = 0, skipped: list | None
         if skipped:
             reasons.append(f"{len(skipped)} decision line" + ("" if len(skipped) == 1 else "s") + " skipped")
         decision = "The PR waits for a person: " + ", ".join(reasons) + "."
-    body = decision + "\n\n" + (skipped_section(skipped) if skipped else "") + report
+    body = (
+        decision + "\n\n" + (skipped_section(skipped) if skipped else "")
+        + (same_name_section(same_name) if same_name else "") + report
+    )
     if len(body) > MAX_REPORT_CHARS:
         cut = "\n\nThe report is cut here. The full report is in the workflow run's log.\n"
         body = body[: MAX_REPORT_CHARS - len(cut)] + cut
@@ -216,7 +241,8 @@ def main(argv: list[str] | None = None) -> int:
     summary = json.loads(args.summary.read_text(encoding="utf-8"))
     decided = json.loads(args.decided.read_text(encoding="utf-8")) if args.decided else {}
     published, skipped = decided.get("published", 0), decided.get("skipped_lines", [])
-    write_text(args.out, pr_body(args.report.read_text(encoding="utf-8"), summary, published, skipped))
+    same_name = decided.get("same_name_lines", [])
+    write_text(args.out, pr_body(args.report.read_text(encoding="utf-8"), summary, published, skipped, same_name))
     write_outputs(args.output, {"auto_merge": str(should_auto_merge(summary, published, skipped)).lower()})
     return 0
 

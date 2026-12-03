@@ -24,6 +24,7 @@ from .overture_rules import (
     Overture,
     cell_of,
     cells_within,
+    core_words,
     load_kept_lists,
     load_links,
     metres_apart,
@@ -137,6 +138,51 @@ def same_place_within(camping: dict, name: str | None, lat: float, lon: float, l
         for cell in cells_within(lat, lon, WIDE_MATCH_DISTANCE_M)
         for record in camping.get(cell, ())
     )
+
+
+# An approved candidate whose name agrees with a camping place this far away,
+# but more than WIDE_MATCH_DISTANCE_M, waits for a person unless a person
+# approved it. Overture often puts a remote place at its mailing address in
+# the nearest town, tens of kilometres from the place itself.
+SAME_NAME_HOLD_DISTANCE_M = 100_000
+
+
+def camping_by_word(places: dict[str, dict], chains=()) -> dict[str, list[dict]]:
+    """Every live named camping place (WIDE_MATCH_KINDS), filed by each of its core words (core_words)."""
+    index = {}
+    for record in places.values():
+        if record.get("status") == "merged" or not record.get("location") or record.get("kind") not in WIDE_MATCH_KINDS:
+            continue
+        for word in set(core_words(record.get("name"), chains)):
+            index.setdefault(word, []).append(record)
+    return index
+
+
+def same_name_place(
+    by_word: dict, name: str | None, lat: float, lon: float, lists: KeptLists, metres: float = SAME_NAME_HOLD_DISTANCE_M
+) -> tuple[dict, float] | None:
+    """The nearest camping place within metres whose name agrees with this one
+    (names_agree), and how far away it is, or None."""
+    nearest = None
+    seen = set()
+    for word in set(core_words(name, lists.chains)):
+        for record in by_word.get(word, ()):
+            if record["id"] in seen:
+                continue
+            seen.add(record["id"])
+            if not names_agree(record["name"], name, lists.chains):
+                continue
+            distance = metres_apart(lat, lon, record["location"]["lat"], record["location"]["lon"])
+            if distance <= metres and (nearest is None or distance < nearest[1]):
+                nearest = (record, distance)
+    return nearest
+
+
+def approved_by_a_person(entry: dict) -> bool:
+    """True when a person, not the AI reviewer, approved the candidate: the
+    reviewer is a GitHub login rather than ai:<model>."""
+    reviewer = entry.get("reviewer")
+    return isinstance(reviewer, str) and bool(reviewer.strip()) and not reviewer.startswith("ai:")
 
 
 def junk_rule(row: dict, grid: dict, lists: KeptLists, camping: dict | None = None) -> str | None:
@@ -297,8 +343,11 @@ def apply_decisions(
     already linked to a place is not published again, and one within 250 m
     of a place (including one published in the same run, such as an
     Overture duplicate), or within 500 m of a camping place whose name
-    agrees with its own (same_place_within), waits for a person. A new place never takes the id of
-    a place already in places/.
+    agrees with its own (same_place_within), waits for a person. So does one
+    whose name agrees with a camping place within SAME_NAME_HOLD_DISTANCE_M
+    (same_name_place), unless a person approved it (approved_by_a_person):
+    it is listed under "same_name" as {gers, name, place, place_name,
+    distance_m}. A new place never takes the id of a place already in places/.
 
     A line that is not a JSON object (the decide command passes such a line
     as its text), has no GERS id, has an unknown decision, or is an approval
@@ -306,8 +355,9 @@ def apply_decisions(
     listed for a person. Every other line is still acted on.
 
     Returns the place ids published, the GERS ids held, rejected, flagged,
-    already linked and near a place, and under "skipped" each skipped line
-    as {line, gers, problem}, line counting the decision lines from 1.
+    already linked and near a place, the candidates held for a same-named
+    place under "same_name", and under "skipped" each skipped line as
+    {line, gers, problem}, line counting the decision lines from 1.
     """
     root = Path(root)
     allowed = set(TIERS if tiers is None else tiers)
@@ -317,8 +367,12 @@ def apply_decisions(
     places = load_places(root) if publish else {}
     grid = places_grid(places)
     camping = camping_grid(places)
+    by_word = camping_by_word(places, lists.chains)
     used_ids = set(places)
-    outcome = {"published": [], "held": [], "rejected": [], "flagged": [], "already": [], "near": [], "skipped": []}
+    outcome = {
+        "published": [], "held": [], "rejected": [], "flagged": [], "already": [], "near": [], "same_name": [],
+        "skipped": [],
+    }
     for line, entry in enumerate(decisions, start=1):
         problem = decision_problem(entry)
         if problem:
@@ -338,6 +392,14 @@ def apply_decisions(
             same_place_within(camping, entry["name"], entry["location"]["lat"], entry["location"]["lon"], lists)
         ):
             outcome["near"].append(gers)
+        elif not approved_by_a_person(entry) and (
+            found := same_name_place(by_word, entry["name"], entry["location"]["lat"], entry["location"]["lon"], lists)
+        ):
+            record, distance = found
+            outcome["same_name"].append({
+                "gers": gers, "name": entry["name"], "place": record["id"], "place_name": record["name"],
+                "distance_m": round(distance),
+            })
         else:
             place_id = make_id()
             while place_id in used_ids:  # never write over a place already there
@@ -356,6 +418,8 @@ def apply_decisions(
             )
             if record["kind"] in WIDE_MATCH_KINDS:
                 camping.setdefault(cell_of(record["location"]["lat"], record["location"]["lon"]), []).append(record)
+                for word in set(core_words(record["name"], lists.chains)):
+                    by_word.setdefault(word, []).append(record)
             outcome["published"].append(record["id"])
     if outcome["rejected"]:
         path = root / DO_NOT_MATCH_FILE

@@ -669,6 +669,16 @@ of a place, or of a candidate published earlier in the same run (Overture
 lists some parks twice), or within 500 m of a camping place whose name
 agrees with its own, waits for a person.
 
+An approval by the AI reviewer whose name agrees with a camping place
+within 100 km (`SAME_NAME_HOLD_DISTANCE_M`) waits for a person too: Overture
+often puts a remote place at its mailing address in the nearest town, tens
+of kilometres from the place itself, so the 500 m rule never sees it. The
+`--summary` file lists each one under `same_name_lines` (its GERS id and
+name, the nearest such place, its name and the distance in metres), and the
+PR body lists them under "Candidates held for a person". A person who finds
+it is a different place publishes it by setting the line's `reviewer` to
+their GitHub login. One who finds it is the same place rejects it.
+
 A published candidate keeps its name and location on later runs. Its other
 Overture values refresh from the Overture place it is linked to, and come off
 when that place is gone. It never becomes a MapRoulette task.
@@ -689,7 +699,8 @@ Each line is one candidate line exactly as the import wrote it (`gers`,
 - `decision`: `approve`, `reject` or `flag`;
 - `reason`: one short sentence saying why;
 - `reviewer`: who decided, `ai:<model>` for the AI reviewer or a person's
-  GitHub login;
+  GitHub login. An approval with a person's login is not held for a
+  same-named camping place within 100 km (see "Overture candidates");
 - `by_rules`: true when a rule decided without asking the model.
 
 Lines are compact JSON with sorted keys (`dump_line`), in the candidate

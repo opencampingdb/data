@@ -351,7 +351,7 @@ def test_flagged_candidates_wait_and_a_published_one_is_not_published_twice(repo
     decide(repo, (entry, "approve"), publish=True)
     outcome = decide(repo, (entry, "approve"), (dict(entry, gers=G1), "flag"), publish=True)
     assert outcome == {"published": [], "held": [], "rejected": [], "flagged": [G1], "already": [G2], "near": [],
-                       "skipped": []}
+                       "same_name": [], "skipped": []}
     assert list(load_places(repo)) == [NEW_ID]
 
 
@@ -461,8 +461,8 @@ def test_the_decide_command_publishes_the_named_tiers_and_writes_its_counts(repo
     assert decide_main([str(decisions), "--root", str(repo), "--now", RUN, "--publish-candidates",
                         "--tier", "strong", "--summary", str(counts)]) == 0
     assert json.loads(counts.read_text(encoding="utf-8")) == {
-        "already": 0, "flagged": 0, "held": 1, "near": 0, "published": 1, "rejected": 0, "skipped": 0,
-        "skipped_lines": [],
+        "already": 0, "flagged": 0, "held": 1, "near": 0, "published": 1, "rejected": 0, "same_name": 0,
+        "skipped": 0, "skipped_lines": [], "same_name_lines": [],
     }
 
 
@@ -639,6 +639,83 @@ def test_an_approved_candidate_whose_name_agrees_with_a_camping_place_within_500
     write_text(place_path(repo, write_place["id"]), dump_record(write_place))
     outcome = decide(repo, (entry, "approve"), publish=True)
     assert outcome["published"] == [] and outcome["near"] == [G2]
+
+
+# ------------------------------------------- a same-named place up to 100 km away
+
+
+TREPHINA = {"lat": -23.52162, "lon": 134.396325}  # the campground in the gorge (OSM node 879948792)
+ALICE_SPRINGS = {"lat": -23.752409, "lon": 133.902611}  # Overture's point at "Ross Hwy, Alice Springs", 56.5 km away
+
+
+def trephina_gorge(repo, **changes):
+    """The campground as the dataset has it, written to places/."""
+    record = place(**{"name": "Trephina Gorge Campground", "kind": "reserve_campsite", "location": dict(TREPHINA), **changes})
+    write_text(place_path(repo, record["id"]), dump_record(record))
+    return record
+
+
+def mailing_address_candidate(name="Trephina Gorge Campground", **changes):
+    """The candidate the AI reviewer approved, at the town 56.5 km away."""
+    return dict(strong_candidate(), name=name, location=dict(ALICE_SPRINGS), **changes)
+
+
+def test_an_ai_approval_whose_name_agrees_with_a_camping_place_56_km_away_waits_for_a_person(repo):
+    kept_repo(repo)
+    trephina_gorge(repo)
+    entry = mailing_address_candidate(reviewer="ai:@cf/meta/llama-3.3-70b-instruct-fp8-fast")
+    outcome = decide(repo, (entry, "approve"), publish=True)
+    assert outcome["published"] == [] and outcome["near"] == []
+    assert outcome["same_name"] == [{"gers": G2, "name": "Trephina Gorge Campground", "place": A,
+                                     "place_name": "Trephina Gorge Campground", "distance_m": 56_462}]
+    assert list(load_places(repo)) == [A]
+    assert load_links(repo) == {}
+
+
+def test_a_different_name_nearby_does_not_hold_the_candidate(repo):
+    kept_repo(repo)
+    trephina_gorge(repo, name="Ross River Resort")
+    outcome = decide(repo, (mailing_address_candidate(), "approve"), publish=True)
+    assert outcome["published"] == [NEW_ID] and outcome["same_name"] == []
+
+
+def test_a_same_named_place_over_100_km_away_does_not_hold_the_candidate(repo):
+    kept_repo(repo)
+    trephina_gorge(repo, location={"lat": ALICE_SPRINGS["lat"] - 101 / 111.32, "lon": ALICE_SPRINGS["lon"]})
+    assert decide(repo, (mailing_address_candidate(), "approve"), publish=True)["published"] == [NEW_ID]
+
+
+def test_a_same_named_motel_does_not_hold_the_candidate(repo):
+    kept_repo(repo)
+    trephina_gorge(repo, kind="roofed_accommodation")
+    assert decide(repo, (mailing_address_candidate(), "approve"), publish=True)["published"] == [NEW_ID]
+
+
+def test_an_approval_by_a_person_publishes_past_a_same_named_place(repo):
+    kept_repo(repo)
+    trephina_gorge(repo)
+    outcome = decide(repo, (mailing_address_candidate(reviewer="a-maintainer"), "approve"), publish=True)
+    assert outcome["published"] == [NEW_ID] and outcome["same_name"] == []
+
+
+def test_a_candidate_published_in_the_run_holds_its_same_named_twin(repo):
+    kept_repo(repo)
+    first = mailing_address_candidate()
+    twin = dict(first, gers=G1, location={"lat": ALICE_SPRINGS["lat"] + 0.1, "lon": ALICE_SPRINGS["lon"]})
+    outcome = decide(repo, (first, "approve"), (twin, "approve"), publish=True)
+    assert outcome["published"] == [NEW_ID] and [h["gers"] for h in outcome["same_name"]] == [G1]
+
+
+def test_the_decide_command_lists_held_candidates_in_its_summary(repo, tmp_path):
+    kept_repo(repo)
+    trephina_gorge(repo)
+    decisions, counts = tmp_path / "decisions.ndjson", tmp_path / "decided.json"
+    decisions.write_text(json.dumps(dict(mailing_address_candidate(), decision="approve")) + "\n", encoding="utf-8")
+    assert decide_main([str(decisions), "--root", str(repo), "--now", RUN, "--publish-candidates",
+                        "--summary", str(counts)]) == 0
+    decided = json.loads(counts.read_text(encoding="utf-8"))
+    assert decided["same_name"] == 1 and decided["published"] == 0
+    assert decided["same_name_lines"][0]["place"] == A
 
 
 @pytest.mark.parametrize("region,state", [("VIC", "VIC"), ("Victoria", "VIC"), ("AU-VIC", "VIC"), ("AU-VI", "VIC"), ("VI", "VIC"), ("AU-XX", None), (None, None)])
