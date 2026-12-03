@@ -18,8 +18,8 @@ Install it from npm:
 npm install @opencampingdb/feedback
 ```
 
-Each version is published from a tagged commit of feedback-engine with npm
-provenance, so npm shows the commit and the workflow that built it. To build
+Every release from 0.44.1 on is published from a tagged commit of
+feedback-engine with npm provenance, so npm shows the commit and the workflow that built it. To build
 it from source instead, see
 [section 2 of the integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#2-install).
 
