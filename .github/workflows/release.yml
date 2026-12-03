@@ -4,7 +4,10 @@ name: Release
 # sometimes drops scheduled runs), if main has changed since the newest
 # release, builds the release files and publishes them as a new release
 # tagged data-<YYYYMMDDTHHMMSSZ> (the commit time), marked as the
-# repository's Latest release. The stable URL
+# repository's Latest release. The release also attaches the schema files,
+# which the organisation's GitHub Pages site serves at their $id URLs, and
+# Swift and Kotlin place types (pipeline/connecting.py), which the types job
+# generates with third-party npm code and a read-only token. The stable URL
 # https://github.com/opencampingdb/data/releases/latest/download/manifest.json
 # therefore always serves the newest manifest, and the url fields in that
 # manifest point at the files in the same release. Only the newest 60 dated
@@ -87,9 +90,75 @@ jobs:
           echo "run=$run" >> "$GITHUB_OUTPUT"
           echo "::notice::run=$run, $why"
 
-  release:
+  # The Swift and Kotlin place types, generated from the Connecting-app place
+  # schema (pipeline/connecting.py) with the quicktype-core pinned in
+  # tools/types/package-lock.json. That runs third-party npm code, so it runs
+  # here, with a read-only token, no secrets and a workspace of its own, and
+  # never in the release job, which holds a write token. It uploads only the
+  # two type files and the schema it read. The types are optional: when this
+  # job fails (node or the npm registry down), the release still publishes,
+  # without them and with a warning.
+  types:
     needs: due
     if: needs.due.outputs.run == 'true'
+    name: Generate the Swift and Kotlin types
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: tools/types/.node-version
+          cache: npm
+          cache-dependency-path: tools/types/package-lock.json
+
+      - name: Install the type generator
+        run: |
+          set -euo pipefail
+          for try in 1 2 3; do
+            npm ci --ignore-scripts --prefix tools/types && exit 0
+            [ "$try" = 3 ] || sleep 30
+          done
+          exit 1
+
+      # pipeline.connecting needs only the standard library. It writes the
+      # Connecting-app schema, then the types, each renamed into place only
+      # when both were generated.
+      - name: Generate the types
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/place-types"
+          python -m pipeline.connecting --out "$out" --types
+          mkdir "$RUNNER_TEMP/upload"
+          for name in place.connecting.schema.json OpenCampingDBPlace.swift OpenCampingDBPlace.kt; do
+            cp -- "$out/$name" "$RUNNER_TEMP/upload/$name"
+          done
+
+      - name: Upload the types
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: place-types
+          path: ${{ runner.temp }}/upload/
+          if-no-files-found: error
+          retention-days: 1
+
+  release:
+    needs: [due, types]
+    # Runs after the types job, also when it failed, so a release publishes without the types.
+    if: ${{ !cancelled() && needs.due.result == 'success' && needs.due.outputs.run == 'true' }}
     name: Build and publish
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -201,14 +270,58 @@ jobs:
           fi
           python -m pipeline.database --release-dir dist --root . --repository "$GH_REPO" "${args[@]}"
 
+      # The types job's files go to the runner's temp folder, outside this
+      # job's checkout, and only the two type files are copied into dist, as
+      # data. Nothing from that job is run here. They are taken only when the
+      # schema they were made from is the one this build wrote, and both are
+      # renamed into dist together or not at all.
+      - name: Download the Swift and Kotlin types
+        id: types
+        if: steps.check.outputs.changed == 'true' && needs.types.result == 'success'
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: place-types
+          path: ${{ runner.temp }}/place-types
+
+      - name: Add the Swift and Kotlin types
+        if: steps.check.outputs.changed == 'true'
+        env:
+          TYPES_JOB: ${{ needs.types.result }}
+          DOWNLOAD: ${{ steps.types.outcome }}
+          FROM: ${{ runner.temp }}/place-types
+        run: |
+          set -uo pipefail
+          types=(OpenCampingDBPlace.swift OpenCampingDBPlace.kt)
+          schema=place.connecting.schema.json
+          without() {
+            for name in "${types[@]}"; do rm -f -- "dist/$name" "dist/.$name.tmp"; done
+            echo "::warning title=Release without Swift and Kotlin types::$1, so this release goes without the Swift and Kotlin types."
+            exit 0
+          }
+          [ "$TYPES_JOB" = success ] || without "The types job did not succeed ($TYPES_JOB)"
+          [ "$DOWNLOAD" = success ] || without "The types could not be downloaded"
+          for name in "${types[@]}" "$schema"; do
+            [ -f "$FROM/$name" ] && [ ! -L "$FROM/$name" ] && [ -s "$FROM/$name" ] || without "$name is missing or empty in the types job's upload"
+          done
+          cmp -s -- "$FROM/$schema" "dist/$schema" || without "The types were made from another Connecting-app schema than this build's"
+          for name in "${types[@]}"; do
+            cp -- "$FROM/$name" "dist/.$name.tmp" || without "Copying $name failed"
+          done
+          for name in "${types[@]}"; do
+            mv -f -- "dist/.$name.tmp" "dist/$name" || without "Moving $name into dist failed"
+          done
+          echo "Added the Swift and Kotlin types."
+
       - name: Publish
         if: steps.check.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          shopt -s nullglob
-          changesets=(dist/changeset-*.bin.gz)
+          # Every file to attach, from pipeline.release; it fails when one is missing.
+          list="$(python -m pipeline.release --list-assets dist)"
+          mapfile -t assets <<<"$list"
           tag="$(python -c 'import json; print(json.load(open("dist/manifest.json"))["release"])')"
           version="$(python -c 'import json; print(json.load(open("dist/manifest.json"))["data_version"])')"
           if gh release view "$tag" >/dev/null 2>&1; then
@@ -216,9 +329,7 @@ jobs:
             exit 0
           fi
           notes="Open Camping DB data version ${version}. Licence: ODbL 1.0 (database), DbCL 1.0 (contents). Attribution: © OpenStreetMap contributors, Open Camping DB."
-          gh release create "$tag" dist/manifest.json dist/places.ndjson.gz dist/reviews.ndjson.gz dist/merged.ndjson.gz dist/commons.ndjson.gz \
-            dist/ocdb.sqlite.gz "${changesets[@]}" \
-            dist/LICENSE dist/LICENSE-CONTENTS dist/LICENSE-APACHE-2.0 dist/LICENSE-CDLA-PERMISSIVE-2.0 dist/NOTICE \
+          gh release create "$tag" "${assets[@]}" \
             --target "$(git rev-parse HEAD)" --title "$tag" --notes "$notes" --latest
 
       - name: Keep only the newest dated releases

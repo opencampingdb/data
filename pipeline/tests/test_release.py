@@ -3,10 +3,22 @@
 import gzip
 import hashlib
 import json
+import os
 
+import pytest
+
+from pipeline import database
 from pipeline.common import dump_line, dump_record, place_path
+from pipeline.connecting import (
+    CONNECTING_SCHEMA_FILE,
+    KOTLIN_FILE,
+    SCHEMA_FILES,
+    SWIFT_FILE,
+    generator_ready,
+    write_types,
+)
 from pipeline.extract import extract_file
-from pipeline.release import build_release
+from pipeline.release import build_release, main, release_assets
 from pipeline.sync import sync
 from pipeline.validate import validate_repo
 
@@ -43,7 +55,7 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
     out = tmp_path / "dist"
     manifest = build(repo, out)
 
-    assert sorted(p.name for p in out.iterdir()) == [
+    assert sorted(p.name for p in out.iterdir()) == sorted([
         "LICENSE",
         "LICENSE-APACHE-2.0",
         "LICENSE-CDLA-PERMISSIVE-2.0",
@@ -55,7 +67,21 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
         "place-index.ndjson.gz",
         "places.ndjson.gz",
         "reviews.ndjson.gz",
-    ]
+        "blocked_contributors.schema.json",
+        "commons.schema.json",
+        "commons_do_not_match.schema.json",
+        "distinct_places.schema.json",
+        "locality.schema.json",
+        "place.schema.json",
+        "removed_reviews.schema.json",
+        "review.schema.json",
+        "place.connecting.schema.json",
+    ])
+    # The manifest lists the data files only, as before.
+    assert set(manifest) == {
+        "format_version", "format_minor", "data_version", "release", "generated",
+        "places", "reviews", "merged", "commons", "licence", "attribution",
+    }
     places_bytes = (out / "places.ndjson.gz").read_bytes()
     lines = gzip.decompress(places_bytes).decode("utf-8").splitlines()
     assert [json.loads(line)["id"] for line in lines] == place_ids
@@ -261,3 +287,165 @@ def test_commons_pairs_on_the_do_not_match_list_are_left_out(tmp_path, v1_osm):
         {"place": place_ids[0], "files": [{"file": "Right.jpg"}]},
         {"place": place_ids[1], "files": [{"file": "Wrong.jpg"}]},
     ]
+
+
+# The Swift and Kotlin types are generated with quicktype-core through node.
+# Without node or `npm ci` in tools/types, the tests that need them skip
+# locally. CI sets REQUIRE_NODE=1, which makes that a failure instead.
+if not generator_ready() and os.environ.get("REQUIRE_NODE") == "1":
+    raise RuntimeError("REQUIRE_NODE=1 but node or tools/types/node_modules is missing: run npm ci --ignore-scripts there")
+needs_generator = pytest.mark.skipif(
+    not generator_ready(), reason="needs node and `npm ci --ignore-scripts` in tools/types (quicktype-core)"
+)
+
+
+def full_release(repo, v1_osm, out):
+    """A release directory as the workflow has it before generating the types."""
+    sync(repo, extract_file(v1_osm), now="2026-10-01T16:00:00Z")
+    build(repo, out)
+    database.build(out)
+
+
+@needs_generator
+def test_release_attaches_the_swift_and_kotlin_types(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    manifest = (out / "manifest.json").read_bytes()
+    assert write_types(out) == [SWIFT_FILE, KOTLIN_FILE]
+
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE in names and KOTLIN_FILE in names
+    assert CONNECTING_SCHEMA_FILE in names and set(SCHEMA_FILES) <= set(names)
+    assert names[:6] == [
+        "manifest.json", "places.ndjson.gz", "reviews.ndjson.gz", "merged.ndjson.gz",
+        "commons.ndjson.gz", "ocdb.sqlite.gz",
+    ]
+    assert "place-index.ndjson.gz" not in names
+    assert len(names) == len(set(names))
+    # Generating the types leaves the manifest as it was.
+    assert (out / "manifest.json").read_bytes() == manifest
+
+    swift = (out / SWIFT_FILE).read_text(encoding="utf-8")
+    assert "public struct Place: Codable" in swift
+    assert "public let kind: String" in swift
+    kotlin = (out / KOTLIN_FILE).read_text(encoding="utf-8")
+    assert "package io.github.opencampingdb" in kotlin
+    assert "@Serializable\ndata class Place" in kotlin
+    assert "val kind: String" in kotlin
+    # A field mixing true, false and a string is untyped in Kotlin, which quicktype
+    # cannot otherwise decode.
+    assert "val fee: JsonElement? = null" in kotlin
+
+    assert main(["--list-assets", str(out)]) == 0
+    assert capsys.readouterr().out.splitlines() == [str(path) for path in release_assets(out)]
+
+
+@needs_generator
+def test_generated_types_are_byte_identical_on_rerun(repo, v1_osm, tmp_path):
+    full_release(repo, v1_osm, tmp_path / "a")
+    full_release(repo, v1_osm, tmp_path / "b")
+    write_types(tmp_path / "a")
+    write_types(tmp_path / "b")
+    for name in (SWIFT_FILE, KOTLIN_FILE):
+        assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
+
+
+def test_release_goes_without_the_types_when_they_could_not_be_generated(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE not in names and KOTLIN_FILE not in names
+    assert names[:6] == [
+        "manifest.json", "places.ndjson.gz", "reviews.ndjson.gz", "merged.ndjson.gz",
+        "commons.ndjson.gz", "ocdb.sqlite.gz",
+    ]
+    assert CONNECTING_SCHEMA_FILE in names and set(SCHEMA_FILES) <= set(names)
+    assert main(["--list-assets", str(out)]) == 0
+    printed = capsys.readouterr()
+    assert printed.out.splitlines() == [str(out / name) for name in names]
+    assert "warning" in printed.err and SWIFT_FILE in printed.err and KOTLIN_FILE in printed.err
+
+
+def test_release_leaves_out_partial_types(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    (out / SWIFT_FILE).write_text("public struct Place: Codable {}\n", encoding="utf-8")
+    (out / KOTLIN_FILE).write_text("", encoding="utf-8")
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE not in names and KOTLIN_FILE not in names
+    assert main(["--list-assets", str(out)]) == 0
+    err = capsys.readouterr().err
+    assert KOTLIN_FILE in err and SWIFT_FILE not in err
+
+
+def test_release_assets_still_refuses_a_release_without_a_required_file(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    (out / CONNECTING_SCHEMA_FILE).unlink()
+    (out / "ocdb.sqlite.gz").unlink()
+    with pytest.raises(FileNotFoundError, match=f"ocdb.sqlite.gz, {CONNECTING_SCHEMA_FILE}"):
+        release_assets(out)
+    assert main(["--list-assets", str(out)]) == 1
+    assert CONNECTING_SCHEMA_FILE in capsys.readouterr().err
+
+
+def test_write_types_without_node_says_how_to_install(monkeypatch, tmp_path):
+    monkeypatch.setenv("TYPES_NODE", "no-such-node-binary")
+    with pytest.raises(RuntimeError, match="npm ci --ignore-scripts in tools/types"):
+        write_types(tmp_path)
+
+
+def fake_generator(monkeypatch, tmp_path, body):
+    """Points write_types at a shell script standing in for node and tools/types/generate.mjs.
+
+    The script gets the same arguments node would: the script path, the schema,
+    the Swift file and the Kotlin file ($1 to $4).
+    """
+    node = tmp_path / "fake-node"
+    node.write_text("#!/bin/sh\n" + body, encoding="utf-8")
+    node.chmod(0o755)
+    monkeypatch.setenv("TYPES_NODE", str(node))
+    monkeypatch.setattr("pipeline.connecting.generator_ready", lambda: True)
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        # Stops half way through the Swift file.
+        'printf "public struct Place: Cod" > "$3"\nexit 1\n',
+        # Writes the Swift file and an empty Kotlin file, and exits 0.
+        'printf "public struct Place: Codable {}\\n" > "$3"\n: > "$4"\n',
+        # Writes both, then fails.
+        'printf "swift\\n" > "$3"\nprintf "kotlin\\n" > "$4"\nexit 3\n',
+    ],
+)
+def test_write_types_leaves_no_type_file_when_generation_fails(monkeypatch, tmp_path, body):
+    out = tmp_path / "dist"
+    out.mkdir()
+    (out / CONNECTING_SCHEMA_FILE).write_text("{}\n", encoding="utf-8")
+    # Files from an earlier run are removed too, so they cannot be attached with a newer schema.
+    (out / SWIFT_FILE).write_text("old swift\n", encoding="utf-8")
+    (out / KOTLIN_FILE).write_text("old kotlin\n", encoding="utf-8")
+    fake_generator(monkeypatch, tmp_path, body)
+
+    with pytest.raises(RuntimeError):
+        write_types(out)
+    assert sorted(path.name for path in out.iterdir()) == [CONNECTING_SCHEMA_FILE]
+
+
+def test_write_types_renames_both_files_only_on_success(monkeypatch, tmp_path):
+    out = tmp_path / "dist"
+    out.mkdir()
+    (out / CONNECTING_SCHEMA_FILE).write_text("{}\n", encoding="utf-8")
+    fake_generator(
+        monkeypatch, tmp_path,
+        # Each file is written somewhere other than its final name.
+        'case "$3" in */OpenCampingDBPlace.swift) exit 9;; esac\n'
+        'case "$4" in */OpenCampingDBPlace.kt) exit 9;; esac\n'
+        'printf "swift\\n" > "$3"\nprintf "kotlin\\n" > "$4"\n',
+    )
+
+    assert write_types(out) == [SWIFT_FILE, KOTLIN_FILE]
+    assert sorted(path.name for path in out.iterdir()) == sorted([CONNECTING_SCHEMA_FILE, SWIFT_FILE, KOTLIN_FILE])
+    assert (out / SWIFT_FILE).read_text(encoding="utf-8") == "swift\n"
+    assert (out / KOTLIN_FILE).read_text(encoding="utf-8") == "kotlin\n"

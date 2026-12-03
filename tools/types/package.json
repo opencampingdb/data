@@ -1,0 +1,13 @@
+{
+  "name": "types",
+  "private": true,
+  "description": "Generates the Swift and Kotlin place types attached to each release from the Connecting-app place schema, with quicktype. Used by pipeline.connecting.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "quicktype-core": "26.0.0"
+  }
+}

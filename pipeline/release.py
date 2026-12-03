@@ -28,6 +28,16 @@ pipeline.place_index loads it into a feedback intake, which decides feedback aga
 The release tag is data-<commit time>, for example data-20261030T160000Z.
 The manifest names it, and gives each file an absolute URL in that release,
 so a manifest never points at files that have since changed.
+
+The release also attaches the schema files and the Connecting-app place schema
+(pipeline.connecting), which the organisation's GitHub Pages site serves at
+their $id URLs, and the Swift and Kotlin place types that pipeline.connecting
+--types generates from it. The manifest does not list them.
+release_assets() is the list of files the release workflow attaches:
+python -m pipeline.release --list-assets dist prints it, and fails when a
+required file is missing. The Swift and Kotlin types are not required: they
+need node and the npm registry, and a release without them still publishes,
+with a warning.
 """
 
 import argparse
@@ -41,6 +51,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .commons import load_do_not_match, without_listed
+from .connecting import CONNECTING_SCHEMA_FILE, SCHEMA_FILES, TYPE_FILES, write_schemas
 from .labels import labels_for, with_label
 from .localities import load_localities
 from .common import (
@@ -259,7 +270,7 @@ def build_release(
     release: str | None = None,
     repository: str = DEFAULT_REPOSITORY,
 ) -> dict:
-    """Write the data files, manifest.json, the licence texts and the place index into out_dir and return the manifest.
+    """Write the data files, manifest.json, the licence texts, the schemas and the place index into out_dir and return the manifest.
 
     release defaults to data-<timestamp> taken from data_version.
     """
@@ -275,6 +286,7 @@ def build_release(
     (out_dir / PLACE_INDEX_FILE).write_bytes(gzip_bytes(index_raw))
     for name in LICENCE_FILES:
         (out_dir / name).write_bytes((LICENCE_ROOT / name).read_bytes())
+    write_schemas(out_dir)
 
     manifest = {
         "format_version": FORMAT_VERSION,
@@ -308,6 +320,49 @@ def build_release(
     return manifest
 
 
+# The data files every release attaches, in the order they are listed.
+DATA_FILES = (
+    "manifest.json",
+    "places.ndjson.gz",
+    "reviews.ndjson.gz",
+    "merged.ndjson.gz",
+    "commons.ndjson.gz",
+)
+
+
+def missing_type_files(out_dir: Path) -> list[str]:
+    """The TYPE_FILES that are missing or empty in out_dir."""
+    out_dir = Path(out_dir)
+    return [
+        name for name in TYPE_FILES
+        if not (out_dir / name).is_file() or not (out_dir / name).stat().st_size
+    ]
+
+
+def release_assets(out_dir: Path) -> list[Path]:
+    """The files in out_dir the release attaches, in order.
+
+    That is the data files, the database (pipeline.database) and any changesets,
+    the licence texts, the schema files, the Connecting-app place schema and,
+    when every one of them is there, the Swift and Kotlin types. Raises
+    FileNotFoundError naming every required file that is missing. A release
+    whose types could not be generated (missing_type_files) carries on without
+    them. The place index is never attached.
+    """
+    from .database import DATABASE_FILE  # pipeline.database imports this module
+
+    out_dir = Path(out_dir)
+    changesets = sorted(path.name for path in out_dir.glob("changeset-*.bin.gz"))
+    after = [*LICENCE_FILES, *SCHEMA_FILES, CONNECTING_SCHEMA_FILE]
+    missing = [
+        name for name in (*DATA_FILES, DATABASE_FILE, *after) if not (out_dir / name).is_file()
+    ]
+    if missing:
+        raise FileNotFoundError(f"{out_dir} is missing release files: {', '.join(missing)}")
+    types = [] if missing_type_files(out_dir) else list(TYPE_FILES)
+    return [out_dir / name for name in (*DATA_FILES, DATABASE_FILE, *changesets, *after, *types)]
+
+
 def git_version(root: Path) -> tuple[str, str]:
     """(data_version, generated) from the current commit in root."""
     out = subprocess.run(
@@ -323,6 +378,12 @@ def git_version(root: Path) -> tuple[str, str]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", type=Path, default=Path("."), help="data repository root")
+    parser.add_argument(
+        "--list-assets",
+        type=Path,
+        metavar="DIR",
+        help="print the files in DIR the release attaches, one per line, and build nothing",
+    )
     parser.add_argument("--out", type=Path, default=Path("dist"))
     parser.add_argument("--data-version", help="default: <commit time>-<short sha>")
     parser.add_argument("--generated", help="default: commit time, ISO 8601 UTC")
@@ -332,6 +393,23 @@ def main(argv: list[str] | None = None) -> int:
         help=f"owner/name used in the asset URLs (default {DEFAULT_REPOSITORY})",
     )
     args = parser.parse_args(argv)
+
+    if args.list_assets is not None:
+        try:
+            assets = release_assets(args.list_assets)
+        except FileNotFoundError as exc:
+            print(exc, file=sys.stderr)
+            return 1
+        types_missing = missing_type_files(args.list_assets)
+        if types_missing:
+            print(
+                f"warning: the release goes without the Swift and Kotlin types "
+                f"({', '.join(types_missing)} missing or empty in {args.list_assets})",
+                file=sys.stderr,
+            )
+        for path in assets:
+            print(path)
+        return 0
 
     data_version, generated = args.data_version, args.generated
     if not data_version or not generated:

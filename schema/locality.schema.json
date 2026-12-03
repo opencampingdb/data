@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/opencampingdb/data/schema/locality.schema.json",
+  "$id": "https://opencampingdb.github.io/schema/locality.schema.json",
   "title": "A town from OpenStreetMap",
   "description": "One line of localities/localities.ndjson, written by pipeline.extract --localities at each sync: an OSM node tagged place=city, town or village, with its name, and the local government area (boundary=administrative, admin_level=6) it lies in. pipeline.database turns the file into the localities table.",
   "type": "object",
