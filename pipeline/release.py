@@ -34,8 +34,10 @@ The release also attaches the schema files and the Connecting-app place schema
 their $id URLs, and the Swift and Kotlin place types that pipeline.connecting
 --types generates from it. The manifest does not list them.
 release_assets() is the list of files the release workflow attaches:
-python -m pipeline.release --list-assets dist prints it, and fails when a file
-is missing.
+python -m pipeline.release --list-assets dist prints it, and fails when a
+required file is missing. The Swift and Kotlin types are not required: they
+need node and the npm registry, and a release without them still publishes,
+with a warning.
 """
 
 import argparse
@@ -328,25 +330,37 @@ DATA_FILES = (
 )
 
 
+def missing_type_files(out_dir: Path) -> list[str]:
+    """The TYPE_FILES that are missing or empty in out_dir."""
+    out_dir = Path(out_dir)
+    return [
+        name for name in TYPE_FILES
+        if not (out_dir / name).is_file() or not (out_dir / name).stat().st_size
+    ]
+
+
 def release_assets(out_dir: Path) -> list[Path]:
     """The files in out_dir the release attaches, in order.
 
     That is the data files, the database (pipeline.database) and any changesets,
-    the licence texts, the schema files, the Connecting-app place schema and the
-    Swift and Kotlin types. Raises FileNotFoundError naming every required file
-    that is missing. The place index is never attached.
+    the licence texts, the schema files, the Connecting-app place schema and,
+    when every one of them is there, the Swift and Kotlin types. Raises
+    FileNotFoundError naming every required file that is missing. A release
+    whose types could not be generated (missing_type_files) carries on without
+    them. The place index is never attached.
     """
     from .database import DATABASE_FILE  # pipeline.database imports this module
 
     out_dir = Path(out_dir)
     changesets = sorted(path.name for path in out_dir.glob("changeset-*.bin.gz"))
-    after = [*LICENCE_FILES, *SCHEMA_FILES, CONNECTING_SCHEMA_FILE, *TYPE_FILES]
+    after = [*LICENCE_FILES, *SCHEMA_FILES, CONNECTING_SCHEMA_FILE]
     missing = [
         name for name in (*DATA_FILES, DATABASE_FILE, *after) if not (out_dir / name).is_file()
     ]
     if missing:
         raise FileNotFoundError(f"{out_dir} is missing release files: {', '.join(missing)}")
-    return [out_dir / name for name in (*DATA_FILES, DATABASE_FILE, *changesets, *after)]
+    types = [] if missing_type_files(out_dir) else list(TYPE_FILES)
+    return [out_dir / name for name in (*DATA_FILES, DATABASE_FILE, *changesets, *after, *types)]
 
 
 def git_version(root: Path) -> tuple[str, str]:
@@ -386,6 +400,13 @@ def main(argv: list[str] | None = None) -> int:
         except FileNotFoundError as exc:
             print(exc, file=sys.stderr)
             return 1
+        types_missing = missing_type_files(args.list_assets)
+        if types_missing:
+            print(
+                f"warning: the release goes without the Swift and Kotlin types "
+                f"({', '.join(types_missing)} missing or empty in {args.list_assets})",
+                file=sys.stderr,
+            )
         for path in assets:
             print(path)
         return 0

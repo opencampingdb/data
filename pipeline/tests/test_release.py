@@ -350,13 +350,43 @@ def test_generated_types_are_byte_identical_on_rerun(repo, v1_osm, tmp_path):
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
 
 
-def test_release_assets_refuses_a_release_without_the_types(repo, v1_osm, tmp_path, capsys):
+def test_release_goes_without_the_types_when_they_could_not_be_generated(repo, v1_osm, tmp_path, capsys):
     out = tmp_path / "dist"
     full_release(repo, v1_osm, out)
-    with pytest.raises(FileNotFoundError, match=f"{SWIFT_FILE}, {KOTLIN_FILE}"):
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE not in names and KOTLIN_FILE not in names
+    assert names[:6] == [
+        "manifest.json", "places.ndjson.gz", "reviews.ndjson.gz", "merged.ndjson.gz",
+        "commons.ndjson.gz", "ocdb.sqlite.gz",
+    ]
+    assert CONNECTING_SCHEMA_FILE in names and set(SCHEMA_FILES) <= set(names)
+    assert main(["--list-assets", str(out)]) == 0
+    printed = capsys.readouterr()
+    assert printed.out.splitlines() == [str(out / name) for name in names]
+    assert "warning" in printed.err and SWIFT_FILE in printed.err and KOTLIN_FILE in printed.err
+
+
+def test_release_leaves_out_partial_types(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    (out / SWIFT_FILE).write_text("public struct Place: Codable {}\n", encoding="utf-8")
+    (out / KOTLIN_FILE).write_text("", encoding="utf-8")
+    names = [path.name for path in release_assets(out)]
+    assert SWIFT_FILE not in names and KOTLIN_FILE not in names
+    assert main(["--list-assets", str(out)]) == 0
+    err = capsys.readouterr().err
+    assert KOTLIN_FILE in err and SWIFT_FILE not in err
+
+
+def test_release_assets_still_refuses_a_release_without_a_required_file(repo, v1_osm, tmp_path, capsys):
+    out = tmp_path / "dist"
+    full_release(repo, v1_osm, out)
+    (out / CONNECTING_SCHEMA_FILE).unlink()
+    (out / "ocdb.sqlite.gz").unlink()
+    with pytest.raises(FileNotFoundError, match=f"ocdb.sqlite.gz, {CONNECTING_SCHEMA_FILE}"):
         release_assets(out)
     assert main(["--list-assets", str(out)]) == 1
-    assert SWIFT_FILE in capsys.readouterr().err
+    assert CONNECTING_SCHEMA_FILE in capsys.readouterr().err
 
 
 def test_write_types_without_node_says_how_to_install(monkeypatch, tmp_path):

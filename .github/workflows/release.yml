@@ -152,9 +152,13 @@ jobs:
 
       # The Swift and Kotlin place types, generated from the Connecting-app
       # place schema the build wrote into dist (pipeline/connecting.py), with
-      # the quicktype-core pinned in tools/types/package-lock.json.
+      # the quicktype-core pinned in tools/types/package-lock.json. They are
+      # optional: when node or the npm registry is down, the data release
+      # still publishes, without the types and with a warning
+      # (pipeline.release --list-assets leaves out missing or partial types).
       - name: Set up Node for the type generator
         if: steps.check.outputs.changed == 'true'
+        continue-on-error: true
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: tools/types/.node-version
@@ -165,12 +169,19 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: |
           set -euo pipefail
+          installed=""
           for try in 1 2 3; do
-            npm ci --ignore-scripts --prefix tools/types && break
-            [ "$try" = 3 ] && exit 1
-            sleep 30
+            if npm ci --ignore-scripts --prefix tools/types; then
+              installed=1
+              break
+            fi
+            [ "$try" = 3 ] || sleep 30
           done
-          python -m pipeline.connecting --out dist --types
+          if [ -n "$installed" ] && python -m pipeline.connecting --out dist --types; then
+            echo "Generated the Swift and Kotlin types."
+          else
+            echo "::warning title=Release without Swift and Kotlin types::The type generator could not run (npm ci or quicktype failed), so this release goes without the Swift and Kotlin types."
+          fi
 
       # ocdb.sqlite.gz, the release as an SQLite database, and changesets to it
       # from the databases of the release just before and of the last release
