@@ -1,16 +1,16 @@
 {
   "fact_dates": {
     "address": "2026-11-15T00:00:00Z",
-    "name": "2026-11-15T00:00:00Z",
     "phone": "2026-12-01T00:00:00Z",
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
     "address": "overture",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
-    "name": "overture",
     "nearest_major_road": "osm",
+    "opening_hours": "osm",
     "phone": "overture",
     "website": "overture"
   },
@@ -22,6 +22,11 @@
       "street": "Chanter St",
       "suburb": "Berrigan"
     },
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_98"
+    ],
     "lga": {
       "name": "Berrigan Shire Council",
       "osm_id": 6230406
@@ -36,6 +41,7 @@
       "distance_m": 30,
       "name": "Chanter Street"
     },
+    "opening_hours": "24/7",
     "phone": "+61407066750",
     "website": "https://locations.ampol.com.au/en/ampol-berrigan"
   },
@@ -46,14 +52,14 @@
     "lat": -35.655971,
     "lon": 145.80124
   },
-  "name": "Ampol Berrigan",
+  "name": "Ampol",
   "osm": {
     "id": 5939923046,
-    "timestamp": "2018-09-30T01:19:21Z",
+    "timestamp": "2026-12-02T04:44:23Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-04T02:16:14Z"
 }

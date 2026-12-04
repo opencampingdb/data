@@ -1,42 +1,62 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "caravans": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "pub": "osm",
+    "tents": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "street": "Glynn Avenue"
+    },
+    "caravans": true,
+    "fee": true,
     "lga": {
       "name": "Western Downs Regional",
       "osm_id": 11674821
     },
     "locality": {
-      "distance_m": 660,
+      "distance_m": 680,
       "name": "Dulacca",
       "osm_id": 440115400,
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 60,
+      "distance_m": 120,
       "name": "Glynn Avenue"
     },
-    "operator": "Dulacca Hotel"
+    "operator": "Dulacca Hotel",
+    "pub": true,
+    "tents": true,
+    "website": "https://www.dulaccahotel.com/accommodation"
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9Z2TTK9CP111JVGQBXF",
-  "kind": "campground",
+  "kind": "paid_campground",
   "location": {
-    "lat": -26.643559,
-    "lon": 149.764049
+    "lat": -26.643046,
+    "lon": 149.764239
   },
-  "name": "Dulacca Hotel Camping",
+  "merged_osm": [
+    {
+      "id": 1811172616,
+      "type": "node"
+    }
+  ],
+  "name": "Dulacca Hotel Tourist Park",
   "osm": {
-    "id": 1811172616,
-    "timestamp": "2025-11-08T10:54:22Z",
-    "type": "node",
-    "version": 2
+    "id": 1588012510,
+    "timestamp": "2026-12-02T06:44:39Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-04T02:16:14Z"
 }

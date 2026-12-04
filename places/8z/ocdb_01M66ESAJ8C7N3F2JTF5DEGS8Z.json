@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "City of Maribyrnong",
       "osm_id": 3330965
@@ -28,7 +31,8 @@
       "distance_m": 70,
       "name": "Maribyrnong River",
       "osm_id": 20075908
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESAJ8C7N3F2JTF5DEGS8Z",
@@ -40,11 +44,11 @@
   "name": null,
   "osm": {
     "id": 2778453335,
-    "timestamp": "2014-04-08T21:55:40Z",
+    "timestamp": "2026-12-03T10:40:56Z",
     "type": "node",
-    "version": 1
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-04T02:16:14Z"
 }

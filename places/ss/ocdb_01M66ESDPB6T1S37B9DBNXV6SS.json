@@ -1,11 +1,12 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Western Downs Regional",
       "osm_id": 11674821
@@ -16,13 +17,6 @@
       "osm_id": 291767248,
       "type": "town"
     },
-    "nearest_feature": {
-      "distance_m": 300,
-      "name": "Billabong",
-      "osm_id": 1383202799,
-      "osm_type": "way",
-      "type": "water"
-    },
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Glasson Street"
@@ -32,17 +26,23 @@
   "id": "ocdb_01M66ESDPB6T1S37B9DBNXV6SS",
   "kind": "public_toilet",
   "location": {
-    "lat": -26.745254,
+    "lat": -26.745252,
     "lon": 150.629381
   },
-  "name": "Public toilet",
+  "merged_osm": [
+    {
+      "id": 11908207212,
+      "type": "node"
+    }
+  ],
+  "name": null,
   "osm": {
-    "id": 11908207212,
-    "timestamp": "2024-05-15T23:02:38Z",
-    "type": "node",
-    "version": 1
+    "id": 503533879,
+    "timestamp": "2026-12-03T10:51:19Z",
+    "type": "way",
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-04T02:16:14Z"
 }
