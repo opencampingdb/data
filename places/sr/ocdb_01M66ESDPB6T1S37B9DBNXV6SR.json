@@ -1,11 +1,12 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entry": "customers",
     "lga": {
       "name": "Western Downs Regional",
       "osm_id": 11674821
@@ -15,13 +16,6 @@
       "name": "Chinchilla",
       "osm_id": 291767248,
       "type": "town"
-    },
-    "nearest_feature": {
-      "distance_m": 190,
-      "name": "Billabong",
-      "osm_id": 1383202799,
-      "osm_type": "way",
-      "type": "water"
     },
     "nearest_major_road": {
       "distance_m": 110,
@@ -38,11 +32,11 @@
   "name": null,
   "osm": {
     "id": 11908035879,
-    "timestamp": "2024-05-17T06:51:54Z",
+    "timestamp": "2026-12-03T10:51:19Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-04T02:16:14Z"
 }

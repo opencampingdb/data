@@ -1,64 +1,66 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
-    "facebook": "2026-11-15T00:00:00Z",
-    "phone": "2026-11-15T00:00:00Z",
-    "website": "2026-11-15T00:00:00Z"
+    "facebook": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
+    "email": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "phone": "overture",
-    "website": "overture"
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "209",
-      "postcode": "4701",
-      "state": "QLD",
-      "street": "Musgrave St",
-      "suburb": "Rockhampton"
+      "street": "Musgrave Street"
     },
+    "email": "info@davidmotel.com.au",
     "facebook": "https://www.facebook.com/542046826277508",
     "lga": {
       "name": "Rockhampton Regional",
       "osm_id": 11676441
     },
     "locality": {
-      "distance_m": 2160,
+      "distance_m": 2170,
       "name": "Rockhampton",
       "osm_id": 2014326094,
       "type": "city"
     },
     "nearest_boat_ramp": {
-      "distance_m": 1650
+      "distance_m": 1660
     },
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Musgrave Street"
     },
-    "phone": "+61749274333",
-    "website": "http://www.davidmotel.com.au"
+    "phone": "+61 7 4927 4333",
+    "website": "https://www.davidmotel.com.au/"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GZ5CN7SKG83K1TN2G9GG",
   "kind": "roofed_accommodation",
   "location": {
-    "lat": -23.360716,
-    "lon": 150.522609
+    "lat": -23.360628,
+    "lon": 150.522643
   },
+  "merged_osm": [
+    {
+      "id": 516609116,
+      "type": "way"
+    }
+  ],
   "name": "The David Motel",
   "osm": {
-    "id": 516609116,
-    "timestamp": "2025-10-29T02:48:54Z",
-    "type": "way",
-    "version": 2
+    "id": 14448017328,
+    "timestamp": "2026-12-03T15:13:37Z",
+    "type": "node",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-04T02:16:14Z"
 }

@@ -1,10 +1,15 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_boat_ramp": "osm",
+    "nearest_major_road": "osm",
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Berrigan Shire Council",
       "osm_id": 6230406
@@ -15,10 +20,15 @@
       "osm_id": 113751328,
       "type": "town"
     },
+    "nearest_boat_ramp": {
+      "distance_m": 170
+    },
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Riverina Highway"
-    }
+    },
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESCSAEQ45Y66NWVRYF7G8",
@@ -27,14 +37,14 @@
     "lat": -35.633663,
     "lon": 145.574176
   },
-  "name": null,
+  "name": "McAllister Park",
   "osm": {
     "id": 9587450572,
-    "timestamp": "2022-03-18T09:55:48Z",
+    "timestamp": "2026-12-02T02:02:34Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-04T02:16:14Z"
 }
