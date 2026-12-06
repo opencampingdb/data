@@ -1,12 +1,20 @@
 {
+  "fact_dates": {
+    "camper_trailers": "2026-12-06T12:35:59Z",
+    "motorhomes": "2026-12-06T12:35:59Z",
+    "opening_hours": "2026-12-06T12:35:59Z"
+  },
   "fact_sources": {
+    "camper_trailers": "feedback",
     "caravans": "osm",
     "entry": "osm",
     "fee": "osm",
     "kitchen": "osm",
     "lga": "osm",
     "locality": "osm",
+    "motorhomes": "feedback",
     "nearest_major_road": "osm",
+    "opening_hours": "feedback",
     "operator": "osm",
     "phone": "osm",
     "power": "osm",
@@ -15,6 +23,7 @@
     "toilets": "osm"
   },
   "facts": {
+    "camper_trailers": true,
     "caravans": true,
     "entry": "customers",
     "fee": true,
@@ -29,10 +38,12 @@
       "osm_id": 113745328,
       "type": "town"
     },
+    "motorhomes": true,
     "nearest_major_road": {
       "distance_m": 190,
       "name": "Bugden Avenue"
     },
+    "opening_hours": "Mo-Su 12:00-17:00",
     "operator": "The Alstonville Agricultural Society Incorporated",
     "phone": "+61 2 6628 0358",
     "power": true,
@@ -56,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-06T12:35:59Z"
 }
