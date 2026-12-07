@@ -4,6 +4,7 @@
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "nearest_waterway": "osm",
     "protected_area": "osm"
   },
   "facts": {
@@ -28,6 +29,11 @@
       "osm_type": "relation",
       "type": "water"
     },
+    "nearest_waterway": {
+      "distance_m": 160,
+      "name": "Perfect Cure Creek",
+      "osm_id": 1590095405
+    },
     "protected_area": {
       "name": "Eildon Water Reserve",
       "osm_id": 9244554,
@@ -50,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-07T02:14:32Z"
 }
