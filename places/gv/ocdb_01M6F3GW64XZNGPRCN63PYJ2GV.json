@@ -1,11 +1,22 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "phone": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "1",
+      "postcode": "2700",
+      "state": "NSW",
+      "street": "Browley Street",
+      "suburb": "Morundah"
+    },
+    "facebook": "https://www.facebook.com/p/Morundah-Hotel-61596875876885/",
     "lga": {
       "name": "Federation Council",
       "osm_id": 6232188
@@ -26,7 +37,8 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Browley Street"
-    }
+    },
+    "phone": "+61 412 548 392"
   },
   "group": "services",
   "id": "ocdb_01M6F3GW64XZNGPRCN63PYJ2GV",
@@ -38,11 +50,11 @@
   "name": "Morundah Hotel",
   "osm": {
     "id": 4812540853,
-    "timestamp": "2020-11-03T05:07:07Z",
+    "timestamp": "2026-12-05T20:00:44Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-07T02:14:32Z"
 }

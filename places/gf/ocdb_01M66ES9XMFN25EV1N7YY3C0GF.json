@@ -1,11 +1,25 @@
 {
   "fact_sources": {
+    "cabins": "osm",
+    "caravans": "osm",
+    "drinking_water": "osm",
+    "dump_station": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "power": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "cabins": false,
+    "caravans": true,
+    "drinking_water": false,
+    "dump_station": false,
+    "fee": false,
     "lga": {
       "name": "Shire of Meekatharra",
       "osm_id": 11690204
@@ -26,11 +40,15 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "Great Northern Highway"
-    }
+    },
+    "power": false,
+    "showers": false,
+    "tents": true,
+    "toilets": false
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9XMFN25EV1N7YY3C0GF",
-  "kind": "campground",
+  "kind": "free_camp",
   "location": {
     "lat": -26.74333,
     "lon": 118.40389
@@ -38,11 +56,11 @@
   "name": "Bluebird Parking Area",
   "osm": {
     "id": 1811162947,
-    "timestamp": "2012-07-03T11:42:51Z",
+    "timestamp": "2026-12-06T02:33:59Z",
     "type": "node",
-    "version": 1
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-07T02:14:32Z"
 }
