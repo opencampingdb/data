@@ -128,6 +128,14 @@ def test_disagreeing_kinds_and_tags_are_named(repo):
     )
 
 
+def test_a_fact_set_from_a_facility_inside_is_not_named_as_a_tag(repo):
+    # The outline has a playground inside it, not a playground tag (pipeline.nearby).
+    write(repo, record(A, 1, merged_osm=[{"type": "way", "id": 2}]))
+    outline = {**osm_place(2, osm_type="way", lat=-35.0001, playground=True), "inside_facts": ["playground"]}
+    write_challenges(repo, [osm_place(1, playground=False), outline])
+    assert "playground" not in fix(repo)
+
+
 def test_task_goes_once_osm_keeps_one_object(repo):
     write(repo, record(A, 1, merged_osm=[{"type": "way", "id": 2}]))
     write_challenges(repo, [osm_place(1)])

@@ -138,4 +138,40 @@ Node 699 is a camp site drawn as a node, beside the toilet block of way 5006.
     <tag k="tourism" v="camp_site"/>
     <tag k="name" v="Facility Node Camp"/>
   </node>
+  <!-- Way 5010: a picnic site that is also tagged leisure=playground. Its own centroid must not set playground. -->
+  <node id="801" version="1" lat="-41.998" lon="149.998"/>
+  <node id="802" version="1" lat="-41.998" lon="150.002"/>
+  <node id="803" version="1" lat="-42.002" lon="150.002"/>
+  <node id="804" version="1" lat="-42.002" lon="149.998"/>
+  <way id="5010" version="1">
+    <nd ref="801"/><nd ref="802"/><nd ref="803"/><nd ref="804"/><nd ref="801"/>
+    <tag k="tourism" v="picnic_site"/>
+    <tag k="leisure" v="playground"/>
+    <tag k="name" v="Facility Picnic Site"/>
+  </way>
+  <node id="805" version="1" lat="-42.0005" lon="150.0005">
+    <tag k="amenity" v="water_point"/>
+    <tag k="drinking_water" v="no"/>
+  </node>
+  <node id="806" version="1" lat="-42.0005" lon="150.0006">
+    <tag k="amenity" v="toilets"/>
+    <tag k="access" v="private;no"/>
+  </node>
+  <!-- Relation 5020: a multipolygon camp site with a picnic table inside it. -->
+  <node id="811" version="1" lat="-42.998" lon="149.998"/>
+  <node id="812" version="1" lat="-42.998" lon="150.002"/>
+  <node id="813" version="1" lat="-43.002" lon="150.002"/>
+  <node id="814" version="1" lat="-43.002" lon="149.998"/>
+  <way id="5021" version="1">
+    <nd ref="811"/><nd ref="812"/><nd ref="813"/><nd ref="814"/><nd ref="811"/>
+  </way>
+  <relation id="5020" version="1">
+    <member type="way" ref="5021" role="outer"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="tourism" v="camp_site"/>
+    <tag k="name" v="Facility Multipolygon Camp"/>
+  </relation>
+  <node id="815" version="1" lat="-43.0005" lon="150.0005">
+    <tag k="leisure" v="picnic_table"/>
+  </node>
 </osm>

@@ -34,7 +34,8 @@ and on a place to stay only, building=cabin sets cabins.
 
 The tag list follows osmpoidb's "POI in POI" camp site SQL
 (https://github.com/giggls/osmpoidb, Apache-2.0), which Open Camping Map uses.
-A facility tagged access=private or access=no does not count. A swimming
+A facility tagged access=private or access=no (alone or in a ; list) does
+not count, nor a water point or fountain tagged drinking_water=no. A swimming
 pool does not set swimming, which means swimming at or next to the place,
 and a fire pit does not set campfires, since a fire pit does not say fires
 are allowed.
@@ -44,7 +45,10 @@ a multipolygon) with such a point inside it or on its edge. An object never
 counts for itself, so a fuel station drawn as an area does not get fuel from
 its own centroid. A place drawn as a node has no area and gets none of these.
 A place whose own tags set the fact keeps its own value. A missing facility
-says nothing, so the extract never sets these facts to false.
+says nothing, so the extract never sets these facts to false. The extract
+record lists the facts it set this way in inside_facts, so the MapRoulette
+tasks never present one as a tag on the place. The sync does not copy
+inside_facts into places/.
 """
 
 import shapely
@@ -82,7 +86,7 @@ def inside_facts(tags: dict) -> tuple[str, ...]:
     amenity, leisure = tags.get("amenity", ""), tags.get("leisure", "")
     if amenity in INSIDE_AMENITIES:
         return (INSIDE_AMENITIES[amenity],)
-    if tags.get("access") in ("private", "no"):
+    if {value.strip() for value in tags.get("access", "").split(";")} & {"private", "no"}:
         return ()
     facts = []
     if amenity == "toilets":
@@ -95,7 +99,7 @@ def inside_facts(tags: dict) -> tuple[str, ...]:
         facts.append("showers")
         if tags.get("hot_water") == "yes":
             facts.append("hot_water")
-    elif amenity in ("drinking_water", "water_point"):
+    elif amenity in ("drinking_water", "water_point") and tags.get("drinking_water") != "no":
         facts.append("drinking_water")
     elif amenity == "sanitary_dump_station":
         facts.append("dump_station")
@@ -171,3 +175,4 @@ class InsideFeatures:
             for fact in self.facts[index]:
                 if fact not in facts and takes_fact(fact, kind, group):
                     facts[fact] = True
+                    record.setdefault("inside_facts", []).append(fact)

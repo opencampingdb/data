@@ -361,7 +361,8 @@ collected in the same read (`pipeline/water.py`, `pipeline/nearby.py` and
   | `amenity=waste_basket` | `bins` |
   | `building=cabin`, on a place to stay only | `cabins` |
 
-  A facility tagged `access=private` or `access=no` does not count. A
+  A facility tagged `access=private` or `access=no` (alone or in a `;` list)
+  does not count, nor a water point or fountain tagged `drinking_water=no`. A
   swimming pool does not set `swimming` (swimming at or next to the place),
   and a fire pit does not set `campfires`, since it does not say fires are
   allowed. Other kinds, such as an attraction or a hospital, take none of

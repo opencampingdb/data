@@ -148,6 +148,27 @@ def test_a_camp_drawn_as_a_node_takes_no_facilities():
 def test_counts_of_facilities():
     stats = {}
     extract_file(FACILITIES, stats)
-    assert stats["inside"]["toilets"] == 4
+    assert stats["inside"]["toilets"] == 4  # private toilet 806 is not collected
     assert stats["inside"]["cabins"] == 2
     assert stats["inside"]["pub"] == 0
+
+
+def test_a_picnic_site_never_counts_for_itself_and_skips_undrinkable_and_private_facilities():
+    site = by_osm(extract_file(FACILITIES))[("way", 5010)]
+    assert site["kind"] == "picnic_site"
+    assert "playground" not in site["facts"]
+    assert "drinking_water" not in site["facts"]
+    assert "toilets" not in site["facts"]
+
+
+def test_multipolygon_camp_gets_a_facility_inside_it():
+    camp = by_osm(extract_file(FACILITIES))[("relation", 5020)]
+    assert camp["facts"]["picnic_tables"] is True
+
+
+def test_the_record_lists_the_facts_set_from_inside():
+    records = by_osm(extract_file(FACILITIES))
+    assert sorted(records[("way", 5004)]["inside_facts"]) == ["picnic_tables"]
+    # A fact the place's own tags set is not listed.
+    assert "toilets" not in records[("way", 5003)]["inside_facts"]
+    assert "inside_facts" not in records[("node", 699)]
