@@ -42,7 +42,11 @@ maproulette/traveller_reports.geojson
     nor travellers' opening hours with a quoted comment (free text no person
     has read). Nearby facts (nearest_beach, nearest_boat_ramp, crocodiles,
     pub, fuel, car_wash) come from other OSM objects, so they have no tag
-    here and are never sent. seasonal_closure is retired (the open months
+    here and are never sent. A facility fact the extract set from an object
+    inside the place's outline (its inside_facts, see pipeline.nearby) counts
+    as OSM showing that value, since OSM maps the facility there: a
+    traveller's matching report makes no task, and a double-mapping task
+    never names it as a tag on the outline. seasonal_closure is retired (the open months
     in opening_hours replace it), has no tag here, and is never sent either.
     motorbikes is sent as motorcycle=yes or no. phone_2 is sent as phone=<first>;<second>, and
     only when the place has a first phone. charge and charge_conditional are
@@ -414,7 +418,11 @@ def disagreements(present: list[str], extract: dict) -> list[str]:
         ) + ".")
     fields = sorted({field for ref in present for field in extract[ref].get("facts", {})})
     for field in fields:
-        values = {ref: extract[ref]["facts"][field] for ref in present if field in extract[ref].get("facts", {})}
+        # A value set from a facility inside an outline is not a tag on it (pipeline.nearby).
+        values = {
+            ref: extract[ref]["facts"][field] for ref in present
+            if field in extract[ref].get("facts", {}) and field not in extract[ref].get("inside_facts", ())
+        }
         tags = {ref: osm_tag(field, value) for ref, value in values.items()}
         if len(values) < 2 or None in tags.values() or len(set(tags.values())) < 2:
             continue

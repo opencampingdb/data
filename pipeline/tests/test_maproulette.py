@@ -8,6 +8,7 @@ from pathlib import Path
 
 from pipeline.common import dump_record, load_places, place_path
 from pipeline.maproulette import (
+    disagreements,
     DOUBLE_MAPPING,
     OUT_OF_SPEC,
     PR_BODY_LIMIT,
@@ -126,6 +127,25 @@ def test_disagreeing_kinds_and_tags_are_named(repo):
         "They are tagged as different kinds of place: Free camp on node/1, Caravan park on way/2. "
         "They disagree on fee=no on node/1, fee=yes on way/2. Check which is right before you keep one value."
     )
+
+
+def test_a_fact_set_from_a_facility_inside_is_not_named_as_a_tag(repo):
+    # The outline has a playground inside it, not a playground tag (pipeline.nearby).
+    write(repo, record(A, 1, merged_osm=[{"type": "way", "id": 2}]))
+    outline = {**osm_place(2, osm_type="way", lat=-35.0001, playground=True), "inside_facts": ["playground"]}
+    write_challenges(repo, [osm_place(1, playground=False), outline])
+    assert "playground" not in fix(repo)
+
+
+def test_a_fact_set_from_inside_does_not_hide_a_clash_between_the_other_objects():
+    extract = {
+        "way/1": {"kind": "free_camp", "facts": {"toilets": True}, "inside_facts": ["toilets"]},
+        "node/2": {"kind": "free_camp", "facts": {"toilets": False}},
+        "node/3": {"kind": "free_camp", "facts": {"toilets": True}},
+    }
+    assert disagreements(["way/1", "node/2", "node/3"], extract) == [
+        "They disagree on toilets=no on node/2, toilets=yes on node/3."
+    ]
 
 
 def test_task_goes_once_osm_keeps_one_object(repo):
