@@ -1,15 +1,50 @@
 {
   "fact_dates": {
-    "fee": "2026-05-01T00:00:00Z"
+    "access": "2026-12-09T05:26:56Z",
+    "big_rigs": "2026-12-09T05:26:56Z",
+    "camper_trailers": "2026-12-09T05:26:56Z",
+    "caravans": "2026-12-09T05:26:56Z",
+    "dangerous_when_wet": "2026-12-09T05:26:56Z",
+    "entry": "2026-12-09T05:26:56Z",
+    "fee": "2026-05-01T00:00:00Z",
+    "generators": "2026-12-09T05:26:56Z",
+    "motorbikes": "2026-12-09T05:26:56Z",
+    "motorhomes": "2026-12-09T05:26:56Z",
+    "offroad_tracks": "2026-12-09T05:26:56Z",
+    "pets": "2026-12-09T05:26:56Z",
+    "self_contained_only": "2026-12-09T05:26:56Z",
+    "shade": "2026-12-09T05:26:56Z",
+    "tents": "2026-12-09T05:26:56Z"
   },
   "fact_sources": {
+    "access": "feedback",
+    "big_rigs": "feedback",
+    "camper_trailers": "feedback",
+    "caravans": "feedback",
+    "dangerous_when_wet": "feedback",
+    "entry": "feedback",
     "fee": "community_report",
+    "generators": "feedback",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "motorbikes": "feedback",
+    "motorhomes": "feedback",
+    "nearest_feature": "osm",
+    "offroad_tracks": "feedback",
+    "pets": "feedback",
+    "self_contained_only": "feedback",
+    "shade": "feedback",
+    "tents": "feedback"
   },
   "facts": {
+    "access": "4wd",
+    "big_rigs": true,
+    "camper_trailers": true,
+    "caravans": true,
+    "dangerous_when_wet": true,
+    "entry": "public",
     "fee": false,
+    "generators": true,
     "lga": {
       "name": "Winton Shire",
       "osm_id": 11676713
@@ -20,13 +55,20 @@
       "osm_id": 247811870,
       "type": "town"
     },
+    "motorbikes": true,
+    "motorhomes": true,
     "nearest_feature": {
       "distance_m": 10,
       "name": "Long Waterhole",
       "osm_id": 292126376,
       "osm_type": "way",
       "type": "water"
-    }
+    },
+    "offroad_tracks": true,
+    "pets": "yes",
+    "self_contained_only": true,
+    "shade": true,
+    "tents": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES928XSJ0Q21STAGJ4Q4F",
@@ -44,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T05:26:56Z"
 }
