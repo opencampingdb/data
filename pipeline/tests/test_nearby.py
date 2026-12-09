@@ -1,4 +1,4 @@
-"""Tests for pipeline.nearby: a pub, fuel or car wash inside a place, and the nearest boat ramp."""
+"""Tests for pipeline.nearby: a pub, fuel, car wash or camp facility inside a place, and the nearest boat ramp."""
 
 from pathlib import Path
 
@@ -88,5 +88,87 @@ def test_counts_of_nearby_features():
     stats = {}
     extract_file(NEARBY, stats)
     # Pubs 101 and 104; fuel station 2002; car washes 102 and 2005.
-    assert stats["inside"] == {"pub": 2, "fuel": 1, "car_wash": 2}
+    assert {fact: stats["inside"][fact] for fact in ("pub", "fuel", "car_wash")} == {"pub": 2, "fuel": 1, "car_wash": 2}
     assert stats["water"]["boat_ramp"] == 2
+
+
+FACILITIES = Path(__file__).parent / "fixtures" / "facilities.osm"
+
+
+def test_caravan_park_gets_the_facilities_inside_it():
+    park = by_osm(extract_file(FACILITIES))[("way", 5001)]
+    for fact in ("toilets", "showers", "hot_water", "drinking_water", "dump_station", "bbq", "laundry",
+                 "kitchen", "picnic_tables", "playground", "power", "bins", "cabins"):
+        assert park["facts"][fact] is True, fact
+
+
+def test_a_pool_and_a_bare_fire_pit_set_nothing():
+    # Swimming means at or next to the place, and a fire pit does not say fires are allowed.
+    park = by_osm(extract_file(FACILITIES))[("way", 5001)]
+    assert "swimming" not in park["facts"]
+    assert "campfires" not in park["facts"]
+
+
+def test_own_tags_win_and_private_facilities_do_not_count():
+    camp = by_osm(extract_file(FACILITIES))[("way", 5003)]
+    assert camp["facts"]["toilets"] is False
+    assert "showers" not in camp["facts"]
+    # A fire pit with a grate is a barbecue.
+    assert camp["facts"]["bbq"] is True
+
+
+def test_rest_area_takes_facilities_but_not_cabins():
+    rest = by_osm(extract_file(FACILITIES))[("way", 5004)]
+    assert rest["kind"] == "rest_area"
+    assert rest["facts"]["picnic_tables"] is True
+    assert "cabins" not in rest["facts"]
+
+
+def test_other_kinds_take_no_facilities():
+    attraction = by_osm(extract_file(FACILITIES))[("way", 5005)]
+    assert attraction["kind"] == "attraction"
+    assert "toilets" not in attraction["facts"]
+
+
+def test_a_toilet_block_drawn_as_an_area_counts_for_the_camp_not_for_itself():
+    records = by_osm(extract_file(FACILITIES))
+    camp, block = records[("way", 5006)], records[("way", 5007)]
+    assert camp["facts"]["toilets"] is True
+    assert camp["facts"]["showers"] is True
+    # A public toilet takes no facility facts, and an object never counts for itself.
+    assert block["kind"] == "public_toilet"
+    assert "hot_water" not in block["facts"]
+
+
+def test_a_camp_drawn_as_a_node_takes_no_facilities():
+    node = by_osm(extract_file(FACILITIES))[("node", 699)]
+    assert not {"toilets", "showers"} & set(node["facts"])
+
+
+def test_counts_of_facilities():
+    stats = {}
+    extract_file(FACILITIES, stats)
+    assert stats["inside"]["toilets"] == 4  # private toilet 806 is not collected
+    assert stats["inside"]["cabins"] == 2
+    assert stats["inside"]["pub"] == 0
+
+
+def test_a_picnic_site_never_counts_for_itself_and_skips_undrinkable_and_private_facilities():
+    site = by_osm(extract_file(FACILITIES))[("way", 5010)]
+    assert site["kind"] == "picnic_site"
+    assert "playground" not in site["facts"]
+    assert "drinking_water" not in site["facts"]
+    assert "toilets" not in site["facts"]
+
+
+def test_multipolygon_camp_gets_a_facility_inside_it():
+    camp = by_osm(extract_file(FACILITIES))[("relation", 5020)]
+    assert camp["facts"]["picnic_tables"] is True
+
+
+def test_the_record_lists_the_facts_set_from_inside():
+    records = by_osm(extract_file(FACILITIES))
+    assert sorted(records[("way", 5004)]["inside_facts"]) == ["picnic_tables"]
+    # A fact the place's own tags set is not listed.
+    assert "toilets" not in records[("way", 5003)]["inside_facts"]
+    assert "inside_facts" not in records[("node", 699)]

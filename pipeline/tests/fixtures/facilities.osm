@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Facilities inside places drawn as areas, for pipeline.nearby's facility facts.
+The places are invented. Every facility lies inside the square around it.
+Node 699 is a camp site drawn as a node, beside the toilet block of way 5006.
+-->
+<osm version="0.6" generator="fixture">
+  <!-- Way 5001: a caravan park with every facility inside it. -->
+  <node id="601" version="1" lat="-35.998" lon="149.998"/>
+  <node id="602" version="1" lat="-35.998" lon="150.002"/>
+  <node id="603" version="1" lat="-36.002" lon="150.002"/>
+  <node id="604" version="1" lat="-36.002" lon="149.998"/>
+  <way id="5001" version="1">
+    <nd ref="601"/><nd ref="602"/><nd ref="603"/><nd ref="604"/><nd ref="601"/>
+    <tag k="tourism" v="caravan_site"/>
+    <tag k="name" v="Facility Caravan Park"/>
+  </way>
+  <node id="605" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="toilets"/>
+    <tag k="shower" v="hot"/>
+  </node>
+  <node id="606" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="man_made" v="water_tap"/>
+    <tag k="drinking_water" v="yes"/>
+  </node>
+  <node id="607" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="sanitary_dump_station"/>
+  </node>
+  <node id="608" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="bbq"/>
+  </node>
+  <node id="609" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="washing_machine"/>
+  </node>
+  <node id="610" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="kitchen"/>
+  </node>
+  <node id="611" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="leisure" v="picnic_table"/>
+  </node>
+  <node id="612" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="leisure" v="playground"/>
+  </node>
+  <node id="613" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="power_supply"/>
+  </node>
+  <node id="614" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="amenity" v="waste_basket"/>
+  </node>
+  <node id="615" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="leisure" v="swimming_pool"/>
+  </node>
+  <node id="616" version="1" lat="-36.0005" lon="150.0005">
+    <tag k="leisure" v="firepit"/>
+  </node>
+  <!-- Way 5002: a cabin inside the caravan park, counted at its centroid. -->
+  <node id="617" version="1" lat="-35.9993" lon="149.9993"/>
+  <node id="618" version="1" lat="-35.9993" lon="149.99970000000002"/>
+  <node id="619" version="1" lat="-35.9997" lon="149.99970000000002"/>
+  <node id="620" version="1" lat="-35.9997" lon="149.9993"/>
+  <way id="5002" version="1">
+    <nd ref="617"/><nd ref="618"/><nd ref="619"/><nd ref="620"/><nd ref="617"/>
+    <tag k="building" v="cabin"/>
+  </way>
+  <!-- Way 5003: a camp site whose own tags say toilets=no, with toilets inside it. -->
+  <node id="621" version="1" lat="-36.998" lon="149.998"/>
+  <node id="622" version="1" lat="-36.998" lon="150.002"/>
+  <node id="623" version="1" lat="-37.002" lon="150.002"/>
+  <node id="624" version="1" lat="-37.002" lon="149.998"/>
+  <way id="5003" version="1">
+    <nd ref="621"/><nd ref="622"/><nd ref="623"/><nd ref="624"/><nd ref="621"/>
+    <tag k="tourism" v="camp_site"/>
+    <tag k="name" v="Facility Own Tags Camp"/>
+    <tag k="toilets" v="no"/>
+  </way>
+  <node id="625" version="1" lat="-37.0005" lon="150.0005">
+    <tag k="amenity" v="toilets"/>
+  </node>
+  <node id="626" version="1" lat="-37.0005" lon="150.0006">
+    <tag k="amenity" v="shower"/>
+    <tag k="access" v="private"/>
+  </node>
+  <node id="627" version="1" lat="-37.0005" lon="150.0007">
+    <tag k="leisure" v="firepit"/>
+    <tag k="grate" v="yes"/>
+  </node>
+  <!-- Way 5004: a rest area with a picnic shelter and a cabin inside it. -->
+  <node id="628" version="1" lat="-37.998" lon="149.998"/>
+  <node id="629" version="1" lat="-37.998" lon="150.002"/>
+  <node id="630" version="1" lat="-38.002" lon="150.002"/>
+  <node id="631" version="1" lat="-38.002" lon="149.998"/>
+  <way id="5004" version="1">
+    <nd ref="628"/><nd ref="629"/><nd ref="630"/><nd ref="631"/><nd ref="628"/>
+    <tag k="highway" v="rest_area"/>
+    <tag k="name" v="Facility Rest Area"/>
+  </way>
+  <node id="632" version="1" lat="-38.0005" lon="150.0005">
+    <tag k="amenity" v="shelter"/>
+    <tag k="shelter_type" v="picnic_shelter"/>
+  </node>
+  <node id="633" version="1" lat="-38.0005" lon="150.0006">
+    <tag k="building" v="cabin"/>
+  </node>
+  <!-- Way 5005: an attraction with toilets inside it. -->
+  <node id="634" version="1" lat="-38.998" lon="149.998"/>
+  <node id="635" version="1" lat="-38.998" lon="150.002"/>
+  <node id="636" version="1" lat="-39.002" lon="150.002"/>
+  <node id="637" version="1" lat="-39.002" lon="149.998"/>
+  <way id="5005" version="1">
+    <nd ref="634"/><nd ref="635"/><nd ref="636"/><nd ref="637"/><nd ref="634"/>
+    <tag k="tourism" v="attraction"/>
+    <tag k="name" v="Facility Attraction"/>
+  </way>
+  <node id="638" version="1" lat="-39.0005" lon="150.0005">
+    <tag k="amenity" v="toilets"/>
+  </node>
+  <!-- Way 5006: a camp site holding a toilet block drawn as an area (way 5007). -->
+  <node id="639" version="1" lat="-39.998" lon="149.998"/>
+  <node id="640" version="1" lat="-39.998" lon="150.002"/>
+  <node id="641" version="1" lat="-40.002" lon="150.002"/>
+  <node id="642" version="1" lat="-40.002" lon="149.998"/>
+  <way id="5006" version="1">
+    <nd ref="639"/><nd ref="640"/><nd ref="641"/><nd ref="642"/><nd ref="639"/>
+    <tag k="tourism" v="camp_site"/>
+    <tag k="name" v="Facility Block Camp"/>
+  </way>
+  <!-- Way 5007: the toilet block, a place of its own. -->
+  <node id="643" version="1" lat="-40.0003" lon="150.00029999999998"/>
+  <node id="644" version="1" lat="-40.0003" lon="150.0007"/>
+  <node id="645" version="1" lat="-40.0007" lon="150.0007"/>
+  <node id="646" version="1" lat="-40.0007" lon="150.00029999999998"/>
+  <way id="5007" version="1">
+    <nd ref="643"/><nd ref="644"/><nd ref="645"/><nd ref="646"/><nd ref="643"/>
+    <tag k="amenity" v="toilets"/>
+    <tag k="shower" v="yes"/>
+  </way>
+  <node id="699" version="1" lat="-40.0" lon="150.0">
+    <tag k="tourism" v="camp_site"/>
+    <tag k="name" v="Facility Node Camp"/>
+  </node>
+  <!-- Way 5010: a picnic site that is also tagged leisure=playground. Its own centroid must not set playground. -->
+  <node id="801" version="1" lat="-41.998" lon="149.998"/>
+  <node id="802" version="1" lat="-41.998" lon="150.002"/>
+  <node id="803" version="1" lat="-42.002" lon="150.002"/>
+  <node id="804" version="1" lat="-42.002" lon="149.998"/>
+  <way id="5010" version="1">
+    <nd ref="801"/><nd ref="802"/><nd ref="803"/><nd ref="804"/><nd ref="801"/>
+    <tag k="tourism" v="picnic_site"/>
+    <tag k="leisure" v="playground"/>
+    <tag k="name" v="Facility Picnic Site"/>
+  </way>
+  <node id="805" version="1" lat="-42.0005" lon="150.0005">
+    <tag k="amenity" v="water_point"/>
+    <tag k="drinking_water" v="no"/>
+  </node>
+  <node id="806" version="1" lat="-42.0005" lon="150.0006">
+    <tag k="amenity" v="toilets"/>
+    <tag k="access" v="private;no"/>
+  </node>
+  <!-- Relation 5020: a multipolygon camp site with a picnic table inside it. -->
+  <node id="811" version="1" lat="-42.998" lon="149.998"/>
+  <node id="812" version="1" lat="-42.998" lon="150.002"/>
+  <node id="813" version="1" lat="-43.002" lon="150.002"/>
+  <node id="814" version="1" lat="-43.002" lon="149.998"/>
+  <way id="5021" version="1">
+    <nd ref="811"/><nd ref="812"/><nd ref="813"/><nd ref="814"/><nd ref="811"/>
+  </way>
+  <relation id="5020" version="1">
+    <member type="way" ref="5021" role="outer"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="tourism" v="camp_site"/>
+    <tag k="name" v="Facility Multipolygon Camp"/>
+  </relation>
+  <node id="815" version="1" lat="-43.0005" lon="150.0005">
+    <tag k="leisure" v="picnic_table"/>
+  </node>
+</osm>
