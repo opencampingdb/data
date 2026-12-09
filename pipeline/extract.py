@@ -537,19 +537,90 @@ def relation_area_centroid(area) -> tuple[float, float] | None:
 OPEN_WAY_KINDS = ("boat_ramp", "attraction")
 
 
-def interesting_tag_filter() -> "osmium.filter.TagFilter":
+INTERESTING_TAG_PAIRS = (
+    *PLACE_TAG_PAIRS, *CONTAINER_TAG_PAIRS, *WATER_TAG_PAIRS, *NEARBY_TAG_PAIRS, *LOCALITY_TAG_PAIRS,
+    *SURROUNDINGS_TAG_PAIRS,
+)
+
+# Keys where mappers sometimes give several values at once, such as
+# amenity=fuel;cafe or shop=convenience;gas, and the values the extract wants
+# under each.
+MULTI_VALUE_KEYS = ("amenity", "tourism", "shop", "leisure")
+WANTED_VALUES = {
+    key: frozenset(value for pair_key, value in INTERESTING_TAG_PAIRS if pair_key == key) for key in MULTI_VALUE_KEYS
+}
+
+
+def wanted_value(key: str, value: str) -> str | None:
+    """The first of a multi-value tag's values the extract wants (fuel in fuel;cafe), else None."""
+    if ";" not in value or key not in WANTED_VALUES:
+        return None
+    for part in value.split(";"):
+        part = part.strip()
+        if part in WANTED_VALUES[key]:
+            return part
+    return None
+
+
+def interesting_tag_filter(extra: tuple = ()) -> "osmium.filter.TagFilter":
     """A C++ filter that lets through objects that may be a place, a container or a nearby feature.
 
-    A filter object belongs to one handler chain, so each chain gets its own.
+    extra holds the multi-value pairs found in the file (multi_value_pairs),
+    which the filter can only match whole. A filter object belongs to one
+    handler chain, so each chain gets its own.
     """
-    return osmium.filter.TagFilter(
-        *PLACE_TAG_PAIRS, *CONTAINER_TAG_PAIRS, *WATER_TAG_PAIRS, *NEARBY_TAG_PAIRS, *LOCALITY_TAG_PAIRS,
-        *SURROUNDINGS_TAG_PAIRS,
-    )
+    return osmium.filter.TagFilter(*INTERESTING_TAG_PAIRS, *extra)
+
+
+class MultiValueFinder:
+    """Collects the multi-value tags in a file that hold a wanted value, as (key, value) pairs."""
+
+    def __init__(self) -> None:
+        self.pairs: set[tuple[str, str]] = set()
+
+    def _check(self, obj) -> None:
+        for key in MULTI_VALUE_KEYS:
+            value = obj.tags.get(key)
+            if value and wanted_value(key, value):
+                self.pairs.add((key, value))
+
+    def node(self, node) -> None:
+        self._check(node)
+
+    def way(self, way) -> None:
+        self._check(way)
+
+    def relation(self, relation) -> None:
+        self._check(relation)
+
+
+def multi_value_pairs(path: Path) -> tuple[tuple[str, str], ...]:
+    """The exact multi-value (key, value) pairs in the file that hold a wanted value, sorted."""
+    finder = MultiValueFinder()
+    key_filter = osmium.filter.KeyFilter(*MULTI_VALUE_KEYS)
+    with osmium.io.Reader(str(path)) as reader:
+        osmium.apply(reader, key_filter, finder)
+    return tuple(sorted(finder.pairs))
 
 
 def tag_dict(obj) -> dict:
-    return {tag.k: tag.v for tag in obj.tags}
+    """The object's tags. A multi-value tag holding a wanted value keeps only that value.
+
+    Only when no other key of MULTI_VALUE_KEYS already holds a single wanted
+    value: a pub also tagged tourism=hotel;motel stays a pub.
+    """
+    tags = {tag.k: tag.v for tag in obj.tags}
+    if not any(";" in tags.get(key, "") for key in MULTI_VALUE_KEYS):
+        return tags
+    if any(tags.get(key) in WANTED_VALUES[key] for key in MULTI_VALUE_KEYS):
+        return tags
+    for key in MULTI_VALUE_KEYS:
+        value = tags.get(key)
+        if value and ";" in value:
+            wanted = wanted_value(key, value)
+            if wanted is not None:
+                tags[key] = wanted
+    return tags
 
 
 def osm_timestamp(obj) -> str | None:
@@ -774,7 +845,9 @@ def read_objects(path: Path, stats: dict, sites: SiteRelations, roads: MajorRoad
     # Every native object is held in a local variable for the whole read:
     # the handlers keep only pointers to each other, so an object that
     # Python frees early crashes the reader.
-    site_filter = osmium.filter.TagFilter(*PLACE_TAG_PAIRS)
+    extra = multi_value_pairs(path)
+    stats["multi_value_tags"] = len(extra)
+    site_filter = osmium.filter.TagFilter(*PLACE_TAG_PAIRS, *extra)
     with osmium.io.Reader(str(path), osmium.osm.RELATION) as reader:
         osmium.apply(reader, site_filter, sites)
 
@@ -782,7 +855,7 @@ def read_objects(path: Path, stats: dict, sites: SiteRelations, roads: MajorRoad
     first = FirstPass(stats, sites)
     # The tag filter applies to ways only. Every relation reaches FirstPass,
     # which keeps untagged multipolygons that are members of a site.
-    first_filter = interesting_tag_filter()
+    first_filter = interesting_tag_filter(extra)
     first_filter.enable_for(osmium.osm.WAY)
     first_pass = area_manager.first_pass_handler()
     with osmium.io.Reader(str(path), osmium.osm.WAY | osmium.osm.RELATION) as reader:
@@ -797,7 +870,7 @@ def read_objects(path: Path, stats: dict, sites: SiteRelations, roads: MajorRoad
     second_pass = area_manager.second_pass_to_buffer(areas)
     counter = AreaWayCounter(stats)
     site_ways = SiteWayCollector(sites)
-    output_filter = interesting_tag_filter()
+    output_filter = interesting_tag_filter(extra)
     location_store = osmium.index.create_map("flex_mem")
     locations = osmium.NodeLocationsForWays(location_store)
     locations.ignore_errors()
@@ -1130,6 +1203,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(f"Placed {stats['open_way_places']} open ways at their middle vertex", file=sys.stderr)
     print(f"Handed {stats['ways_to_area_builder']} ways to the area builder", file=sys.stderr)
+    print(f"Multi-value tags taken (such as amenity=fuel;cafe): {stats.get('multi_value_tags', 0)}", file=sys.stderr)
     print(f"Containers: {stats['containers']}", file=sys.stderr)
     print(f"Site relations: {stats['site_relations']}", file=sys.stderr)
     print(f"Water features: {stats['water']}", file=sys.stderr)
