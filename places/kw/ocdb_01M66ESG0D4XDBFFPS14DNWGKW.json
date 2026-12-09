@@ -1,12 +1,17 @@
 {
   "fact_sources": {
     "brand": "osm",
+    "cabins": "osm",
     "fee": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "brand": "big4",
+    "cabins": true,
     "fee": true,
     "lga": {
       "name": "Coorong District Council",
@@ -17,7 +22,10 @@
       "name": "Tailem Bend",
       "osm_id": 1890289527,
       "type": "town"
-    }
+    },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG0D4XDBFFPS14DNWGKW",
@@ -252,5 +260,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T08:48:36Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

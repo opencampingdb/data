@@ -1,11 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -24,7 +30,9 @@
       "distance_m": 140,
       "name": "Stony Creek",
       "osm_id": 36715412
-    }
+    },
+    "picnic_tables": true,
+    "playground": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF2YC7DN9KAQHG6H6XB9",
@@ -42,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Leeton Shire Council",
       "osm_id": 6411154
@@ -23,6 +26,7 @@
       "osm_type": "way",
       "type": "wetland"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Fivebough Wetlands",
       "osm_id": 904920039,
@@ -45,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

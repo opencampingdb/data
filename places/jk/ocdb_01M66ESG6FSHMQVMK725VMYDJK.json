@@ -1,10 +1,13 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Golden Plains Shire",
       "osm_id": 3290692
@@ -21,7 +24,8 @@
       "osm_id": 12553777658,
       "osm_type": "node",
       "type": "locality"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG6FSHMQVMK725VMYDJK",
@@ -39,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

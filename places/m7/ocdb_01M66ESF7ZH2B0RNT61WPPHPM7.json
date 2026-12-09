@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Yass Valley Council",
       "osm_id": 6247446
@@ -20,6 +23,7 @@
       "distance_m": 60,
       "name": "Hume Highway"
     },
+    "picnic_tables": true,
     "toilets": false
   },
   "group": "utility",
@@ -38,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,14 +1,22 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "lga": {
       "name": "Northern Beaches Council",
       "osm_id": 2978550
@@ -37,11 +45,15 @@
       "name": "Manly Creek - Reserve",
       "osm_id": 170428834
     },
+    "picnic_tables": true,
+    "playground": true,
     "protected_area": {
       "name": "Manly Warringah War Memorial State Park",
       "osm_id": 724653634,
       "osm_type": "way"
-    }
+    },
+    "showers": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFDEZ9M92F1QH0JSMM8P",
@@ -59,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

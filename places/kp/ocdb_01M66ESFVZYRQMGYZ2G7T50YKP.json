@@ -5,12 +5,15 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
@@ -19,6 +22,7 @@
       "street": "Morning Star Trak",
       "suburb": "Woods Point"
     },
+    "bbq": true,
     "facebook": "https://www.facebook.com/460176824193579",
     "lga": {
       "name": "Shire of Mansfield",
@@ -39,11 +43,13 @@
       "name": "Goulburn River",
       "osm_id": 1067135957
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Upper Goulburn State Forest",
       "osm_id": 20306077,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFVZYRQMGYZ2G7T50YKP",
@@ -61,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

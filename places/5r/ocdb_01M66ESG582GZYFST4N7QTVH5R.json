@@ -1,11 +1,21 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "drinking_water": "osm",
+    "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "drinking_water": true,
+    "dump_station": true,
     "lga": {
       "name": "Rural City of Swan Hill",
       "osm_id": 3345551
@@ -22,7 +32,9 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Campbell Street"
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG582GZYFST4N7QTVH5R",
@@ -40,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

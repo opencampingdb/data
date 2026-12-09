@@ -1,13 +1,21 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "102",
+      "postcode": "2546",
+      "street": "Wagonga Street",
+      "suburb": "Narooma"
+    },
     "lga": {
       "name": "Eurobodalla Shire Council",
       "osm_id": 6239661
@@ -35,7 +43,8 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "Campbell Street"
-    }
+    },
+    "website": "https://whalenarooma.com/"
   },
   "group": "overnight",
   "id": "ocdb_01M6F3GVZV5FQP6RFJB0DB6K02",
@@ -47,11 +56,11 @@
   "name": "The Whale Motor Inn and Restaurant",
   "osm": {
     "id": 3877570693,
-    "timestamp": "2024-11-09T13:09:00Z",
+    "timestamp": "2026-12-07T15:40:45Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

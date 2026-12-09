@@ -1,13 +1,19 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "lga": {
       "name": "Tablelands Regional",
       "osm_id": 11677293
@@ -33,11 +39,13 @@
       "name": "Wishing Pool Creek",
       "osm_id": 712572147
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Crater Lakes National Park",
       "osm_id": 8452763,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQA4RHWMFD5BCM1JCZ3",
@@ -55,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

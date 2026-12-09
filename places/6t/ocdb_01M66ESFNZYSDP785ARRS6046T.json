@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "City of Prospect",
       "osm_id": 9108032
@@ -24,6 +27,7 @@
       "distance_m": 100,
       "name": "Main North Road"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Peppermint Gums Reserve",
       "osm_id": 41751529,
@@ -46,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

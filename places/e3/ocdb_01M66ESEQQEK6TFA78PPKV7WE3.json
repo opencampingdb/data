@@ -1,12 +1,19 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "drinking_water": true,
     "lga": {
       "name": "North Sydney Council",
       "osm_id": 6275976
@@ -30,7 +37,8 @@
       "osm_id": 1712374538,
       "osm_type": "node",
       "type": "cape"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQQEK6TFA78PPKV7WE3",
@@ -48,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,9 +1,12 @@
 {
   "fact_sources": {
     "address": "osm",
+    "cabins": "osm",
     "dump_station": "osm",
     "email": "osm",
     "fee": "osm",
+    "kitchen": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +14,8 @@
     "nearest_feature": "osm",
     "phone": "osm",
     "power": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm",
     "wifi": "osm"
   },
@@ -22,9 +27,12 @@
       "street": "Beach Road",
       "suburb": "Snug"
     },
+    "cabins": true,
     "dump_station": true,
     "email": "stay@snugpark.com.au",
     "fee": true,
+    "kitchen": true,
+    "laundry": true,
     "lga": {
       "name": "Kingborough",
       "osm_id": 10627577
@@ -51,6 +59,8 @@
     },
     "phone": "+61 3 6267 9138",
     "power": true,
+    "showers": true,
+    "toilets": true,
     "website": "https://www.snugpark.com.au/",
     "wifi": true
   },
@@ -70,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

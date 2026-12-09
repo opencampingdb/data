@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "cabins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "playground": "osm",
     "power": "osm"
   },
   "facts": {
+    "cabins": true,
     "lga": {
       "name": "Nambucca Valley Council",
       "osm_id": 6165979
@@ -33,6 +36,7 @@
       "osm_type": "way",
       "type": "water"
     },
+    "playground": true,
     "power": true
   },
   "group": "overnight",
@@ -51,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

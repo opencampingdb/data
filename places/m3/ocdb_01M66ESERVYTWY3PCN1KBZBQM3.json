@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -33,7 +36,8 @@
       "name": "Great Otway National Park",
       "osm_id": 9212144,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESERVYTWY3PCN1KBZBQM3",
@@ -51,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

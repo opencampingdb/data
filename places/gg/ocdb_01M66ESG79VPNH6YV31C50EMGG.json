@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -32,7 +36,9 @@
       "distance_m": 270,
       "name": "Sturt Highway"
     },
-    "operator": "Rural City Mildura"
+    "operator": "Rural City Mildura",
+    "picnic_tables": true,
+    "playground": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG79VPNH6YV31C50EMGG",
@@ -50,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

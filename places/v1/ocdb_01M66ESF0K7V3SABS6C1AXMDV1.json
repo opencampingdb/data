@@ -1,8 +1,14 @@
 {
   "fact_sources": {
     "address": "osm",
+    "bbq": "osm",
+    "cabins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
+    "playground": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
@@ -10,6 +16,9 @@
       "housenumber": "6",
       "street": "Kent Road"
     },
+    "bbq": true,
+    "cabins": true,
+    "drinking_water": true,
     "lga": {
       "name": "Shire of Macedon Ranges",
       "osm_id": 3327683
@@ -20,6 +29,9 @@
       "osm_id": 536417243,
       "type": "town"
     },
+    "playground": true,
+    "showers": true,
+    "toilets": true,
     "website": "http://rowallan.org.au"
   },
   "group": "overnight",
@@ -38,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,14 +1,22 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "drinking_water": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "drinking_water": true,
     "entry": "public",
     "lga": {
       "name": "Ku-ring-gai Council",
@@ -34,6 +42,8 @@
       "distance_m": 270,
       "name": "Mona Vale Road"
     },
+    "picnic_tables": true,
+    "playground": true,
     "website": "http://www.kmc.nsw.gov.au/Services_facilities/Facilities_and_venues/St_Ives_Precinct/St_Ives_Showground/St_Ives_Showground_picnic_areas/St_Ives_Showground_Picnic_Area_6"
   },
   "group": "utility",
@@ -52,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

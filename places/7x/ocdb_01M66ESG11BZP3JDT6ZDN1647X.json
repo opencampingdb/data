@@ -1,15 +1,18 @@
 {
   "fact_sources": {
     "address": "osm",
+    "dump_station": "osm",
     "lga": "osm",
     "phone": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "1 Karajini",
       "street": "Dales Road"
     },
+    "dump_station": true,
     "lga": {
       "name": "Shire of Ashburton",
       "osm_id": 11690012
@@ -19,7 +22,8 @@
       "name": "Karijini National Park",
       "osm_id": 6930316,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG11BZP3JDT6ZDN1647X",
@@ -37,5 +41,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

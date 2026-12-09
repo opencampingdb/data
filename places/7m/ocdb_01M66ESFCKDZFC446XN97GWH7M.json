@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "The District Council of Grant",
       "osm_id": 3395908
@@ -27,7 +32,8 @@
       "name": "Mount Schank State Heritage Area",
       "osm_id": 9152106,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFCKDZFC446XN97GWH7M",
@@ -45,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

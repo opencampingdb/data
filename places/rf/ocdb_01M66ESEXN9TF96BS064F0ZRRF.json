@@ -1,9 +1,14 @@
 {
   "fact_sources": {
+    "cabins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "cabins": true,
+    "drinking_water": true,
     "lga": {
       "name": "Shire of Macedon Ranges",
       "osm_id": 3327683
@@ -13,7 +18,8 @@
       "name": "Riddells Creek",
       "osm_id": 536417243,
       "type": "town"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEXN9TF96BS064F0ZRRF",
@@ -31,5 +37,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

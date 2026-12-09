@@ -2,18 +2,22 @@
   "fact_sources": {
     "booking_required": "osm",
     "caravans": "osm",
+    "drinking_water": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "booking_required": true,
     "caravans": false,
+    "drinking_water": true,
     "entry": "permit",
     "fee": true,
     "lga": {
@@ -31,12 +35,14 @@
       "name": "Grampians Road"
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Grampians (Gariwerd) National Park",
       "osm_id": 2703380,
       "osm_type": "relation"
     },
-    "tents": true
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESGAQBQZJ1PTF3GH5C348",
@@ -54,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

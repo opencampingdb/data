@@ -1,16 +1,22 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "locality": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "locality": {
       "distance_m": 8600,
       "name": "Queanbeyan",
       "osm_id": 40817809,
       "type": "city"
     },
-    "operator": "ACT Forests"
+    "operator": "ACT Forests",
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF7CGTJMNHAE9DZEYCT3",
@@ -28,5 +34,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

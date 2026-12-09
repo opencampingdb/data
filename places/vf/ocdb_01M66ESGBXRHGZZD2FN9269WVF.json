@@ -4,7 +4,9 @@
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "lga": {
@@ -28,11 +30,13 @@
       "osm_type": "node",
       "type": "locality"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Pulpit Rock Reserve",
       "osm_id": 1233439458,
       "osm_type": "way"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESGBXRHGZZD2FN9269WVF",
@@ -50,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

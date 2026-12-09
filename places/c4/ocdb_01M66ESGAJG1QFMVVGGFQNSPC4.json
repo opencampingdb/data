@@ -2,17 +2,21 @@
   "fact_sources": {
     "booking_required": "osm",
     "caravans": "osm",
+    "drinking_water": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
     "showers": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "booking_required": true,
     "caravans": false,
+    "drinking_water": true,
     "fee": true,
     "lga": {
       "name": "Rural City of Ararat",
@@ -25,13 +29,15 @@
       "type": "village"
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Grampians (Gariwerd) National Park",
       "osm_id": 2703380,
       "osm_type": "relation"
     },
     "showers": false,
-    "tents": true
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESGAJG1QFMVVGGFQNSPC4",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

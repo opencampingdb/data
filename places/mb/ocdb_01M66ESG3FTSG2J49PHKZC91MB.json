@@ -1,10 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -18,7 +23,8 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Horsham Road"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG3FTSG2J49PHKZC91MB",
@@ -36,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

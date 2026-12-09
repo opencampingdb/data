@@ -1,13 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Ravensthorpe",
       "osm_id": 11688994
@@ -33,11 +38,14 @@
       "distance_m": 270,
       "name": "Hamersley Drive"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Fitzgerald River National Park",
       "osm_id": 8135128,
       "osm_type": "relation"
-    }
+    },
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFZP2DBH1DEEKEW3S2PR",
@@ -55,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

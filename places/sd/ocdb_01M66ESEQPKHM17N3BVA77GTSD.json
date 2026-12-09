@@ -1,12 +1,18 @@
 {
   "fact_sources": {
+    "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm"
   },
   "facts": {
+    "bins": true,
+    "drinking_water": true,
     "lga": {
       "name": "Adelaide Hills Council",
       "osm_id": 9105845
@@ -26,7 +32,9 @@
       "name": "Cox Creek",
       "osm_id": 500019668
     },
-    "operator": "Scouts Australia (SA Branch)"
+    "operator": "Scouts Australia (SA Branch)",
+    "picnic_tables": true,
+    "playground": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQPKHM17N3BVA77GTSD",
@@ -44,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

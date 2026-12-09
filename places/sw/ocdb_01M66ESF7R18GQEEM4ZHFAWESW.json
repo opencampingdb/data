@@ -1,12 +1,20 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "drinking_water": true,
     "lga": {
       "name": "Southern Downs Regional",
       "osm_id": 11677975
@@ -26,11 +34,13 @@
       "name": "Spring Creek",
       "osm_id": 242475154
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Main Range National Park",
       "osm_id": 8257202,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF7R18GQEEM4ZHFAWESW",
@@ -48,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

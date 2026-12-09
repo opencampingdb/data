@@ -1,11 +1,19 @@
 {
   "fact_sources": {
+    "bins": "osm",
+    "drinking_water": "osm",
+    "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bins": true,
+    "drinking_water": true,
+    "dump_station": true,
     "lga": {
       "name": "Gunnedah Shire Council",
       "osm_id": 6389934
@@ -24,7 +32,9 @@
       "distance_m": 110,
       "name": "Black Jack Creek",
       "osm_id": 568942448
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFYHVV2VG8FZB7DVD9Q0",
@@ -42,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

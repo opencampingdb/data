@@ -1,9 +1,13 @@
 {
   "fact_sources": {
     "address": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
@@ -11,6 +15,7 @@
       "housenumber": "74",
       "street": "Condamine Street"
     },
+    "drinking_water": true,
     "lga": {
       "name": "Western Downs Regional",
       "osm_id": 11674821
@@ -25,6 +30,9 @@
       "distance_m": 100,
       "name": "Drayton Street"
     },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true,
     "website": "https://www.wdrc.qld.gov.au/Community-Recreation/Parks-Outdoors/Parks/Thomas-Jack-Park"
   },
   "group": "utility",
@@ -49,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

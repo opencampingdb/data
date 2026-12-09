@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
     "protected_area": "osm",
     "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -17,6 +21,8 @@
       "osm_id": 114382172,
       "type": "village"
     },
+    "picnic_tables": true,
+    "playground": true,
     "protected_area": {
       "name": "Coopernook State Forest",
       "osm_id": 6295375,
@@ -41,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-07T02:14:32Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,10 +1,14 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Bellingen Shire Council",
       "osm_id": 6165980
@@ -15,11 +19,13 @@
       "osm_id": 113751874,
       "type": "village"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Dorrigo National Park",
       "osm_id": 5678193,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFB9JJ18ZB8T02ZM9CCG",
@@ -37,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,10 +1,13 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "The District Council of Mount Remarkable",
       "osm_id": 9108168
@@ -18,7 +21,8 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Augusta Highway"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFAKREHV3A7KY6XQD5XS",
@@ -36,5 +40,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

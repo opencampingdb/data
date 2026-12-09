@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Port Macquarie-Hastings Council",
       "osm_id": 6180709
@@ -23,7 +28,10 @@
       "distance_m": 120,
       "name": "Hastings River",
       "osm_id": 206510037
-    }
+    },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF9XVPFBC58KZ6FR4ZFQ",
@@ -41,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

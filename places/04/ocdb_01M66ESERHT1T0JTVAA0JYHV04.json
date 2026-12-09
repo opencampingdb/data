@@ -1,9 +1,12 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Toowoomba Regional",
       "osm_id": 11675821
@@ -13,7 +16,8 @@
       "name": "Pechey",
       "osm_id": 1824107708,
       "type": "village"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESERHT1T0JTVAA0JYHV04",
@@ -31,5 +35,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

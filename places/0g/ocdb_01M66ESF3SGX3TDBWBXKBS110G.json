@@ -6,6 +6,8 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
+    "bins": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -14,7 +16,9 @@
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
     "phone": "overture",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
@@ -22,6 +26,8 @@
       "street": "Freemans Birdie Link Track",
       "suburb": "Central Coast Council"
     },
+    "bbq": true,
+    "bins": true,
     "facebook": "https://www.facebook.com/102733456466363",
     "lga": {
       "name": "Central Coast Council",
@@ -53,11 +59,13 @@
       "osm_id": 24158381
     },
     "phone": "+611300072757",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Munmorah State Conservation Area",
       "osm_id": 5932455,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF3SGX3TDBWBXKBS110G",
@@ -75,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

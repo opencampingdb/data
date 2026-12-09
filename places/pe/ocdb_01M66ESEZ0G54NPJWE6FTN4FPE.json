@@ -3,14 +3,19 @@
     "dump_station": "2026-11-04T13:32:35Z"
   },
   "fact_sources": {
+    "bbq": "osm",
     "dump_station": "contributed",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "dump_station": true,
     "fee": true,
     "lga": {
@@ -32,7 +37,10 @@
       "osm_id": 3392101493,
       "osm_type": "node",
       "type": "hamlet"
-    }
+    },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZ0G54NPJWE6FTN4FPE",
@@ -50,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

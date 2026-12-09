@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -34,7 +37,8 @@
       "name": "Yallock Creek",
       "osm_id": 147236483
     },
-    "operator": "Melbourne Water"
+    "operator": "Melbourne Water",
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF3JRZ87EFX3S0T00YNH",
@@ -52,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

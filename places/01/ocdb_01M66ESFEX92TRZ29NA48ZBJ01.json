@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -8,12 +9,14 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "power": "osm",
     "showers": "osm",
     "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -40,6 +43,7 @@
       "type": "locality"
     },
     "operator": "Shire of Coorow",
+    "picnic_tables": true,
     "power": false,
     "showers": false,
     "toilets": true,
@@ -61,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

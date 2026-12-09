@@ -1,8 +1,10 @@
 {
   "fact_sources": {
     "address": "osm",
+    "cabins": "osm",
     "dump_station": "osm",
     "fee": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -10,14 +12,18 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "power": "osm"
+    "playground": "osm",
+    "power": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
       "street": "Gordon Young Drive"
     },
+    "cabins": true,
     "dump_station": true,
     "fee": true,
+    "laundry": true,
     "lga": {
       "name": "Kempsey Shire Council",
       "osm_id": 6178731
@@ -51,7 +57,9 @@
       "name": "South West Rocks Creek",
       "osm_id": 174632256
     },
-    "power": true
+    "playground": true,
+    "power": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESC639RS8M81BDM629Z9Q",
@@ -75,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

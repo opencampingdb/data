@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "City of Stonnington",
       "osm_id": 2404995
@@ -33,7 +36,8 @@
       "distance_m": 100,
       "name": "Yarra River",
       "osm_id": 293669908
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFW79CZCXYA90CHQ5JPF",
@@ -51,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

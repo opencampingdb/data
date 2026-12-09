@@ -1,10 +1,14 @@
 {
   "fact_sources": {
     "address": "osm",
+    "bbq": "osm",
+    "cabins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
@@ -15,6 +19,8 @@
       "street": "Esplanade",
       "suburb": "Ross"
     },
+    "bbq": true,
+    "cabins": true,
     "lga": {
       "name": "Northern Midlands",
       "osm_id": 10604255
@@ -34,6 +40,8 @@
       "name": "Macquarie River",
       "osm_id": 29467159
     },
+    "picnic_tables": true,
+    "toilets": true,
     "website": "https://www.rosscaravanpark.com.au/"
   },
   "group": "overnight",
@@ -52,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

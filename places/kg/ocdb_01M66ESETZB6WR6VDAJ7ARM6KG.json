@@ -1,9 +1,12 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -13,7 +16,8 @@
       "name": "Yarck",
       "osm_id": 841479813,
       "type": "village"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESETZB6WR6VDAJ7ARM6KG",
@@ -31,5 +35,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

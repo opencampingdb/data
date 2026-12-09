@@ -1,13 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "cabins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
+    "cabins": true,
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -32,6 +37,7 @@
       "osm_type": "way",
       "type": "beach"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Murramarang National Park",
       "osm_id": 5858067,
@@ -54,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

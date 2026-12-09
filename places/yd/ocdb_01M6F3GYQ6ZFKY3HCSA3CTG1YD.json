@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "laundry": true,
     "lga": {
       "name": "Douglas Shire",
       "osm_id": 11677495
@@ -34,6 +37,7 @@
       "name": "Buchanan Creek",
       "osm_id": 1417130796
     },
+    "toilets": true,
     "website": "https://www.daintreecrocodylus.com.au/"
   },
   "group": "overnight",
@@ -52,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

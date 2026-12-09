@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
     "facebook": "overture",
     "locality": "osm",
     "name": "overture",
@@ -16,7 +17,9 @@
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "phone": "overture",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
@@ -24,6 +27,7 @@
       "street": "Village Rd",
       "suburb": "Jervis Bay"
     },
+    "bbq": true,
     "facebook": "https://www.facebook.com/103516313110883",
     "locality": {
       "distance_m": 1730,
@@ -54,11 +58,13 @@
       "osm_id": 446296327
     },
     "phone": "+61244430977",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Booderee National Park",
       "osm_id": 4447256,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFJECJ59G5KEPZZV792M",
@@ -76,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

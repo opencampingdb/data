@@ -5,6 +5,8 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
+    "bins": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,8 +15,10 @@
     "nearest_feature": "osm",
     "operator": "osm",
     "phone": "overture",
+    "picnic_tables": "osm",
     "protected_area": "osm",
     "tents": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
@@ -24,6 +28,8 @@
       "street": "Pebbly Beach Access Road",
       "suburb": "Pebbly Beach"
     },
+    "bbq": true,
+    "bins": true,
     "fee": true,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -51,12 +57,14 @@
     },
     "operator": "NSW National Parks and Wildlife Service",
     "phone": "+61244786582",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Murramarang National Park",
       "osm_id": 5858067,
       "osm_type": "relation"
     },
     "tents": true,
+    "toilets": true,
     "website": "https://www.nationalparks.nsw.gov.au/"
   },
   "group": "overnight",
@@ -75,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

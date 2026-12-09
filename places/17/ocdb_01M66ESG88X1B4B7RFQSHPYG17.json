@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Carrathool Shire Council",
       "osm_id": 6095007
@@ -21,6 +25,8 @@
       "name": "Jacks Creek",
       "osm_id": 450551746
     },
+    "picnic_tables": true,
+    "toilets": true,
     "website": "https://www.nationalparks.nsw.gov.au/things-to-do/Picnic-areas/Jacks-Creek-picnic-area"
   },
   "group": "utility",
@@ -39,5 +45,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

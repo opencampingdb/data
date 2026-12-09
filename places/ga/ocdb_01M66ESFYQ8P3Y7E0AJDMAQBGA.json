@@ -1,16 +1,19 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "drinking_water": "osm",
     "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
     "caravans": false,
+    "drinking_water": true,
     "dump_station": false,
     "lga": {
       "name": "Bathurst Regional Council",
@@ -27,6 +30,7 @@
       "name": "Macquarie River",
       "osm_id": 28985115
     },
+    "picnic_tables": true,
     "showers": false,
     "tents": true,
     "toilets": true
@@ -47,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

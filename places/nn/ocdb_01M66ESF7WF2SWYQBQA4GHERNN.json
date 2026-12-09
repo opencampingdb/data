@@ -5,14 +5,21 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
+    "drinking_water": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
+    "kitchen": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
@@ -20,9 +27,13 @@
       "street": "Binna Burra Rd",
       "suburb": "Gold Coast"
     },
+    "bbq": true,
+    "drinking_water": true,
     "entry": "customers",
     "facebook": "https://www.facebook.com/178017732241023",
     "fee": true,
+    "kitchen": true,
+    "laundry": true,
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -48,7 +59,10 @@
       "distance_m": 120,
       "name": "Bell Bird Creek",
       "osm_id": 612807934
-    }
+    },
+    "picnic_tables": true,
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF7WF2SWYQBQA4GHERNN",
@@ -66,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

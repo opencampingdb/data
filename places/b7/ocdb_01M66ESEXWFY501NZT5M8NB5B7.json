@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "phone": "osm"
+    "phone": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
@@ -20,7 +24,9 @@
       "distance_m": 170,
       "name": "Horace Street"
     },
-    "phone": "+61 472 547 705"
+    "phone": "+61 472 547 705",
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEXWFY501NZT5M8NB5B7",
@@ -44,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-19T02:09:46Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

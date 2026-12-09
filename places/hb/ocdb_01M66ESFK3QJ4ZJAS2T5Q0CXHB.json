@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -27,11 +31,13 @@
       "osm_id": 204876068
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Brisbane Water National Park",
       "osm_id": 5860233,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFK3QJ4ZJAS2T5Q0CXHB",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

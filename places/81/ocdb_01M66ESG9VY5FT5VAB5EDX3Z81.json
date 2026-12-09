@@ -1,10 +1,14 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -15,11 +19,13 @@
       "osm_id": 2577778018,
       "type": "town"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "You Yangs Regional Park",
       "osm_id": 9221388,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG9VY5FT5VAB5EDX3Z81",
@@ -37,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

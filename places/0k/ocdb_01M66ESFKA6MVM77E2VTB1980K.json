@@ -1,14 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "booking_required": "osm",
+    "cabins": "osm",
     "caravans": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
@@ -16,9 +20,12 @@
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "booking_required": true,
+    "cabins": true,
     "caravans": true,
     "fee": true,
+    "hot_water": true,
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -44,6 +51,7 @@
       "type": "beach"
     },
     "operator": "NPWS",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Murramarang National Park",
       "osm_id": 5858067,
@@ -70,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T08:36:33Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

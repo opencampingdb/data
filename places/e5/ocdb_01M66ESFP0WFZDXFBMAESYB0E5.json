@@ -1,14 +1,23 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "dump_station": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "dump_station": true,
+    "laundry": true,
     "lga": {
       "name": "Richmond Valley Council",
       "osm_id": 6143221
@@ -40,7 +49,8 @@
       "distance_m": 190,
       "name": "Evans River",
       "osm_id": 916172399
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFP0WFZDXFBMAESYB0E5",
@@ -58,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

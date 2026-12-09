@@ -1,6 +1,8 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "caravans": "osm",
+    "drinking_water": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -10,6 +12,7 @@
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "power": "osm",
     "protected_area": "osm",
     "showers": "osm",
@@ -17,7 +20,9 @@
     "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "caravans": false,
+    "drinking_water": true,
     "fee": true,
     "lga": {
       "name": "Glamorgan-Spring Bay",
@@ -53,6 +58,7 @@
       "osm_id": 758598916
     },
     "operator": "Tasmania Parks & Wildlife Service",
+    "picnic_tables": true,
     "power": false,
     "protected_area": {
       "name": "Freycinet National Park",
@@ -79,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

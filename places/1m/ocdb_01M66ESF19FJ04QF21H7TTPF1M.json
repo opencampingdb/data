@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "The District Council of Cleve",
       "osm_id": 9108362
@@ -24,7 +29,10 @@
       "distance_m": 150,
       "name": "Poornamookinnie Creek",
       "osm_id": 279534735
-    }
+    },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF19FJ04QF21H7TTPF1M",
@@ -42,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

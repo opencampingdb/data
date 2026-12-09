@@ -1,18 +1,20 @@
 {
   "fact_dates": {
     "address": "2026-11-15T00:00:00Z",
-    "phone": "2026-12-01T00:00:00Z",
-    "website": "2026-11-15T00:00:00Z"
+    "phone": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
     "address": "overture",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "operator": "osm",
     "phone": "overture",
-    "website": "overture"
+    "website": "osm"
   },
   "facts": {
     "address": {
@@ -22,6 +24,13 @@
       "street": "Princes Highway",
       "suburb": "Gymea"
     },
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "e10",
+      "unleaded_95",
+      "unleaded_98"
+    ],
     "lga": {
       "name": "Sutherland Shire Council",
       "osm_id": 6206752
@@ -42,8 +51,10 @@
       "distance_m": 20,
       "name": "Princes Highway"
     },
+    "opening_hours": "24/7",
+    "operator": "OTR",
     "phone": "+61285135190",
-    "website": "https://find.shell.com/au/fuel/10110643-shell-otr-kirrawee/en_AU"
+    "website": "https://find.shell.com/au/fuel/10110643-shell-otr-kirrawee"
   },
   "group": "services",
   "id": "ocdb_01M66JPXK6XWJDNFKC34MBK5NY",
@@ -55,11 +66,11 @@
   "name": "Shell",
   "osm": {
     "id": 1034014976,
-    "timestamp": "2026-10-22T15:56:09Z",
+    "timestamp": "2026-12-07T08:41:47Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

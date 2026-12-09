@@ -2,17 +2,20 @@
   "fact_sources": {
     "booking_required": "osm",
     "caravans": "osm",
+    "drinking_water": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
     "protected_area": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "booking_required": true,
     "caravans": false,
+    "drinking_water": true,
     "fee": true,
     "lga": {
       "name": "Shire of Northern Grampians",
@@ -35,7 +38,8 @@
       "osm_id": 2703380,
       "osm_type": "relation"
     },
-    "tents": true
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG5SB2M1947FP62TYB8W",
@@ -53,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

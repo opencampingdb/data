@@ -1,13 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Yarriambiack",
       "osm_id": 3345545
@@ -30,6 +35,9 @@
       "name": "Yarriambiack Creek",
       "osm_id": 211430508
     },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true,
     "wheelchair": true
   },
   "group": "utility",
@@ -48,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

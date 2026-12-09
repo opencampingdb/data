@@ -4,7 +4,10 @@
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "lga": {
@@ -28,11 +31,14 @@
       "osm_type": "way",
       "type": "beach"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Rottnest Island State Reserve",
       "osm_id": 12950458,
       "osm_type": "relation"
-    }
+    },
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEX243RE04S5V4Z8JPSX",
@@ -50,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }
