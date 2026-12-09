@@ -47,7 +47,7 @@ from .kinds import (
     water_type,
 )
 from .localities import LOCALITY_TAG_PAIRS, Localities, is_lga, locality_type, write_localities
-from .nearby import NEARBY_TAG_PAIRS, InsideFeatures, inside_fact
+from .nearby import FACILITY_FACTS, NEARBY_TAG_PAIRS, InsideFeatures, inside_facts
 from .surroundings import (
     SURROUNDINGS_TAG_PAIRS,
     Surroundings,
@@ -703,8 +703,8 @@ class FirstPass:
         if water_kinds(tags):
             # Beaches drawn as open lines are kept too, as lines.
             self.way_ids.add(way.id)
-        if inside_fact(tags) and way.is_closed():
-            # A car wash drawn as an area is placed at its centroid.
+        if inside_facts(tags) and way.is_closed():
+            # A car wash or a toilet block drawn as an area is placed at its centroid.
             self.way_ids.add(way.id)
         if (is_protected_area(tags) or feature_type(tags)) and way.is_closed():
             self.way_ids.add(way.id)
@@ -728,7 +728,7 @@ class FirstPass:
             and classify(tags) is None
             and container_type(tags) is None
             and not water_kinds(tags)
-            and inside_fact(tags) is None
+            and not inside_facts(tags)
             and not is_lga(tags)
             and not is_protected_area(tags)
             and feature_type(tags) is None
@@ -990,11 +990,11 @@ def extract_file(
             if geometry is not None:
                 water.add(kinds_of_water, geometry, tags.get("name"), feature_key(obj))
 
-        fact_inside = inside_fact(tags)
-        if fact_inside is not None:
+        facts_inside = inside_facts(tags)
+        if facts_inside:
             point = feature_point(obj)
             if point is not None:
-                inside.add(fact_inside, *point, feature_key(obj))
+                inside.add(facts_inside, *point, feature_key(obj))
 
         if obj.is_node() and locality_type(tags) and obj.location.valid():
             localities.add_town(obj.id, tags, obj.location.lat, obj.location.lon)
@@ -1090,7 +1090,7 @@ def extract_file(
     stats["kept"] = len(records)
     stats["containers"] = container_counts
     stats["water"] = {kind: water.count(kind) for kind in ("beach", "crocodiles", "boat_ramp")}
-    stats["inside"] = {fact: inside.count(fact) for fact in ("pub", "fuel", "car_wash")}
+    stats["inside"] = {fact: inside.count(fact) for fact in ("pub", "fuel", "car_wash", *sorted(FACILITY_FACTS))}
     stats["major_roads"] = roads.count()
     stats["localities"] = localities.counts()
     stats["surroundings"] = surroundings.counts()

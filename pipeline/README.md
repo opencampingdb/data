@@ -343,6 +343,31 @@ collected in the same read (`pipeline/water.py`, `pipeline/nearby.py` and
   no area and gets none of these, and an object never counts for itself, so
   a fuel station drawn as an area does not get `fuel` from its own centroid.
   A place whose own tags set the fact keeps its own value. Never `false`.
+- Facilities inside a place to stay (the overnight group), a rest area or a
+  picnic site set facts the same way, by the same rules:
+
+  | Object inside the area | Fact |
+  |---|---|
+  | `amenity=toilets` | `toilets`, plus `showers` with `shower=yes`, `hot` or `cold`, plus `hot_water` with `shower=hot` |
+  | `amenity=shower` | `showers`, plus `hot_water` with `hot_water=yes` |
+  | `amenity=drinking_water`, `amenity=water_point`, or `man_made=water_tap` with `drinking_water=yes` | `drinking_water` |
+  | `amenity=sanitary_dump_station` | `dump_station` |
+  | `amenity=bbq`, or `leisure=firepit` with `grate=yes` | `bbq` |
+  | `amenity=washing_machine` or `shop=laundry` | `laundry` |
+  | `amenity=kitchen` | `kitchen` |
+  | `leisure=picnic_table`, or `amenity=shelter` with `shelter_type=picnic_shelter` | `picnic_tables` |
+  | `leisure=playground` | `playground` |
+  | `amenity=power_supply` | `power` |
+  | `amenity=waste_basket` | `bins` |
+  | `building=cabin`, on a place to stay only | `cabins` |
+
+  A facility tagged `access=private` or `access=no` does not count. A
+  swimming pool does not set `swimming` (swimming at or next to the place),
+  and a fire pit does not set `campfires`, since it does not say fires are
+  allowed. Other kinds, such as an attraction or a hospital, take none of
+  these. The tag list follows the "POI in POI" camp site SQL of osmpoidb
+  (https://github.com/giggls/osmpoidb, Apache-2.0), which Open Camping Map
+  uses.
 
 #### Towns and council areas
 
