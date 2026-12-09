@@ -1,14 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "caravans": "osm",
     "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
-    "tents": "osm"
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "caravans": true,
     "dump_station": false,
     "lga": {
@@ -22,12 +26,14 @@
       "type": "village"
     },
     "operator": "NSW National Parks and Wildlife Service",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Werrikimbe National Park",
       "osm_id": 6089187,
       "osm_type": "relation"
     },
-    "tents": true
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESG4EF346PTFN9W0J33FY",
@@ -45,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

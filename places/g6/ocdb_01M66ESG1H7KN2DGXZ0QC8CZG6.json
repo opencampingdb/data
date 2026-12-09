@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "dump_station": true,
     "lga": {
       "name": "Shire of Carnarvon",
       "osm_id": 11689991
@@ -20,7 +24,9 @@
     "nearest_major_road": {
       "distance_m": 60,
       "name": "Minilya-Exmouth Road"
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG1H7KN2DGXZ0QC8CZG6",
@@ -38,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -23,11 +27,13 @@
       "osm_id": 1242761336
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Brisbane Ranges National Park",
       "osm_id": 9216331,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG313H48RG8SMKGH34JH",
@@ -45,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

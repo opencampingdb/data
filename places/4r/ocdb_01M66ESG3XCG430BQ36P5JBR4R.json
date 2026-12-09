@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -7,10 +8,13 @@
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bins": true,
     "entry": "permit",
     "fee": true,
     "lga": {
@@ -31,11 +35,13 @@
       "distance_m": 1830
     },
     "operator": "Gladstone Region",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Great Barrier Reef World Heritage Area",
       "osm_id": 10156269,
       "osm_type": "relation"
     },
+    "toilets": true,
     "website": "https://www.gladstoneregion.info/explore/gladstone/accommodation/the-oaks-camping-ground/"
   },
   "group": "overnight",
@@ -54,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

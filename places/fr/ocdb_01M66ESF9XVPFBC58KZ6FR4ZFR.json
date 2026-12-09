@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Gunnedah Shire Council",
       "osm_id": 6389934
@@ -20,7 +24,9 @@
       "distance_m": 70,
       "name": "Nombi Street"
     },
-    "operator": "Gunnedah Shire Council"
+    "operator": "Gunnedah Shire Council",
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF9XVPFBC58KZ6FR4ZFR",
@@ -38,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

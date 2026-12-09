@@ -1,12 +1,18 @@
 {
   "fact_sources": {
+    "hot_water": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
-    "power": "osm"
+    "power": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "hot_water": true,
+    "laundry": true,
     "lga": {
       "name": "Barcoo Shire",
       "osm_id": 11676698
@@ -22,7 +28,9 @@
       "name": "Diamantina Developmental Road"
     },
     "operator": "Barcoo Shire",
-    "power": true
+    "power": true,
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFPVEPHPYSBYJ8WCX0E7",
@@ -40,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Kempsey Shire Council",
       "osm_id": 6178731
@@ -36,7 +39,8 @@
       "distance_m": 170,
       "name": "Korogoro Creek",
       "osm_id": 919110591
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESETTWPT1560P5EJ3N65A",
@@ -54,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

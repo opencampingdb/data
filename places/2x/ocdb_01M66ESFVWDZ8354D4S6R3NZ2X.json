@@ -1,12 +1,21 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
+    "drinking_water": true,
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -31,7 +40,10 @@
       "osm_id": 5953443,
       "osm_type": "way",
       "type": "beach"
-    }
+    },
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFVWDZ8354D4S6R3NZ2X",
@@ -49,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

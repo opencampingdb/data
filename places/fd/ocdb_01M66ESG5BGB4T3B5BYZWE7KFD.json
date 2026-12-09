@@ -1,13 +1,20 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "pets": "osm"
+    "pets": "osm",
+    "picnic_tables": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "dump_station": true,
     "fee": false,
+    "hot_water": true,
     "lga": {
       "name": "Walgett Shire Council",
       "osm_id": 6079201
@@ -22,7 +29,10 @@
       "distance_m": 220,
       "name": "Kamilaroi Highway"
     },
-    "pets": "leashed"
+    "pets": "leashed",
+    "picnic_tables": true,
+    "showers": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG5BGB4T3B5BYZWE7KFD",
@@ -40,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

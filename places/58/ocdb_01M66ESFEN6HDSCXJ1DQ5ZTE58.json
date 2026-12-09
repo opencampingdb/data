@@ -1,15 +1,20 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "charge": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "charge": "7.50 AUD",
     "entry": "public",
     "fee": true,
@@ -30,11 +35,14 @@
       "osm_type": "way",
       "type": "water"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Paluma Range National Park",
       "osm_id": 1478696,
       "osm_type": "relation"
     },
+    "showers": true,
+    "toilets": true,
     "website": "https://book.parks.qld.gov.au/big-crystal-creek-camping-area#/accom/145132"
   },
   "group": "overnight",
@@ -53,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

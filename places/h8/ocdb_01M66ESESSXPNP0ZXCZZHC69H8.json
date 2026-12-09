@@ -2,7 +2,10 @@
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "lga": {
@@ -15,11 +18,14 @@
       "osm_id": 3053673728,
       "type": "village"
     },
+    "picnic_tables": true,
+    "playground": true,
     "protected_area": {
       "name": "Metropolitan Special Area",
       "osm_id": 258861323,
       "osm_type": "way"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESESSXPNP0ZXCZZHC69H8",
@@ -37,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,17 +1,21 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "phone": "osm",
+    "playground": "osm",
     "power": "osm",
+    "showers": "osm",
     "toilets": "osm",
     "website": "osm",
     "wifi": "osm"
   },
   "facts": {
+    "bins": true,
     "dump_station": true,
     "lga": {
       "name": "Yorke Peninsula Council",
@@ -35,7 +39,9 @@
       "type": "hamlet"
     },
     "phone": "+61 498 744 415",
+    "playground": true,
     "power": true,
+    "showers": true,
     "toilets": true,
     "website": "https://www.balgowan.com.au/campground.html",
     "wifi": true
@@ -56,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

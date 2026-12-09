@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
     "entry": "public",
     "lga": {
       "name": "City of Greater Geelong",
@@ -19,6 +22,7 @@
       "type": "village"
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Brisbane Ranges National Park",
       "osm_id": 9216331,
@@ -41,5 +45,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

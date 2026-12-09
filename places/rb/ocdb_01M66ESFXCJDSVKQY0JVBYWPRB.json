@@ -1,10 +1,14 @@
 {
   "fact_sources": {
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "hot_water": true,
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -21,7 +25,9 @@
       "osm_id": 1106031271,
       "osm_type": "way",
       "type": "water"
-    }
+    },
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFXCJDSVKQY0JVBYWPRB",
@@ -39,5 +45,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

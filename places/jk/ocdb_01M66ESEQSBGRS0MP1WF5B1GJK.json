@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -20,6 +23,7 @@
       "distance_m": 250,
       "name": "Minmi Road"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Blue Gum Hills Regional Park",
       "osm_id": 31976631,
@@ -42,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

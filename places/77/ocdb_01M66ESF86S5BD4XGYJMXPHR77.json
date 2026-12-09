@@ -1,12 +1,18 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
+    "showers": "osm",
     "tents": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "dump_station": true,
+    "hot_water": true,
     "lga": {
       "name": "City of Moreton Bay",
       "osm_id": 11677711
@@ -21,7 +27,9 @@
       "distance_m": 340,
       "name": "D'Aguilar Highway"
     },
+    "showers": true,
     "tents": false,
+    "toilets": true,
     "website": "https://woodfordshow.com/show/"
   },
   "group": "overnight",
@@ -40,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

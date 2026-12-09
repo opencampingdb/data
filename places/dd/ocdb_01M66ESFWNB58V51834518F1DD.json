@@ -1,13 +1,22 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "caravans": "osm",
+    "dump_station": "osm",
+    "kitchen": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "tents": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
     "caravans": true,
+    "dump_station": true,
+    "kitchen": true,
+    "laundry": true,
     "lga": {
       "name": "Douglas Shire",
       "osm_id": 11677495
@@ -19,6 +28,7 @@
       "type": "village"
     },
     "tents": true,
+    "toilets": true,
     "website": "https://daintreebeachresort.com.au/"
   },
   "group": "overnight",
@@ -37,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

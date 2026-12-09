@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Mount Isa City",
       "osm_id": 11677400
@@ -26,7 +29,8 @@
       "osm_id": 1431397,
       "osm_type": "relation",
       "type": "water"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQM7PKJ9XEN28SX1H98",
@@ -44,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,10 +1,13 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "power": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -21,7 +24,8 @@
       "osm_id": 50875473,
       "osm_type": "way",
       "type": "water"
-    }
+    },
+    "power": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFWM4HFHJXQDHDP4789X",
@@ -39,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

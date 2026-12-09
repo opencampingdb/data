@@ -1,10 +1,13 @@
 {
   "fact_sources": {
     "address": "osm",
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
@@ -13,6 +16,7 @@
       "street": "Black Stump Rest Area",
       "suburb": "Coolah"
     },
+    "bbq": true,
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -31,7 +35,9 @@
       "distance_m": 60,
       "name": "Black Stump Creek",
       "osm_id": 345942314
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFYGT1PTBHWZS8XSWDZ7",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

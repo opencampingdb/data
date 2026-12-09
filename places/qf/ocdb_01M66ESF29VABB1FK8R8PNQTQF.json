@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "phone": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Shire of Wellington",
       "osm_id": 3351438
@@ -30,6 +34,8 @@
       "type": "beach"
     },
     "phone": "+61 3 5146 4364",
+    "showers": true,
+    "toilets": true,
     "website": "http://seaspraycaravanpark.com.au"
   },
   "group": "overnight",
@@ -48,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

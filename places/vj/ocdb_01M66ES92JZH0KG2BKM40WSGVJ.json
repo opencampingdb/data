@@ -1,10 +1,13 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "City of Burnside",
       "osm_id": 9105810
@@ -18,23 +21,24 @@
     "nearest_major_road": {
       "distance_m": 230,
       "name": "Hallett Road"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES92JZH0KG2BKM40WSGVJ",
   "kind": "public_toilet",
   "location": {
-    "lat": -34.928918,
-    "lon": 138.670837
+    "lat": -34.928823,
+    "lon": 138.670855
   },
   "name": null,
   "osm": {
     "id": 319953695,
-    "timestamp": "2008-12-19T12:46:02Z",
+    "timestamp": "2026-12-07T08:33:37Z",
     "type": "node",
-    "version": 1
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

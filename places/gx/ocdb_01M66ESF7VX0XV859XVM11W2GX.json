@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Tweed Shire Council",
       "osm_id": 6170302
@@ -31,7 +35,9 @@
       "distance_m": 60,
       "name": "Doon Doon Creek",
       "osm_id": 341062582
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF7VX0XV859XVM11W2GX",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

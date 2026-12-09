@@ -1,14 +1,19 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -38,7 +43,8 @@
       "name": "Mount Coot-tha Reserve",
       "osm_id": 10030856,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQGNKGNF5C13YW225HX",
@@ -56,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-21T02:08:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

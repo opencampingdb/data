@@ -1,9 +1,14 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -13,7 +18,8 @@
       "name": "Halls Gap",
       "osm_id": 324529175,
       "type": "village"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG3ET6JDMENJQ29ZXB6B",
@@ -31,5 +37,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

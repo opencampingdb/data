@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
     "entry": "public",
     "lga": {
       "name": "Shire of Northern Grampians",
@@ -27,6 +30,7 @@
       "type": "locality"
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Grampians (Gariwerd) National Park",
       "osm_id": 2703380,
@@ -49,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

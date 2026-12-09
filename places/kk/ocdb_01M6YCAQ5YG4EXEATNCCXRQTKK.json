@@ -1,12 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "Shire of Mansfield",
       "osm_id": 3350291
@@ -26,6 +31,7 @@
       "name": "Goulburn River",
       "osm_id": 742610948
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Goulburn River Reserve",
       "osm_id": 21951398,
@@ -48,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

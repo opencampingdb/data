@@ -1,14 +1,22 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "cabins": "osm",
+    "dump_station": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "power": "osm",
-    "tents": "osm"
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "cabins": true,
+    "dump_station": true,
     "fee": true,
     "lga": {
       "name": "The District Council of Loxton Waikerie",
@@ -32,7 +40,9 @@
       "type": "locality"
     },
     "power": true,
-    "tents": true
+    "showers": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF0HHJMD2TJFTNSAW51P",
@@ -50,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

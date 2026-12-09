@@ -1,14 +1,17 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -40,7 +43,8 @@
       "distance_m": 70,
       "name": "Murrumbidgee River",
       "osm_id": 179754041
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQQEK6TFA78PPKV7WE1",
@@ -58,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

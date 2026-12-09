@@ -1,14 +1,21 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -37,11 +44,14 @@
       "distance_m": 30,
       "name": "Ocean Road"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Lorne - Queenscliff Coastal Reserve",
       "osm_id": 9212148,
       "osm_type": "relation"
-    }
+    },
+    "showers": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESERWDAQX2EWC9RSE1Q38",
@@ -59,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "locality": {
       "distance_m": 2880,
       "name": "Burnt Pine",
@@ -26,11 +30,13 @@
       "osm_type": "node",
       "type": "bay"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Bumbora Reserve",
       "osm_id": 681850038,
       "osm_type": "way"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFGVVRKJSXDHE2QNWCR9",
@@ -48,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "picnic_tables": "osm",
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "entry": "public",
     "lga": {
       "name": "Armidale Regional Council",
@@ -28,11 +32,13 @@
       "name": "Guy Fawkes River",
       "osm_id": 82275252
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Guy Fawkes River National Park",
       "osm_id": 5925953,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFY66V50KBRFCQCH8S71",
@@ -50,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

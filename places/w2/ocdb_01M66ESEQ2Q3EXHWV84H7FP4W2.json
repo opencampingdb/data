@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "bins": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bins": true,
+    "drinking_water": true,
     "lga": {
       "name": "City of Moreton Bay",
       "osm_id": 11677711
@@ -19,6 +24,7 @@
     "nearest_boat_ramp": {
       "distance_m": 2210
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "North Lakes Environmental Reserve",
       "osm_id": 9721379,
@@ -41,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

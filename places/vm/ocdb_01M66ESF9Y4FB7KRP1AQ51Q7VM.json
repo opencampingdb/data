@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Northern Beaches Council",
       "osm_id": 2978550
@@ -29,6 +32,7 @@
       "distance_m": 50,
       "name": "West Head Road"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Ku-ring-gai Chase National Park",
       "osm_id": 5989782,
@@ -51,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,17 +1,22 @@
 {
   "fact_sources": {
+    "caravans": "osm",
     "dump_station": "osm",
     "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "power": "osm",
     "showers": "osm",
+    "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "caravans": true,
     "dump_station": true,
     "entry": "customers",
+    "fee": true,
     "lga": {
       "name": "Bland Shire Council",
       "osm_id": 6257747
@@ -28,6 +33,7 @@
     },
     "power": true,
     "showers": true,
+    "tents": true,
     "toilets": true
   },
   "group": "overnight",
@@ -40,11 +46,11 @@
   "name": "Ungarie Showground Camping",
   "osm": {
     "id": 8417101499,
-    "timestamp": "2023-05-05T23:30:36Z",
+    "timestamp": "2026-12-07T23:26:31Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

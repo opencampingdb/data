@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "locality": {
       "distance_m": 1240,
       "name": "Canberra",
@@ -30,7 +33,8 @@
       "distance_m": 180,
       "name": "Molonglo River",
       "osm_id": 1163745157
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFP46A9MMFNXE5CJBM57",
@@ -48,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

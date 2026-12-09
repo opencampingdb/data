@@ -1,13 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "entry": "public",
     "lga": {
       "name": "Wingecarribee Shire Council",
@@ -30,7 +35,10 @@
       "distance_m": 130,
       "name": "Nowra Road"
     },
-    "operator": "Water NSW"
+    "operator": "Water NSW",
+    "picnic_tables": true,
+    "playground": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEQBC5VS74ZF4SEWDAVX",
@@ -48,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

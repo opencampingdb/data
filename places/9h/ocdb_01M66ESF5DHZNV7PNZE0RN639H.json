@@ -1,13 +1,18 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "entry": "public",
     "lga": {
       "name": "Nambucca Valley Council",
@@ -31,7 +36,8 @@
       "distance_m": 170,
       "name": "Deep Creek",
       "osm_id": 84536655
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF5DHZNV7PNZE0RN639H",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

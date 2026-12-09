@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "opening_hours": "osm"
+    "opening_hours": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "entry": "public",
     "lga": {
       "name": "Wollondilly Shire Council",
@@ -31,7 +35,9 @@
       "name": "Warragamba River",
       "osm_id": 176885318
     },
-    "opening_hours": "Sa-Su 10:00-16:00; PH 10:00-16:00"
+    "opening_hours": "Sa-Su 10:00-16:00; PH 10:00-16:00",
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG9SZDKZYRZ98YTE81KZ",
@@ -49,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

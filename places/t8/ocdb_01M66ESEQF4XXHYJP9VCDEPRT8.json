@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Queanbeyan-Palerang Regional Council",
       "osm_id": 6137309
@@ -32,7 +35,8 @@
       "distance_m": 60,
       "name": "Queanbeyan River",
       "osm_id": 410277828
-    }
+    },
+    "picnic_tables": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQF4XXHYJP9VCDEPRT8",
@@ -50,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
     "tents": "osm"
   },
   "facts": {
+    "bbq": true,
     "caravans": true,
     "lga": {
       "name": "Shire of Indigo",
@@ -31,6 +34,7 @@
       "name": "Yackandandah Creek",
       "osm_id": 406897191
     },
+    "picnic_tables": true,
     "tents": true
   },
   "group": "overnight",
@@ -49,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

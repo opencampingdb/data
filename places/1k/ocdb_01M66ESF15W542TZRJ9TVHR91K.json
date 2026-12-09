@@ -1,14 +1,19 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "bbq": true,
+    "drinking_water": true,
     "lga": {
       "name": "Sutherland Shire Council",
       "osm_id": 6206752
@@ -38,6 +43,7 @@
       "name": "Hacking River",
       "osm_id": 374355168
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Royal National Park",
       "osm_id": 285416,
@@ -60,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

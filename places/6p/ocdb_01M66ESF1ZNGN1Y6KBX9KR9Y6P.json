@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -33,7 +36,8 @@
       "name": "Metropolitan Special Area",
       "osm_id": 258861323,
       "osm_type": "way"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF1ZNGN1Y6KBX9KR9Y6P",
@@ -51,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

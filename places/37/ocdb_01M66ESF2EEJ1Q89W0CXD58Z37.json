@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "dump_station": true,
     "lga": {
       "name": "Isaac Regional",
       "osm_id": 11676584
@@ -26,7 +29,8 @@
       "osm_id": 196639133,
       "osm_type": "way",
       "type": "water"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF2EEJ1Q89W0CXD58Z37",
@@ -44,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

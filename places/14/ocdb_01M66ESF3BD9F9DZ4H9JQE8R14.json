@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_boat_ramp": "osm"
+    "nearest_boat_ramp": "osm",
+    "playground": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Town of Port Hedland",
       "osm_id": 11690043
@@ -21,7 +24,8 @@
     },
     "nearest_boat_ramp": {
       "distance_m": 2760
-    }
+    },
+    "playground": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF3BD9F9DZ4H9JQE8R14",
@@ -46,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

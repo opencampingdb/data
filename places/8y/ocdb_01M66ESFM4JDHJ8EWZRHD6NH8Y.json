@@ -1,10 +1,14 @@
 {
   "fact_sources": {
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bins": true,
     "lga": {
       "name": "Bega Valley Shire Council",
       "osm_id": 6239664
@@ -18,7 +22,9 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Princes Highway"
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFM4JDHJ8EWZRHD6NH8Y",
@@ -36,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

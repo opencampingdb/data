@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "dump_station": true,
     "lga": {
       "name": "Shire of Ashburton",
       "osm_id": 11690012
@@ -26,7 +30,9 @@
       "distance_m": 180,
       "name": "Robe River",
       "osm_id": 625289162
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZ628JETT9JBBRZD640",
@@ -44,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

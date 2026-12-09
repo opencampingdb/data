@@ -4,13 +4,18 @@
   },
   "fact_sources": {
     "address": "osm",
+    "bbq": "osm",
+    "cabins": "osm",
+    "drinking_water": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "phone": "osm",
+    "playground": "osm",
     "protected_area": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
@@ -18,6 +23,9 @@
       "housenumber": "3",
       "street": "Loop Road"
     },
+    "bbq": true,
+    "cabins": true,
+    "drinking_water": true,
     "facebook": "https://www.facebook.com/587127284655336",
     "lga": {
       "name": "Shire of South Gippsland",
@@ -41,11 +49,13 @@
       "type": "beach"
     },
     "phone": "+61 3 5663 2224",
+    "playground": true,
     "protected_area": {
       "name": "Walkerville Coastal Reserve",
       "osm_id": 9278064,
       "osm_type": "relation"
     },
+    "toilets": true,
     "website": "http://www.walkervillecamping.com/"
   },
   "group": "overnight",
@@ -64,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "drinking_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "drinking_water": true,
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -21,7 +24,8 @@
       "name": "Murray-Sunset National Park",
       "osm_id": 5470870,
       "osm_type": "relation"
-    }
+    },
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF4RAB8TFQ7SQAS13NVV",
@@ -46,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

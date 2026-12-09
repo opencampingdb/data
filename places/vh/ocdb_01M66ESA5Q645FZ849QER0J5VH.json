@@ -1,16 +1,20 @@
 {
   "fact_sources": {
     "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "toilet_type": "osm"
+    "showers": "osm",
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
+    "fee": false,
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -36,26 +40,34 @@
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 10,
+      "distance_m": 20,
       "name": "Patonga Drive"
     },
-    "toilet_type": "flush"
+    "showers": true,
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESA5Q645FZ849QER0J5VH",
   "kind": "public_toilet",
   "location": {
-    "lat": -33.549724,
-    "lon": 151.275199
+    "lat": -33.54971,
+    "lon": 151.275192
   },
+  "merged_osm": [
+    {
+      "id": 1872203568,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 1872203568,
-    "timestamp": "2021-09-07T14:54:21Z",
-    "type": "node",
-    "version": 2
+    "id": 484296583,
+    "timestamp": "2026-12-07T03:47:06Z",
+    "type": "way",
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

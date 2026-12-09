@@ -1,6 +1,8 @@
 {
   "fact_sources": {
     "address": "osm",
+    "cabins": "osm",
+    "drinking_water": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -8,13 +10,18 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "picnic_tables": "osm",
+    "power": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "68",
       "street": "Cash Avenue"
     },
+    "cabins": true,
+    "drinking_water": true,
     "entry": "private",
     "fee": true,
     "lga": {
@@ -43,7 +50,10 @@
       "name": "Samford Creek",
       "osm_id": 42303346
     },
-    "operator": "Scouts Australia Queensland Branch"
+    "operator": "Scouts Australia Queensland Branch",
+    "picnic_tables": true,
+    "power": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF7N6QGMXW68W8XE8TGV",
@@ -61,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

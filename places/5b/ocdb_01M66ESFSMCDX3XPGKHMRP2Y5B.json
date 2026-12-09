@@ -1,12 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "charge": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "charge": "10 AUD",
     "lga": {
       "name": "Longreach Regional",
@@ -26,7 +30,9 @@
       "distance_m": 70,
       "name": "Thomson River",
       "osm_id": 1351989272
-    }
+    },
+    "picnic_tables": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFSMCDX3XPGKHMRP2Y5B",
@@ -44,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

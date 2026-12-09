@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,9 +8,13 @@
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
-    "power": "osm"
+    "playground": "osm",
+    "power": "osm",
+    "showers": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "fee": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -39,7 +44,10 @@
       "name": "Mariners Quay",
       "osm_id": 47574985
     },
-    "power": true
+    "playground": true,
+    "power": true,
+    "showers": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEW9TPQDK7M7558RD3R1",
@@ -57,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

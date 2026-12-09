@@ -1,5 +1,7 @@
 {
   "fact_sources": {
+    "kitchen": "osm",
+    "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,10 +9,14 @@
     "nearest_feature": "osm",
     "operator": "osm",
     "power": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm",
     "wifi": "osm"
   },
   "facts": {
+    "kitchen": true,
+    "laundry": true,
     "lga": {
       "name": "Shire of Manjimup",
       "osm_id": 11690439
@@ -37,6 +43,8 @@
     },
     "operator": "Summerstar",
     "power": true,
+    "showers": true,
+    "toilets": true,
     "website": "https://summerstar.com.au/caravan-parks/rest-point-walpole/",
     "wifi": true
   },
@@ -56,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

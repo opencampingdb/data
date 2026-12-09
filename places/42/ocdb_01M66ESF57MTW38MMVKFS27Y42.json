@@ -1,14 +1,21 @@
 {
   "fact_sources": {
+    "bbq": "osm",
+    "bins": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
+    "showers": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
+    "bbq": true,
+    "bins": true,
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -34,11 +41,14 @@
       "distance_m": 350,
       "name": "Crooked River Road"
     },
+    "picnic_tables": true,
     "protected_area": {
       "name": "Seven Mile Beach National Park",
       "osm_id": 6055734,
       "osm_type": "relation"
     },
+    "showers": true,
+    "toilets": true,
     "website": "https://www.nationalparks.nsw.gov.au/things-to-do/picnic-areas/beach-road-picnic-area"
   },
   "group": "utility",
@@ -57,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

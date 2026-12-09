@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "picnic_tables": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "City of Wyndham",
       "osm_id": 2432416
@@ -18,7 +21,7 @@
       "type": "village"
     },
     "nearest_beach": {
-      "distance_m": 4890
+      "distance_m": 4590
     },
     "nearest_boat_ramp": {
       "distance_m": 4460
@@ -26,7 +29,8 @@
     "nearest_major_road": {
       "distance_m": 150,
       "name": "Forsyth Road"
-    }
+    },
+    "picnic_tables": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESG7M0QDQSW4WZ36VQ5TH",
@@ -44,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

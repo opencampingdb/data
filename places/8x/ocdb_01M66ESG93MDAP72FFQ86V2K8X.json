@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "picnic_tables": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Gannawarra",
       "osm_id": 3363585
@@ -32,6 +35,7 @@
       "distance_m": 40,
       "name": "Murray Valley Highway"
     },
+    "picnic_tables": true,
     "toilets": false
   },
   "group": "utility",
@@ -50,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

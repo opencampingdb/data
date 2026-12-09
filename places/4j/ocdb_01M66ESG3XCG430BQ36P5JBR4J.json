@@ -1,17 +1,21 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "dump_station": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "showers": "osm",
     "tents": "osm",
+    "toilets": "osm",
     "website": "osm"
   },
   "facts": {
     "caravans": true,
+    "dump_station": true,
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -35,7 +39,9 @@
       "distance_m": 260,
       "name": "Gladstone-Monto Road"
     },
+    "showers": true,
     "tents": true,
+    "toilets": true,
     "website": "https://boynevalley.org.au/"
   },
   "group": "overnight",
@@ -54,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

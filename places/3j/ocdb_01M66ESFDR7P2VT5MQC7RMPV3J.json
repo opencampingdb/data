@@ -1,13 +1,17 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "picnic_tables": "osm",
+    "playground": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Coffs Harbour City Council",
       "osm_id": 6165983
@@ -37,7 +41,9 @@
       "distance_m": 100,
       "name": "Woolgoolga Creek",
       "osm_id": 125120271
-    }
+    },
+    "picnic_tables": true,
+    "playground": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFDR7P2VT5MQC7RMPV3J",
@@ -55,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

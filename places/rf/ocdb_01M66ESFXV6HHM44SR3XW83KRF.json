@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "dump_station": "osm",
     "lga": "osm",
     "max_stay": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "dump_station": true,
     "lga": {
       "name": "Shire of Coolgardie",
       "osm_id": 11690099
@@ -21,7 +24,8 @@
     "nearest_major_road": {
       "distance_m": 290,
       "name": "Great Eastern Highway"
-    }
+    },
+    "toilets": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESFXV6HHM44SR3XW83KRF",
@@ -39,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }

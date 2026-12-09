@@ -2,13 +2,17 @@
   "fact_sources": {
     "caravans": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "protected_area": "osm",
-    "tents": "osm"
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "caravans": true,
     "fee": true,
+    "hot_water": true,
     "lga": {
       "name": "Pastoral Unincorporated Area",
       "osm_id": 6804541
@@ -18,7 +22,9 @@
       "osm_id": 542961,
       "osm_type": "relation"
     },
-    "tents": true
+    "showers": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFZXB481J7AYPN382NC4",
@@ -36,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-09T13:47:54Z"
 }
