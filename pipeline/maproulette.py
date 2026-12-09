@@ -418,10 +418,11 @@ def disagreements(present: list[str], extract: dict) -> list[str]:
         ) + ".")
     fields = sorted({field for ref in present for field in extract[ref].get("facts", {})})
     for field in fields:
-        if any(field in extract[ref].get("inside_facts", ()) for ref in present):
-            # Set from a facility inside an outline, not a tag on it (pipeline.nearby).
-            continue
-        values = {ref: extract[ref]["facts"][field] for ref in present if field in extract[ref].get("facts", {})}
+        # A value set from a facility inside an outline is not a tag on it (pipeline.nearby).
+        values = {
+            ref: extract[ref]["facts"][field] for ref in present
+            if field in extract[ref].get("facts", {}) and field not in extract[ref].get("inside_facts", ())
+        }
         tags = {ref: osm_tag(field, value) for ref, value in values.items()}
         if len(values) < 2 or None in tags.values() or len(set(tags.values())) < 2:
             continue
