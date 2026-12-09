@@ -33,6 +33,11 @@ def test_a_single_wanted_value_wins_over_a_multi_value_tag():
     assert pub["kind"] == "food_and_drink"
 
 
+def test_a_value_that_is_not_a_place_does_not_block_a_multi_value_tag():
+    lodge = by_osm(extract_file(MULTI))[("node", 905)]
+    assert lodge["kind"] == "backpacker_hostel"
+
+
 def test_a_multi_value_facility_counts_inside_a_camp_site():
     camp = by_osm(extract_file(MULTI))[("way", 9001)]
     assert camp["facts"]["toilets"] is True
@@ -41,4 +46,4 @@ def test_a_multi_value_facility_counts_inside_a_camp_site():
 def test_the_count_of_multi_value_tags_is_logged():
     stats = {}
     extract_file(MULTI, stats)
-    assert stats["multi_value_tags"] == 5
+    assert stats["multi_value_tags"] == 6

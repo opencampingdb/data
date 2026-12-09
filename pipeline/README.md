@@ -66,7 +66,10 @@ the file finds every such tag under `amenity`, `tourism`, `shop` or
 `leisure` that holds a value the extract wants, so the tag filter lets the
 object through. The extract then keeps only the first wanted value
 (`fuel`, `gas`, `camp_site`), unless another of those keys already holds a
-single wanted value: a pub also tagged `tourism=hotel;motel` stays a pub.
+single value that can make the object a place: a pub also tagged
+`tourism=hotel;motel` stays a pub. This applies to every object the extract
+reads, so a facility such as `amenity=waste_basket;recycling` counts inside
+a place and `leisure=nature_reserve;park` counts as a container.
 
 The centroid treats degrees as flat x and y, which is close enough over the
 size of a camp ground. A shape with no area falls back to the mean of its

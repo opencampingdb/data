@@ -549,6 +549,10 @@ MULTI_VALUE_KEYS = ("amenity", "tourism", "shop", "leisure")
 WANTED_VALUES = {
     key: frozenset(value for pair_key, value in INTERESTING_TAG_PAIRS if pair_key == key) for key in MULTI_VALUE_KEYS
 }
+# The values among them that can make an object a place.
+PLACE_VALUES = {
+    key: frozenset(value for pair_key, value in PLACE_TAG_PAIRS if pair_key == key) for key in MULTI_VALUE_KEYS
+}
 
 
 def wanted_value(key: str, value: str) -> str | None:
@@ -606,13 +610,14 @@ def multi_value_pairs(path: Path) -> tuple[tuple[str, str], ...]:
 def tag_dict(obj) -> dict:
     """The object's tags. A multi-value tag holding a wanted value keeps only that value.
 
-    Only when no other key of MULTI_VALUE_KEYS already holds a single wanted
-    value: a pub also tagged tourism=hotel;motel stays a pub.
+    Only when no other key of MULTI_VALUE_KEYS already holds a single value
+    that can make it a place: a pub also tagged tourism=hotel;motel stays a
+    pub.
     """
     tags = {tag.k: tag.v for tag in obj.tags}
     if not any(";" in tags.get(key, "") for key in MULTI_VALUE_KEYS):
         return tags
-    if any(tags.get(key) in WANTED_VALUES[key] for key in MULTI_VALUE_KEYS):
+    if any(tags.get(key) in PLACE_VALUES[key] for key in MULTI_VALUE_KEYS):
         return tags
     for key in MULTI_VALUE_KEYS:
         value = tags.get(key)

@@ -40,4 +40,10 @@ multi-value tags. The places are invented.
     <tag k="tourism" v="hotel;motel"/>
     <tag k="name" v="Fixture Pub"/>
   </node>
+  <!-- Node 905: a hostel and motel inside a nature reserve tag. The reserve is not a place, so the hostel counts. -->
+  <node id="905" version="1" lat="-30.5" lon="150.0">
+    <tag k="tourism" v="hostel;motel"/>
+    <tag k="leisure" v="nature_reserve"/>
+    <tag k="name" v="Fixture Lodge"/>
+  </node>
 </osm>
