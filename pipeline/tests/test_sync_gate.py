@@ -154,3 +154,15 @@ def test_a_merge_may_recompute_the_kept_records_rating(base):
     assert check(base).passed
     put(base, rec(status="closed", fact_sources={"fee": "osm", "toilets": "osm", "status": "osm"}))
     assert failed(check(base)) == ["Fields sync never sets left alone"]
+
+
+def test_a_review_moved_by_a_merge_passes_and_a_lost_one_fails(base):
+    reviews = base / "reviews"
+    (reviews / f"{ID}.ndjson").write_text('{"id": "r1"}\n', encoding="utf-8")
+    git(base, "add", "-A")
+    git(base, "commit", "-qm", "review")
+    (reviews / f"{ID}.ndjson").unlink()
+    (reviews / f"{OTHER}.ndjson").write_text('{"id": "r1"}\n', encoding="utf-8")
+    assert check(base).passed
+    (reviews / f"{OTHER}.ndjson").unlink()
+    assert failed(check(base)) == ["No review lost"]

@@ -910,7 +910,7 @@ release.
   (`python -m pipeline.sync_gate --root . --summary sync-summary.json
   --report sync-report.md --out sync-gate.json`), which compare every record
   file the sync changed with main. Every check must pass: no record file
-  deleted; no value whose source is `feedback`, `contributed`, `owner` or
+  deleted and no review lost; no value whose source is `feedback`, `contributed`, `owner` or
   `community_report` changed or lost, among the facts, name, location, kind,
   status and description (a tombstone's values must reach the record it
   merged into); `reopens`, `description`, `owner_verified`,

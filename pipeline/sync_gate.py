@@ -9,7 +9,8 @@ person when any fails. The checks compare each record file the sync changed
 with the same file on the base (by default HEAD, the main branch the sync ran
 on), so they judge what the sync wrote rather than trusting it:
 
-- no record file is deleted;
+- no record file is deleted, and no review in reviews/ is lost (a merge
+  moves a dropped record's reviews to the record it keeps);
 - no value from a traveller, a contributor, an owner or a community report
   changes or goes (a fact, or the name, location, kind, status or description,
   whose fact_sources entry is not "osm" or "overture"), unless its record became a tombstone and the
@@ -86,17 +87,30 @@ def git(root: Path, *args: str) -> str:
     return subprocess.run(["git", "-C", str(root), *args], check=True, capture_output=True, text=True).stdout
 
 
-def changed_files(root: Path, base: str, target: str | None) -> list[tuple[str, str]]:
-    """(status letter, path) for each file under places/ that differs between base and target or the working tree."""
+def changed_files(root: Path, base: str, target: str | None, folder: str = "places") -> list[tuple[str, str]]:
+    """(status letter, path) for each file under folder that differs between base and target or the working tree."""
     spec = [base, target] if target else [base]
     out = [
         (line[0], line.split("\t", 1)[1])
-        for line in git(root, "diff", "--name-status", "--no-renames", *spec, "--", "places").splitlines()
+        for line in git(root, "diff", "--name-status", "--no-renames", *spec, "--", folder).splitlines()
         if line
     ]
     if not target:
-        out += [("A", p) for p in git(root, "ls-files", "--others", "--exclude-standard", "--", "places").splitlines() if p]
+        out += [("A", p) for p in git(root, "ls-files", "--others", "--exclude-standard", "--", folder).splitlines() if p]
     return out
+
+
+def review_ids(root: Path, ref: str | None, path: str) -> set[str]:
+    """The review ids in one reviews/ file at ref (or the working tree), empty when it is not there."""
+    if ref is None:
+        p = root / path
+        text = p.read_text(encoding="utf-8") if p.exists() else ""
+    else:
+        try:
+            text = git(root, "show", f"{ref}:{path}")
+        except subprocess.CalledProcessError:
+            text = ""
+    return {json.loads(line)["id"] for line in text.splitlines() if line.strip()}
 
 
 def read_at(root: Path, ref: str | None, path: str) -> dict | None:
@@ -204,6 +218,14 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
         if old.get("location") and new.get("location") and distance_m(old["location"], new["location"]) > FAR_MOVE_M:
             far.append(f"`{rid}` {distance_m(old['location'], new['location']) / 1000:.1f} km")
 
+    # A merge moves a dropped record's reviews to the record it keeps: none may be lost.
+    before_reviews: set[str] = set()
+    after_reviews: set[str] = set()
+    for _, path in changed_files(root, base, target, "reviews"):
+        before_reviews |= review_ids(root, base, path)
+        after_reviews |= review_ids(root, target, path)
+    lost_reviews = sorted(before_reviews - after_reviews)
+
     def add(name: str, passed: bool, detail: str, items: list[str] = ()):
         result.checks.append(Check(name, passed, detail))
         if not passed:
@@ -211,6 +233,7 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
             result.problems += [f"{name}: {item}" for item in items[: max(room, 0)]]
 
     add("No record file deleted", not deleted, f"{len(deleted)} deleted", deleted)
+    add("No review lost", not lost_reviews, f"{len(lost_reviews)} lost", lost_reviews)
     add("Travellers', contributors' and owners' values kept", not protected, f"{len(protected)} changed", protected)
     add("Fields sync never sets left alone", not fields and not status, f"{len(fields) + len(status)} changed", fields + status)
     add("Facts turned from true to false", true_to_false <= MAX_TRUE_TO_FALSE, f"{true_to_false}, limit {MAX_TRUE_TO_FALSE}")
