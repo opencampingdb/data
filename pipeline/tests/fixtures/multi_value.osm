@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Places tagged with several values in one key, for pipeline.extract's
+multi-value tags. The places are invented.
+-->
+<osm version="0.6" generator="fixture">
+  <!-- Node 901: a fuel station that is also a cafe. -->
+  <node id="901" version="1" lat="-30.0" lon="150.0">
+    <tag k="amenity" v="fuel;cafe;fast_food"/>
+    <tag k="name" v="Fixture Roadhouse"/>
+  </node>
+  <!-- Node 902: a hotel motel, with a space after the separator. -->
+  <node id="902" version="1" lat="-30.1" lon="150.0">
+    <tag k="tourism" v="hotel; motel"/>
+    <tag k="name" v="Fixture Hotel Motel"/>
+  </node>
+  <!-- Node 903: a restaurant and cafe, neither of which is a place we keep. -->
+  <node id="903" version="1" lat="-30.2" lon="150.0">
+    <tag k="amenity" v="restaurant;cafe"/>
+    <tag k="name" v="Fixture Bistro"/>
+  </node>
+  <!-- Way 9001: a camp site that is also a picnic site. -->
+  <node id="911" version="1" lat="-30.298" lon="149.998"/>
+  <node id="912" version="1" lat="-30.298" lon="150.002"/>
+  <node id="913" version="1" lat="-30.302" lon="150.002"/>
+  <node id="914" version="1" lat="-30.302" lon="149.998"/>
+  <way id="9001" version="1">
+    <nd ref="911"/><nd ref="912"/><nd ref="913"/><nd ref="914"/><nd ref="911"/>
+    <tag k="tourism" v="camp_site;picnic_site"/>
+    <tag k="fee" v="no"/>
+    <tag k="name" v="Fixture Reserve"/>
+  </way>
+  <!-- Node 915: toilets with a shower inside the camp site, as one value. -->
+  <node id="915" version="1" lat="-30.3005" lon="150.0005">
+    <tag k="amenity" v="toilets; shower"/>
+  </node>
+  <!-- Node 904: a pub that is also tagged as a hotel and motel. It stays a pub. -->
+  <node id="904" version="1" lat="-30.4" lon="150.0">
+    <tag k="amenity" v="pub"/>
+    <tag k="tourism" v="hotel;motel"/>
+    <tag k="name" v="Fixture Pub"/>
+  </node>
+  <!-- Node 905: a hostel and motel inside a nature reserve tag. The reserve is not a place, so the hostel counts. -->
+  <node id="905" version="1" lat="-30.5" lon="150.0">
+    <tag k="tourism" v="hostel;motel"/>
+    <tag k="leisure" v="nature_reserve"/>
+    <tag k="name" v="Fixture Lodge"/>
+  </node>
+</osm>
