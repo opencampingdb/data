@@ -416,16 +416,17 @@ def sync(
         if key in merged_osm and key not in by_osm:
             continue  # merged into another record by a person
         existing = by_osm.get(key)
+        reopens = False
         if existing is None:
             record = new_record(place, now, make_id)
         else:
             record = refreshed_record(existing, place, now, taken)
-            if record.get("status") == "closed" and record.get("fact_sources", {}).get("status") == "osm":
+            reopens = record.get("status") == "closed" and record.get("fact_sources", {}).get("status") == "osm"
+            if reopens:
                 # The sync closed it because OSM did; OSM maps it as a place again.
                 record["status"] = "open"
-                del record["fact_sources"]["status"]
+                record["fact_sources"] = {k: v for k, v in record["fact_sources"].items() if k != "status"}
                 record["updated"] = now
-                result.reopened.append(record)
             if record == existing:
                 result.unchanged += 1
                 continue
@@ -433,7 +434,10 @@ def sync(
         if errors:
             result.skipped.append({"record": record, "errors": errors})
             continue
-        (result.new if existing is None else result.updated).append(record)
+        if existing is not None and reopens:
+            result.reopened.append(record)
+        else:
+            (result.new if existing is None else result.updated).append(record)
         write_text(place_path(root, record["id"]), dump_record(record))
 
     # Records gone from OSM keep everything except an old kind, which moves

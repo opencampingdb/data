@@ -37,9 +37,10 @@ For each live record whose object is not in the extract, in this order:
    deleted or retagged: exactly one other open record of the same kind whose
    object is in the extract, with a matching name within SAME_PLACE_MAX_M, or
    with both unnamed within SAME_PLACE_UNNAMED_MAX_M, and nothing in
-   pipeline.geometry keeping them apart. The place was mapped twice and a
-   mapper removed one copy, often through a MapRoulette task. The two records
-   are merged as in rule 2, older id kept.
+   pipeline.geometry keeping them apart, and neither holding a kind, status or
+   description from a person. The place was mapped twice and a mapper removed
+   one copy, often through a MapRoulette task. The two records are merged as
+   in rule 2, older id kept.
 
 Records a person has closed are left as they are. An object two records could
 follow is followed by neither. A record that follows another object keeps the
@@ -493,14 +494,25 @@ def resolve(
     return sorted(out, key=lambda r: r.old)
 
 
+def plain(record: dict) -> bool:
+    """Whether record's kind, status and description come from OSM, so a merge by rule 4 loses nothing a person gave."""
+    sources = record.get("fact_sources", {})
+    return all(sources.get(k, "osm") in ("osm", "overture") for k in ("kind", "status", "description"))
+
+
 def same_place(record: dict, live: list[dict], in_extract: dict, geometry: Geometry) -> dict | None:
     """The one other open record that maps record's place (rule 4), or None."""
+    if not plain(record):
+        return None
+    lat = record["location"]["lat"]
     found = []
     for other in live:
         if other["id"] == record["id"] or other.get("status") != "open" or other.get("kind") != record.get("kind"):
             continue
+        if abs(other["location"]["lat"] - lat) > 0.01 or abs(other["location"]["lon"] - record["location"]["lon"]) > 0.015:
+            continue  # about 1 km: too far to judge
         osm = other.get("osm")
-        if not osm or key_of(osm) not in in_extract or not mergeable(record, other):
+        if not osm or key_of(osm) not in in_extract or not mergeable(record, other) or not plain(other):
             continue
         if not tidy_name(record.get("name")) and not tidy_name(other.get("name")):
             limit = SAME_PLACE_UNNAMED_MAX_M
@@ -508,8 +520,6 @@ def same_place(record: dict, live: list[dict], in_extract: dict, geometry: Geome
             limit = SAME_PLACE_MAX_M
         else:
             continue
-        if abs(other["location"]["lat"] - record["location"]["lat"]) > 0.01:
-            continue  # about 1 km: too far to judge
         verdict = judge(record, in_extract[key_of(osm)], geometry, limit)
         if not verdict.separate and verdict.gap_m <= limit:
             found.append(other)

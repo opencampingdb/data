@@ -451,7 +451,7 @@ def test_a_place_the_sync_closed_opens_again_when_osm_maps_it_again(repo):
     result = sync(repo, [obj("node", 10, "Lakeside Caravan Park", version=3)], now=T3, history=history(repo, fake))
     rec = record_of(repo, ids[("node", 10)])
     assert rec["status"] == "open" and "status" not in rec["fact_sources"]
-    assert [r["id"] for r in result.reopened] == [ids[("node", 10)]]
+    assert [r["id"] for r in result.reopened] == [ids[("node", 10)]] and result.updated == []
 
 
 def test_a_place_a_person_closed_stays_closed_when_osm_maps_it_again(repo):
@@ -539,3 +539,18 @@ def test_unnamed_copies_merge_only_when_very_close(repo):
     )
     assert [m["how"].outcome for m in result.moved] == ["same_place"]
     assert [r["id"] for r in result.gone] == [ids[("node", 12)]]
+
+
+def test_a_deleted_copy_with_a_contributed_description_waits_for_a_person(repo):
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"), obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M))
+    rec = record_of(repo, ids[("node", 10)])
+    rec["description"] = "Shady sites by the lake"
+    rec["fact_sources"]["description"] = "contributed"
+    rec["fact_dates"] = {"description": "2026-10-01"}
+    write(repo, rec)
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 700, visible=False)])
+    fake.changeset(700, '<osmChange><delete><node id="10" version="2"/></delete></osmChange>')
+    result = sync(repo, [obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M)], now=T2, history=history(repo, fake))
+    assert result.moved == [] and [r["id"] for r in result.gone] == [ids[("node", 10)]]
+    assert [r.outcome for r in result.custody] == ["deleted"] and result.skipped == []

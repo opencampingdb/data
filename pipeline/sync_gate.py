@@ -11,8 +11,8 @@ on), so they judge what the sync wrote rather than trusting it:
 
 - no record file is deleted;
 - no value from a traveller, a contributor, an owner or a community report
-  changes or goes (a fact, the name or the location whose fact_sources entry
-  is not "osm" or "overture"), unless its record became a tombstone and the
+  changes or goes (a fact, or the name, location, kind, status or description,
+  whose fact_sources entry is not "osm" or "overture"), unless its record became a tombstone and the
   record it merged into holds the same value;
 - the fields sync never sets (reopens, description, owner_verified, rating,
   last_confirmed) stay as they were, and status changes only to merged
@@ -21,6 +21,7 @@ on), so they judge what the sync wrote rather than trusting it:
 - at most MAX_TRUE_TO_FALSE facts turn from true to false;
 - at most MAX_KIND_CHANGES records change kind;
 - at most MAX_FAR_MOVES records move more than FAR_MOVE_M;
+- at most MAX_MERGES records become tombstones and MAX_CLOSES are closed;
 - the sync changed under MAX_CHANGE_PERCENT of records.
 
 The limits come from the syncs merged between October and December 2026.
@@ -53,6 +54,9 @@ MAX_TRUE_TO_FALSE = 50
 MAX_KIND_CHANGES = 25
 FAR_MOVE_M = 1000
 MAX_FAR_MOVES = 10
+# Records the sync merged into another (custody) or closed because OSM did.
+MAX_MERGES = 20
+MAX_CLOSES = 20
 # Problems listed in the report, so it stays under GitHub's PR body limit.
 MAX_PROBLEMS_LISTED = 30
 
@@ -102,8 +106,12 @@ def read_at(root: Path, ref: str | None, path: str) -> dict | None:
         return None
 
 
+# fact_sources keys that name a top-level field rather than a fact.
+TOP_LEVEL_KEYS = ("name", "location", "kind", "status", "description")
+
+
 def value_of(record: dict, key: str):
-    if key in ("name", "location"):
+    if key in TOP_LEVEL_KEYS:
         return record.get(key)
     return record.get("facts", {}).get(key)
 
@@ -133,7 +141,7 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
     root = Path(root)
     result = GateResult()
     deleted, protected, fields, status = [], [], [], []
-    true_to_false = kind_changes = 0
+    true_to_false = kind_changes = merges = closes = 0
     far: list[str] = []
     after_cache: dict[str, dict | None] = {}
 
@@ -163,7 +171,10 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
             elif new.get("fact_sources", {}).get(key) != source or value_of(new, key) != value_of(old, key):
                 protected.append(f"`{rid}` {key} ({source})")
         if tomb:
+            merges += 1
             continue
+        if (old.get("status"), new.get("status")) == ("open", "closed"):
+            closes += 1
         for name in SYNC_NEVER_SETS:
             if old.get(name) != new.get(name):
                 fields.append(f"`{rid}` {name}")
@@ -194,6 +205,8 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
         f"{len(far)}, limit {MAX_FAR_MOVES}",
         far,
     )
+    add("Records merged into another", merges <= MAX_MERGES, f"{merges}, limit {MAX_MERGES}")
+    add("Records closed because OSM marks them closed", closes <= MAX_CLOSES, f"{closes}, limit {MAX_CLOSES}")
     if change_percent is not None:
         add("Records changed", change_percent < MAX_CHANGE_PERCENT, f"{change_percent:.2f}%, limit {MAX_CHANGE_PERCENT:g}%")
     return result

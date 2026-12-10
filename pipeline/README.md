@@ -878,7 +878,8 @@ release.
   matching name within 150 m, or with both unnamed within 30 m, and nothing
   keeping them apart. The place was mapped twice and a mapper removed one
   copy, so the two records are merged, older id kept, unless either has an
-  owner or `moderation/distinct_places.json` lists the pair. The
+  owner, either has a kind, status or description from a person, or
+  `moderation/distinct_places.json` lists the pair. The
   record keeps its id, its `osm` link moves to the new object and the old one
   goes into `merged_osm`. An object two records could follow is followed by
   neither, a record a person closed is left alone, and a record the schema
@@ -910,11 +911,13 @@ release.
   --report sync-report.md --out sync-gate.json`), which compare every record
   file the sync changed with main. Every check must pass: no record file
   deleted; no value whose source is `feedback`, `contributed`, `owner` or
-  `community_report` changed or lost (a tombstone's values must reach the
-  record it merged into); `reopens`, `description`, `owner_verified`,
+  `community_report` changed or lost, among the facts, name, location, kind,
+  status and description (a tombstone's values must reach the record it
+  merged into); `reopens`, `description`, `owner_verified`,
   `rating` and `last_confirmed` untouched, and `status` changed only by a
   merge or by the close and reopen above; at most 50 facts turned from true
-  to false, 25 kind changes and 10 records moved over 1 km; and under 10% of
+  to false, 25 kind changes, 10 records moved over 1 km, 20 records merged
+  into another and 20 closed; and under 10% of
   records changed. Ordinary syncs from October to December 2026 had at most
   5 kind changes, 1 fact turned false and no move over 1 km. The first sync
   after a change to the tag mapping usually changes many kinds, so it waits

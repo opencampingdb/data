@@ -120,3 +120,29 @@ def test_main_writes_the_verdict_and_appends_the_checks_to_the_report(base, tmp_
     assert json.loads(out.read_text())["auto_merge"] is True
     text = report.read_text()
     assert text.startswith("# OSM sync report\n\n## Merge checks") and "merges itself" in text
+
+
+def test_a_protected_kind_or_description_lost_fails(base):
+    put(base, rec(kind="paid_campground", description="By the lake", fact_sources={"fee": "osm", "toilets": "osm", "kind": "feedback", "description": "contributed"}))
+    git(base, "commit", "-qam", "person")
+    put(base, rec(kind="caravan_park", description="By the lake", fact_sources={"fee": "osm", "toilets": "osm", "kind": "feedback", "description": "contributed"}))
+    assert failed(check(base)) == ["Travellers', contributors' and owners' values kept"]
+    put(base, rec(status="merged", merged_into=OTHER, kind="paid_campground", description="By the lake", fact_sources={"fee": "osm", "toilets": "osm", "kind": "feedback", "description": "contributed"}))
+    assert failed(check(base)) == ["Travellers', contributors' and owners' values kept"]
+
+
+def test_too_many_merges_or_closes_fail(base):
+    from pipeline.sync_gate import MAX_CLOSES
+
+    ids = [f"ocdb_01M66ESC05ABAHDK00VT{n:04d}X" for n in range(MAX_CLOSES + 1)]
+    for n, i in enumerate(ids):
+        place_path(base, i).parent.mkdir(parents=True, exist_ok=True)
+        put(base, rec(i, osm={"type": "node", "id": 100 + n}))
+    git(base, "add", "-A")
+    git(base, "commit", "-qm", "many")
+    for n, i in enumerate(ids):
+        put(base, rec(i, osm={"type": "node", "id": 100 + n}, status="closed", fact_sources={"fee": "osm", "toilets": "osm", "status": "osm"}))
+    assert failed(check(base)) == ["Records closed because OSM marks them closed"]
+    for n, i in enumerate(ids):
+        put(base, rec(i, osm={"type": "node", "id": 100 + n}, status="merged", merged_into=OTHER))
+    assert failed(check(base)) == ["Records merged into another"]
