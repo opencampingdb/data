@@ -914,7 +914,8 @@ release.
   `community_report` changed or lost, among the facts, name, location, kind,
   status and description (a tombstone's values must reach the record it
   merged into); `reopens`, `description`, `owner_verified`,
-  `rating` and `last_confirmed` untouched, and `status` changed only by a
+  `rating` and `last_confirmed` untouched (apart from the rating and
+  `last_confirmed` a merge recomputes on the record it keeps), and `status` changed only by a
   merge or by the close and reopen above; at most 50 facts turned from true
   to false, 25 kind changes, 10 records moved over 1 km, 20 records merged
   into another and 20 closed; and under 10% of

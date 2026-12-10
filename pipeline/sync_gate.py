@@ -15,7 +15,9 @@ on), so they judge what the sync wrote rather than trusting it:
   whose fact_sources entry is not "osm" or "overture"), unless its record became a tombstone and the
   record it merged into holds the same value;
 - the fields sync never sets (reopens, description, owner_verified, rating,
-  last_confirmed) stay as they were, and status changes only to merged
+  last_confirmed) stay as they were, apart from the rating and
+  last_confirmed pipeline.merge recomputes on a record that took in a
+  tombstone, and status changes only to merged
   (custody merged two records), from open to closed with fact_sources.status
   "osm" (OSM marks the place closed), or back to open from such a close;
 - at most MAX_TRUE_TO_FALSE facts turn from true to false;
@@ -48,6 +50,8 @@ from .common import write_text
 PROTECTED_SOURCES = frozenset({"feedback", "contributed", "owner", "community_report"})
 # Fields that never come from OSM.
 SYNC_NEVER_SETS = ("reopens", "description", "owner_verified", "rating", "last_confirmed")
+# Of those, the ones pipeline.merge recomputes on the record it keeps.
+MERGE_SETS = ("rating", "last_confirmed")
 
 MAX_CHANGE_PERCENT = 10.0
 MAX_TRUE_TO_FALSE = 50
@@ -150,7 +154,17 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
             after_cache[path] = read_at(root, target, path)
         return after_cache[path]
 
-    for letter, path in changed_files(root, base, target):
+    changed = changed_files(root, base, target)
+    # Records that took in a tombstone this run: pipeline.merge recomputes their rating and last_confirmed.
+    merge_targets = set()
+    for letter, path in changed:
+        new = after(path) if letter == "M" else None
+        if new and new.get("status") == "merged" and new.get("merged_into"):
+            old = read_at(root, base, path)
+            if old and old.get("status") != "merged":
+                merge_targets.add(new["merged_into"])
+
+    for letter, path in changed:
         if letter == "D":
             deleted.append(path)
             continue
@@ -176,6 +190,8 @@ def check(root: Path, base: str = "HEAD", target: str | None = None, change_perc
         if (old.get("status"), new.get("status")) == ("open", "closed"):
             closes += 1
         for name in SYNC_NEVER_SETS:
+            if name in MERGE_SETS and rid in merge_targets:
+                continue
             if old.get(name) != new.get(name):
                 fields.append(f"`{rid}` {name}")
         if old.get("status") != new.get("status") and not osm_status_change(old, new):

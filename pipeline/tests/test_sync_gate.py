@@ -146,3 +146,11 @@ def test_too_many_merges_or_closes_fail(base):
     for n, i in enumerate(ids):
         put(base, rec(i, osm={"type": "node", "id": 100 + n}, status="merged", merged_into=OTHER))
     assert failed(check(base)) == ["Records merged into another"]
+
+
+def test_a_merge_may_recompute_the_kept_records_rating(base):
+    put(base, rec(status="merged", merged_into=OTHER))
+    put(base, rec(OTHER, osm={"type": "node", "id": 11}, rating={"average": 4, "count": 1}))
+    assert check(base).passed
+    put(base, rec(status="closed", fact_sources={"fee": "osm", "toilets": "osm", "status": "osm"}))
+    assert failed(check(base)) == ["Fields sync never sets left alone"]
