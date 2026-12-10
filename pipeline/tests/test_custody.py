@@ -185,7 +185,7 @@ def test_an_owner_listing_is_never_merged_by_the_history(repo):
     assert all(r["status"] == "open" for r in all_records(repo))
 
 
-def test_closed_retagged_and_deleted_are_listed_for_a_person_with_the_changeset(repo):
+def test_a_closed_place_is_closed_and_retagged_and_deleted_are_listed_for_a_person(repo):
     ids = first_sync(
         repo,
         obj("node", 10, "Lakeside Caravan Park"),
@@ -205,8 +205,12 @@ def test_closed_retagged_and_deleted_are_listed_for_a_person_with_the_changeset(
         ids[("node", 11)]: ("retagged", 601),
         ids[("node", 12)]: ("deleted", 602),
     }
-    assert len(result.gone) == 3 and result.moved == []
+    assert [r["id"] for r in result.gone] == [ids[("node", 11)], ids[("node", 12)]] and result.moved == []
+    assert [r["id"] for r in result.closed] == [ids[("node", 10)]]
+    closed = record_of(repo, ids[("node", 10)])
+    assert closed["status"] == "closed" and closed["fact_sources"]["status"] == "osm" and closed["updated"] == T2
     report = render_report(result)
+    assert "| Closed in OSM | 1 |" in report
     assert "closed in OSM (disused:tourism=caravan_site)" in report
     assert "now tagged" in report and "tourism=hotel" in report
     assert "with nothing in its place" in report
@@ -413,3 +417,140 @@ def test_when_the_older_record_merges_with_one_that_moved_the_tombstone_leaves_t
     assert kept["osm"]["id"] == 20 and {"type": "node", "id": 10} in kept["merged_osm"]
     again = sync(repo, [way], now="2026-10-04T16:00:00Z", history=history(repo, fake))
     assert again.moved == [] and again.updated == [] and again.gone == []
+
+
+def test_a_closed_name_alone_does_not_close_the_place(repo):
+    """was:name says the name changed, not that the place closed: the record waits for a person."""
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"))
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 600, {"was:name": "Lakeside Caravan Park", "building": "yes"})])
+    result = sync(repo, [], now=T2, history=history(repo, fake))
+    assert result.closed == [] and [r["id"] for r in result.gone] == [ids[("node", 10)]]
+    assert record_of(repo, ids[("node", 10)])["status"] == "open"
+
+
+def test_an_owner_listing_closed_in_osm_waits_for_a_person(repo):
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"))
+    rec = record_of(repo, ids[("node", 10)])
+    rec["owner_verified"] = True
+    write(repo, rec)
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 600, {"name": "Lakeside", "disused:tourism": "caravan_site"})])
+    result = sync(repo, [], now=T2, history=history(repo, fake))
+    assert result.closed == [] and len(result.gone) == 1
+    assert record_of(repo, ids[("node", 10)])["status"] == "open"
+
+
+def test_a_place_the_sync_closed_opens_again_when_osm_maps_it_again(repo):
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"))
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 600, {"name": "Lakeside", "disused:tourism": "caravan_site"})])
+    sync(repo, [], now=T2, history=history(repo, fake))
+    assert record_of(repo, ids[("node", 10)])["status"] == "closed"
+
+    result = sync(repo, [obj("node", 10, "Lakeside Caravan Park", version=3)], now=T3, history=history(repo, fake))
+    rec = record_of(repo, ids[("node", 10)])
+    assert rec["status"] == "open" and "status" not in rec["fact_sources"]
+    assert [r["id"] for r in result.reopened] == [ids[("node", 10)]] and result.updated == []
+
+
+def test_a_place_a_person_closed_stays_closed_when_osm_maps_it_again(repo):
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"))
+    rec = record_of(repo, ids[("node", 10)])
+    rec["status"] = "closed"
+    write(repo, rec)
+    sync(repo, [obj("node", 10, "Lakeside Caravan Park", version=3)], now=T3)
+    assert record_of(repo, ids[("node", 10)])["status"] == "closed"
+
+
+def test_a_place_mapped_twice_merges_when_a_mapper_deletes_one_copy(repo):
+    """A MapRoulette dedup removed the point; the outline 40 m away has its own record. The older id stays."""
+    ids = first_sync(
+        repo,
+        obj("node", 10, "Lakeside Caravan Park"),
+        obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M),
+    )
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 700, visible=False)])
+    fake.changeset(700, '<osmChange><delete><node id="10" version="2"/></delete></osmChange>')
+    result = sync(repo, [obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M)], now=T2, history=history(repo, fake))
+
+    keep, drop = sorted([ids[("node", 10)], ids[("way", 20)]])
+    assert result.gone == []
+    assert [(m["how"].outcome, m["how"].kept_id, m["how"].merged_id) for m in result.moved] == [("same_place", keep, drop)]
+    assert record_of(repo, drop)["status"] == "merged" and record_of(repo, drop)["merged_into"] == keep
+    kept = record_of(repo, keep)
+    assert kept["osm"]["id"] == 20 and kept["status"] == "open"
+    assert "mapped by another record nearby" in render_report(result)
+
+
+def test_a_deleted_copy_is_not_merged_with_a_different_name_or_kind_or_far_away(repo):
+    ids = first_sync(
+        repo,
+        obj("node", 10, "Lakeside Caravan Park"),
+        obj("node", 11, "Hilltop Caravan Park", lat=LAT + 40 * M),
+        obj("node", 12, "Lakeside Caravan Park", lat=LAT + 40 * M, lon=LON + 40 * M, kind="paid_campground"),
+        obj("node", 13, "Lakeside Caravan Park", lat=LAT + 300 * M),
+    )
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 700, visible=False)])
+    fake.changeset(700, '<osmChange><delete><node id="10" version="2"/></delete></osmChange>')
+    others = [
+        obj("node", 11, "Hilltop Caravan Park", lat=LAT + 40 * M),
+        obj("node", 12, "Lakeside Caravan Park", lat=LAT + 40 * M, lon=LON + 40 * M, kind="paid_campground"),
+        obj("node", 13, "Lakeside Caravan Park", lat=LAT + 300 * M),
+    ]
+    result = sync(repo, others, now=T2, history=history(repo, fake))
+    assert result.moved == [] and [r["id"] for r in result.gone] == [ids[("node", 10)]]
+
+
+def test_a_deleted_copy_with_two_matching_records_waits_for_a_person(repo):
+    ids = first_sync(
+        repo,
+        obj("node", 10, "Lakeside Caravan Park"),
+        obj("node", 11, "Lakeside Caravan Park", lat=LAT + 40 * M),
+        obj("node", 12, "Lakeside Caravan Park", lat=LAT - 40 * M),
+    )
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 700, visible=False)])
+    fake.changeset(700, '<osmChange><delete><node id="10" version="2"/></delete></osmChange>')
+    others = [obj("node", 11, "Lakeside Caravan Park", lat=LAT + 40 * M), obj("node", 12, "Lakeside Caravan Park", lat=LAT - 40 * M)]
+    result = sync(repo, others, now=T2, history=history(repo, fake))
+    assert result.moved == [] and [r["id"] for r in result.gone] == [ids[("node", 10)]]
+
+
+def test_unnamed_copies_merge_only_when_very_close(repo):
+    ids = first_sync(
+        repo,
+        obj("node", 10, None),
+        obj("node", 11, None, lat=LAT + 20 * M),
+        obj("node", 12, None, lat=LAT + 0.01),
+        obj("node", 15, None, lat=LAT + 0.01 + 60 * M),
+    )
+    fake = FakeOsm()
+    for n in (10, 12):
+        fake.node(n, [version(1, 100, {"tourism": "caravan_site"}), version(2, 700 + n, visible=False)])
+        fake.changeset(700 + n, f'<osmChange><delete><node id="{n}" version="2"/></delete></osmChange>')
+    result = sync(
+        repo,
+        [obj("node", 11, None, lat=LAT + 20 * M), obj("node", 15, None, lat=LAT + 0.01 + 60 * M)],
+        now=T2,
+        history=history(repo, fake),
+    )
+    assert [m["how"].outcome for m in result.moved] == ["same_place"]
+    assert [r["id"] for r in result.gone] == [ids[("node", 12)]]
+
+
+def test_a_deleted_copy_with_a_contributed_description_waits_for_a_person(repo):
+    ids = first_sync(repo, obj("node", 10, "Lakeside Caravan Park"), obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M))
+    rec = record_of(repo, ids[("node", 10)])
+    rec["description"] = "Shady sites by the lake"
+    rec["fact_sources"]["description"] = "contributed"
+    rec["fact_dates"] = {"description": "2026-10-01"}
+    write(repo, rec)
+    fake = FakeOsm()
+    fake.node(10, [version(1, 100, PARK), version(2, 700, visible=False)])
+    fake.changeset(700, '<osmChange><delete><node id="10" version="2"/></delete></osmChange>')
+    result = sync(repo, [obj("way", 20, "Lakeside Caravan Park", lat=LAT + 40 * M)], now=T2, history=history(repo, fake))
+    assert result.moved == [] and [r["id"] for r in result.gone] == [ids[("node", 10)]]
+    assert [r.outcome for r in result.custody] == ["deleted"] and result.skipped == []

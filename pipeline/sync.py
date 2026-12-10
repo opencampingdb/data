@@ -23,9 +23,14 @@ Rules (SPEC, "OSM sync"):
   no record of its own, and the old object goes into merged_osm, so it never
   becomes a record again if it comes back. The report lists these under
   "Moved to a new OSM object".
-- A record whose OSM object has gone with no such object is never deleted. It
-  is listed in the report as "gone from OSM" for a person to decide. Records
-  a person has already set to "closed" are no longer listed.
+- A record whose OSM object has gone with no such object is never deleted.
+  When OSM's history shows the place closed (a lifecycle prefix such as
+  disused: on its main tag), the record's status becomes "closed" with
+  fact_sources.status "osm", and the report lists it under "Closed in OSM".
+  Should the object come back into the extract, that record opens again. An
+  owner's listing, or a status from another source, is left for a person.
+  Every other gone record is listed in the report as "gone from OSM" for a
+  person to decide. Records already set to "closed" are no longer listed.
 - status, reopens, description, owner_verified and rating never come from
   OSM, so sync leaves them alone, with their fact_sources entries.
 - A record without an OSM link (osm is null) is never touched, flagged or
@@ -92,7 +97,8 @@ from .validate import load_validator
 REPORT_LIST_LIMIT = 200
 MAX_REPORT_CHARS = 60000
 
-# The sync PR merges itself only below this change percentage (SPEC).
+# The Overture import PR merges itself only below this change percentage.
+# The OSM sync PR is judged by pipeline.sync_gate instead.
 AUTO_MERGE_BELOW_PERCENT = 2.0
 
 # Kinds used before the OTWD vocabulary, and the kind each one becomes when
@@ -116,6 +122,9 @@ class SyncResult:
     new: list[dict] = field(default_factory=list)
     updated: list[dict] = field(default_factory=list)
     gone: list[dict] = field(default_factory=list)
+    # Records closed because OSM marks the place closed, and records opened again because it came back.
+    closed: list[dict] = field(default_factory=list)
+    reopened: list[dict] = field(default_factory=list)
     # Records that followed their place to another OSM object, each {"record": ..., "from": old osm link, "how": Resolution}.
     moved: list[dict] = field(default_factory=list)
     # What custody.resolve found for every record whose object left the extract.
@@ -134,7 +143,9 @@ class SyncResult:
         A record that is both updated and gone (an old record migrated to the
         new kinds) counts once.
         """
-        changed = len({r["id"] for r in self.new + self.updated + self.gone + [m["record"] for m in self.moved]})
+        changed = len(
+            {r["id"] for r in self.new + self.updated + self.gone + self.closed + self.reopened + [m["record"] for m in self.moved]}
+        )
         if changed == 0:
             return 0.0
         return round(100.0 * changed / max(self.records_after, 1), 2)
@@ -342,14 +353,14 @@ def sync(
     in_extract = {osm_key(p["osm"]): p for p in extract}
     handled, moved_ids, stopped = set(), set(), set()
     # Plain moves first, so a merge below finds the record it merges with already following its new object.
-    for res in sorted((r for r in result.custody if r.follows), key=lambda r: r.outcome == "merged"):
+    for res in sorted((r for r in result.custody if r.follows), key=lambda r: r.merges):
         place = in_extract[res.new]
-        if res.outcome == "merged" and res.merged_id in stopped:
+        if res.merges and res.merged_id in stopped:
             # The record it would merge with could not follow the object this run: a person looks.
             res.outcome, res.new, res.merged_id = "unclear", None, None
             continue
         keep, drop = res.record_id, res.merged_id
-        if res.outcome == "merged" and drop < keep:
+        if res.merges and drop < keep:
             keep, drop = drop, keep  # the older id stays: it is the one most likely to carry what travellers sent
         if keep == res.record_id:
             candidate = refreshed_record(relink(places[keep], res.new), place, now, taken)
@@ -358,7 +369,7 @@ def sync(
         else:
             candidate = refreshed_record(places[keep], place, now, taken)
         errors = schema_reasons(validator, candidate)
-        if not errors and res.outcome == "merged":
+        if not errors and res.merges:
             try:
                 merge(root, keep, drop, now=now, places=places)
             except MergeError:
@@ -376,7 +387,7 @@ def sync(
             # Nor does the object get a record of its own: the place would then have two.
             handled.add(res.new)
             continue
-        if res.outcome == "merged" and drop in moved_ids:
+        if res.merges and drop in moved_ids:
             # The dropped record followed the object above. It is a tombstone now, so it leaves the moved list.
             result.moved = [m for m in result.moved if m["id"] != drop]
             moved_ids.discard(drop)
@@ -385,7 +396,7 @@ def sync(
             candidate["updated"] = now
             places[keep] = candidate
             write_text(place_path(root, keep), dump_record(candidate))
-        res.merged_id = drop if res.outcome == "merged" else None
+        res.merged_id = drop if res.merges else None
         result.moved.append({"id": res.record_id, "record": candidate, "from": {"type": res.old[0], "id": res.old[1]}, "how": res})
         if keep == res.record_id:
             handled.add(res.new)  # written above; a kept older record is refreshed by the loop below
@@ -405,10 +416,17 @@ def sync(
         if key in merged_osm and key not in by_osm:
             continue  # merged into another record by a person
         existing = by_osm.get(key)
+        reopens = False
         if existing is None:
             record = new_record(place, now, make_id)
         else:
             record = refreshed_record(existing, place, now, taken)
+            reopens = record.get("status") == "closed" and record.get("fact_sources", {}).get("status") == "osm"
+            if reopens:
+                # The sync closed it because OSM did; OSM maps it as a place again.
+                record["status"] = "open"
+                record["fact_sources"] = {k: v for k, v in record["fact_sources"].items() if k != "status"}
+                record["updated"] = now
             if record == existing:
                 result.unchanged += 1
                 continue
@@ -416,17 +434,29 @@ def sync(
         if errors:
             result.skipped.append({"record": record, "errors": errors})
             continue
-        (result.new if existing is None else result.updated).append(record)
+        if existing is not None and reopens:
+            result.reopened.append(record)
+        else:
+            (result.new if existing is None else result.updated).append(record)
         write_text(place_path(root, record["id"]), dump_record(record))
 
     # Records gone from OSM keep everything except an old kind, which moves
     # to the new vocabulary. Records without an OSM link are left alone.
     updated_ids = {r["id"] for r in result.updated}
+    said = {r.record_id: r for r in result.custody}
     for record in sorted(live, key=lambda r: r["id"]):
         osm = record.get("osm")
         if not osm or osm_key(osm) in seen or record["id"] in moved_ids:
             continue
         current = migrated_record(record, now)
+        res = said.get(current["id"])
+        if res is not None and res.closes and current.get("status") == "open" and closable(current):
+            current = {**current, "status": "closed", "fact_sources": {**current.get("fact_sources", {}), "status": "osm"}, "updated": now}
+            if not schema_reasons(validator, current):
+                write_text(place_path(root, current["id"]), dump_record(current))
+                result.closed.append(current)
+                continue
+            current = migrated_record(record, now)
         if current != record and current["id"] not in updated_ids:
             write_text(place_path(root, current["id"]), dump_record(current))
             result.updated.append(current)
@@ -440,6 +470,13 @@ def sync(
     result.records_after = result.records_before + len(result.new)
     result.duplicates = find_duplicates(list(load_places(root).values()), load_distinct(root), geometry)
     return result
+
+
+def closable(record: dict) -> bool:
+    """Whether the sync may close record: never an owner's listing, nor a status another source set."""
+    return not record.get("owner_verified") and "status" not in record.get("fact_sources", {}) and "owner" not in record.get(
+        "fact_sources", {}
+    ).values()
 
 
 def escape_cell(text: str | None) -> str:
@@ -482,6 +519,7 @@ HOW_MOVED = {
     "history": "took over in {changeset}",
     "merged": "took over in {changeset}; `{dropped}` merged into `{kept}`, the older record",
     "nearby": "the same name, drawn again nearby",
+    "same_place": "removed in {changeset}, and mapped by another record nearby; `{dropped}` merged into `{kept}`, the older record",
 }
 
 WHAT_OSM_SAYS = {
@@ -598,7 +636,6 @@ def render_report(result: SyncResult, source: str | None = None) -> str:
 def _render_report(result: SyncResult, source: str | None, limit: int, keep: int | None = None) -> str:
     """The report with the duplicates, new and updated lists cut at limit, and the moved, gone and skipped lists at keep."""
     keep = limit if keep is None else keep
-    auto = result.change_percent < AUTO_MERGE_BELOW_PERCENT
     lines = ["# OSM sync report", ""]
     if source:
         lines += [f"Source: {escape_cell(source)}", ""]
@@ -610,18 +647,16 @@ def _render_report(result: SyncResult, source: str | None, limit: int, keep: int
         f"| Updated | {len(result.updated)} |",
         f"| Unchanged | {result.unchanged} |",
         f"| Moved to a new OSM object | {len(result.moved)} |",
+        f"| Closed in OSM | {len(result.closed)} |",
+        f"| Opened again | {len(result.reopened)} |",
         f"| Gone from OSM | {len(result.gone)} |",
         f"| Skipped | {len(result.skipped)} |",
         f"| After | {result.records_after} |",
         "",
         f"Change: {result.change_percent:.2f}% of records "
-        f"(new, updated, moved and gone, out of all records after the sync).",
+        f"(new, updated, moved, closed, opened again and gone, out of all records after the sync).",
         "",
-        (
-            f"This is under {AUTO_MERGE_BELOW_PERCENT:g}%, so the PR merges itself once CI passes."
-            if auto
-            else f"This is {AUTO_MERGE_BELOW_PERCENT:g}% or more, so the PR waits for a person."
-        ),
+        "Whether the PR merges itself is decided by the merge checks at the end of this report.",
         "",
         "## Moved to a new OSM object",
         "",
@@ -634,6 +669,19 @@ def _render_report(result: SyncResult, source: str | None, limit: int, keep: int
             "",
             *moved_table(result.moved, keep),
         ]
+    else:
+        lines.append("None.")
+    lines += ["", "## Closed in OSM", ""]
+    if result.closed or result.reopened:
+        lines += [
+            "OSM marks these places closed, so their status is now `closed`. Records under \"Opened again\" were closed "
+            "this way before and OSM maps them as places again. To keep one open, set `status` back and remove "
+            "`fact_sources.status`, then fix OSM.",
+            "",
+            *gone_table(result.closed, result.custody, keep),
+        ]
+        if result.reopened:
+            lines += ["", "Opened again:", "", *table(result.reopened, keep)]
     else:
         lines.append("None.")
     lines += [
@@ -693,12 +741,13 @@ def main(argv: list[str] | None = None) -> int:
         "updated": len(result.updated),
         "moved": len(result.moved),
         "gone": len(result.gone),
+        "closed": len(result.closed),
+        "reopened": len(result.reopened),
         "skipped": len(result.skipped),
         "unchanged": result.unchanged,
         "records_before": result.records_before,
         "records_after": result.records_after,
         "change_percent": result.change_percent,
-        "auto_merge": result.change_percent < AUTO_MERGE_BELOW_PERCENT,
         "possible_duplicates": len(result.duplicates),
     }
     if args.summary:

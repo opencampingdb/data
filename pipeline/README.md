@@ -19,7 +19,7 @@ release and Tile upload (see "Geometry workflow").
 | Step | Command | Reads | Writes |
 |---|---|---|---|
 | Extract | `python -m pipeline.extract FILE --out extract.ndjson [--geometry geometry.ndjson] [--localities localities/localities.ndjson]` | `.osm.pbf` or `.osm` XML | one line per place, sorted by OSM type and id, with `--geometry` the outlines, signals and major roads the duplicate rules need (see "Opposite sides of a road"), and with `--localities` every town and its council area (see "Towns and council areas") |
-| Sync | `python -m pipeline.sync extract.ndjson --root . --report sync-report.md --summary sync-summary.json [--geometry geometry.ndjson]` | the extract and `places/` | changed files in `places/`, the report, a JSON summary |
+| Sync | `python -m pipeline.sync extract.ndjson --root . --report sync-report.md --summary sync-summary.json [--geometry geometry.ndjson]`, then `python -m pipeline.sync_gate --root . --summary sync-summary.json --report sync-report.md --out sync-gate.json` for whether the PR merges itself | the extract and `places/` | changed files in `places/`, the report, a JSON summary |
 | Validate | `python -m pipeline.validate --root . [--release-dir dist]` | `places/`, `reviews/`, `moderation/`, `commons/`, `schema/`, with `--release-dir` the built `dist/places.ndjson.gz` | a list of problems, exit code 1 if there are any |
 | Release | `python -m pipeline.release --root . --out dist [--repository opencampingdb/data] [--data-version V] [--generated T]` | `places/`, `reviews/`, `moderation/`, `commons/` | `dist/places.ndjson.gz`, `dist/reviews.ndjson.gz`, `dist/merged.ndjson.gz`, `dist/commons.ndjson.gz`, `dist/manifest.json`, `dist/place-index.ndjson.gz`, and the licence texts and `NOTICE` copied into `dist/` |
 | Database | `python -m pipeline.database --release-dir dist [--previous <folder>] [--day <folder>] [--root .]` | `dist/`, `boundaries/au-states.geojson`, `localities/localities.ndjson`, `moderation/removed_reviews.json`, earlier releases' `manifest.json` and `ocdb.sqlite.gz` | `dist/ocdb.sqlite.gz`, `dist/changeset-*.bin.gz`, and their entries in `dist/manifest.json` |
@@ -870,9 +870,16 @@ release.
   the one object in it that took over (a way or relation that now holds the
   old node, or an object given the same name and main tag). When that object
   has a record of its own, the two are merged with this record kept, unless
-  either has an owner. Last, a nearby object with no record, in the same group
+  either has an owner. Then a nearby object with no record, in the same group
   and with a matching name, whose outline holds the old point or lies within
-  200 m of it, with nothing in `pipeline.geometry` keeping them apart. The
+  200 m of it, with nothing in `pipeline.geometry` keeping them apart. Last,
+  when the history shows the object deleted or retagged: exactly one other
+  open record of the same kind whose object is in the extract, with a
+  matching name within 150 m, or with both unnamed within 30 m, and nothing
+  keeping them apart. The place was mapped twice and a mapper removed one
+  copy, so the two records are merged, older id kept, unless either has an
+  owner, either has a kind, status or description from a person, or
+  `moderation/distinct_places.json` lists the pair. The
   record keeps its id, its `osm` link moves to the new object and the old one
   goes into `merged_osm`. An object two records could follow is followed by
   neither, a record a person closed is left alone, and a record the schema
@@ -882,18 +889,42 @@ release.
   versions, changesets and main tags, nothing about the mapper), read again
   after 30 days.
 - Any other record whose OSM object is no longer in the extract is never
-  deleted. It is listed under "Gone from OSM" in the report, with what OSM's
-  history says happened (closed with a lifecycle prefix, retagged, or removed
-  with nothing in its place), until a person sets its `status` to `closed` or
-  removes it.
+  deleted. When the history shows a lifecycle prefix (`disused:`,
+  `abandoned:`, `was:`, `demolished:`, `razed:`, `removed:`) on the object's
+  main tag, the place has closed: the record's `status` becomes `closed`, with
+  `fact_sources.status` `osm`, and the report lists it under "Closed in OSM".
+  If OSM later maps it as a place again, it opens again ("Opened again"). An
+  owner's listing, or a record whose status came from another source, is
+  left for a person. The rest are listed under "Gone from OSM", with what
+  OSM's history says happened (retagged, or removed with nothing in its
+  place), until a person sets `status` to `closed` or removes the file.
 - A new or refreshed record that `schema/place.schema.json` refuses is not
   written: a new one gets no file and an existing one keeps its file as it
   was. The report lists it under "Skipped" with the field and the rule it
   breaks, and the summary counts it as `skipped`. The rest of the sync goes
   ahead.
-- Change percentage is the number of records that are new, updated or gone
-  (each record counted once), divided by the number of records after the
-  sync. The nightly PR merges itself only below 2%.
+- Change percentage is the number of records that are new, updated, moved,
+  closed, opened again or gone (each record counted once), divided by the
+  number of records after the sync.
+- Whether the nightly PR merges itself is decided by the merge checks
+  (`python -m pipeline.sync_gate --root . --summary sync-summary.json
+  --report sync-report.md --out sync-gate.json`), which compare every record
+  file the sync changed with main. Every check must pass: no record file
+  deleted and no review lost; no value whose source is `feedback`, `contributed`, `owner` or
+  `community_report` changed or lost, among the facts, name, location, kind,
+  status and description (a tombstone's values must reach the record it
+  merged into); `reopens`, `description`, `owner_verified`,
+  `rating` and `last_confirmed` untouched (apart from the rating and
+  `last_confirmed` a merge recomputes on the record it keeps), and `status` changed only by a
+  merge or by the close and reopen above; at most 50 facts turned from true
+  to false, 25 kind changes, 10 records moved over 1 km, 20 records merged
+  into another and 20 closed; and under 10% of
+  records changed. Ordinary syncs from October to December 2026 had at most
+  5 kind changes, 1 fact turned false and no move over 1 km. The first sync
+  after a change to the tag mapping usually changes many kinds, so it waits
+  for a person. The checks are added to the end of the report. When a
+  push to main later makes the PR conflict, `sync-rebuild.yml` runs the sync
+  again from the new main.
 
 Place files are written in one canonical form: sorted keys, 2-space indent,
 UTF-8 characters as they are, LF line endings and one trailing newline. They
