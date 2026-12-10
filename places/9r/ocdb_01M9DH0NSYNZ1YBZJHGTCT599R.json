@@ -4,7 +4,9 @@
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "website": "osm"
+    "phone": "osm",
+    "website": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "address": {
@@ -22,26 +24,34 @@
       "type": "city"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "Peel Street"
     },
-    "website": "https://tudorhoteltamworth.com.au"
+    "phone": "+61 2 6766 2930",
+    "website": "https://tudorhoteltamworth.com.au",
+    "wheelchair": true
   },
   "group": "services",
   "id": "ocdb_01M9DH0NSYNZ1YBZJHGTCT599R",
   "kind": "food_and_drink",
   "location": {
-    "lat": -31.090518,
-    "lon": 150.929403
+    "lat": -31.090568,
+    "lon": 150.929319
   },
+  "merged_osm": [
+    {
+      "id": 14464199230,
+      "type": "node"
+    }
+  ],
   "name": "Tudor Hotel",
   "osm": {
-    "id": 14464199230,
-    "timestamp": "2026-12-08T09:30:43Z",
-    "type": "node",
-    "version": 1
+    "id": 940991889,
+    "timestamp": "2026-12-09T03:12:39Z",
+    "type": "way",
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-10T02:24:19Z"
 }
