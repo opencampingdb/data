@@ -6,8 +6,12 @@ name: OSM sync
 # the OpenStreetMap France mirror when Geofabrik refuses the runner), merges
 # it into places/, rewrites the
 # MapRoulette challenge files in maproulette/ and opens or updates one pull
-# request from the osm-sync branch. Auto-merge is turned on only when
-# fewer than 2% of records changed.
+# request from the osm-sync branch. Auto-merge is turned on only when every
+# merge check in pipeline/sync_gate.py passes (no traveller's, contributor's
+# or owner's value changed, no record file deleted, few kind changes, facts
+# turned false and far moves, and under 10% of records changed). When a later
+# push to main makes the PR conflict, sync-rebuild.yml starts this workflow
+# again.
 #
 # Report tasks need the evidence behind them, so the run checks out the
 # applied/ folder of the private inbox repository with a read-only token for
@@ -163,6 +167,13 @@ jobs:
       - name: Validate
         run: python -m pipeline.validate --root .
 
+      - name: Run the merge checks
+        run: |
+          python -m pipeline.sync_gate --root . --base HEAD \
+            --summary "$RUNNER_TEMP/sync-summary.json" \
+            --report "$RUNNER_TEMP/sync-report.md" \
+            --out "$RUNNER_TEMP/sync-gate.json"
+
       - name: Create an opencampingdb-bot token
         id: app-token
         uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
@@ -219,11 +230,11 @@ jobs:
             gh pr edit "$number" --title "$title" --body-file "$RUNNER_TEMP/sync-report.md"
           fi
 
-          auto_merge="$(python -c 'import json, sys; print(str(json.load(open(sys.argv[1]))["auto_merge"]).lower())' "$RUNNER_TEMP/sync-summary.json")"
+          auto_merge="$(python -c 'import json, sys; print(str(json.load(open(sys.argv[1]))["auto_merge"]).lower())' "$RUNNER_TEMP/sync-gate.json")"
           if [ "$auto_merge" = "true" ]; then
             gh pr merge "$number" --auto --squash
           else
-            # A big change waits for a person, even if last night's run had
+            # A failed check waits for a person, even if last night's run had
             # turned auto-merge on for this PR.
             gh pr merge "$number" --disable-auto || true
           fi

@@ -1,0 +1,66 @@
+name: Rebuild a conflicting OSM sync
+
+# On every push to main (most often a feedback PR merging between nightly
+# syncs), checks whether the open bot PR from the osm-sync branch can still
+# merge. When GitHub reports it conflicting, starts the OSM sync again
+# (sync-osm.yml by workflow_dispatch), which rebuilds the branch from the new
+# main and updates the same PR. It does nothing when no sync PR is open, when
+# the PR merges cleanly, or when a sync run is already queued.
+#
+# GITHUB_TOKEN can start a workflow_dispatch run, so no App token is needed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-rebuild
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    name: Rebuild if conflicting
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+      pull-requests: read
+    steps:
+      - name: Check the sync PR and start the sync if it conflicts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          number="$(gh pr list --head osm-sync --base main --state open \
+            --json number,isCrossRepository,author \
+            --jq '[.[] | select(.isCrossRepository == false and (.author.login == "app/opencampingdb-bot" or .author.login == "opencampingdb-bot[bot]"))][0].number // empty')"
+          if [ -z "$number" ]; then
+            echo "No open sync PR."
+            exit 0
+          fi
+
+          # GitHub works out mergeability after a push, so ask a few times while it says UNKNOWN.
+          state=UNKNOWN
+          for _ in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            state="$(gh pr view "$number" --json mergeable --jq .mergeable)"
+            [ "$state" != UNKNOWN ] && break
+            sleep 10
+          done
+          echo "PR #$number is $state"
+          if [ "$state" != CONFLICTING ]; then
+            exit 0
+          fi
+
+          # A run in progress may have started from the old main, so only a queued one makes another unneeded.
+          queued="$(gh run list --workflow sync-osm.yml --limit 20 --json status \
+            --jq '[.[] | select(.status == "queued" or .status == "pending" or .status == "waiting")] | length')"
+          if [ "$queued" != 0 ]; then
+            echo "A sync run is already queued; it rebuilds the branch from the new main."
+            exit 0
+          fi
+          gh workflow run sync-osm.yml --ref main
+          echo "::notice::PR #$number conflicts with main, so the OSM sync started again to rebuild it"

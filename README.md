@@ -138,9 +138,14 @@ Anything that shows this data must show:
    request from the `osm-sync` branch. The PR body lists what is new, what
    changed and what has gone from OSM. A record whose place a mapper drew again
    as another object, such as an outline in place of a point, keeps its id and
-   follows the new object. Other records that have gone from OSM are never
-   deleted: a person decides. The PR merges itself once CI passes if
-   fewer than 2% of records changed, and waits for a person otherwise. A
+   follows the new object, and a place mapped twice whose copy a mapper
+   removed has its two records merged. A record whose place OSM marks closed
+   is closed. Other records that have gone from OSM are never deleted: a
+   person decides. The PR merges itself once CI passes when every merge
+   check passes (no traveller's, contributor's or owner's value changed, no
+   record deleted, few kind changes, and under 10% of records changed), and
+   waits for a person otherwise. When a feedback PR merging later makes it
+   conflict, the sync runs again from the new main. A
    change to the tag mapping reaches the data only through this sync, so
    after one merges, run the sync before expecting a release to carry it.
 2. **Monthly Overture import** (`.github/workflows/sync-overture.yml`, the

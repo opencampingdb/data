@@ -33,6 +33,13 @@ For each live record whose object is not in the extract, in this order:
    within MAX_DISTANCE_M of it, with nothing in pipeline.geometry keeping them
    apart, and claimed by no other such record. This covers a place redrawn in
    a later changeset than the one that removed it.
+4. Another record (same_place), for a record whose object the history shows
+   deleted or retagged: exactly one other open record of the same kind whose
+   object is in the extract, with a matching name within SAME_PLACE_MAX_M, or
+   with both unnamed within SAME_PLACE_UNNAMED_MAX_M, and nothing in
+   pipeline.geometry keeping them apart. The place was mapped twice and a
+   mapper removed one copy, often through a MapRoulette task. The two records
+   are merged as in rule 2, older id kept.
 
 Records a person has closed are left as they are. An object two records could
 follow is followed by neither. A record that follows another object keeps the
@@ -73,6 +80,9 @@ READ_ERRORS = (OSError, http.client.HTTPException, ValueError, ET.ParseError, Ke
 # A changeset larger than this is a bulk edit: it is not downloaded, and the nearby rule decides.
 MAX_CHANGESET_CHANGES = 2000
 LIFECYCLE_PREFIXES = ("disused:", "abandoned:", "was:", "demolished:", "razed:", "removed:")
+# Rule 4: how far apart two records of one place mapped twice may lie.
+SAME_PLACE_MAX_M = 150
+SAME_PLACE_UNNAMED_MAX_M = 30
 # Tags that say what an object is. The extract's kinds come from these.
 MAIN_KEYS = ("tourism", "amenity", "leisure", "highway", "shop", "historic", "natural", "landuse", "man_made", "boundary")
 
@@ -295,7 +305,8 @@ class Resolution:
 
     outcome: "own" (follows an object in its merged_osm), "history" (follows
     the object that took over in the changeset), "merged" (that object had a
-    record, merged into this one), "nearby" (rule 3), or for a person
+    record, merged into this one), "nearby" (rule 3), "same_place" (rule 4,
+    merged with the record merged_id), or for a person
     "closed_in_osm", "retagged", "deleted" (deleted or its tags taken off,
     with no object that took over), "unclear" (more than one candidate, or one a rule may not merge) or
     "not_looked_up" (no history, or OSM could not be read). The sync sets
@@ -315,6 +326,21 @@ class Resolution:
     @property
     def follows(self) -> bool:
         return self.new is not None and self.outcome != "refused"
+
+    @property
+    def merges(self) -> bool:
+        """Whether following means merging with another record, merged_id."""
+        return self.outcome in MERGE_OUTCOMES
+
+    @property
+    def closes(self) -> bool:
+        """Whether OSM marks the place itself closed: a lifecycle prefix on a main tag, not only on its name."""
+        return self.outcome == "closed_in_osm" and any(
+            k[len(p):] in MAIN_KEYS for k in (self.tags or {}) for p in LIFECYCLE_PREFIXES if k.startswith(p)
+        )
+
+
+MERGE_OUTCOMES = ("merged", "same_place")
 
 
 def relink(record: dict, new: tuple[str, int]) -> dict:
@@ -442,11 +468,20 @@ def resolve(
             outcome, changeset = said.get(record["id"], ("not_looked_up", None))
             out.append(Resolution(record["id"], key_of(record["osm"]), outcome, changeset=changeset))
 
+    # Rule 4: a record whose object a mapper deleted or retagged, and another record that maps the same place.
+    for res in [r for r in out if r.outcome in ("deleted", "retagged")]:
+        other = same_place(places[res.record_id], live, in_extract, geometry)
+        if other is not None:
+            out.remove(res)
+            proposed[res.record_id] = Resolution(
+                res.record_id, res.old, "same_place", new=key_of(other["osm"]), changeset=res.changeset, merged_id=other["id"]
+            )
+
     # An object is followed by one record. A merge claims the record it merges with, and only once.
     claims: dict[object, list[str]] = {}
 
     def claim(res: Resolution):
-        return ("record", res.merged_id) if res.outcome == "merged" else res.new
+        return ("record", res.merged_id) if res.merges else res.new
 
     for res in proposed.values():
         claims.setdefault(claim(res), []).append(res.record_id)
@@ -456,6 +491,29 @@ def resolve(
         else:
             out.append(Resolution(res.record_id, res.old, "unclear", changeset=res.changeset))
     return sorted(out, key=lambda r: r.old)
+
+
+def same_place(record: dict, live: list[dict], in_extract: dict, geometry: Geometry) -> dict | None:
+    """The one other open record that maps record's place (rule 4), or None."""
+    found = []
+    for other in live:
+        if other["id"] == record["id"] or other.get("status") != "open" or other.get("kind") != record.get("kind"):
+            continue
+        osm = other.get("osm")
+        if not osm or key_of(osm) not in in_extract or not mergeable(record, other):
+            continue
+        if not tidy_name(record.get("name")) and not tidy_name(other.get("name")):
+            limit = SAME_PLACE_UNNAMED_MAX_M
+        elif names_match(record.get("name"), other.get("name")):
+            limit = SAME_PLACE_MAX_M
+        else:
+            continue
+        if abs(other["location"]["lat"] - record["location"]["lat"]) > 0.01:
+            continue  # about 1 km: too far to judge
+        verdict = judge(record, in_extract[key_of(osm)], geometry, limit)
+        if not verdict.separate and verdict.gap_m <= limit:
+            found.append(other)
+    return found[0] if len(found) == 1 else None
 
 
 def tuple_of(text: str) -> tuple[str, int]:
