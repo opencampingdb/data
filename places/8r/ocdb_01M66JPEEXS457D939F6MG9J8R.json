@@ -1,10 +1,16 @@
 {
+  "fact_dates": {
+    "phone": "2026-12-01T00:00:00Z",
+    "website": "2026-11-15T00:00:00Z"
+  },
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "website": "overture"
   },
   "facts": {
     "lga": {
@@ -28,7 +34,9 @@
       "distance_m": 120,
       "name": "Bunyip Brook",
       "osm_id": 193407961
-    }
+    },
+    "phone": "+61755749066",
+    "website": "https://map.bp.com/en-AU/AU/gas-station/nerang/bp-highland-park/7044"
   },
   "group": "services",
   "id": "ocdb_01M66JPEEXS457D939F6MG9J8R",
@@ -37,6 +45,12 @@
     "lat": -28.013206,
     "lon": 153.335872
   },
+  "merged_osm": [
+    {
+      "id": 1495964045,
+      "type": "way"
+    }
+  ],
   "name": "BP Highland Park",
   "osm": {
     "id": 8766446291,
@@ -46,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-09T23:40:36Z"
 }

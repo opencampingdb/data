@@ -1,10 +1,14 @@
 {
+  "fact_dates": {
+    "pets": "2024-01-01T00:00:00Z"
+  },
   "fact_sources": {
     "caravans": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
+    "pets": "community_report",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
@@ -23,6 +27,7 @@
       "osm_id": 536319772,
       "type": "village"
     },
+    "pets": "yes",
     "showers": false,
     "tents": true,
     "toilets": true
@@ -34,6 +39,12 @@
     "lat": -37.925613,
     "lon": 141.284034
   },
+  "merged_osm": [
+    {
+      "id": 1808391841,
+      "type": "node"
+    }
+  ],
   "name": "Dartmoor - Fort O'Hare Tourist Camping Reserve",
   "osm": {
     "id": 47012159,
@@ -43,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-09T23:37:47Z"
 }
