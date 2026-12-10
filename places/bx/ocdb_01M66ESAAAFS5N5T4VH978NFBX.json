@@ -1,10 +1,13 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -19,7 +22,8 @@
       "name": "Black Range Scenic Reserve",
       "osm_id": 9261849,
       "osm_type": "relation"
-    }
+    },
+    "toilet_type": "pit"
   },
   "group": "utility",
   "id": "ocdb_01M66ESAAAFS5N5T4VH978NFBX",
@@ -31,11 +35,11 @@
   "name": null,
   "osm": {
     "id": 2271354870,
-    "timestamp": "2013-04-18T06:49:04Z",
+    "timestamp": "2026-12-09T02:56:12Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-10T02:24:19Z"
 }
