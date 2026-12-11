@@ -90,7 +90,7 @@ def test_house_numbers_compare_as_g_naf_holds_them(given, expected):
 
 @pytest.mark.parametrize("given,expected", [
     ("STANHOPE GARDENS", "Stanhope Gardens"), ("MCKINNON", "McKinnon"), ("O'CONNOR", "O'Connor"),
-    ("BUNDABERG WEST", "Bundaberg West"), ("KINGS-CROSS", "Kings-Cross"),
+    ("BUNDABERG WEST", "Bundaberg West"), ("MOUNT KURING-GAI", "Mount Kuring-gai"), ("VALE OF CLWYDD", "Vale of Clwydd"),
 ])
 def test_g_naf_locality_names_come_out_in_title_case(given, expected):
     assert locality_name(given) == expected
@@ -259,7 +259,7 @@ def test_the_import_takes_the_g_naf_suburb_for_an_overture_address():
 def test_a_corrected_suburb_is_no_change_the_next_month():
     first = import_with([place()], [overture_row()], {KEY: [a(lat=-35.0, lon=145.0)]}).records[place()["id"]]
     second = import_with([first], [overture_row()], {KEY: [a(lat=-35.0, lon=145.0)]})
-    assert second.records == {} and second.fills == []
+    assert second.records == {} and second.fills == [] and second.suburbs == []
 
 
 def test_without_g_naf_the_import_keeps_overtures_suburb_and_checks_nothing():

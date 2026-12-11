@@ -235,7 +235,9 @@ def import_overture(
         if found and "address" in values:
             fixed = corrected_address(values["address"], found)
             if fixed:
-                result.suburbs.append({"place": place_id, "previous": values["address"].get("suburb"), "suburb": fixed["suburb"]})
+                # Listed only when it changes the record: Overture keeps sending the old suburb each month.
+                if fixed != ((record or {}).get("facts") or {}).get("address"):
+                    result.suburbs.append({"place": place_id, "previous": values["address"].get("suburb"), "suburb": fixed["suburb"]})
                 values["address"] = fixed
         if row:
             result.differs.extend(

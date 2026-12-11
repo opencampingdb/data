@@ -69,13 +69,20 @@ def address_key(address: dict | None) -> tuple[str, str, str] | None:
     return (address["state"], gnaf.street_key(address["street"]), number) if number else None
 
 
+SMALL_WORDS = frozenset({"of", "and"})
+
+
 def locality_name(name: str) -> str:
-    """A G-NAF locality name (upper case) in title case: STANHOPE GARDENS -> Stanhope Gardens, MCKINNON -> McKinnon."""
-    def word(w: str) -> str:
-        w = "-".join(p[:1].upper() + p[1:] for p in w.lower().split("-"))
+    """A G-NAF locality name (upper case) in title case: STANHOPE GARDENS -> Stanhope Gardens, MCKINNON -> McKinnon,
+    VALE OF CLWYDD -> Vale of Clwydd, MOUNT KURING-GAI -> Mount Kuring-gai (as Australian place names are written)."""
+    def word(w: str, first: bool) -> str:
+        w = w.lower()
+        if not first and w in SMALL_WORDS:
+            return w
+        w = w[:1].upper() + w[1:]
         w = re.sub(r"'([a-z])", lambda m: "'" + m.group(1).upper(), w)
         return w[:2] + w[2:3].upper() + w[3:] if w.startswith("Mc") and len(w) > 3 else w
-    return " ".join(word(w) for w in name.split())
+    return " ".join(word(w, i == 0) for i, w in enumerate(name.split()))
 
 
 @dataclass(frozen=True)
