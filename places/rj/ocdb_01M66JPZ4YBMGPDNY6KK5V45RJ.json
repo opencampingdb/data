@@ -1,28 +1,32 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
-    "facebook": "2026-11-15T00:00:00Z",
-    "phone": "2026-12-01T00:00:00Z",
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
-    "facebook": "overture",
+    "address": "osm",
+    "facebook": "osm",
+    "fuels": "osm",
+    "instagram": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "phone": "overture",
+    "phone": "osm",
+    "toilets": "osm",
     "website": "overture"
   },
   "facts": {
     "address": {
       "housenumber": "1274",
-      "postcode": "3757",
-      "state": "VIC",
-      "street": "Whittlesea-Yea Rd",
-      "suburb": "Kinglake West"
+      "street": "Whittlesea - Yea Road"
     },
-    "facebook": "https://www.facebook.com/106386398758489",
+    "facebook": "https://www.facebook.com/BPkinglakewest/",
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_95",
+      "unleaded_98"
+    ],
+    "instagram": "https://www.instagram.com/bpkinglakewest/",
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -34,27 +38,28 @@
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 90,
+      "distance_m": 100,
       "name": "Whittlesea - Yea Road"
     },
-    "phone": "+61357861171",
+    "phone": "+61 3 5786 1171",
+    "toilets": true,
     "website": "http://www.kinglakes.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPZ4YBMGPDNY6KK5V45RJ",
   "kind": "fuel",
   "location": {
-    "lat": -37.474709,
-    "lon": 145.238557
+    "lat": -37.474746,
+    "lon": 145.238628
   },
-  "name": "Shell",
+  "name": "BP Kinglake West",
   "osm": {
     "id": 1308380193,
-    "timestamp": "2024-08-17T03:58:29Z",
+    "timestamp": "2026-12-10T02:33:37Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-11T02:16:20Z"
 }

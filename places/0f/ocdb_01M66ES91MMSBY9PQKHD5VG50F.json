@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "booking_required": "osm",
+    "caravans": "osm",
+    "dump_station": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "opening_hours": "osm",
+    "operator": "osm",
+    "protected_area": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm",
+    "website": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "booking_required": false,
+    "caravans": true,
+    "dump_station": false,
+    "fee": false,
     "lga": {
       "name": "Shire of Glenelg",
       "osm_id": 3357380
@@ -21,11 +36,18 @@
       "name": "Fitzroy River",
       "osm_id": 1360243662
     },
+    "opening_hours": "24/7",
+    "operator": "Parks Victoria",
     "protected_area": {
       "name": "Cobboboonee National Park",
       "osm_id": 9219877,
       "osm_type": "relation"
-    }
+    },
+    "showers": false,
+    "tents": true,
+    "toilets": true,
+    "website": "https://www.parks.vic.gov.au/places-to-see/sites/great-south-west-walk---cobboboonee-camping-area",
+    "wheelchair": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES91MMSBY9PQKHD5VG50F",
@@ -37,11 +59,11 @@
   "name": "Jackass Fern Gully Campground",
   "osm": {
     "id": 316599378,
-    "timestamp": "2026-08-16T12:10:40Z",
+    "timestamp": "2026-12-10T13:30:20Z",
     "type": "node",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-11T02:16:20Z"
 }
