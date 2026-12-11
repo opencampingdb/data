@@ -70,8 +70,8 @@ def address_key(address: dict | None) -> tuple[str, str, str] | None:
 
 
 SMALL_WORDS = frozenset({"of", "and"})
-# Hyphenated names written with a lower-case second part.
-HYPHENATED = {"kuring-gai": "Kuring-gai", "ku-ring-gai": "Ku-ring-gai"}
+# Names written with a lower-case letter after a hyphen or apostrophe.
+HYPHENATED = {"kuring-gai": "Kuring-gai", "ku-ring-gai": "Ku-ring-gai", "coot-tha": "Coot-tha", "k'gari": "K'gari"}
 
 
 def locality_name(name: str) -> str:
@@ -85,6 +85,7 @@ def locality_name(name: str) -> str:
         if w in HYPHENATED:
             return HYPHENATED[w]
         w = "-".join(p[:1].upper() + p[1:] for p in w.split("-"))
+        w = re.sub(r"([(.])([a-z])", lambda m: m.group(1) + m.group(2).upper(), w)
         w = re.sub(r"(?<![A-Za-z])([A-Za-z])'([a-z])", lambda m: m.group(1).upper() + "'" + m.group(2).upper(), w)
         return w[:2] + w[2:3].upper() + w[3:] if w.startswith("Mc") and len(w) > 3 else w
     return " ".join(word(w, i == 0) for i, w in enumerate(name.split()))

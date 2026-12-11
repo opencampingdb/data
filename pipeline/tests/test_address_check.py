@@ -93,6 +93,7 @@ def test_house_numbers_compare_as_g_naf_holds_them(given, expected):
     ("BUNDABERG WEST", "Bundaberg West"), ("MOUNT KURING-GAI", "Mount Kuring-gai"), ("VALE OF CLWYDD", "Vale of Clwydd"),
     ("BRIGHTON-LE-SANDS", "Brighton-Le-Sands"), ("DOUGLAS-DALY", "Douglas-Daly"), ("KU-RING-GAI CHASE", "Ku-ring-gai Chase"),
     ("CAMEL'S HUMP", "Camel's Hump"), ("STUN'SAIL BOOM", "Stun'sail Boom"), ("D'AGUILAR", "D'Aguilar"),
+    ("MOUNT COOT-THA", "Mount Coot-tha"), ("K'GARI", "K'gari"), ("ERNABELLA (PUKATJA)", "Ernabella (Pukatja)"), ("O.B. FLAT", "O.B. Flat"),
 ])
 def test_g_naf_locality_names_come_out_in_title_case(given, expected):
     assert locality_name(given) == expected
