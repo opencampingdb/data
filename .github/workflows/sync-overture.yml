@@ -12,9 +12,14 @@ name: Overture import
 #      the do-not-match list and approved candidates of the allowed tiers
 #      are published;
 #   3. the Overture pull (tools/overture-pull), DuckDB over the public bucket;
-#   4. the Overture importer (pipeline.overture), a changelog run when the
+#   4. the newest G-NAF zip from data.gov.au (pipeline.gnaf), for the
+#      address checks;
+#   5. the Overture importer (pipeline.overture), a changelog run when the
 #      applied release is the one just before this one, with the geometry
-#      sidecar from the Geofabrik extract for outlines;
+#      sidecar from the Geofabrik extract for outlines and the G-NAF zip: an
+#      Overture address takes the suburb G-NAF names for it, and locations
+#      from Overture far from their address are listed in
+#      overture/pin_checks.ndjson (pipeline.address_check);
 # then records the release in overture/release.json and opens or updates one
 # pull request from the overture-sync branch. Auto-merge is turned on only
 # for gap fills under the OSM sync's limit (AUTO_MERGE_BELOW_PERCENT in
@@ -180,6 +185,16 @@ jobs:
           RELEASE: ${{ steps.plan.outputs.release }}
         run: python tools/overture-pull/pull.py "$RELEASE" "$RUNNER_TEMP/overture.ndjson"
 
+      - name: Download G-NAF
+        if: steps.plan.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors \
+            -o "$RUNNER_TEMP/gnaf-package.json" "https://data.gov.au/data/api/3/action/package_show?id=19432f89-dc3a-4ef3-b943-5326ef1dbecc"
+          url="$(python -m pipeline.gnaf url "$RUNNER_TEMP/gnaf-package.json")"
+          echo "G-NAF: $url"
+          curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors -o "$RUNNER_TEMP/gnaf.zip" "$url"
+
       - name: Import into places/
         if: steps.plan.outputs.skip != 'true'
         env:
@@ -195,7 +210,9 @@ jobs:
             --geometry "$RUNNER_TEMP/geometry.ndjson" "${changelog[@]}" \
             --report "$RUNNER_TEMP/overture-report.md" \
             --summary "$RUNNER_TEMP/overture-summary.json" \
-            --candidates overture/candidates.ndjson
+            --candidates overture/candidates.ndjson \
+            --gnaf "$RUNNER_TEMP/gnaf.zip"
+          rm -f "$RUNNER_TEMP/gnaf.zip"
           python -m pipeline.overture_run applied "$RELEASE" --root .
 
       - name: Write the PR body

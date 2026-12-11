@@ -85,3 +85,23 @@ https://opensource.foursquare.com/places-notice-txt/ on 15 November 2026:
     See the License for the specific language governing permissions and limitations under the License.
 
     We also encourage you to join our Placemaker community where you can contribute and provide suggestions to improve the accuracy of the Data for future releases for yourself and others.
+
+G-NAF
+
+The suburbs of addresses whose fact source is "overture" are corrected from,
+and the locations of places whose location came from Overture are checked
+against, the Geocoded National Address File (G-NAF):
+
+    Incorporates or developed using G-NAF © Geoscape Australia licensed by
+    the Commonwealth of Australia under the Open Geo-coded National Address
+    File (G-NAF) End User Licence Agreement.
+
+The licence is at
+https://data.gov.au/data/dataset/19432f89-dc3a-4ef3-b943-5326ef1dbecc/resource/09f74802-08b1-4214-a6ea-3591b2753d30/download/20160226-eula-open-g-naf.pdf
+and the dataset at https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf.
+It is CC BY 4.0 with one restriction, which binds everyone who uses G-NAF
+material: it must not be used to generate an address or compile addresses for
+sending mail unless each address has been verified as able to receive mail
+from a source other than G-NAF. Open Camping DB changed the material: it took
+only locality names, written in title case, and points, used to measure
+distances. G-NAF is provided as is, without warranties of any kind.
