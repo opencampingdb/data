@@ -1,6 +1,37 @@
 {
-  "fact_sources": {},
-  "facts": {},
+  "fact_sources": {
+    "address": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_major_road": "osm",
+    "operator": "osm"
+  },
+  "facts": {
+    "address": {
+      "housenumber": "138",
+      "state": "NSW",
+      "street": "Dubbo Street",
+      "suburb": "Warren"
+    },
+    "lga": {
+      "name": "Warren Shire Council",
+      "osm_id": 6100934
+    },
+    "locality": {
+      "distance_m": 70,
+      "name": "Warren",
+      "osm_id": 2039721972,
+      "type": "town"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 1620
+    },
+    "nearest_major_road": {
+      "distance_m": 60
+    },
+    "operator": "L & K Trudgett"
+  },
   "group": "services",
   "id": "ocdb_01M6F3GW3QFRD02JV6T91AS7EX",
   "kind": "food_and_drink",
@@ -11,11 +42,11 @@
   "name": "Clubhouse Hotel",
   "osm": {
     "id": 4403594661,
-    "timestamp": "2025-04-21T06:33:04Z",
+    "timestamp": "2026-11-03T05:43:05Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-02T21:44:17Z"
+  "updated": "2026-12-11T02:16:20Z"
 }

@@ -1,8 +1,40 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "facebook": "osm",
+    "fuels": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_major_road": "osm",
     "phone": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "11530",
+      "postcode": "2379",
+      "state": "NSW",
+      "street": "Black Stump Way",
+      "suburb": "Mullaley"
+    },
+    "facebook": "https://www.facebook.com/TheMullaleyHotel/",
+    "fuels": [
+      "diesel",
+      "unleaded_91"
+    ],
+    "lga": {
+      "name": "Gunnedah Shire Council",
+      "osm_id": 6389934
+    },
+    "locality": {
+      "distance_m": 600,
+      "name": "Mullaley",
+      "osm_id": 1561495065,
+      "type": "village"
+    },
+    "nearest_major_road": {
+      "distance_m": 40,
+      "name": "Black Stump Way"
+    },
     "phone": "+61 2 6743 7820"
   },
   "group": "services",
@@ -15,10 +47,11 @@
   "name": "Mullaley Roadhouse",
   "osm": {
     "id": 1590650675,
+    "timestamp": "2026-10-29T21:40:28Z",
     "type": "node",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-10-30T14:16:00Z"
+  "updated": "2026-12-11T02:16:20Z"
 }

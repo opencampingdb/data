@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "bbq": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
+    "picnic_tables": "osm",
     "protected_area": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "bbq": true,
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -24,6 +27,7 @@
       "osm_id": 824452673
     },
     "operator": "Parks Victoria",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Creswick Regional Park",
       "osm_id": 20171453,
@@ -47,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-11T02:16:20Z"
 }

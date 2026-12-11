@@ -8,7 +8,10 @@
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_waterway": "osm",
     "pets": "community_report",
+    "picnic_tables": "osm",
+    "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm"
@@ -27,7 +30,18 @@
       "osm_id": 536319772,
       "type": "village"
     },
+    "nearest_waterway": {
+      "distance_m": 100,
+      "name": "Glenelg River",
+      "osm_id": 285171653
+    },
     "pets": "yes",
+    "picnic_tables": true,
+    "protected_area": {
+      "name": "Glenelg River Heritage River",
+      "osm_id": 16348426,
+      "osm_type": "relation"
+    },
     "showers": false,
     "tents": true,
     "toilets": true
@@ -45,14 +59,14 @@
       "type": "node"
     }
   ],
-  "name": "Dartmoor - Fort O'Hare Tourist Camping Reserve",
+  "name": "Fort O'Hare Picnic Area & Tourist Camping Reserve",
   "osm": {
     "id": 47012159,
-    "timestamp": "2026-11-12T03:34:54Z",
+    "timestamp": "2026-11-14T22:13:42Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:37:47Z"
+  "updated": "2026-12-11T02:16:20Z"
 }
