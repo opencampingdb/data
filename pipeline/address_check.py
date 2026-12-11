@@ -70,17 +70,22 @@ def address_key(address: dict | None) -> tuple[str, str, str] | None:
 
 
 SMALL_WORDS = frozenset({"of", "and"})
+# Hyphenated names written with a lower-case second part.
+HYPHENATED = {"kuring-gai": "Kuring-gai", "ku-ring-gai": "Ku-ring-gai"}
 
 
 def locality_name(name: str) -> str:
     """A G-NAF locality name (upper case) in title case: STANHOPE GARDENS -> Stanhope Gardens, MCKINNON -> McKinnon,
-    VALE OF CLWYDD -> Vale of Clwydd, MOUNT KURING-GAI -> Mount Kuring-gai (as Australian place names are written)."""
+    VALE OF CLWYDD -> Vale of Clwydd, BRIGHTON-LE-SANDS -> Brighton-Le-Sands, MOUNT KURING-GAI -> Mount Kuring-gai,
+    O'CONNOR -> O'Connor, CAMEL'S HUMP -> Camel's Hump (as Australian place names are written)."""
     def word(w: str, first: bool) -> str:
         w = w.lower()
         if not first and w in SMALL_WORDS:
             return w
-        w = w[:1].upper() + w[1:]
-        w = re.sub(r"'([a-z])", lambda m: "'" + m.group(1).upper(), w)
+        if w in HYPHENATED:
+            return HYPHENATED[w]
+        w = "-".join(p[:1].upper() + p[1:] for p in w.split("-"))
+        w = re.sub(r"(?<![A-Za-z])([A-Za-z])'([a-z])", lambda m: m.group(1).upper() + "'" + m.group(2).upper(), w)
         return w[:2] + w[2:3].upper() + w[3:] if w.startswith("Mc") and len(w) > 3 else w
     return " ".join(word(w, i == 0) for i, w in enumerate(name.split()))
 

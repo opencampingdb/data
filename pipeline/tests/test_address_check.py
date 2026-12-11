@@ -91,6 +91,8 @@ def test_house_numbers_compare_as_g_naf_holds_them(given, expected):
 @pytest.mark.parametrize("given,expected", [
     ("STANHOPE GARDENS", "Stanhope Gardens"), ("MCKINNON", "McKinnon"), ("O'CONNOR", "O'Connor"),
     ("BUNDABERG WEST", "Bundaberg West"), ("MOUNT KURING-GAI", "Mount Kuring-gai"), ("VALE OF CLWYDD", "Vale of Clwydd"),
+    ("BRIGHTON-LE-SANDS", "Brighton-Le-Sands"), ("DOUGLAS-DALY", "Douglas-Daly"), ("KU-RING-GAI CHASE", "Ku-ring-gai Chase"),
+    ("CAMEL'S HUMP", "Camel's Hump"), ("STUN'SAIL BOOM", "Stun'sail Boom"), ("D'AGUILAR", "D'Aguilar"),
 ])
 def test_g_naf_locality_names_come_out_in_title_case(given, expected):
     assert locality_name(given) == expected
