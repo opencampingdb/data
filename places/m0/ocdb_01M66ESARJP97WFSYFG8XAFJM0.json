@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -25,7 +28,8 @@
       "name": "Creswick Regional Park",
       "osm_id": 20171453,
       "osm_type": "relation"
-    }
+    },
+    "toilet_type": "pit"
   },
   "group": "utility",
   "id": "ocdb_01M66ESARJP97WFSYFG8XAFJM0",
@@ -37,11 +41,11 @@
   "name": null,
   "osm": {
     "id": 3436567736,
-    "timestamp": "2015-04-04T06:39:57Z",
+    "timestamp": "2026-12-10T13:55:21Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-11T02:16:20Z"
 }

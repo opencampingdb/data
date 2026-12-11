@@ -1,6 +1,25 @@
 {
-  "fact_sources": {},
-  "facts": {},
+  "fact_sources": {
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_major_road": "osm"
+  },
+  "facts": {
+    "lga": {
+      "name": "Gunnedah Shire Council",
+      "osm_id": 6389934
+    },
+    "locality": {
+      "distance_m": 600,
+      "name": "Gunnedah",
+      "osm_id": 1830384526,
+      "type": "town"
+    },
+    "nearest_major_road": {
+      "distance_m": 20,
+      "name": "Abbott Street"
+    }
+  },
   "group": "services",
   "id": "ocdb_01M66JNZC1G01XM57G0GKRPCXS",
   "kind": "fuel",
@@ -8,13 +27,14 @@
     "lat": -30.980096,
     "lon": 150.256088
   },
-  "name": "Ampol",
+  "name": "Ampol Foodary",
   "osm": {
     "id": 634967526,
+    "timestamp": "2026-10-29T21:40:28Z",
     "type": "node",
-    "version": 11
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-10-30T14:16:00Z"
+  "updated": "2026-12-11T02:16:20Z"
 }
