@@ -114,6 +114,11 @@ Facts sourced from Overture Maps places come from sources under the
 (Foursquare) and CC0 1.0. [NOTICE](NOTICE) lists them with their notices. Each
 release ships the licence texts and NOTICE beside the data files.
 
+The suburbs of addresses from Overture are checked and corrected against
+G-NAF, © Geoscape Australia, under the Open G-NAF End User Licence Agreement
+(CC BY 4.0 with a restriction on using it to compile addresses for sending
+mail). [NOTICE](NOTICE) has the attribution.
+
 In short: you may use, share and adapt the data, including commercially, if
 you show the attribution below, and if you publicly use or share an adapted
 database you offer it under the ODbL too. The licence text is what binds.

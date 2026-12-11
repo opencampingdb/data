@@ -25,8 +25,20 @@ import sys
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Iterable
+from typing import Callable, Iterable
 
+from . import gnaf as gnaf_file
+from .address_check import (
+    OVERTURE,
+    corrected_address,
+    overture_address,
+    pin_check,
+    pin_checks,
+    render_pin_checks,
+    render_suburbs,
+    wanted_keys,
+    write_pin_checks,
+)
 from .common import dump_line, dump_record, load_places, place_path, write_text
 from .geometry import Geometry, load_geometry
 from .overture_candidates import TIERS, find_candidates, without_shared_pages
@@ -77,6 +89,11 @@ class ImportResult:
     match, a wide match or a name source in this run. twins: places whose wide
     match is the Overture place a published candidate came from, {place,
     candidate}, for a person to merge (pipeline.merge, keeping the place).
+    suburbs: the Overture addresses whose suburb G-NAF corrected ({place,
+    previous, suburb}). pin_checks: with G-NAF, the locations from Overture
+    more than address_check.PIN_AGREES_M from their address
+    (address_check.pin_checks), and pin_checked how many could be checked;
+    None without G-NAF.
     """
 
     release: str
@@ -93,6 +110,9 @@ class ImportResult:
     wide_matches: int = 0
     name_sources: int = 0
     twins: list[dict] = field(default_factory=list)
+    suburbs: list[dict] = field(default_factory=list)
+    pin_checks: list[dict] | None = None
+    pin_checked: int = 0
 
 
 def import_overture(
@@ -104,6 +124,7 @@ def import_overture(
     now: str,
     geometry: Geometry | None = None,
     changelog_only: bool = False,
+    gnaf: Callable[[set], dict] | None = None,
 ) -> ImportResult:
     """Match places to Overture places and work out the gap fills.
 
@@ -115,6 +136,11 @@ def import_overture(
     keeps its values and link, unless overture/taken.json lists a value for
     it. A place with no link is matched only against
     Overture places the changelog lists as added or changed.
+
+    gnaf: a G-NAF lookup (pipeline.gnaf.lookup on a zip). With it, an
+    Overture address takes the suburb G-NAF names for it
+    (pipeline.address_check.corrected_address), and every location from
+    Overture is checked against its address (result.pin_checks).
     """
     geometry = geometry or Geometry()
     overture = read_overture(
@@ -192,9 +218,25 @@ def import_overture(
     candidate_rows = [entry["row"] for tier in TIERS for entry in found[tier]]
     shared = shared_pages([row for *_, row in checks] + unchecked + candidate_rows, lists, result)
     result.candidates = without_shared_pages(found, shared, overture.release, lists)
+    staged = []
     for place_id, record, base, row in checks:
         values = values_from(row, base, lists, shared) if row else {}
         values.update(taken_values(base, lists))
+        staged.append((place_id, record, base, row, values))
+    found = {}
+    if gnaf:
+        live = [r for r in places.values() if r.get("status") != "merged"]
+        found = gnaf(
+            wanted_keys(values.get("address") for *_, values in staged)
+            | wanted_keys(overture_address(r) for r in live)
+            | wanted_keys((r.get("facts") or {}).get("address") for r in live if (r.get("fact_sources") or {}).get("location") == OVERTURE)
+        )
+    for place_id, record, base, row, values in staged:
+        if found and "address" in values:
+            fixed = corrected_address(values["address"], found)
+            if fixed:
+                result.suburbs.append({"place": place_id, "previous": values["address"].get("suburb"), "suburb": fixed["suburb"]})
+                values["address"] = fixed
         if row:
             result.differs.extend(
                 d for d in differences(base, row, lists, shared) if (place_id, d["key"]) not in lists.taken
@@ -213,6 +255,10 @@ def import_overture(
             # that day keeps its later time.
             new["updated"] = max(now, record.get("updated") or now)
             result.records[place_id] = new
+    if gnaf:
+        final = {pid: r for pid, r in {**places, **result.records}.items() if r.get("status") != "merged"}
+        result.pin_checked = sum(1 for r in final.values() if pin_check(r, found))
+        result.pin_checks = pin_checks(final, found)
     return result
 
 
@@ -278,6 +324,7 @@ def summary_of(result: ImportResult, places: dict[str, dict]) -> dict:
         "matches": result.matches,
         "wide_matches": result.wide_matches,
         "twins": len(result.twins),
+        "suburbs": len(result.suburbs),
         "name_sources": result.name_sources,
         "links": len(result.links),
         "candidates": {tier: len(rows) for tier, rows in result.candidates.items()},
@@ -304,6 +351,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--summary", type=Path, help="also write counts as JSON here")
     parser.add_argument("--candidates", type=Path, help="also write the Overture candidates here, one line each, best tier first")
     parser.add_argument("--now", help="the run time, UTC (default: today at 00:00:00Z)")
+    parser.add_argument("--gnaf", type=Path, help="the G-NAF zip from data.gov.au: correct Overture suburbs and check Overture locations "
+                        "(pipeline.address_check)")
     args = parser.parse_args(argv)
 
     started = time.monotonic()
@@ -322,12 +371,17 @@ def main(argv: list[str] | None = None) -> int:
         now=now,
         geometry=load_geometry(args.geometry),
         changelog_only=args.changelog,
+        gnaf=(lambda keys: gnaf_file.lookup(args.gnaf, keys)) if args.gnaf else None,
     )
     for place_id, record in result.records.items():
         write_text(place_path(args.root, place_id), dump_record(record))
     write_links(args.root, result.links)
     summary = summary_of(result, places)
-    write_text(args.report, render_report(result, summary))
+    report = render_report(result, summary)
+    if result.pin_checks is not None:
+        write_pin_checks(args.root, result.pin_checks)
+        report += "\n" + render_suburbs(result.suburbs) + render_pin_checks(result.pin_checks, result.pin_checked)
+    write_text(args.report, report)
     if args.summary:
         write_text(args.summary, json.dumps(summary, indent=2, sort_keys=True) + "\n")
     if args.candidates:
