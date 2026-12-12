@@ -36,7 +36,9 @@ release and Tile upload (see "Geometry workflow").
 | MapRoulette | `python -m pipeline.maproulette extract.ndjson --root . --geometry geometry.ndjson --inbox <inbox> --report sync-report.md` | the extract, `places/` and the inbox's `applied/` folder | `maproulette/double_mapping.geojson`, `maproulette/traveller_reports.geojson`, `maproulette/out_of_spec.geojson`, a section of the sync report (the nightly sync workflow runs this after Sync). Values with the source `community_report`, and places whose name or location has it, are left out. So are values with the source `overture` and Overture candidates, and a task never shows a name from Overture. Report tasks need the evidence in `--inbox`, and without it the report file has no tasks. See [maproulette/README.md](../maproulette/README.md) |
 | Out of spec check | runs inside the MapRoulette step, with `npm ci --ignore-scripts` in `tools/oh-check` first | facts in `places/` whose source is `osm`, while the extract still has the same value | `maproulette/out_of_spec.geojson`: one task per place and tag whose value the tag's reference refuses, `opening_hours` read by opening_hours.js (node, `tools/oh-check`) as Australian, `phone` and `phone_2` against the international form (`+61 ...`), `charge` and `charge_conditional` against the Key:charge syntax. Style warnings and values that fail only for missing school holiday data make no task. Without node the file is left as it was and the sync report says why. See [pipeline/out_of_spec.py](out_of_spec.py) |
 | Overture pull | `python tools/overture-pull/pull.py <release> overture.ndjson`, after `pip install -r tools/overture-pull/requirements.txt` (DuckDB) | one Overture Maps release's places theme and places changelog, from the public bucket | the Overture extract (see "Overture extract"). Runs by hand or in the Overture workflow, never in tests |
-| Overture import | `python -m pipeline.overture overture.ndjson --root . --geometry geometry.ndjson [--changelog] [--report overture-report.md] [--summary overture-summary.json]` | the Overture extract, `places/`, the geometry sidecar, `overture/links.ndjson` and the kept lists in `overture/` | gap fills in `places/`, `overture/links.ndjson`, the report (see "Overture import") |
+| Overture import | `python -m pipeline.overture overture.ndjson --root . --geometry geometry.ndjson [--changelog] [--report overture-report.md] [--summary overture-summary.json] [--gnaf g-naf.zip]` | the Overture extract, `places/`, the geometry sidecar, `overture/links.ndjson`, the kept lists in `overture/` and the G-NAF zip | gap fills in `places/`, `overture/links.ndjson`, `overture/pin_checks.ndjson` with `--gnaf`, the report (see "Overture import") |
+| Address file | `python -m pipeline.addresses --gnaf g-naf.zip --localities DIR --root . [--geometry geometry.ndjson] [--report addresses.md]` | `places/`, the G-NAF zip, the nine state locality zips in DIR (`python -m pipeline.addresses urls` lists them) and the geometry sidecar for outlines | `addresses/gnaf.ndjson`, read by the release (see "Full addresses") |
+| Address check | `python -m pipeline.address_check --gnaf g-naf.zip --root . [--report address-check.md]` | `places/` and the G-NAF zip | corrected suburbs in `places/`, `overture/pin_checks.ndjson` (see "Address check") |
 | Overture run | `python -m pipeline.overture_run check --listing releases.xml --root . [--release R]`, `applied <release> --root .`, or `body --report overture-report.md --summary overture-summary.json --merges merges.json --out pr-body.md` | the bucket listing, `overture/release.json`, the import report and summary, the merges | the release to run and whether to skip, `overture/release.json`, the PR body and whether it merges itself (see "Monthly Overture workflow") |
 
 Tests: `python -m pytest`. The out of spec tests skip without
@@ -595,6 +597,50 @@ source has a value:
   post, photo, event, video, group or share link, or a short link, is not a
   page and gives nothing. A social link is never the website.
 
+**Address check.** With `--gnaf`, the import looks each Overture address
+up in G-NAF, Australia's Geocoded National Address File (`pipeline.gnaf`,
+`pipeline.address_check`). An address is looked up by state, street (types
+and suffixes spelt out, so "Majestic Dr" is "majestic drive") and house
+number (a single number with an optional letter, or "Lot N"; a range or a
+unit number is not looked up). The address's G-NAF point is the mean of its
+G-NAF addresses with the same postcode, leaving out units and levels when
+there is a street address. Addresses whose bounding box is more than 300 m
+across (`SPREAD_M`) are ambiguous and are used for nothing.
+
+- suburb: an Overture address with a postcode takes the suburb G-NAF names
+  for it, in title case, when its G-NAF addresses all lie in one suburb.
+  Overture often gives the nearest city ("Sydney" for an address in Stanhope
+  Gardens). The address keeps its fact source `overture`.
+- location: every live location whose fact source is `overture` (published
+  candidates) is measured against its address's G-NAF point. Those more
+  than 150 m away (`PIN_AGREES_M`) are written to
+  `overture/pin_checks.ndjson`, one line each by place id, with the address,
+  the location, the G-NAF point and `distance_m` rounded to 10 m, and the
+  report lists those more than 1 km away. No location is moved: G-NAF puts
+  a rural property or a large park at the middle of its land parcel, which
+  can be well away from the camp or the entrance, so a person decides.
+
+`python -m pipeline.address_check` runs the same check over `places/` as it
+is, outside the monthly import.
+
+**Full addresses.** After the import, the monthly run writes
+`addresses/gnaf.ndjson` (`pipeline.addresses`): for each live place, the
+suburb and state of the Geoscape suburb or locality its location lies in,
+the postcode of that suburb's G-NAF street addresses (the nearest one's,
+when the suburb has more than one), and, where the place sits on exactly one
+G-NAF street address, its number and street. An area matches the one street
+address inside its outline. A place to stay, a service or an emergency place
+mapped as a point matches its nearest street address within 25 m
+(`POINT_MATCH_M`), when no other address lies within 10 m of that distance
+(`POINT_CLEAR_M`). Units and levels are left out, and a number is never
+guessed. The release completes each record's address from its line
+(`with_address`): the whole address with the source `gnaf` where the place
+has none, the official suburb, state and postcode on an Overture address
+on the matched street, and only the missing parts on any other. Each line
+holds the place's location when it was built, and a place that has moved
+more than 25 m since is left as it is until the next run. A `gnaf` address has no
+`fact_dates` entry, and none is ever stored in `places/`.
+
 **Shared pages.** A website or social page that Overture gives for more
 than 5 places in one run (`SHARED_PAGE_LIMIT` in
 `pipeline/overture_rules.py`), counting the places checked, the linked places
@@ -787,9 +833,13 @@ the third or fourth week.
    input of a run started by hand (`strong` for the first real run). Its
    `--summary` counts what was published, for the PR body.
 4. **The pull.** `tools/overture-pull/pull.py` writes the release's extract.
+   The run then downloads the newest G-NAF zip with GDA2020 points from
+   data.gov.au: `pipeline.gnaf url` picks it from the dataset's CKAN
+   `package_show` answer. G-NAF is published quarterly.
 5. **The import.** `pipeline.overture` writes the gap fills, the link file,
    the report, the summary and `overture/candidates.ndjson`, the candidates
-   the reviewer reads on the branch. The geometry sidecar
+   the reviewer reads on the branch, with `--gnaf` for the address check
+   and `overture/pin_checks.ndjson`. The geometry sidecar
    `pipeline.extract --geometry` builds from the Geofabrik extract gives the
    outlines. `pipeline.overture_run applied` then records the release in
    `overture/release.json`, so the release counts as applied once the PR

@@ -151,7 +151,7 @@ def test_database_tables_hold_the_release(releases, tmp_path):
     assert db["release"] == [(
         1, SECOND, "data-20261031T020000Z", "2026-10-31T02:00:00Z",
         manifest["format_version"], manifest["format_minor"], 3,
-        "ODbL-1.0", "© OpenStreetMap contributors, Open Camping DB",
+        "ODbL-1.0", "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia",
     )]
     con = apsw.Connection(str(tmp_path / "new.sqlite"))
     assert con.execute("PRAGMA user_version").get == 3

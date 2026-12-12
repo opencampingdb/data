@@ -61,7 +61,7 @@ GET https://github.com/opencampingdb/data/releases/latest/download/manifest.json
     }
   ],
   "licence": "ODbL-1.0",
-  "attribution": "© OpenStreetMap contributors, Open Camping DB"
+  "attribution": "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia"
 }
 ```
 
@@ -101,6 +101,15 @@ separately.
 
 What each format changed, newest first:
 
+- **13.6**: every place's `address` is completed from G-NAF and Geoscape's
+  suburb boundaries (see [facts](facts.md)). The source `gnaf` in `fact_sources`
+  marks an address taken wholly from G-NAF, and an address may now hold only
+  `suburb`, `state` and `postcode`, with no `street` or `place`, for a place
+  with no street address of its own. An app that expects only the sources of
+  format 13.5, or a street or place in every address, should treat `gnaf` as
+  an official source and show the address parts it has. Raised as a minor
+  change by decision, as 13.3 was
+  ([#349](https://github.com/opencampingdb/data/issues/349)).
 - **13.5**: the manifest's `database` and `changesets` entries carry
   `unpacked_bytes`, the file's size once gunzipped, and a changeset at least
   as large unpacked as the database is no longer listed (see [changesets](sqlite-and-changesets.md#changesets)). An app

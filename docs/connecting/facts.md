@@ -76,8 +76,9 @@ Some points to keep in mind:
   `contributed` (given directly to Open Camping DB under the ODbL), `owner`
   (the place's verified owner), `community_report` (anonymous community
   reports from public camping groups, imported by a person; see below),
-  `overture` (a gap fill from Overture Maps; see below) or
-  `rule` (set by a documented rule, not reported by anyone; see below). It may
+  `overture` (a gap fill from Overture Maps; see below),
+  `rule` (set by a documented rule, not reported by anyone; see below) or
+  `gnaf` (an address taken from official address data; see below). It may
   also have `name`, `location`, `kind`, `status` and `description` entries.
   When `name`, `location` or `kind` is missing, the name, position and kind
   come from OSM. A place with `osm: null` and `contributed` name and location
@@ -115,6 +116,24 @@ Some points to keep in mind:
   "usually": for example "Usually no dogs (national park)", never as a firm
   fact. A rule value has no `fact_dates` entry, and is never passed to
   OpenStreetMap. A report that confirms or corrects it is welcome (see [sending feedback](feedback.md)).
+- `address` is completed for every place in Australia from official data
+  published by Geoscape Australia: the suburb and state of the suburb or
+  locality the place lies in (Administrative Boundaries), and the postcode
+  from the street addresses of that suburb (G-NAF). A number and street come
+  from G-NAF only when the place sits on one street address: exactly one
+  inside its mapped outline, or, for a place to stay, a service or an
+  emergency place mapped as a point, one within 25 m with no other close by.
+  A number is never guessed, so a bush camp or a lookout has a suburb, state
+  and postcode only, with no `street` or `place`. A place with no address
+  gets the whole G-NAF address, with source `gnaf`. An address from Overture
+  on that street takes the official suburb, state and postcode. An address from any other
+  source, or from Overture on another street (its pin may be far from its
+  address), keeps its values: a missing suburb, state or postcode is filled
+  (state and postcode only when its suburb is the official one or missing),
+  and so is a missing number on the same street. Addresses are rebuilt
+  monthly, and a place that moves keeps only its own address until then.
+  A `gnaf` address has no `fact_dates` entry: it is reference data, not a
+  report of the place.
 - How fresh a place's information is: `osm.timestamp` is when its OSM object
   was last edited by anyone, in UTC. `fact_dates` gives, for each value that
   did not come from OSM (each `fact_sources` entry that is `feedback`,
@@ -450,7 +469,7 @@ this table and the schema differ.
 | `over_50s` | boolean | mapped | min_age | Only guests 50 and older. |
 | `nudist` | boolean | mapped | nudism | A nudist place (OSM nudism=yes/designated). |
 | `brand` | `"aspen"`, `"big4"`, `"discovery"`, `"family_parks"`, `"gday"`, `"ingenia"`, `"kui"`, `"nrma"`, `"reflections"`, `"tawk"`, `"yha"`, `"acc"` | mapped | brand | The park chain or club the place belongs to (OSM brand=\*). |
-| `address` | object | mapped | addr:\* | The street address (OSM addr:\*). state is an abbreviation, postcode four digits. Has a street or, for a rural address, a place. |
+| `address` | object | mapped | addr:\* | The street address (OSM addr:\*). state is an abbreviation, postcode four digits. Has a street or, for a rural address, a place. A released address may hold only suburb, state and postcode, for a place with no street address of its own (pipeline.addresses). |
 | `email` | string | mapped | email; contact:email |  |
 | `phone_2` | string | mapped | phone; contact:phone (second value) | A second phone number (the second value of OSM phone, then contact:phone). |
 | `facebook` | string | mapped | contact:facebook | The place's Facebook page, https only (OSM contact:facebook). |

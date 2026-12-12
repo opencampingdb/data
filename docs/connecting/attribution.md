@@ -9,7 +9,7 @@ Every screen that shows this data, including a map, a list or a place page,
 must show:
 
 ```
-© OpenStreetMap contributors, Open Camping DB
+© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
 The manifest's `attribution` field and the `attribution` column of the
