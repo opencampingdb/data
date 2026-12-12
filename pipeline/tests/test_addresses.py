@@ -87,7 +87,7 @@ def test_house_numbers(row, expected):
 
 def test_suburb_state_and_postcode_come_from_the_boundary_and_g_naf():
     entry = address_entry(place(group="attraction"), localities(), found((LAT, LON + 0.01, "9", "Example Road", "L2", "2999")), Geometry())
-    assert entry == {"place": "ocdb_1", "suburb": "Exampleton", "state": "NSW", "postcode": "2999"}
+    assert entry == {"place": "ocdb_1", "lat": LAT, "lon": LON, "suburb": "Exampleton", "state": "NSW", "postcode": "2999"}
 
 
 def test_a_place_outside_every_suburb_gets_no_entry():
@@ -163,7 +163,7 @@ def test_build_skips_merged_places_and_sorts_by_id():
 # ------------------------------------------------------------ the release
 
 
-ENTRY = {"place": "ocdb_1", "suburb": "Kirra", "state": "QLD", "postcode": "4225", "housenumber": "10", "street": "Charlotte Street", "matched": "point"}
+ENTRY = {"place": "ocdb_1", "lat": LAT, "lon": LON, "suburb": "Kirra", "state": "QLD", "postcode": "4225", "housenumber": "10", "street": "Charlotte Street", "matched": "point"}
 
 
 def test_a_place_without_an_address_takes_the_whole_g_naf_one():
@@ -174,7 +174,7 @@ def test_a_place_without_an_address_takes_the_whole_g_naf_one():
 
 
 def test_a_suburb_only_entry_gives_a_suburb_only_address():
-    entry = {"place": "ocdb_1", "suburb": "Exampleton", "state": "NSW", "postcode": "2999"}
+    entry = {"place": "ocdb_1", "lat": LAT, "lon": LON, "suburb": "Exampleton", "state": "NSW", "postcode": "2999"}
     assert with_address(place(), entry)["facts"]["address"] == {"suburb": "Exampleton", "state": "NSW", "postcode": "2999"}
 
 
@@ -185,6 +185,23 @@ def test_an_overture_address_takes_the_official_suburb_state_and_postcode():
     assert released["facts"]["address"] == {"housenumber": "10", "street": "Charlotte St", "suburb": "Kirra", "state": "QLD", "postcode": "4225"}
     assert released["fact_sources"]["address"] == OVERTURE
     assert released["fact_dates"] == {"address": "2026-12-01T00:00:00Z"}
+
+
+def test_an_overture_address_on_another_street_keeps_its_suburb():
+    address = {"housenumber": "443", "street": "Long Gully Road", "suburb": "Pomonal", "state": "VIC", "postcode": "3381"}
+    record = place(address=address, source=OVERTURE)
+    assert with_address(record, ENTRY) is record
+
+
+def test_an_overture_suburb_is_replaced_whole_even_without_a_postcode():
+    record = place(address={"street": "Charlotte St", "suburb": "Gold Coast", "state": "QLD", "postcode": "4217"}, source=OVERTURE)
+    entry = {k: v for k, v in ENTRY.items() if k != "postcode"}
+    assert with_address(record, entry)["facts"]["address"] == {"street": "Charlotte St", "suburb": "Kirra", "state": "QLD"}
+
+
+def test_a_place_that_moved_since_the_file_was_built_is_left_alone():
+    record = place(lat=LAT + 100 * M)
+    assert with_address(record, ENTRY) is record
 
 
 def test_an_osm_address_keeps_its_values_and_gains_the_missing_ones():
@@ -299,7 +316,7 @@ def test_the_command_writes_the_address_file(tmp_path):
     shapefile_zip(loc / "nsw_loc_gda2020.zip", "NSW", [("L1", "Octoville", OCTO), ("L2", "Exampleton", EXAMPLE)])
     assert addresses.main(["--gnaf", str(g_naf_zip(tmp_path / "g.zip")), "--localities", str(loc), "--root", str(root)]) == 0
     assert load_address_file(root) == {record["id"]: {
-        "place": record["id"], "suburb": "Exampleton", "state": "NSW", "postcode": "2999",
+        "place": record["id"], "lat": LAT, "lon": LON, "suburb": "Exampleton", "state": "NSW", "postcode": "2999",
         "housenumber": "9", "street": "Example Road", "matched": "point",
     }}
     assert (root / ADDRESS_FILE).read_text().endswith("\n")
@@ -324,15 +341,25 @@ def test_a_release_completes_addresses_and_passes_validation(repo, tmp_path):
     from pipeline.tests.test_osm_fact_dates import PLACE_ID, place as release_place, released, write
     from pipeline.validate import validate_release, validate_repo
 
-    write(repo, release_place())
+    record = release_place()
+    write(repo, record)
     (repo / ADDRESS_FILE).parent.mkdir(parents=True, exist_ok=True)
-    (repo / ADDRESS_FILE).write_text(dump_line({**ENTRY, "place": PLACE_ID}) + "\n", encoding="utf-8")
+    line = {**ENTRY, "place": PLACE_ID, **record["location"]}
+    (repo / ADDRESS_FILE).write_text(dump_line(line) + "\n", encoding="utf-8")
     record = next(r for r in released(repo, tmp_path) if r["id"] == PLACE_ID)
     assert record["facts"]["address"]["suburb"] == "Kirra"
     assert record["fact_sources"]["address"] == GNAF
     assert "address" not in record["fact_dates"]
     assert validate_release(tmp_path / "dist") == []
     assert validate_repo(repo) == []
+
+
+def test_places_files_never_hold_a_suburb_only_address(repo):
+    from pipeline.tests.test_osm_fact_dates import place as release_place, write
+    from pipeline.validate import validate_repo
+
+    write(repo, release_place(facts={"address": {"suburb": "Kirra"}}, sources={"address": "osm"}))
+    assert any("only a released address may hold a suburb alone" in error for error in validate_repo(repo))
 
 
 def test_places_files_never_hold_a_gnaf_address(repo):

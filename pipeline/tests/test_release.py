@@ -135,7 +135,7 @@ def test_release_ships_the_licence_texts_and_notice(repo, tmp_path):
     assert "Foursquare OS Places Notice" in notice
     assert "preserving the full content of this NOTICE.txt file" in notice
 
-    # The attribution line stays as it was.
+    # The attribution line credits OSM, Open Camping DB and Geoscape.
     assert manifest["attribution"] == "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia"
 
 

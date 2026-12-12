@@ -635,8 +635,10 @@ mapped as a point matches its nearest street address within 25 m
 (`POINT_CLEAR_M`). Units and levels are left out, and a number is never
 guessed. The release completes each record's address from its line
 (`with_address`): the whole address with the source `gnaf` where the place
-has none, the official suburb, state and postcode on an Overture address,
-and only the missing parts on any other. A `gnaf` address has no
+has none, the official suburb, state and postcode on an Overture address
+on the matched street, and only the missing parts on any other. Each line
+holds the place's location when it was built, and a place that has moved
+more than 25 m since is left as it is until the next run. A `gnaf` address has no
 `fact_dates` entry, and none is ever stored in `places/`.
 
 **Shared pages.** A website or social page that Overture gives for more

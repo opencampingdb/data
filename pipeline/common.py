@@ -144,7 +144,7 @@ ROOFED_KINDS = ("roofed_accommodation", "backpacker_hostel")
 
 # Sources whose values never go back to OSM, in any form: not as a
 # MapRoulette task, not as an OSM note.
-NOT_FOR_OSM = ("contributed", "community_report", "rule", "overture")
+NOT_FOR_OSM = ("contributed", "community_report", "rule", "overture", "gnaf")
 
 # The source of a fact the release sets by a documented rule
 # (schema/fact_rules.json). It is never stored in places/: only released

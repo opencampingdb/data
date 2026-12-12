@@ -217,6 +217,9 @@ def check_place_file(root: Path, path: Path, validator, now: str) -> tuple[dict 
             f"{where}: rule facts and fact_rules are set by the release from schema/fact_rules.json, "
             f"never stored in places/ (found {ruled or ['fact_rules']})"
         )
+    address = record["facts"].get("address")
+    if address and not address.get("street") and not address.get("place"):
+        errors.append(f"{where}: an address in places/ has a street or a place; only a released address may hold a suburb alone")
     if GNAF in record["fact_sources"].values():
         errors.append(f"{where}: gnaf addresses are completed by the release (pipeline.addresses), never stored in places/")
     if "label" in record:

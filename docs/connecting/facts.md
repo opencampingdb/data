@@ -126,9 +126,12 @@ Some points to keep in mind:
   A number is never guessed, so a bush camp or a lookout has a suburb, state
   and postcode only, with no `street` or `place`. A place with no address
   gets the whole G-NAF address, with source `gnaf`. An address from Overture
-  takes the official suburb, state and postcode. An address from any other
-  source keeps its values, and a missing suburb, state or postcode is filled
-  (state and postcode only when its suburb is the official one or missing).
+  on that street takes the official suburb, state and postcode. An address from any other
+  source, or from Overture on another street (its pin may be far from its
+  address), keeps its values: a missing suburb, state or postcode is filled
+  (state and postcode only when its suburb is the official one or missing),
+  and so is a missing number on the same street. Addresses are rebuilt
+  monthly, and a place that moves keeps only its own address until then.
   A `gnaf` address has no `fact_dates` entry: it is reference data, not a
   report of the place.
 - How fresh a place's information is: `osm.timestamp` is when its OSM object

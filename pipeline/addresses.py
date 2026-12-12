@@ -24,8 +24,11 @@ DIR holds the nine state locality zips (*_loc_gda2020.zip), which
 `python -m pipeline.addresses urls` lists from data.gov.au's package_search
 answer. Each line of the file:
 
-    {"place": id, "suburb": ..., "state": ..., "postcode": ...,
-     "housenumber": ..., "street": ..., "matched": "outline" | "point"}
+    {"place": id, "lat": ..., "lon": ..., "suburb": ..., "state": ...,
+     "postcode": ..., "housenumber": ..., "street": ...,
+     "matched": "outline" | "point"}
+
+with lat and lon the place's location when the line was built
 
 with postcode only when G-NAF knows one for the suburb, and housenumber,
 street and matched only when the place sits on one G-NAF address:
@@ -38,19 +41,23 @@ street and matched only when the place sits on one G-NAF address:
 
 A number is never guessed: a bush camp, a rest area or a lookout with no
 address of its own gets the suburb, state and postcode only. Units and
-levels (G-NAF's flat and level numbers) are left out, as are addresses
-without a number.
+levels (G-NAF's flat and level numbers) are left out, as are alias
+addresses and addresses without a number.
 
 The postcode is the one on the G-NAF street addresses of the place's suburb.
 A suburb with addresses under more than one postcode takes the postcode of
 the nearest of them within NEAR_CELLS, else its most common one (ties to the
 lowest).
 
-with_address() puts the file's answer into a released record:
+with_address() puts the file's answer into a released record, unless the
+place has moved more than POINT_MATCH_M since the line was built:
 
 - No address: the file's address, with the source gnaf.
-- An address from Overture: suburb, state and postcode become the file's.
-  Overture often gives the nearest city ("Gold Coast" for Kirra).
+- An address from Overture on the street of the G-NAF address the place
+  sits on: suburb, state and postcode become the file's. Overture often
+  gives the nearest city ("Gold Coast" for Kirra). An Overture address on
+  another street is treated as any other source below: its pin may be far
+  from its address, so the suburb at the pin is no evidence against it.
 - An address from any other source (osm, feedback, contributed, owner,
   community_report): its values stay. A missing suburb is filled. A missing
   state, postcode or number is filled only when the address has no suburb or
@@ -207,6 +214,13 @@ class Addresses:
         for c in cells_near(lat, lon):
             yield from self.grid.get(c, ())
 
+    def within(self, bounds: tuple[float, float, float, float]):
+        """Addresses in the cells covering (min lon, min lat, max lon, max lat)."""
+        (y0, x0), (y1, x1) = cell(bounds[1], bounds[0]), cell(bounds[3], bounds[2])
+        for cy in range(y0, y1 + 1):
+            for cx in range(x0, x1 + 1):
+                yield from self.grid.get((cy, cx), ())
+
 
 def _rows(archive: zipfile.ZipFile, state: str, table: str):
     suffix = f"/{state}_{table}_psv.psv"
@@ -243,7 +257,7 @@ def read_addresses(path: Path, wanted: set[tuple[int, int]]) -> Addresses:
                 if postcode:
                     found.postcodes[row["LOCALITY_PID"]][postcode] += 1
                 point = points.get(row["ADDRESS_DETAIL_PID"])
-                if point is None or row.get("FLAT_NUMBER") or row.get("LEVEL_NUMBER"):
+                if point is None or row.get("FLAT_NUMBER") or row.get("LEVEL_NUMBER") or row.get("ALIAS_PRINCIPAL") == "A":
                     continue
                 found.add(point[0], point[1], house_number(row), streets.get(row.get("STREET_LOCALITY_PID") or ""), row["LOCALITY_PID"], postcode)
     return found
@@ -274,8 +288,8 @@ def postcode_for(lat: float, lon: float, locality: str, addresses: Addresses) ->
 def street_address(record: dict, outline, addresses: Addresses) -> tuple[str, str, str] | None:
     """(housenumber, street, matched) of the one G-NAF street address the place sits on, or None."""
     lat, lon = record["location"]["lat"], record["location"]["lon"]
-    candidates = [i for i in addresses.near(lat, lon) if addresses.number[i] and addresses.street[i]]
     if outline is not None and outline.geom_type in ("Polygon", "MultiPolygon"):
+        candidates = [i for i in addresses.within(outline.bounds) if addresses.number[i] and addresses.street[i]]
         inside = {(addresses.number[i], addresses.street[i]) for i in candidates if outline.covers(Point(addresses.lon[i], addresses.lat[i]))}
         if len(inside) == 1:
             number, street = inside.pop()
@@ -283,6 +297,7 @@ def street_address(record: dict, outline, addresses: Addresses) -> tuple[str, st
         return None
     if record.get("group") not in POINT_GROUPS:
         return None
+    candidates = [i for i in addresses.near(lat, lon) if addresses.number[i] and addresses.street[i]]
     by_distance = sorted((metres(lat, lon, addresses.lat[i], addresses.lon[i]), addresses.number[i], addresses.street[i]) for i in candidates)
     if not by_distance or by_distance[0][0] > POINT_MATCH_M:
         return None
@@ -302,7 +317,7 @@ def address_entry(record: dict, localities: Localities, addresses: Addresses, ge
     if found is None or found[2] not in RELEASED_STATES:
         return None
     pid, name, state = found
-    entry = {"place": record["id"], "suburb": name, "state": state}
+    entry = {"place": record["id"], "lat": round(lat, 6), "lon": round(lon, 6), "suburb": name, "state": state}
     postcode = postcode_for(lat, lon, pid, addresses)
     if postcode:
         entry["postcode"] = postcode
@@ -326,11 +341,18 @@ def build(places: dict[str, dict], localities: Localities, addresses: Addresses,
     return lines
 
 
-def wanted_cells(places: dict[str, dict]) -> set[tuple[int, int]]:
+def wanted_cells(places: dict[str, dict], geometry: Geometry | None = None) -> set[tuple[int, int]]:
+    """The grid cells around every live place, and every cell its outline covers."""
     cells = set()
     for record in places.values():
         if record.get("status") != "merged" and record.get("location"):
             cells.update(cells_near(record["location"]["lat"], record["location"]["lon"]))
+            ref = osm_ref(record)
+            outline = geometry.areas.get(ref) if geometry and ref else None
+            if outline is not None:
+                b = outline.bounds
+                (y0, x0), (y1, x1) = cell(b[1], b[0]), cell(b[3], b[2])
+                cells.update((cy, cx) for cy in range(y0, y1 + 1) for cx in range(x0, x1 + 1))
     return cells
 
 
@@ -348,12 +370,27 @@ def load_address_file(root: Path) -> dict[str, dict]:
 AREA_PARTS = ("suburb", "state", "postcode")
 
 
+def moved(record: dict, entry: dict) -> bool:
+    """Whether the place moved more than POINT_MATCH_M since its address file line was built."""
+    if "lat" not in entry:
+        return True
+    location = record.get("location") or {}
+    if "lat" not in location:
+        return True
+    return metres(location["lat"], location["lon"], entry["lat"], entry["lon"]) > POINT_MATCH_M
+
+
+def same_street(address: dict, entry: dict) -> bool:
+    """Whether the address names the street of the G-NAF address the place sits on."""
+    return bool(address.get("street") and entry.get("street")) and street_key(address["street"]) == street_key(entry["street"])
+
+
 def with_address(record: dict, entry: dict | None) -> dict:
     """The record as released, its address completed from its address file line (see the module docstring).
 
     Returns a new record when the address changes, else the same record. The record passed in is not changed.
     """
-    if not entry:
+    if not entry or moved(record, entry):
         return record
     facts = record.get("facts") or {}
     sources = record.get("fact_sources") or {}
@@ -362,12 +399,9 @@ def with_address(record: dict, entry: dict | None) -> dict:
     if not address:
         new = {k: entry[k] for k in ("housenumber", "street", *AREA_PARTS) if entry.get(k)}
         source = GNAF
-    elif source == OVERTURE:
+    elif source == OVERTURE and same_street(address, entry):
         new = {k: v for k, v in address.items() if k not in AREA_PARTS}
         new.update({k: entry[k] for k in AREA_PARTS if entry.get(k)})
-        for k in AREA_PARTS:
-            if k not in new and address.get(k):
-                new[k] = address[k]
     else:
         new = dict(address)
         same_suburb = not address.get("suburb") or address["suburb"].casefold() == entry["suburb"].casefold()
@@ -376,7 +410,7 @@ def with_address(record: dict, entry: dict | None) -> dict:
         if same_suburb and entry.get("housenumber") and not new.get("housenumber") and not new.get("unit"):
             if not new.get("street") and not new.get("place"):
                 new["housenumber"], new["street"] = entry["housenumber"], entry["street"]
-            elif new.get("street") and street_key(new["street"]) == street_key(entry["street"]):
+            elif same_street(new, entry):
                 new["housenumber"] = entry["housenumber"]
         for k in ("state", "postcode"):
             if not new.get(k) and entry.get(k) and same_suburb:
@@ -453,8 +487,9 @@ def main(argv: list[str] | None = None) -> int:
     if not localities.info:
         print("no locality zips found", file=sys.stderr)
         return 1
-    addresses = read_addresses(args.gnaf, wanted_cells(places))
-    lines = build(places, localities, addresses, load_geometry(args.geometry))
+    geometry = load_geometry(args.geometry)
+    addresses = read_addresses(args.gnaf, wanted_cells(places, geometry))
+    lines = build(places, localities, addresses, geometry)
     path = args.root / ADDRESS_FILE
     path.parent.mkdir(parents=True, exist_ok=True)
     write_text(path, "".join(dump_line(line) + "\n" for line in lines))

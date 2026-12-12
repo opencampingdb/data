@@ -101,6 +101,7 @@ from .common import (
 # at least as large unpacked as the database is not listed (pipeline.database).
 # 13.6: every address is completed from G-NAF and the suburb boundaries (pipeline.addresses):
 # fact_sources may be gnaf, and an address may hold only suburb, state and postcode.
+# Raised as a minor change by decision (opencampingdb/data#349).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
 # existing field. Announce it in an issue first ("Format versions" in

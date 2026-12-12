@@ -217,8 +217,11 @@ jobs:
             --gnaf "$RUNNER_TEMP/gnaf.zip"
           python -m pipeline.overture_run applied "$RELEASE" --root .
 
+      # A failure here (data.gov.au down, a changed listing) keeps last month's
+      # address file and lets the Overture pull request go ahead.
       - name: Build the address file
         if: steps.plan.outputs.skip != 'true'
+        continue-on-error: true
         run: |
           set -euo pipefail
           curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors \
@@ -232,13 +235,14 @@ jobs:
               *_loc_gda2020.zip) ;;
               *) echo "unexpected locality zip name: $url" >&2; exit 1 ;;
             esac
-            curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors -o "$RUNNER_TEMP/localities/$name" "$url"
+            curl -fsSL --proto '=https' -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors -o "$RUNNER_TEMP/localities/$name" "$url"
           done < "$RUNNER_TEMP/locality-urls.txt"
+          test "$(find "$RUNNER_TEMP/localities" -name '*_loc_gda2020.zip' | wc -l)" -eq 9
           python -m pipeline.addresses --gnaf "$RUNNER_TEMP/gnaf.zip" --localities "$RUNNER_TEMP/localities" \
             --root . --geometry "$RUNNER_TEMP/geometry.ndjson" --report "$RUNNER_TEMP/addresses-report.md"
           printf '\n' >> "$RUNNER_TEMP/overture-report.md"
           cat "$RUNNER_TEMP/addresses-report.md" >> "$RUNNER_TEMP/overture-report.md"
-          rm -rf "$RUNNER_TEMP/gnaf.zip" "$RUNNER_TEMP/localities"
+          rm -rf "$RUNNER_TEMP/localities"
 
       - name: Write the PR body
         id: body
