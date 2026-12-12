@@ -220,6 +220,7 @@ jobs:
       # A failure here (data.gov.au down, a changed listing) keeps last month's
       # address file and lets the Overture pull request go ahead.
       - name: Build the address file
+        id: addresses
         if: steps.plan.outputs.skip != 'true'
         continue-on-error: true
         run: |
@@ -243,6 +244,11 @@ jobs:
           printf '\n' >> "$RUNNER_TEMP/overture-report.md"
           cat "$RUNNER_TEMP/addresses-report.md" >> "$RUNNER_TEMP/overture-report.md"
           rm -rf "$RUNNER_TEMP/localities"
+
+      - name: Note a failed address build
+        if: steps.plan.outputs.skip != 'true' && steps.addresses.outcome == 'failure'
+        run: |
+          printf '\n## Addresses\n\nThe address file could not be rebuilt this run (see the workflow log). addresses/gnaf.ndjson is last month'"'"'s.\n' >> "$RUNNER_TEMP/overture-report.md"
 
       - name: Write the PR body
         id: body

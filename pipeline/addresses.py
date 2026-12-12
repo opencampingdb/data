@@ -31,7 +31,8 @@ answer. Each line of the file:
 with lat and lon the place's location when the line was built
 
 with postcode only when G-NAF knows one for the suburb, and housenumber,
-street and matched only when the place sits on one G-NAF address:
+street and matched only when the place sits on one G-NAF address, whose
+own suburb and postcode then replace those of the outline the place lies in:
 
     outline  the place is an area (the geometry sidecar) and exactly one
              street address lies inside it
@@ -42,7 +43,8 @@ street and matched only when the place sits on one G-NAF address:
 A number is never guessed: a bush camp, a rest area or a lookout with no
 address of its own gets the suburb, state and postcode only. Units and
 levels (G-NAF's flat and level numbers) are left out, as are alias
-addresses and addresses without a number.
+addresses and addresses without a number. An ACT district, which overlaps
+the suburbs, is the suburb only of a place in no suburb.
 
 The postcode is the one on the G-NAF street addresses of the place's suburb.
 A suburb with addresses under more than one postcode takes the postcode of
@@ -153,22 +155,30 @@ def house_number(row: dict) -> str | None:
 class Localities:
     """Suburb and locality outlines, by the point they contain."""
 
-    def __init__(self, outlines: list, info: list[tuple[str, str, str]]):
+    def __init__(self, outlines: list, info: list[tuple[str, str, str]], district: list[bool] | None = None):
         self.outlines = outlines
         self.info = info  # (LOC_PID, name, state)
+        self.district = district or [False] * len(info)
         self.tree = STRtree(outlines) if outlines else None
+        self.by_pid = {pid: (pid, name, state) for pid, name, state in info}
 
     def at(self, lat: float, lon: float) -> tuple[str, str, str] | None:
-        """(LOC_PID, name, state) of the locality the point lies in, the lowest LOC_PID when outlines overlap."""
+        """(LOC_PID, name, state) of the locality the point lies in.
+
+        A suburb wins over an ACT district, which overlaps the suburbs and is
+        the locality only of rural land outside them. Otherwise the lowest
+        LOC_PID wins where outlines overlap.
+        """
         if self.tree is None:
             return None
         hits = self.tree.query(Point(lon, lat), predicate="intersects")
-        return min((self.info[i] for i in hits), default=None)
+        best = min(((self.district[i], self.info[i]) for i in hits), default=None)
+        return best[1] if best else None
 
 
 def read_localities(directory: Path) -> Localities:
     """Every *_loc_gda2020.zip in directory: a shapefile of localities with LOC_PID, LOC_NAME and STATE."""
-    outlines, info = [], []
+    outlines, info, district = [], [], []
     for path in sorted(Path(directory).glob("*_loc_gda2020.zip")):
         with zipfile.ZipFile(path) as archive:
             base = next(n for n in archive.namelist() if n.lower().endswith(".shp"))[:-4]
@@ -184,7 +194,8 @@ def read_localities(directory: Path) -> Localities:
                     continue
                 outlines.append(geometry)
                 info.append((record["LOC_PID"], record["LOC_NAME"].strip(), record["STATE"].strip()))
-    return Localities(outlines, info)
+                district.append(str(record.get("LOC_CLASS") or "").strip().lower() == "district")
+    return Localities(outlines, info, district)
 
 
 class Addresses:
@@ -285,29 +296,35 @@ def postcode_for(lat: float, lon: float, locality: str, addresses: Addresses) ->
     return min(p for p, n in counts.items() if n == top)
 
 
-def street_address(record: dict, outline, addresses: Addresses) -> tuple[str, str, str] | None:
-    """(housenumber, street, matched) of the one G-NAF street address the place sits on, or None."""
+def street_address(record: dict, outline, addresses: Addresses) -> tuple[str, str, str, int] | None:
+    """(housenumber, street, matched, index) of the one G-NAF street address the place sits on, or None.
+
+    index is one of the matching addresses, for its locality and postcode.
+    """
     lat, lon = record["location"]["lat"], record["location"]["lon"]
     if outline is not None and outline.geom_type in ("Polygon", "MultiPolygon"):
         candidates = [i for i in addresses.within(outline.bounds) if addresses.number[i] and addresses.street[i]]
-        inside = {(addresses.number[i], addresses.street[i]) for i in candidates if outline.covers(Point(addresses.lon[i], addresses.lat[i]))}
+        inside = {}
+        for i in candidates:
+            if outline.covers(Point(addresses.lon[i], addresses.lat[i])):
+                inside.setdefault((addresses.number[i], addresses.street[i]), i)
         if len(inside) == 1:
-            number, street = inside.pop()
-            return number, street, "outline"
+            (number, street), index = inside.popitem()
+            return number, street, "outline", index
         return None
     if record.get("group") not in POINT_GROUPS:
         return None
     candidates = [i for i in addresses.near(lat, lon) if addresses.number[i] and addresses.street[i]]
-    by_distance = sorted((metres(lat, lon, addresses.lat[i], addresses.lon[i]), addresses.number[i], addresses.street[i]) for i in candidates)
+    by_distance = sorted((metres(lat, lon, addresses.lat[i], addresses.lon[i]), addresses.number[i], addresses.street[i], i) for i in candidates)
     if not by_distance or by_distance[0][0] > POINT_MATCH_M:
         return None
     nearest = by_distance[0]
-    for d, number, street in by_distance[1:]:
+    for d, number, street, _ in by_distance[1:]:
         if d > nearest[0] + POINT_CLEAR_M:
             break
         if (number, street) != (nearest[1], nearest[2]):
             return None
-    return nearest[1], nearest[2], "point"
+    return nearest[1], nearest[2], "point", nearest[3]
 
 
 def address_entry(record: dict, localities: Localities, addresses: Addresses, geometry: Geometry) -> dict | None:
@@ -325,7 +342,15 @@ def address_entry(record: dict, localities: Localities, addresses: Addresses, ge
     outline = geometry.areas.get(ref) if ref else None
     street = street_address(record, outline, addresses)
     if street:
-        entry["housenumber"], entry["street"], entry["matched"] = street
+        number, street_text, matched, index = street
+        entry["housenumber"], entry["street"], entry["matched"] = number, street_text, matched
+        own = localities.by_pid.get(addresses.locality[index])
+        if own and own[2] in RELEASED_STATES:
+            entry["suburb"], entry["state"] = own[1], own[2]
+        if addresses.postcode[index]:
+            entry["postcode"] = addresses.postcode[index]
+        elif own and own[0] != pid:
+            entry.pop("postcode", None)
     return entry
 
 

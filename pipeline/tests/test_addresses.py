@@ -107,6 +107,14 @@ def test_a_point_place_on_one_address_gets_its_number_and_street():
     assert (entry["housenumber"], entry["street"], entry["matched"]) == ("10", "Charlotte Street", "point")
 
 
+def test_a_matched_address_brings_its_own_suburb_and_postcode():
+    entry = address_entry(place(), localities(), found(
+        (LAT + 10 * M, LON, "327", "Eastern Valley Way", "L1", "2068"),
+        (LAT + 900 * M, LON, "1", "Other Street", "L2", "2069"),
+    ), Geometry())
+    assert (entry["suburb"], entry["postcode"], entry["housenumber"]) == ("Octoville", "2068", "327")
+
+
 def test_a_point_place_more_than_25_m_from_an_address_gets_no_number():
     entry = address_entry(place(), localities(), found((LAT + 40 * M, LON, "10", "Charlotte Street", "L2", "4225")), Geometry())
     assert "housenumber" not in entry and entry["postcode"] == "4225"
@@ -264,6 +272,26 @@ def shapefile_zip(path, state, rows):
         z.writestr(base + ".shx", shx.getvalue())
         z.writestr(base + ".dbf", dbf.getvalue())
     return path
+
+
+def test_a_suburb_wins_over_an_act_district(tmp_path):
+    shp, shx, dbf = io.BytesIO(), io.BytesIO(), io.BytesIO()
+    with shapefile.Writer(shp=shp, shx=shx, dbf=dbf, shapeType=shapefile.POLYGON) as w:
+        for name in ("LOC_PID", "LOC_NAME", "LOC_CLASS", "STATE"):
+            w.field(name, "C")
+        w.poly([list(EXAMPLE.exterior.coords)[::-1]])
+        w.record("A0", "Example District", "District", "ACT")
+        w.poly([list(EXAMPLE.exterior.coords)[::-1]])
+        w.record("A9", "Exampleton", "Gazetted Locality", "ACT")
+    with zipfile.ZipFile(tmp_path / "act_loc_gda2020.zip", "w") as z:
+        for ext, data in ((".shp", shp), (".shx", shx), (".dbf", dbf)):
+            z.writestr("ACT_LOC_GDA2020/act_localities" + ext, data.getvalue())
+    assert read_localities(tmp_path).at(LAT, LON) == ("A9", "Exampleton", "ACT")
+
+
+def test_an_act_district_is_the_suburb_of_rural_land():
+    found_localities = Localities([EXAMPLE], [("A0", "Paddys River", "ACT")], [True])
+    assert found_localities.at(LAT, LON) == ("A0", "Paddys River", "ACT")
 
 
 def test_read_localities_finds_the_suburb_of_a_point(tmp_path):
