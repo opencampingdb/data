@@ -20,6 +20,9 @@ name: Overture import
 #      Overture address takes the suburb G-NAF names for it, and locations
 #      from Overture far from their address are listed in
 #      overture/pin_checks.ndjson (pipeline.address_check);
+#   6. the address file addresses/gnaf.ndjson (pipeline.addresses), from the
+#      G-NAF zip and Geoscape's suburb boundaries for each state, which the
+#      release uses to complete every place's address;
 # then records the release in overture/release.json and opens or updates one
 # pull request from the overture-sync branch. Auto-merge is turned on only
 # for gap fills under the OSM sync's limit (AUTO_MERGE_BELOW_PERCENT in
@@ -212,8 +215,30 @@ jobs:
             --summary "$RUNNER_TEMP/overture-summary.json" \
             --candidates overture/candidates.ndjson \
             --gnaf "$RUNNER_TEMP/gnaf.zip"
-          rm -f "$RUNNER_TEMP/gnaf.zip"
           python -m pipeline.overture_run applied "$RELEASE" --root .
+
+      - name: Build the address file
+        if: steps.plan.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors \
+            -o "$RUNNER_TEMP/localities.json" "$(python -c 'from pipeline.addresses import PACKAGE_SEARCH; print(PACKAGE_SEARCH)')"
+          mkdir -p "$RUNNER_TEMP/localities"
+          python -m pipeline.addresses urls "$RUNNER_TEMP/localities.json" > "$RUNNER_TEMP/locality-urls.txt"
+          test "$(wc -l < "$RUNNER_TEMP/locality-urls.txt")" -eq 9
+          while read -r url; do
+            name="$(basename "${url%%\?*}" | tr '[:upper:]' '[:lower:]')"
+            case "$name" in
+              *_loc_gda2020.zip) ;;
+              *) echo "unexpected locality zip name: $url" >&2; exit 1 ;;
+            esac
+            curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors -o "$RUNNER_TEMP/localities/$name" "$url"
+          done < "$RUNNER_TEMP/locality-urls.txt"
+          python -m pipeline.addresses --gnaf "$RUNNER_TEMP/gnaf.zip" --localities "$RUNNER_TEMP/localities" \
+            --root . --geometry "$RUNNER_TEMP/geometry.ndjson" --report "$RUNNER_TEMP/addresses-report.md"
+          printf '\n' >> "$RUNNER_TEMP/overture-report.md"
+          cat "$RUNNER_TEMP/addresses-report.md" >> "$RUNNER_TEMP/overture-report.md"
+          rm -rf "$RUNNER_TEMP/gnaf.zip" "$RUNNER_TEMP/localities"
 
       - name: Write the PR body
         id: body
@@ -271,7 +296,7 @@ jobs:
           fi
 
           git switch -C overture-sync
-          git add -- places reviews moderation overture
+          git add -- places reviews moderation overture addresses
           git commit -q -m "chore(overture): gap fills from Overture $RELEASE"
           git push --force origin HEAD:overture-sync
 

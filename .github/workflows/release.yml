@@ -328,7 +328,7 @@ jobs:
             echo "Release $tag already exists. Nothing to publish."
             exit 0
           fi
-          notes="Open Camping DB data version ${version}. Licence: ODbL 1.0 (database), DbCL 1.0 (contents). Attribution: © OpenStreetMap contributors, Open Camping DB."
+          notes="Open Camping DB data version ${version}. Licence: ODbL 1.0 (database), DbCL 1.0 (contents). Attribution: © OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia."
           gh release create "$tag" "${assets[@]}" \
             --target "$(git rev-parse HEAD)" --title "$tag" --notes "$notes" --latest
 

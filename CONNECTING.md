@@ -105,7 +105,7 @@ It prints something like:
   2.2 km  Smiths Mill Campground  (national_park_campsite, ocdb_01M66ES91JK3ASCVRYVGCPV36P)
   6.5 km  National park campsite in Grampians National Park, 18.0 km W of Halls Gap  (national_park_campsite, ocdb_01M66ESBZ4Y0PCV3V03VJ1PY08)
   8.4 km  Werdug Hike-in Campground  (national_park_campsite, ocdb_01M66ESG7QSFJVFEV1X37A1JCJ)
-© OpenStreetMap contributors, Open Camping DB
+© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
 What to know about each record:
@@ -179,7 +179,7 @@ this line where people see it without looking for it, linked to
 `https://github.com/opencampingdb/data`:
 
 ```
-© OpenStreetMap contributors, Open Camping DB
+© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
 The manifest's `attribution` field holds it. [Attribution](docs/connecting/attribution.md)

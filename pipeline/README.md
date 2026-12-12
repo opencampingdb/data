@@ -37,6 +37,7 @@ release and Tile upload (see "Geometry workflow").
 | Out of spec check | runs inside the MapRoulette step, with `npm ci --ignore-scripts` in `tools/oh-check` first | facts in `places/` whose source is `osm`, while the extract still has the same value | `maproulette/out_of_spec.geojson`: one task per place and tag whose value the tag's reference refuses, `opening_hours` read by opening_hours.js (node, `tools/oh-check`) as Australian, `phone` and `phone_2` against the international form (`+61 ...`), `charge` and `charge_conditional` against the Key:charge syntax. Style warnings and values that fail only for missing school holiday data make no task. Without node the file is left as it was and the sync report says why. See [pipeline/out_of_spec.py](out_of_spec.py) |
 | Overture pull | `python tools/overture-pull/pull.py <release> overture.ndjson`, after `pip install -r tools/overture-pull/requirements.txt` (DuckDB) | one Overture Maps release's places theme and places changelog, from the public bucket | the Overture extract (see "Overture extract"). Runs by hand or in the Overture workflow, never in tests |
 | Overture import | `python -m pipeline.overture overture.ndjson --root . --geometry geometry.ndjson [--changelog] [--report overture-report.md] [--summary overture-summary.json] [--gnaf g-naf.zip]` | the Overture extract, `places/`, the geometry sidecar, `overture/links.ndjson`, the kept lists in `overture/` and the G-NAF zip | gap fills in `places/`, `overture/links.ndjson`, `overture/pin_checks.ndjson` with `--gnaf`, the report (see "Overture import") |
+| Address file | `python -m pipeline.addresses --gnaf g-naf.zip --localities DIR --root . [--geometry geometry.ndjson] [--report addresses.md]` | `places/`, the G-NAF zip, the nine state locality zips in DIR (`python -m pipeline.addresses urls` lists them) and the geometry sidecar for outlines | `addresses/gnaf.ndjson`, read by the release (see "Full addresses") |
 | Address check | `python -m pipeline.address_check --gnaf g-naf.zip --root . [--report address-check.md]` | `places/` and the G-NAF zip | corrected suburbs in `places/`, `overture/pin_checks.ndjson` (see "Address check") |
 | Overture run | `python -m pipeline.overture_run check --listing releases.xml --root . [--release R]`, `applied <release> --root .`, or `body --report overture-report.md --summary overture-summary.json --merges merges.json --out pr-body.md` | the bucket listing, `overture/release.json`, the import report and summary, the merges | the release to run and whether to skip, `overture/release.json`, the PR body and whether it merges itself (see "Monthly Overture workflow") |
 
@@ -621,6 +622,22 @@ across (`SPREAD_M`) are ambiguous and are used for nothing.
 
 `python -m pipeline.address_check` runs the same check over `places/` as it
 is, outside the monthly import.
+
+**Full addresses.** After the import, the monthly run writes
+`addresses/gnaf.ndjson` (`pipeline.addresses`): for each live place, the
+suburb and state of the Geoscape suburb or locality its location lies in,
+the postcode of that suburb's G-NAF street addresses (the nearest one's,
+when the suburb has more than one), and, where the place sits on exactly one
+G-NAF street address, its number and street. An area matches the one street
+address inside its outline. A place to stay, a service or an emergency place
+mapped as a point matches its nearest street address within 25 m
+(`POINT_MATCH_M`), when no other address lies within 10 m of that distance
+(`POINT_CLEAR_M`). Units and levels are left out, and a number is never
+guessed. The release completes each record's address from its line
+(`with_address`): the whole address with the source `gnaf` where the place
+has none, the official suburb, state and postcode on an Overture address,
+and only the missing parts on any other. A `gnaf` address has no
+`fact_dates` entry, and none is ever stored in `places/`.
 
 **Shared pages.** A website or social page that Overture gives for more
 than 5 places in one run (`SHARED_PAGE_LIMIT` in
