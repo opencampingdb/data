@@ -73,7 +73,7 @@ All of these are explained in the [facts reference](facts.md).
 
 ## Showing the data
 
-- Show `© OpenStreetMap contributors, Open Camping DB` on every screen that
+- Show `© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia` on every screen that
   shows the data, visible without looking for it, linked to
   `https://www.openstreetmap.org/copyright` and
   `https://github.com/opencampingdb/data`. ([Attribution](attribution.md))

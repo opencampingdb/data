@@ -144,7 +144,7 @@ ROOFED_KINDS = ("roofed_accommodation", "backpacker_hostel")
 
 # Sources whose values never go back to OSM, in any form: not as a
 # MapRoulette task, not as an OSM note.
-NOT_FOR_OSM = ("contributed", "community_report", "rule", "overture")
+NOT_FOR_OSM = ("contributed", "community_report", "rule", "overture", "gnaf")
 
 # The source of a fact the release sets by a documented rule
 # (schema/fact_rules.json). It is never stored in places/: only released
@@ -236,7 +236,9 @@ def pets_months_ok(value: str) -> bool:
 
     return bool(re.match(PETS_MONTHS_PATTERN, value)) and value[:3] != value[4:]
 
-ATTRIBUTION = "© OpenStreetMap contributors, Open Camping DB"
+# The source of an address the release completes from G-NAF (pipeline.addresses).
+GNAF = "gnaf"
+ATTRIBUTION = "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia"
 LICENCE = "ODbL-1.0"
 
 # Coordinates are stored with this many decimal places (about 11 cm).

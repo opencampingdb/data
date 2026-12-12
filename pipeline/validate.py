@@ -76,6 +76,7 @@ from .common import (
     EXTRA_SOURCE_KEYS,
     KIND_GROUP,
     OSM_ONLY_FACTS,
+    GNAF,
     RULE,
     pets_months_ok,
     dump_line,
@@ -216,6 +217,11 @@ def check_place_file(root: Path, path: Path, validator, now: str) -> tuple[dict 
             f"{where}: rule facts and fact_rules are set by the release from schema/fact_rules.json, "
             f"never stored in places/ (found {ruled or ['fact_rules']})"
         )
+    address = record["facts"].get("address")
+    if address and not address.get("street") and not address.get("place"):
+        errors.append(f"{where}: an address in places/ has a street or a place; only a released address may hold a suburb alone")
+    if GNAF in record["fact_sources"].values():
+        errors.append(f"{where}: gnaf addresses are completed by the release (pipeline.addresses), never stored in places/")
     if "label" in record:
         errors.append(f"{where}: label is built by the release (pipeline.labels), never stored in places/")
     if record.get("last_confirmed", "") > now:
@@ -231,7 +237,7 @@ def check_place_file(root: Path, path: Path, validator, now: str) -> tuple[dict 
 def fact_date_errors(record: dict, where: str) -> list[str]:
     """fact_dates dates every value that did not come from OSM, and nothing else."""
     dates = record.get("fact_dates", {})
-    not_osm = {k for k, source in record["fact_sources"].items() if source not in ("osm", RULE)}
+    not_osm = {k for k, source in record["fact_sources"].items() if source not in ("osm", RULE, GNAF)}
     errors = []
     if set(dates) != not_osm:
         differ = sorted(set(dates) ^ not_osm)
@@ -246,11 +252,11 @@ def fact_date_errors(record: dict, where: str) -> list[str]:
 
 
 def released_fact_date_errors(record: dict, where: str) -> list[str]:
-    """A released record dates every value not from OSM or a rule, and each OSM value with osm.timestamp."""
+    """A released record dates every value not from OSM, a rule or G-NAF, and each OSM value with osm.timestamp."""
     dates = record.get("fact_dates", {})
     sources = record["fact_sources"]
     stamp = (record.get("osm") or {}).get("timestamp")
-    dated = {k for k, source in sources.items() if source != RULE and (source != "osm" or stamp is not None)}
+    dated = {k for k, source in sources.items() if source not in (RULE, GNAF) and (source != "osm" or stamp is not None)}
     errors = []
     if set(dates) != dated:
         differ = sorted(set(dates) ^ dated)

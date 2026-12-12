@@ -91,12 +91,12 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
     assert manifest["format_version"] == 13
     # 13.2: the facts protected_area, nearest_waterway and nearest_feature, and label.
     # 13.3: the source overture, and Overture candidates (osm null, standing).
-    assert manifest["format_minor"] == 5
+    assert manifest["format_minor"] == 6
     assert "fees" not in manifest
     assert manifest["data_version"] == VERSION
     assert manifest["generated"] == GENERATED
     assert manifest["licence"] == "ODbL-1.0"
-    assert manifest["attribution"] == "© OpenStreetMap contributors, Open Camping DB"
+    assert manifest["attribution"] == "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia"
     assert manifest["release"] == "data-20261030T160000Z"
     assert manifest["places"] == {
         "file": "places.ndjson.gz",
@@ -124,7 +124,7 @@ def test_release_ships_the_licence_texts_and_notice(repo, tmp_path):
     assert "Database Contents License" in (out / "LICENSE-CONTENTS").read_text(encoding="utf-8")
 
     notice = (out / "NOTICE").read_text(encoding="utf-8")
-    assert "    © OpenStreetMap contributors, Open Camping DB\n" in notice
+    assert "    © OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia\n" in notice
     assert "Overture Maps Foundation" in notice
     for source in (
         "Meta", "Microsoft", "PinMeTo", "Krick", "RenderSEO", "DAC", "BrightQuery",
@@ -135,8 +135,8 @@ def test_release_ships_the_licence_texts_and_notice(repo, tmp_path):
     assert "Foursquare OS Places Notice" in notice
     assert "preserving the full content of this NOTICE.txt file" in notice
 
-    # The attribution line stays as it was.
-    assert manifest["attribution"] == "© OpenStreetMap contributors, Open Camping DB"
+    # The attribution line credits OSM, Open Camping DB and Geoscape.
+    assert manifest["attribution"] == "© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia"
 
 
 def test_release_is_byte_identical_on_rerun(repo, v1_osm, tmp_path):
@@ -245,7 +245,7 @@ def test_release_carries_overture_values_and_candidates(repo, v1_osm, tmp_path):
     assert released[filled["id"]]["fact_sources"]["phone"] == "overture"
     assert released[candidate["id"]]["fact_sources"] == {"name": "overture", "location": "overture"}
     assert released[candidate["id"]]["standing"] == "shown"
-    assert (manifest["format_version"], manifest["format_minor"]) == (13, 5)
+    assert (manifest["format_version"], manifest["format_minor"]) == (13, 6)
 
 
 def test_commons_lines_are_released_matches_only(tmp_path, v1_osm):

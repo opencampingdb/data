@@ -50,6 +50,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .addresses import load_address_file, with_address
 from .commons import load_do_not_match, without_listed
 from .connecting import CONNECTING_SCHEMA_FILE, SCHEMA_FILES, TYPE_FILES, write_schemas
 from .labels import labels_for, with_label
@@ -98,6 +99,9 @@ from .common import (
 # 13.4: fact_dates also dates each value from OSM, with osm.timestamp, when the record has one.
 # 13.5: the manifest's database and changesets entries carry unpacked_bytes, and a changeset
 # at least as large unpacked as the database is not listed (pipeline.database).
+# 13.6: every address is completed from G-NAF and the suburb boundaries (pipeline.addresses):
+# fact_sources may be gnaf, and an address may hold only suburb, state and postcode.
+# Raised as a minor change by decision (opencampingdb/data#349).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
 # existing field. Announce it in an issue first ("Format versions" in
@@ -105,7 +109,7 @@ from .common import (
 # field or file, records left out, a new kind)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
-FORMAT_MINOR = 5
+FORMAT_MINOR = 6
 # New places with these standings wait for a person or were taken down.
 UNRELEASED_STANDINGS = {"held", "hidden"}
 DEFAULT_REPOSITORY = "opencampingdb/data"
@@ -143,12 +147,14 @@ def places_ndjson(root: Path) -> tuple[bytes, int]:
     """Every place record except merged ones (tombstones) and held or hidden new places, one per line, sorted by id.
 
     Each record carries the facts its kind's rules set (pipeline.common.with_rule_facts),
-    a date for each value from OSM (pipeline.common.with_osm_dates) and, for an
+    a date for each value from OSM (pipeline.common.with_osm_dates), its address
+    completed from addresses/gnaf.ndjson (pipeline.addresses.with_address) and, for an
     unnamed place to stay, its label (pipeline.labels).
     """
     places = load_places(root)
+    addresses = load_address_file(root)
     kept = [
-        with_osm_dates(with_rule_facts(places[place_id]))
+        with_osm_dates(with_rule_facts(with_address(places[place_id], addresses.get(place_id))))
         for place_id in sorted(places)
         if places[place_id].get("status") != "merged"
         and places[place_id].get("standing") not in UNRELEASED_STANDINGS
@@ -175,7 +181,8 @@ def index_part(values: dict) -> dict:
 
 def place_index_ndjson(root: Path) -> tuple[bytes, int]:
     """One index line for each place places.ndjson.gz holds, sorted by id."""
-    places = {place_id: with_rule_facts(record) for place_id, record in load_places(root).items()}
+    addresses = load_address_file(root)
+    places = {place_id: with_rule_facts(with_address(record, addresses.get(place_id))) for place_id, record in load_places(root).items()}
     lines = [
         dump_line({
             "id": place_id,

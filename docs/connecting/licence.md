@@ -14,6 +14,7 @@ texts or ask a lawyer.
 | Any rights in the individual contents of the database | Database Contents License (DbCL) 1.0 | [LICENSE-CONTENTS](../../LICENSE-CONTENTS), [opendatacommons.org/licenses/dbcl/1-0](https://opendatacommons.org/licenses/dbcl/1-0/) |
 | The OpenStreetMap data inside it | ODbL 1.0, © OpenStreetMap contributors | [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright) |
 | Values whose fact source is `overture` | The licences of their Overture Maps sources: CDLA Permissive 2.0, the Apache License 2.0 (Foursquare) and CC0 1.0 | [LICENSE-CDLA-PERMISSIVE-2.0](../../LICENSE-CDLA-PERMISSIVE-2.0), [LICENSE-APACHE-2.0](../../LICENSE-APACHE-2.0), [NOTICE](../../NOTICE) |
+| Address values from G-NAF and Geoscape's suburb boundaries (the source `gnaf`, and suburbs, states, postcodes and numbers the release adds to other addresses) | G-NAF: the Open G-NAF End User Licence Agreement, CC BY 4.0 with one restriction: it must not be used to compile addresses for sending mail unless each is verified as able to receive mail from another source. Suburb boundaries: CC BY 4.0. Both © Geoscape Australia | [NOTICE](../../NOTICE), [creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The kind codes, labels and groups in `schema/kinds.json` with `"origin": "otwd"` | Apache License 2.0 | [LICENSE-APACHE-2.0](../../LICENSE-APACHE-2.0), [NOTICE](../../NOTICE) |
 | Photos linked from `commons.ndjson.gz` | Each photo's own licence (CC0, public domain, CC BY or CC BY-SA), named in its `licence` field. The photos stay on Wikimedia Commons and are not part of the database | each photo's `licence_url` |
 
@@ -30,7 +31,7 @@ Wherever the data appears, show the attribution line, linked to the
 OpenStreetMap copyright page and to this repository:
 
 ```
-© OpenStreetMap contributors, Open Camping DB
+© OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
 [Attribution](attribution.md) says where on each kind of screen. Beside a
