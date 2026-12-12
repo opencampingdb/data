@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,10 @@
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "112",
+      "street": "Gooding Drive"
+    },
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -37,14 +42,20 @@
     "lat": -28.045799,
     "lon": 153.367953
   },
+  "merged_osm": [
+    {
+      "id": 815995659,
+      "type": "way"
+    }
+  ],
   "name": "United",
   "osm": {
-    "id": 815995659,
-    "timestamp": "2024-03-12T09:34:16Z",
-    "type": "way",
-    "version": 3
+    "id": 14475301141,
+    "timestamp": "2026-12-10T10:04:05Z",
+    "type": "node",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-12T02:19:06Z"
 }

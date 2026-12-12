@@ -1,12 +1,22 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "15",
+      "postcode": "2220",
+      "street": "Dora Street",
+      "unit": "5"
+    },
     "lga": {
       "name": "Georges River Council",
       "osm_id": 6205809
@@ -26,7 +36,10 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Queens Road"
-    }
+    },
+    "opening_hours": "05:00-01:30",
+    "phone": "+61 430 598 122",
+    "website": "https://rinsenspinlaundromat.com.au"
   },
   "group": "utility",
   "id": "ocdb_01M66JPQD7G883FZZPY2KBRGYN",
@@ -35,14 +48,14 @@
     "lat": -33.964817,
     "lon": 151.101049
   },
-  "name": null,
+  "name": "Rinse 'N' Spin Laundry",
   "osm": {
     "id": 14084785918,
-    "timestamp": "2026-08-10T04:54:51Z",
+    "timestamp": "2026-12-11T08:16:07Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-12T02:19:06Z"
 }
