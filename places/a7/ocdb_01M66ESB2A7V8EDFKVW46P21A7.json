@@ -2,16 +2,20 @@
   "fact_sources": {
     "entry": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "opening_hours": "osm",
     "operator": "osm",
-    "toilet_type": "osm"
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
     "fee": false,
+    "hot_water": true,
     "lga": {
       "name": "City of Whitehorse",
       "osm_id": 2406273
@@ -27,28 +31,30 @@
       "name": "Canterbury Road"
     },
     "nearest_waterway": {
-      "distance_m": 190,
+      "distance_m": 180,
       "name": "Gardiner's Creek",
       "osm_id": 233105235
     },
+    "opening_hours": "dawn-dusk",
     "operator": "City of Whitehorse",
-    "toilet_type": "flush"
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESB2A7V8EDFKVW46P21A7",
   "kind": "public_toilet",
   "location": {
-    "lat": -37.828026,
-    "lon": 145.142784
+    "lat": -37.828023,
+    "lon": 145.142805
   },
   "name": "Kalang Pavilion public toilet",
   "osm": {
     "id": 4319205455,
-    "timestamp": "2020-06-12T03:36:14Z",
+    "timestamp": "2026-12-12T07:20:04Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-13T02:32:19Z"
 }

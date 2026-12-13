@@ -1,0 +1,65 @@
+{
+  "fact_sources": {
+    "fee": "osm",
+    "hot_water": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_beach": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_feature": "osm",
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "water_type": "osm"
+  },
+  "facts": {
+    "fee": false,
+    "hot_water": false,
+    "lga": {
+      "name": "City of Bayside",
+      "osm_id": 3333042
+    },
+    "locality": {
+      "distance_m": 12670,
+      "name": "Melbourne",
+      "osm_id": 21579127,
+      "type": "city"
+    },
+    "nearest_beach": {
+      "distance_m": 20,
+      "name": "Brighton Beach"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 1950
+    },
+    "nearest_feature": {
+      "distance_m": 20,
+      "name": "Brighton Beach",
+      "osm_id": 27829402,
+      "osm_type": "way",
+      "type": "beach"
+    },
+    "nearest_major_road": {
+      "distance_m": 10,
+      "name": "Esplanade"
+    },
+    "opening_hours": "24/7",
+    "water_type": "fountain"
+  },
+  "group": "utility",
+  "id": "ocdb_01M9PKXJFFCHEC4SE84616A9RE",
+  "kind": "drinking_water_point",
+  "location": {
+    "lat": -37.926586,
+    "lon": 144.98728
+  },
+  "name": null,
+  "osm": {
+    "id": 14483020701,
+    "timestamp": "2026-12-12T06:28:51Z",
+    "type": "node",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-13T02:32:19Z"
+}
