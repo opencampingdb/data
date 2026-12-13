@@ -1,14 +1,17 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "fee": false,
     "lga": {
       "name": "City of Sydney",
@@ -37,7 +40,8 @@
     "nearest_major_road": {
       "distance_m": 410,
       "name": "Henderson Road"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESDJFNV4DMAH02T2MQ7G4",
@@ -49,11 +53,11 @@
   "name": null,
   "osm": {
     "id": 11555371369,
-    "timestamp": "2025-07-09T13:44:01Z",
+    "timestamp": "2026-12-12T03:10:12Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-13T02:32:19Z"
 }
