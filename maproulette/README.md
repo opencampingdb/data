@@ -58,11 +58,7 @@ Each line of a task says how many travellers reported the value, how many of the
 
 Only facts whose source is `osm` are checked, and only while the OSM object still has that value, so a task goes once OSM is fixed. Each task's `id` is the Open Camping DB id and the tag (`ocdb_...:opening_hours`), and it carries `@id`, `name`, `tag`, `value`, `check` (the text for the mapper), `ocdb_id` and `record`. `check` names the value, the reference with its OSM wiki page, asks the mapper to check the operator's sign or website and fix the syntax, and to skip the task if unsure. Without node or opening_hours.js the sync leaves the previous file as it was and its report says why, so a missing checker never looks like a clean result.
 
-The file has no live challenge, and is not in `challenges.json`. A new kind of task needs its own post on the OSM Australia forum, and a person's yes, before a challenge is created from it. Until then the file is written each night for anyone to read, and the upload issue does not list it. A challenge would be built from:
-
-- `https://raw.githubusercontent.com/opencampingdb/data/main/maproulette/out_of_spec.geojson`
-
-with the instructions `{{check}}`, followed by `Open Camping DB record {{ocdb_id}}: {{record}}`.
+The file has no live challenge, and is not in `challenges.json`. A new kind of task needs its own post on the OSM Australia forum, and a person's yes, before a challenge is created from it. Until then the file is written each night for anyone to read, and the upload issue does not list it. A challenge would take its tasks from `maproulette/out_of_spec.geojson`, uploaded on its **Update tasks** page, with the instructions `{{check}}`, followed by `Open Camping DB record {{ocdb_id}}: {{record}}`.
 
 ## Approving changes
 

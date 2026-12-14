@@ -43,7 +43,7 @@ def test_opening_hours_the_reference_refuses_make_a_task(repo):
     assert properties["ocdb_id"] == A
     assert properties["tag"] == "opening_hours"
     assert properties["value"] == value
-    assert feature["geometry"] == {"type": "Point", "coordinates": [145.0, -35.0]}
+    assert task["geometry"] == {"type": "Point", "coordinates": [145.0, -35.0]}
     check = properties["check"]
     assert "opening_hours=Mo-Fr 25:00-26:00" in check
     assert "opening_hours.js" in check

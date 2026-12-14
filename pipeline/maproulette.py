@@ -98,7 +98,7 @@ and an Overture candidate (osm null) is never a task. A task for an OSM
 place whose name came from Overture shows it as an unnamed place.
 
 Each feature carries "id" (the Open Camping DB id, which MapRoulette uses to
-match a task across rebuilds) and "@id" (the OSM object, such as node/123).
+match a task across uploads) and "@id" (the OSM object, such as node/123).
 Report tasks repeat the id as "ocdb_id" for the instructions to show.
 Lines are sorted by id, so the same input always gives the same files.
 """
@@ -924,7 +924,7 @@ def render_report(result: dict[str, dict], limit: int | None = REPORT_LIST_LIMIT
                 lines.append(f"  - {word}: {escape_cell(place_name)} ({place_id})")
             if len(items) > len(shown):
                 lines.append(f"  - And {len(items) - len(shown)} more {word.lower()}, not listed here.")
-    lines += ["", "Merging this PR approves these tasks. Then rebuild the challenges in MapRoulette (see maproulette/README.md).", ""]
+    lines += ["", "Merging this PR approves these tasks. Then upload the changed files to their challenges in MapRoulette (see maproulette/README.md).", ""]
     return "\n".join(lines)
 
 
