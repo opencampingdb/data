@@ -235,7 +235,7 @@ Anything that shows this data must show:
     intake.
 11. **MapRoulette** (`.github/workflows/maproulette.yml`). When a merge
     changes a challenge file on `main`, it opens or updates the issue
-    "Rebuild the MapRoulette challenges" (see
+    "Update the MapRoulette challenges" (see
     [maproulette/README.md](maproulette/README.md)).
 
 To fix a wrong name, position or tag, the best place is OpenStreetMap

@@ -20,7 +20,6 @@ from pipeline.validate import validate_repo
 FIXTURE = Path(__file__).parent / "fixtures" / "opposite_sides.osm"
 T1 = "2026-10-01T16:00:00Z"
 T2 = "2026-10-02T16:00:00Z"
-RS = "\x1e"
 
 # OSM objects in the fixture.
 IRONBARK_WEST, IRONBARK_EAST = "node/9003", "node/9004"  # case 1: either side of a trunk road
@@ -221,7 +220,7 @@ def test_sync_report_uses_the_rules(repo, extracted):
 
 def tasks(repo):
     lines = (repo / "maproulette" / DOUBLE_MAPPING).read_text(encoding="utf-8").split("\n")[:-1]
-    return [json.loads(line[1:]) for line in lines]
+    return [json.loads(line) for line in lines]
 
 
 def test_no_double_mapping_task_for_opposite_sides(synced, extracted):
@@ -232,7 +231,7 @@ def test_no_double_mapping_task_for_opposite_sides(synced, extracted):
     assert len(tasks(synced)) == 2
     write_challenges(synced, places, geometry=geometry)
     (task,) = tasks(synced)
-    assert task["features"][0]["properties"]["objects"] == f"{RED_GUM_PIN} and {RED_GUM_AREA}"
+    assert task["properties"]["objects"] == f"{RED_GUM_PIN} and {RED_GUM_AREA}"
 
 
 def test_split_undoes_an_opposite_side_merge(synced, extracted):

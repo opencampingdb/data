@@ -7,7 +7,7 @@ Open Camping DB passes what OpenStreetMap (OSM) should hear about to OSM's mappe
 | `double_mapping.geojson` | [Camp sites mapped twice](https://maproulette.org/browse/challenges/57405) (57405) | place that OSM still maps as two or more objects, after its records were merged, leaving out objects that are a separate place (see "Not double mapping"), and leaving out motels, cabins and hostels |
 | `traveller_reports.geojson` | [What travellers report](https://maproulette.org/browse/challenges/57406) (57406) | place where a value that at least two travellers (one of them first-hand) or the verified owner reported still differs from OSM |
 | `out_of_spec.geojson` | none (see "Out of spec values") | place and tag whose OSM value the reference OSM names for that tag refuses |
-| `challenges.json` | | the MapRoulette project (66368) and challenge ids, used for the rebuild links |
+| `challenges.json` | | the MapRoulette project (66368) and challenge ids, used for the upload links |
 
 `python -m pipeline.maproulette` writes the three GeoJSON files during the nightly OSM sync, one task per line. Community reports (`community_report` in `fact_sources`) never become tasks, and neither does a place whose name or location came from them. Values from Overture Maps (`overture` in `fact_sources`) never become tasks either, an Overture candidate is never a task, and a task never shows a name that came from Overture ([docs/adr/0003](../docs/adr/0003-overture-places-fill-gaps-and-never-reach-openstreetmap.md)). Facts the release sets by rule (`rule` in `fact_sources`, such as `toilets` on a public toilet) are never in `places/`, so they never become tasks either. [pipeline/maproulette.py](../pipeline/maproulette.py) has the rules. Tasks go away by themselves: a double mapping task once OSM keeps one object, a report task once OSM shows the reported value.
 
@@ -58,7 +58,7 @@ Each line of a task says how many travellers reported the value, how many of the
 
 Only facts whose source is `osm` are checked, and only while the OSM object still has that value, so a task goes once OSM is fixed. Each task's `id` is the Open Camping DB id and the tag (`ocdb_...:opening_hours`), and it carries `@id`, `name`, `tag`, `value`, `check` (the text for the mapper), `ocdb_id` and `record`. `check` names the value, the reference with its OSM wiki page, asks the mapper to check the operator's sign or website and fix the syntax, and to skip the task if unsure. Without node or opening_hours.js the sync leaves the previous file as it was and its report says why, so a missing checker never looks like a clean result.
 
-The file has no live challenge, and is not in `challenges.json`. A new kind of task needs its own post on the OSM Australia forum, and a person's yes, before a challenge is created from it. Until then the file is written each night for anyone to read, and the rebuild issue does not list it. A challenge would be built from:
+The file has no live challenge, and is not in `challenges.json`. A new kind of task needs its own post on the OSM Australia forum, and a person's yes, before a challenge is created from it. Until then the file is written each night for anyone to read, and the upload issue does not list it. A challenge would be built from:
 
 - `https://raw.githubusercontent.com/opencampingdb/data/main/maproulette/out_of_spec.geojson`
 
@@ -67,12 +67,12 @@ with the instructions `{{check}}`, followed by `Open Camping DB record {{ocdb_id
 ## Approving changes
 
 1. **The sync PR.** Each night's OSM sync PR lists, under "MapRoulette", the tasks each file gains and loses. Merging the PR approves them. Small syncs merge on their own, which is fine: every task comes from a change already approved, a merge a person made, a batch of automatic merges a person reviewed and merged (each listed in `moderation/automatic-merges.csv`), or feedback the apply rules accepted.
-2. **The rebuild issue.** When a merge changes the files on main, the MapRoulette workflow opens an issue called "Rebuild the MapRoulette challenges" with a link to each challenge. MapRoulette has no API for a workflow to rebuild, so a person presses the button.
-3. **Rebuild.** Sign in to MapRoulette with your OSM account, open the link, press **Rebuild Tasks**, tick **First remove incomplete tasks** and press **Proceed**. That removes the tasks nobody has finished and builds them again from the file, so a task that left the file goes. Finished tasks, "Not an Issue" among them, stay. Tick the box in the issue, and close it when every box is ticked.
+2. **The upload issue.** When a merge changes the files on main, the MapRoulette workflow opens an issue called "Update the MapRoulette challenges" with an upload link and the file for each challenge. MapRoulette 4 no longer reads a challenge's tasks from a URL, so a person uploads the file.
+3. **Upload.** Download the file from main, sign in to MapRoulette with your OSM account, open the upload link, choose the file and press **Update tasks**. Tasks are matched by their `id`: a new id creates a task, a changed task is updated, and an open task whose id left the file is closed. Every status a mapper set, "Not an Issue" among them, stays. Tick the box in the issue, and close it when every box is ticked.
 
-   A file with no tasks can't be built, so the issue ticks it for you. Tasks already in that challenge stay until the file has tasks again.
+   A file with no tasks is not uploaded, since that would close every open task, so the issue ticks it for you. Tasks already in that challenge stay until the file has tasks again.
 
-Anyone who is an admin of the MapRoulette project can rebuild. Add people under the project's **Manage** page.
+Anyone who is an admin of the MapRoulette project can upload. Add people under the project's **Manage** page.
 
 ## Not double mapping
 
@@ -90,12 +90,14 @@ To keep a pair out of the double mapping challenge, merge it with `python -m pip
 
 ## Setting up a challenge
 
-The two live challenges are in the MapRoulette project "Open Camping DB" (66368). Each one is built from a remote GeoJSON URL on main:
+The two live challenges are in the MapRoulette project "Open Camping DB" (66368). Each one takes its tasks from a file on main, uploaded on the challenge's **Update tasks** page:
 
-- `https://raw.githubusercontent.com/opencampingdb/data/main/maproulette/double_mapping.geojson`
-- `https://raw.githubusercontent.com/opencampingdb/data/main/maproulette/traveller_reports.geojson`
+- `maproulette/double_mapping.geojson`
+- `maproulette/traveller_reports.geojson`
 
-Every feature carries `id` (the Open Camping DB id, which matches a task across rebuilds), `@id` (the OSM object, such as `node/123`), `name` and `record` (the place file). Double mapping tasks add `objects` and `fix`, and report tasks add `changes` and `ocdb_id` (the Open Camping DB id again, for mappers to cite). Challenge instructions use them as `{{name}}` and so on.
+Each file is NDJSON, one GeoJSON Feature per line, and each Feature is one task (the format MapRoulette 4 takes). The Feature's `id` is the task's key: the Open Camping DB id, or for an out of spec task that id and the tag. A double mapping task holds its objects' points as a GeometryCollection. MapRoulette selects one OSM object per task in the editor, the one `@id` names, so `objects` lists the others for the mapper.
+
+Every feature carries `id` (the task's key, which matches a task across uploads), `@id` (the first OSM object, such as `node/123`), `name` and `record` (the place file). Double mapping tasks add `objects` and `fix`, and report tasks add `changes` and `ocdb_id` (the Open Camping DB id again, for mappers to cite). Challenge instructions use them as `{{name}}` and so on.
 
 **Camp sites mapped twice**, instructions:
 
@@ -123,4 +125,4 @@ Open Camping DB record {{ocdb_id}}: {{record}}
 Check each report with the method listed under it before you edit. If you cannot confirm a report, skip the task. If Open Camping DB is wrong, mark the task "Not an Issue". If you edit, you can mention Open Camping DB {{ocdb_id}} in your changeset comment, with your own check as the source. Open Camping DB does not edit OpenStreetMap itself.
 ```
 
-After creating a challenge, put its id in `challenges.json`, along with the project id, so the rebuild issue links to it. Both challenges stay out of MapRoulette's listings until the project is made discoverable.
+After creating a challenge, put its id in `challenges.json`, along with the project id, so the upload issue links to it. Both challenges stay out of MapRoulette's listings until the project is made discoverable.

@@ -36,8 +36,8 @@ def test_opening_hours_the_reference_refuses_make_a_task(repo):
     value = "Mo-Fr 25:00-26:00"
     build(repo, (osm_record(A, 1, opening_hours=value), osm_place(1, opening_hours=value)))
     (task,) = tasks(repo, OUT_OF_SPEC)
-    (feature,) = task["features"]
-    properties = feature["properties"]
+    assert task["geometry"]["type"] == "Point"
+    properties = task["properties"]
     assert properties["id"] == f"{A}:opening_hours"
     assert properties["@id"] == "node/1"
     assert properties["ocdb_id"] == A
@@ -83,14 +83,14 @@ def test_public_holidays_are_read_with_australian_holiday_data_and_make_no_task(
 def test_an_error_behind_school_holidays_still_makes_a_task(repo):
     value = "SH off; Mo-Fr 25:00-26:00"
     build(repo, (osm_record(A, 1, opening_hours=value), osm_place(1, opening_hours=value)))
-    assert [t["features"][0]["properties"]["id"] for t in tasks(repo, OUT_OF_SPEC)] == [f"{A}:opening_hours"]
+    assert [t["properties"]["id"] for t in tasks(repo, OUT_OF_SPEC)] == [f"{A}:opening_hours"]
 
 
 @needs_node
 def test_a_local_format_phone_makes_a_task(repo):
     build(repo, (osm_record(A, 1, phone="02 5550 0100"), osm_place(1, phone="02 5550 0100")))
     (task,) = tasks(repo, OUT_OF_SPEC)
-    properties = task["features"][0]["properties"]
+    properties = task["properties"]
     assert properties["id"] == f"{A}:phone"
     assert properties["tag"] == "phone"
     assert properties["value"] == "02 5550 0100"
@@ -142,7 +142,7 @@ def test_a_local_second_number_makes_one_phone_task_naming_both(repo):
     facts = {"phone": "+61 2 5550 0100", "phone_2": "0400 555 010"}
     build(repo, (osm_record(A, 1, **facts), osm_place(1, **facts)))
     (task,) = tasks(repo, OUT_OF_SPEC)
-    assert task["features"][0]["properties"]["value"] == "+61 2 5550 0100;0400 555 010"
+    assert task["properties"]["value"] == "+61 2 5550 0100;0400 555 010"
 
 
 @needs_node
@@ -204,7 +204,7 @@ def test_a_charge_out_of_the_wiki_syntax_makes_a_task(repo):
         (osm_record(B, 2, charge="20 AUD/night", charge_conditional="25 AUD/night Dec-Jan"),
          osm_place(2, charge="20 AUD/night", charge_conditional="25 AUD/night Dec-Jan")),
     )
-    found = {t["features"][0]["properties"]["id"]: t["features"][0]["properties"] for t in tasks(repo, OUT_OF_SPEC)}
+    found = {t["properties"]["id"]: t["properties"] for t in tasks(repo, OUT_OF_SPEC)}
     assert set(found) == {f"{A}:charge", f"{B}:charge:conditional"}
     assert "charge=$14.50AUD" in found[f"{A}:charge"]["check"]
     assert "Key:charge" in found[f"{A}:charge"]["check"]

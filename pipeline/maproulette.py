@@ -11,10 +11,14 @@ tasks are built only from the evidence there. Without it (a local run, a
 fork), the report file is written with no tasks, so no claim goes out without
 the reports behind it.
 
-Writes three files in maproulette/, as line-by-line GeoJSON (RFC 7464: each
-line is a record separator and one FeatureCollection, and each line becomes
-one task). MapRoulette builds and rebuilds the challenges from these files on
-main, so a task appears only after the change behind it was approved there.
+Writes three files in maproulette/, as NDJSON: one GeoJSON Feature per line,
+and each line is one task, the format MapRoulette 4 takes when a challenge's
+tasks are uploaded. The Feature's id is the task's key: an upload creates a
+task for a new key, updates a task whose definition changed and closes an
+open task whose key is gone, and keeps every status a mapper set. A task with
+several OSM objects has their points as a GeometryCollection, @id names the
+first and "objects" names them all. A person uploads the files on main, so a
+task appears only after the change behind it was approved there.
 
 maproulette/double_mapping.geojson
     One task per place that OSM maps more than once. A person merged the
@@ -788,21 +792,42 @@ def out_of_spec_tasks(places: dict, extract: dict) -> list[dict]:
     return tasks
 
 
+def task_feature(task: dict) -> dict:
+    """One task as the single Feature MapRoulette 4 takes, keyed by the task's id.
+
+    The features of one task share their properties but for @id, so the first
+    one's are kept, and their points become one GeometryCollection.
+    """
+    features = task["features"]
+    properties = dict(features[0]["properties"])
+    geometry = features[0]["geometry"] if len(features) == 1 else {
+        "type": "GeometryCollection", "geometries": [f["geometry"] for f in features],
+    }
+    return {"type": "Feature", "id": properties["id"], "geometry": geometry, "properties": properties}
+
+
 def geojson_lines(tasks: list[dict]) -> str:
-    tasks = sorted(tasks, key=lambda t: t["features"][0]["properties"]["id"])
-    return "".join(RS + json.dumps(t, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n" for t in tasks)
+    features = sorted((task_feature(t) for t in tasks), key=lambda f: f["id"])
+    return "".join(json.dumps(f, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n" for f in features)
+
+
+def read_tasks(path: Path) -> list[dict]:
+    """The Features of a challenge file. Older files held one FeatureCollection per line after a record separator."""
+    if not path.exists():
+        return []
+    found = []
+    for line in path.read_text(encoding="utf-8").split("\n"):
+        line = line.strip(RS).strip()
+        if not line:
+            continue
+        value = json.loads(line)
+        found.append(task_feature(value) if value.get("type") == "FeatureCollection" else value)
+    return found
 
 
 def task_names(path: Path) -> dict[str, str]:
     """Task id -> place name for a challenge file, empty when it does not exist."""
-    if not path.exists():
-        return {}
-    names = {}
-    for line in path.read_text(encoding="utf-8").split("\n"):
-        if line.strip(RS).strip():
-            properties = json.loads(line.lstrip(RS))["features"][0]["properties"]
-            names[properties["id"]] = properties["name"]
-    return names
+    return {f["id"]: f["properties"]["name"] for f in read_tasks(path)}
 
 
 NO_INBOX = "no --inbox given: report tasks need the inbox's evidence, so the file has no tasks"
