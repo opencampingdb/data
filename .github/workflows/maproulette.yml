@@ -1,10 +1,10 @@
 name: MapRoulette
 
-# MapRoulette builds its challenges from the files in maproulette/ on main,
-# but only when someone presses Rebuild: it has no API for a workflow to do
-# it. When a merge changes those files, this opens or updates one issue
-# saying which challenges need a rebuild, with a direct link to each. Close
-# the issue once they are rebuilt. See maproulette/README.md.
+# MapRoulette 4 takes a challenge's tasks as an uploaded file: a person
+# uploads each file in maproulette/ on main to its challenge. When a merge
+# changes those files, this opens or updates one issue saying which
+# challenges need an upload, with a direct link to each. Close the issue once
+# they are uploaded. See maproulette/README.md.
 on:
   push:
     branches: [main]
@@ -21,8 +21,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  rebuild-issue:
-    name: Ask for a rebuild
+  upload-issue:
+    name: Ask for an upload
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Open or update the rebuild issue
+      - name: Open or update the upload issue
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ github.sha }}
@@ -43,23 +43,23 @@ jobs:
 
           config = json.loads(Path("maproulette/challenges.json").read_text(encoding="utf-8"))
           project = config["project"]
-          print(f"The MapRoulette files changed on main in {sys.argv[1][:9]}. Rebuild each challenge below so MapRoulette picks up the new tasks:")
+          print(f"The MapRoulette files changed on main in {sys.argv[1][:9]}. Upload each file below to its challenge so MapRoulette picks up the new tasks:")
           print()
           for name, challenge in config["challenges"].items():
-              tasks = sum(1 for line in Path("maproulette", name).read_text(encoding="utf-8").split("\n") if line.strip("\x1e").strip())
+              tasks = sum(1 for line in Path("maproulette", name).read_text(encoding="utf-8").split("\n") if line.strip())
               if project and challenge:
-                  link = f"[open the challenge](https://maproulette.org/admin/project/{project}/challenge/{challenge})"
+                  link = f"[upload it here](https://maproulette.org/manage/challenge/{challenge}/tasks), [file](https://github.com/opencampingdb/data/blob/{sys.argv[1]}/maproulette/{name})"
               else:
                   link = "not set up in MapRoulette yet"
               if tasks:
                   print(f"- [ ] `maproulette/{name}`: {tasks} task(s), {link}")
               else:
-                  # MapRoulette fails to build from an empty file, so there is nothing to press.
-                  print(f"- [x] `maproulette/{name}`: no tasks, so no rebuild. MapRoulette cannot build from an empty file.")
+                  # An empty upload would close every open task, so an empty file is left for a person to judge.
+                  print(f"- [x] `maproulette/{name}`: no tasks, so nothing to upload.")
           print()
-          print('In MapRoulette, press "Rebuild Tasks", tick "First remove incomplete tasks" and press "Proceed". Tick each box here as you go, and close this issue when every box is ticked.')
+          print('Download the file, open the upload link signed in to MapRoulette, choose the file and press "Update tasks". Tasks are matched by id: new ones are created, changed ones updated, open ones no longer in the file closed, and every status a mapper set is kept. Tick each box here as you go, and close this issue when every box is ticked.')
           PY
-          title="Rebuild the MapRoulette challenges"
+          title="Update the MapRoulette challenges"
           number="$(gh issue list --state open --search "in:title \"$title\"" --json number,title --jq "[.[] | select(.title == \"$title\")][0].number // empty")"
           if [ -z "$number" ]; then
             gh issue create --title "$title" --body-file "$RUNNER_TEMP/issue.md"

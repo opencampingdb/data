@@ -67,10 +67,11 @@ def write(repo, *records):
 
 
 def tasks(repo, name):
-    # Not splitlines(): it also splits on the record separator.
+    """The challenge file's tasks: one GeoJSON Feature per line, keyed by its id (MapRoulette 4)."""
     lines = (repo / "maproulette" / name).read_text(encoding="utf-8").split("\n")[:-1]
-    assert all(line.startswith(RS) for line in lines)
-    return [json.loads(line[1:]) for line in lines]
+    found = [json.loads(line) for line in lines]
+    assert all(f["type"] == "Feature" and f["id"] == f["properties"]["id"] for f in found)
+    return found
 
 
 A = "ocdb_01M66ES9DS1AQB245SJJXW0J18"
@@ -84,16 +85,17 @@ def test_merged_place_still_mapped_twice_is_a_task(repo):
     write(repo, record(A, 1, merged_osm=[{"type": "way", "id": 2}]))
     write_challenges(repo, [osm_place(1), osm_place(2, osm_type="way", lat=-35.001)])
     (task,) = tasks(repo, DOUBLE_MAPPING)
-    assert [f["properties"]["@id"] for f in task["features"]] == ["node/1", "way/2"]
-    assert {f["properties"]["id"] for f in task["features"]} == {A}
-    assert task["features"][0]["properties"]["objects"] == "node/1 and way/2"
-    assert task["features"][1]["geometry"]["coordinates"] == [145.0, -35.001]
-    assert task["features"][0]["properties"]["record"].endswith(f"/places/18/{A}.json")
+    assert task["id"] == A
+    assert task["properties"]["@id"] == "node/1"
+    assert task["properties"]["objects"] == "node/1 and way/2"
+    assert task["geometry"]["type"] == "GeometryCollection"
+    assert [g["coordinates"] for g in task["geometry"]["geometries"]] == [[145.0, -35.0], [145.0, -35.001]]
+    assert task["properties"]["record"].endswith(f"/places/18/{A}.json")
 
 
 def fix(repo):
     (task,) = tasks(repo, DOUBLE_MAPPING)
-    return task["features"][0]["properties"]["fix"]
+    return task["properties"]["fix"]
 
 
 def test_a_point_and_an_outline_go_into_the_outline(repo):
@@ -240,7 +242,7 @@ def inbox(tmp_path, *items):
 
 def changes(repo):
     (task,) = tasks(repo, TRAVELLER_REPORTS)
-    return task["features"][0]["properties"]["changes"]
+    return task["properties"]["changes"]
 
 
 def test_one_traveller_is_not_enough(repo, tmp_path):
@@ -264,7 +266,7 @@ def test_two_travellers_make_a_task_with_count_date_and_check(repo, tmp_path):
     ]
     write_challenges(repo, [osm_place(1)], inbox=inbox(tmp_path, *items), now=NOW)
     (task,) = tasks(repo, TRAVELLER_REPORTS)
-    properties = task["features"][0]["properties"]
+    properties = task["properties"]
     assert properties["changes"] == (
         "- 2 travellers reported the road is fine for 2WD (4wd_only=no), 1 of them first-hand, most recently on 4 November 2026.\n"
         "  - Check it with a survey, or street-level photos (Mapillary or Panoramax) of the access road.\n"
@@ -435,7 +437,7 @@ def access_task(repo, tmp_path, *items):
 
 def test_confirmations_leading_doubts_by_two_make_a_task(repo, tmp_path):
     (task,) = access_task(repo, tmp_path, *confirmed("o1", "o2", "o3"), doubt(A, "access", "o4"))
-    assert task["features"][0]["properties"]["changes"].startswith("- 3 travellers reported the road is fine for 2WD")
+    assert task["properties"]["changes"].startswith("- 3 travellers reported the road is fine for 2WD")
 
 
 def test_a_close_case_stays_out(repo, tmp_path):
