@@ -1,13 +1,24 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "37",
+      "street": "James Street",
+      "unit": "2"
+    },
+    "facebook": "https://www.facebook.com/people/Art-Yarra-Gallery/61596891711817/",
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -33,25 +44,28 @@
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 90,
+      "distance_m": 80,
       "name": "Gold Coast Highway"
-    }
+    },
+    "opening_hours": "10:00-15:00",
+    "phone": "+61 474 769 218",
+    "website": "https://artyarra.com.au/"
   },
   "group": "attraction",
   "id": "ocdb_01M9PKXJFGPVQCKTH9NRXT1SNN",
   "kind": "heritage",
   "location": {
-    "lat": -28.089152,
+    "lat": -28.089142,
     "lon": 153.450404
   },
   "name": "Art Yarra Gallery",
   "osm": {
     "id": 14483102629,
-    "timestamp": "2026-12-12T08:32:11Z",
+    "timestamp": "2026-12-13T03:15:57Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-13T02:32:19Z"
+  "updated": "2026-12-14T02:30:50Z"
 }
