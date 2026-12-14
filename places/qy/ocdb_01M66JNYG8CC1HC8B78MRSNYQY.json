@@ -1,50 +1,69 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "operator": "osm"
+    "opening_hours": "osm",
+    "operator": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "33",
+      "postcode": "4102",
+      "street": "Jurgens Street",
+      "suburb": "Woolloongabba"
+    },
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
     },
     "locality": {
-      "distance_m": 2530,
+      "distance_m": 2520,
       "name": "Brisbane",
       "osm_id": 1546628274,
       "type": "city"
     },
     "nearest_beach": {
-      "distance_m": 1620
+      "distance_m": 1610
     },
     "nearest_boat_ramp": {
-      "distance_m": 1270
+      "distance_m": 1260
     },
     "nearest_major_road": {
       "distance_m": 60,
       "name": "Ipswich Road"
     },
-    "operator": "Toyota"
+    "opening_hours": "Mo-Fr 10:00-14:00",
+    "operator": "Toyota",
+    "phone": "+61 7 3008 6411",
+    "website": "https://www.southsidetoyota.com.au/enquiries/location/woolloongabba/"
   },
   "group": "services",
   "id": "ocdb_01M66JNYG8CC1HC8B78MRSNYQY",
   "kind": "mechanic",
   "location": {
-    "lat": -27.488526,
-    "lon": 153.036589
+    "lat": -27.488387,
+    "lon": 153.036595
   },
-  "name": "Toyota Trade Parts Centre",
+  "merged_osm": [
+    {
+      "id": 433482743,
+      "type": "node"
+    }
+  ],
+  "name": "Southside Toyota - Parts",
   "osm": {
-    "id": 433482743,
-    "timestamp": "2023-03-14T20:38:36Z",
-    "type": "node",
+    "id": 449357834,
+    "timestamp": "2026-12-13T05:58:38Z",
+    "type": "way",
     "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-14T02:30:50Z"
 }
