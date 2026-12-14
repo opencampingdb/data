@@ -1,18 +1,30 @@
 {
+  "fact_dates": {
+    "big_rigs": "2026-12-14T06:39:59Z",
+    "booking_required": "2026-12-14T06:39:59Z",
+    "motorhomes": "2026-12-14T06:39:59Z",
+    "self_contained_only": "2026-12-14T06:39:59Z"
+  },
   "fact_sources": {
+    "big_rigs": "feedback",
+    "booking_required": "feedback",
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
     "lga": "osm",
     "locality": "osm",
+    "motorhomes": "feedback",
     "nearest_major_road": "osm",
     "power": "osm",
+    "self_contained_only": "feedback",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm",
     "wifi": "osm"
   },
   "facts": {
+    "big_rigs": true,
+    "booking_required": false,
     "caravans": true,
     "drinking_water": false,
     "dump_station": true,
@@ -26,11 +38,13 @@
       "osm_id": 1802419972,
       "type": "town"
     },
+    "motorhomes": true,
     "nearest_major_road": {
       "distance_m": 340,
       "name": "Poonada Road"
     },
     "power": false,
+    "self_contained_only": true,
     "showers": false,
     "tents": false,
     "toilets": false,
@@ -52,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-14T06:39:59Z"
 }
