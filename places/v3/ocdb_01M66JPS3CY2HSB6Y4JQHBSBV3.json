@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "25",
       "street": "Hopetoun Circuit"
     },
+    "entrances": [
+      {
+        "lat": -35.313777,
+        "lon": 149.107543,
+        "osm_node": 14293213925,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.314086,
+        "lon": 149.107963,
+        "osm_node": 14293213929,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

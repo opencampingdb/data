@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,14 @@
       "street": "Standen Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.120368,
+        "lon": 139.273948,
+        "osm_node": 13685813832,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95"
@@ -58,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

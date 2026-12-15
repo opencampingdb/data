@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,15 @@
       "street": "A'Beckett Street",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.810104,
+        "lon": 144.957534,
+        "osm_node": 12547652863,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Melbourne",
       "osm_id": 2404870
@@ -54,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

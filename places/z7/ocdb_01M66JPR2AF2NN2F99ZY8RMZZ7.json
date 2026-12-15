@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,56 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.967227,
+        "lon": 115.810905,
+        "osm_node": 37862034,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.967222,
+        "lon": 115.812083,
+        "osm_node": 37862051,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.967228,
+        "lon": 115.813254,
+        "osm_node": 37862063,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.967235,
+        "lon": 115.813946,
+        "osm_node": 37862077,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.970577,
+        "lon": 115.812092,
+        "osm_node": 571459590,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.970464,
+        "lon": 115.813472,
+        "osm_node": 571459636,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.970487,
+        "lon": 115.816556,
+        "osm_node": 6192331430,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.970495,
+        "lon": 115.816461,
+        "osm_node": 6192331436,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Perth",
       "osm_id": 11343564
@@ -54,5 +105,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

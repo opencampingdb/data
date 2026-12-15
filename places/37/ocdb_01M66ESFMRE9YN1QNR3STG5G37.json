@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
   },
   "facts": {
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.980236,
+        "lon": 152.344308,
+        "osm_node": 7787117286,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.979626,
+        "lon": 152.342508,
+        "osm_node": 7787117295,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1071731082885137",
     "lga": {
       "name": "Southern Downs Regional",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

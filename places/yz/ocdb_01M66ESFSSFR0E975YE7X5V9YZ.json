@@ -3,6 +3,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,26 @@
     "caravans": true,
     "drinking_water": false,
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -36.709944,
+        "lon": 144.22331,
+        "osm_node": 9254962326,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.711056,
+        "lon": 144.224314,
+        "osm_node": 9254962340,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.711788,
+        "lon": 144.224986,
+        "osm_node": 9254962348,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Bendigo",
       "osm_id": 3343791
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

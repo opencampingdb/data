@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Woolomin"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -31.303518,
+        "lon": 151.146953,
+        "osm_node": 9497139595,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.303517,
+        "lon": 151.147171,
+        "osm_node": 11292374515,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "facebook": "https://www.facebook.com/472330959638886",
     "fee": false,
@@ -79,5 +94,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

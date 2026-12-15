@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.019736,
+        "lon": 145.128446,
+        "osm_node": 3960425161,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.019733,
+        "lon": 145.129162,
+        "osm_node": 3960425175,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mitchell",
       "osm_id": 3327815
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

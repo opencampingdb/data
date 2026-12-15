@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.907269,
+        "lon": 150.735306,
+        "osm_node": 9787138046,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.907416,
+        "lon": 150.734892,
+        "osm_node": 9787138055,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/119305774860815",
     "lga": {
       "name": "Shoalhaven City Council",
@@ -62,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

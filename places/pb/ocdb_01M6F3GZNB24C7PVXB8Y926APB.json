@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -33.703518,
+        "lon": 136.493991,
+        "osm_node": 9708892776,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.703358,
+        "lon": 136.493547,
+        "osm_node": 9708892779,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "The District Council of Cleve",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

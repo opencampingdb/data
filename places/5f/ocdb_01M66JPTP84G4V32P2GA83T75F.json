@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
@@ -22,6 +23,26 @@
       "street": "Acacia Ave",
       "suburb": "Ruse"
     },
+    "entrances": [
+      {
+        "lat": -34.072805,
+        "lon": 150.841514,
+        "osm_node": 12099706522,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.073265,
+        "lon": 150.841784,
+        "osm_node": 12099706524,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.073001,
+        "lon": 150.841471,
+        "osm_node": 12099706527,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/184160205309462",
     "fuel": true,
     "lga": {
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

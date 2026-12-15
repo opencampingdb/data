@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -18,6 +19,32 @@
     "address": {
       "street": "Queen Elizabeth Drive"
     },
+    "entrances": [
+      {
+        "lat": -34.205743,
+        "lon": 140.466443,
+        "osm_node": 2336799365,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.205807,
+        "lon": 140.466258,
+        "osm_node": 2336799367,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.206154,
+        "lon": 140.46652,
+        "osm_node": 2336799386,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.206936,
+        "lon": 140.466909,
+        "osm_node": 2336799420,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/125288234537193",
     "fee": true,
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

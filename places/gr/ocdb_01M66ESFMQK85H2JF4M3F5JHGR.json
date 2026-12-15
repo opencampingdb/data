@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,14 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -34.634855,
+        "lon": 150.832659,
+        "osm_node": 33212159,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shellharbour City Council",
       "osm_id": 6304532
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

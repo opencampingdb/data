@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "osm",
     "instagram": "osm",
     "lga": "osm",
@@ -11,6 +12,29 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -16.990436,
+        "lon": 145.740958,
+        "osm_node": 13513598744,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -16.990142,
+        "lon": 145.741091,
+        "osm_node": 13513598742,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -16.990277,
+        "lon": 145.740874,
+        "osm_node": 13513598743,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://facebook.com/mtsheridantavern",
     "instagram": "https://instagram.com/mtsheridantavern",
     "lga": {
@@ -49,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

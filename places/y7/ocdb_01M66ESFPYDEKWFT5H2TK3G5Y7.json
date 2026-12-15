@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -27,6 +28,14 @@
     },
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -37.008677,
+        "lon": 143.135314,
+        "osm_node": 14423350630,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "hot_water": true,
@@ -78,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

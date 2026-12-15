@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.875545,
+        "lon": 144.665019,
+        "osm_node": 290311966,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Wyndham",
       "osm_id": 2432416
@@ -40,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

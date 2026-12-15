@@ -1,11 +1,26 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -19.831277,
+        "lon": 140.222025,
+        "osm_node": 9890932114,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.833717,
+        "lon": 140.222447,
+        "osm_node": 9890968717,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cloncurry Shire",
       "osm_id": 11677395
@@ -31,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

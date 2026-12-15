@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -19,6 +20,14 @@
       "suburb": "Hornsby"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.702006,
+        "lon": 151.099478,
+        "osm_node": 14488437496,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T04:08:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

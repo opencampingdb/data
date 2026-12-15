@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.830333,
+        "lon": 151.011278,
+        "osm_node": 7146434030,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.830152,
+        "lon": 151.010884,
+        "osm_node": 7146434036,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.83024,
+        "lon": 151.010611,
+        "osm_node": 11142721324,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Parramatta Council",
       "osm_id": 6217262
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

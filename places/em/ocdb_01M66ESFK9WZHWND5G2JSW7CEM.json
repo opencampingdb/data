@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "cabins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,14 @@
       "street": "River Road"
     },
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -33.399667,
+        "lon": 150.982029,
+        "osm_node": 1852164626,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Hills Shire Council",
       "osm_id": 6219220
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

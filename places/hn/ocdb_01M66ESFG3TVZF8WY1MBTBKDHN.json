@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.031946,
+        "lon": 150.446125,
+        "osm_node": 6207157134,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.032186,
+        "lon": 150.446712,
+        "osm_node": 6207157138,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

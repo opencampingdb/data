@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.80005,
+        "lon": 114.663959,
+        "osm_node": 9372742847,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.79979,
+        "lon": 114.660499,
+        "osm_node": 9372742850,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Geraldton",
       "osm_id": 11689919
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-12T02:19:06Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.394548,
+        "lon": 153.072628,
+        "osm_node": 2001594564,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Noosa Shire",
       "osm_id": 11676212
@@ -65,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

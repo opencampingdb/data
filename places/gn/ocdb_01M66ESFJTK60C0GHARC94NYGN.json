@@ -4,6 +4,7 @@
     "bins": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -19,6 +20,14 @@
     "bins": true,
     "caravans": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -34.579241,
+        "lon": 150.252761,
+        "osm_node": 348988910,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -66,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

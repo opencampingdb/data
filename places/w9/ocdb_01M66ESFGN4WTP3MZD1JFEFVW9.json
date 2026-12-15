@@ -2,6 +2,7 @@
   "fact_sources": {
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "fuel": "osm",
@@ -19,6 +20,56 @@
   "facts": {
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -25.054054,
+        "lon": 115.205748,
+        "osm_node": 10060006115,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.054054,
+        "lon": 115.205796,
+        "osm_node": 10060061435,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.054055,
+        "lon": 115.206879,
+        "osm_node": 10060061445,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.054055,
+        "lon": 115.206908,
+        "osm_node": 10060061446,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.05367,
+        "lon": 115.207767,
+        "osm_node": 10060061457,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.053126,
+        "lon": 115.207767,
+        "osm_node": 10060061465,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.054181,
+        "lon": 115.206907,
+        "osm_node": 11259526073,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.054174,
+        "lon": 115.205751,
+        "osm_node": 11259526074,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "fuel": true,
@@ -60,5 +111,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

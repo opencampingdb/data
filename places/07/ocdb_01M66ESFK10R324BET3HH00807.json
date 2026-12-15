@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -7,6 +8,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.657435,
+        "lon": 151.336828,
+        "osm_node": 4870748670,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.657439,
+        "lon": 151.336997,
+        "osm_node": 7209340179,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Singleton Council",
       "osm_id": 6191883
@@ -39,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

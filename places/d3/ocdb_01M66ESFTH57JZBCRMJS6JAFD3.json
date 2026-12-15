@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.959836,
+        "lon": 115.725796,
+        "osm_node": 5200042340,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.962297,
+        "lon": 115.726683,
+        "osm_node": 5200042350,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Harvey",
       "osm_id": 11690516
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

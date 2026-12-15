@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -15,6 +16,20 @@
       "street": "Bookpurnong Terrace",
       "suburb": "Loxton"
     },
+    "entrances": [
+      {
+        "lat": -34.452844,
+        "lon": 140.569955,
+        "osm_node": 3271976960,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.45305,
+        "lon": 140.569654,
+        "osm_node": 3271976973,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Loxton Waikerie",
       "osm_id": 6704840
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

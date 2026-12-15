@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
       "street": "Vivian Street",
       "suburb": "Tennyson"
     },
+    "entrances": [
+      {
+        "lat": -27.52725,
+        "lon": 152.997084,
+        "osm_node": 9090327140,
+        "source": "road_join"
+      }
+    ],
     "entry": "private",
     "lga": {
       "name": "City of Brisbane",
@@ -69,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

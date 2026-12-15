@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.823703,
+        "lon": 145.296168,
+        "osm_node": 3347702145,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.82393,
+        "lon": 145.295321,
+        "osm_node": 3347702154,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Maroondah",
       "osm_id": 3333992
@@ -44,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

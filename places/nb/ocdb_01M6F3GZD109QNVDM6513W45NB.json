@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "street": "Moore Park Lane",
       "suburb": "Armidale"
     },
+    "entrances": [
+      {
+        "lat": -30.524175,
+        "lon": 151.631481,
+        "osm_node": 1582487446,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.522984,
+        "lon": 151.632197,
+        "osm_node": 12483748122,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Armidale Regional Council",
       "osm_id": 6165969
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -18,6 +19,14 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -33.569008,
+        "lon": 138.444636,
+        "osm_node": 10696641048,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/1082045558634982",
     "fee": true,
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

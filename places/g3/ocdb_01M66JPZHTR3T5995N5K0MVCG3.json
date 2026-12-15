@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "housenumber": "1201",
       "street": "Logan Road"
     },
+    "entrances": [
+      {
+        "lat": -27.530111,
+        "lon": 153.072162,
+        "osm_node": 9249638645,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.529734,
+        "lon": 153.071103,
+        "osm_node": 9457066572,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.529685,
+        "lon": 153.071817,
+        "osm_node": 9457066577,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

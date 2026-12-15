@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "1527",
       "street": "Point Nepean Road"
     },
+    "entrances": [
+      {
+        "lat": -38.361453,
+        "lon": 144.884499,
+        "osm_node": 1687242484,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.364509,
+        "lon": 144.884409,
+        "osm_node": 1687242497,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.36134,
+        "lon": 144.884902,
+        "osm_node": 1687242521,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -51,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

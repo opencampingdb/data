@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "street": "Park Terrace"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.768184,
+        "lon": 138.651114,
+        "osm_node": 1200088372,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.768459,
+        "lon": 138.651415,
+        "osm_node": 1200088385,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.768973,
+        "lon": 138.651401,
+        "osm_node": 1200088718,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

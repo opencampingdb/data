@@ -8,6 +8,7 @@
     "address": "overture",
     "bbq": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "phone": "overture",
@@ -25,6 +26,26 @@
     },
     "bbq": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -34.081681,
+        "lon": 146.221657,
+        "osm_node": 7958523327,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.080904,
+        "lon": 146.222821,
+        "osm_node": 7958523332,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.08217,
+        "lon": 146.220609,
+        "osm_node": 7958523364,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Carrathool Shire Council",
       "osm_id": 6095007
@@ -61,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

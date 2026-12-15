@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "housenumber": "172",
       "street": "Melrose Drive"
     },
+    "entrances": [
+      {
+        "lat": -35.349943,
+        "lon": 149.084672,
+        "osm_node": 12661958264,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.350284,
+        "lon": 149.08479,
+        "osm_node": 12661958267,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,28 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.84679,
+        "lon": 116.253913,
+        "osm_node": 14019836958,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.846818,
+        "lon": 116.253912,
+        "osm_node": 14019836962,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Mundaring",
       "osm_id": 11689676
@@ -37,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "McKean Street",
       "suburb": "Caboolture"
     },
+    "entrances": [
+      {
+        "lat": -27.079398,
+        "lon": 152.962154,
+        "osm_node": 324621042,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.080803,
+        "lon": 152.961094,
+        "osm_node": 2735717483,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.079602,
+        "lon": 152.964717,
+        "osm_node": 8200653682,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/127643980634719",
     "lga": {
       "name": "City of Moreton Bay",
@@ -56,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

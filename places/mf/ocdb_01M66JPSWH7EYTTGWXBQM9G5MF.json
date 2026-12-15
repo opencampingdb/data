@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -19,6 +20,32 @@
       "street": "Main Road East",
       "suburb": "Kealba"
     },
+    "entrances": [
+      {
+        "lat": -37.748172,
+        "lon": 144.833017,
+        "osm_node": 2094216324,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.748376,
+        "lon": 144.83101,
+        "osm_node": 3380850343,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.748038,
+        "lon": 144.831869,
+        "osm_node": 3380850353,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.748952,
+        "lon": 144.831374,
+        "osm_node": 3380850389,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brimbank",
       "osm_id": 3327554
@@ -52,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

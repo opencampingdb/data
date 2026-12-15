@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,14 @@
       "housenumber": "Lot 23",
       "street": "Main North Road"
     },
+    "entrances": [
+      {
+        "lat": -34.691405,
+        "lon": 138.6874,
+        "osm_node": 5317618594,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

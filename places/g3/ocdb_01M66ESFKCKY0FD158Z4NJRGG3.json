@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.287409,
+        "lon": 151.948138,
+        "osm_node": 1192540737,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.287672,
+        "lon": 151.952277,
+        "osm_node": 6650891807,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Southern Downs Regional",
       "osm_id": 11677975
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

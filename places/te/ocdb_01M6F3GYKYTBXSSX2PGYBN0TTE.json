@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,15 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -37.573948,
+        "lon": 143.866989,
+        "osm_node": 1477761694,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Ballarat",
@@ -56,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

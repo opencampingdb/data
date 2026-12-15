@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -23.757311,
+        "lon": 133.780864,
+        "osm_node": 2343296951,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.75793,
+        "lon": 133.782066,
+        "osm_node": 2343296966,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Town of Alice Springs",
       "osm_id": 9045378
@@ -31,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

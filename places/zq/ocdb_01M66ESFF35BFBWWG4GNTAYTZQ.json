@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,22 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -30.308155,
+        "lon": 153.08538,
+        "osm_node": 5905340497,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -30.308177,
+        "lon": 153.085424,
+        "osm_node": 5905340499,
+        "source": "entrance"
+      }
+    ],
     "entry": "private",
     "lga": {
       "name": "Coffs Harbour City Council",
@@ -53,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-10T02:24:19Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

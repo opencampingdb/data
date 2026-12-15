@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
     "address": {
       "street": "Denistone Road"
     },
+    "entrances": [
+      {
+        "lat": -33.794675,
+        "lon": 151.090095,
+        "osm_node": 11775144803,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.795761,
+        "lon": 151.088098,
+        "osm_node": 11775144812,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.796048,
+        "lon": 151.091269,
+        "osm_node": 13073495151,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.795922,
+        "lon": 151.091163,
+        "osm_node": 13073495153,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/573647619471108",
     "lga": {
       "name": "Council of the City of Ryde",
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

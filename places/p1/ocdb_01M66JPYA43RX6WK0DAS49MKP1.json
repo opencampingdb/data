@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,32 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.899001,
+        "lon": 145.234393,
+        "osm_node": 3284684109,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.900206,
+        "lon": 145.2337,
+        "osm_node": 3284684118,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.899242,
+        "lon": 145.233733,
+        "osm_node": 3284684140,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.899555,
+        "lon": 145.233347,
+        "osm_node": 3284684144,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Knox",
       "osm_id": 3333971
@@ -45,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

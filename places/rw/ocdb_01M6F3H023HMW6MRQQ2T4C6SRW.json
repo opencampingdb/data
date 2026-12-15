@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,15 @@
       "housenumber": "87",
       "street": "Alfred Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -26.400545,
+        "lon": 146.240574,
+        "osm_node": 13459517742,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Murweh Shire",
       "osm_id": 11674879
@@ -43,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

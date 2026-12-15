@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -21,6 +22,20 @@
       "street": "Waterworth Drive",
       "suburb": "Mount Annan"
     },
+    "entrances": [
+      {
+        "lat": -34.049311,
+        "lon": 150.760753,
+        "osm_node": 280972668,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.049163,
+        "lon": 150.759766,
+        "osm_node": 705822304,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Camden Council",
       "osm_id": 6290069
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

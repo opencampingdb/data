@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -10,6 +11,14 @@
       "housenumber": "1",
       "street": "Harris Street"
     },
+    "entrances": [
+      {
+        "lat": -32.031027,
+        "lon": 147.976341,
+        "osm_node": 12062389840,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Narromine Shire Council",
       "osm_id": 6271676
@@ -41,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

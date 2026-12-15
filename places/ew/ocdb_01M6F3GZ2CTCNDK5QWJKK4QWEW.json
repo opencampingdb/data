@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -21,6 +22,22 @@
       "suburb": "Bathurst"
     },
     "email": "majellanbowls@bigpond.com",
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.418675,
+        "lon": 149.574209,
+        "osm_node": 4501856964,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.418614,
+        "lon": 149.574295,
+        "osm_node": 4501856965,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -68,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

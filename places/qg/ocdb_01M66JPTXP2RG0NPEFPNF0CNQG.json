@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "High St",
       "suburb": "Shepparton"
     },
+    "entrances": [
+      {
+        "lat": -36.382593,
+        "lon": 145.410197,
+        "osm_node": 638779794,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.382544,
+        "lon": 145.409831,
+        "osm_node": 638780042,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

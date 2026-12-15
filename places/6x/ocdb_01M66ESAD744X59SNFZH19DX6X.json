@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.807492,
+        "lon": 153.282319,
+        "osm_node": 3738441291,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Lismore City Council",
       "osm_id": 6168485
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

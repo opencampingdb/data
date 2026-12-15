@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "Duke Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.367897,
+        "lon": 151.59065,
+        "osm_node": 10983472924,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.367573,
+        "lon": 151.590629,
+        "osm_node": 10983472926,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.367363,
+        "lon": 151.590448,
+        "osm_node": 10983472927,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

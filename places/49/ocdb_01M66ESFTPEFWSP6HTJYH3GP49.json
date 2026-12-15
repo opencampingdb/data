@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "suburb": "Port Wakefield"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.186126,
+        "lon": 138.145725,
+        "osm_node": 1905751626,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.185499,
+        "lon": 138.14591,
+        "osm_node": 3463776689,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.186914,
+        "lon": 138.145417,
+        "osm_node": 6369111388,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/373525336590882",
     "lga": {
       "name": "Wakefield Regional Council",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

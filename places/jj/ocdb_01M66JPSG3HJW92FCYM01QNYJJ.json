@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "30",
       "street": "Camooweal Street"
     },
+    "entrances": [
+      {
+        "lat": -20.730272,
+        "lon": 139.492711,
+        "osm_node": 299172315,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.731645,
+        "lon": 139.493801,
+        "osm_node": 1126022363,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/166790756690874",
     "lga": {
       "name": "Mount Isa City",
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

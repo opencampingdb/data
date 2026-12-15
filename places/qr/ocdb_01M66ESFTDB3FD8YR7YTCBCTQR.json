@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -18.715114,
+        "lon": 146.296708,
+        "osm_node": 9557511563,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Hinchinbrook Shire",
       "osm_id": 11676894
@@ -42,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

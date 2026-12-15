@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "bbq": false,
+    "entrances": [
+      {
+        "lat": -34.701502,
+        "lon": 150.83669,
+        "osm_node": 33210459,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.702932,
+        "lon": 150.836801,
+        "osm_node": 2421874784,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Municipality of Kiama",
       "osm_id": 6311642
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-21T02:08:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

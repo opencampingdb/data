@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,32 @@
       "street": "Arden Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.800712,
+        "lon": 144.943956,
+        "osm_node": 1686695072,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.800392,
+        "lon": 144.944265,
+        "osm_node": 10268731905,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.800537,
+        "lon": 144.944003,
+        "osm_node": 13613656702,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.800413,
+        "lon": 144.944445,
+        "osm_node": 13613656705,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -63,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

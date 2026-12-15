@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,14 @@
       "housenumber": "1",
       "street": "Pleasant Way"
     },
+    "entrances": [
+      {
+        "lat": -34.866528,
+        "lon": 150.602652,
+        "osm_node": 11493984554,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

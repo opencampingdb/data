@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Nhill-Harrow Road",
       "suburb": "Nhill"
     },
+    "entrances": [
+      {
+        "lat": -36.457518,
+        "lon": 141.658017,
+        "osm_node": 2577776219,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.451528,
+        "lon": 141.658968,
+        "osm_node": 5371288933,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Hindmarsh",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

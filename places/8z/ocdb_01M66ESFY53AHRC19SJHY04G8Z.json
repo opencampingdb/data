@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,20 @@
     "address": {
       "street": "Bush Bay Road"
     },
+    "entrances": [
+      {
+        "lat": -25.154973,
+        "lon": 113.794202,
+        "osm_node": 10153271196,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.154835,
+        "lon": 113.793965,
+        "osm_node": 10153295206,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Carnarvon",
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

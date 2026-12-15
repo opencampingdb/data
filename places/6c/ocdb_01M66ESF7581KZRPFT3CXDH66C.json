@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "street": "New England Highway"
     },
     "bins": true,
+    "entrances": [
+      {
+        "lat": -28.697414,
+        "lon": 151.906205,
+        "osm_node": 6780673987,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.697889,
+        "lon": 151.905686,
+        "osm_node": 6780673995,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/106698529126894",
     "lga": {
       "name": "Southern Downs Regional",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.234433,
+        "lon": 143.149725,
+        "osm_node": 3578307216,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.234639,
+        "lon": 143.150078,
+        "osm_node": 3578307227,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Corangamite",
       "osm_id": 3291894
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

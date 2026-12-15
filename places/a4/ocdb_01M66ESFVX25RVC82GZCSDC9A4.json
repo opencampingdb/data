@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.624396,
+        "lon": 117.582588,
+        "osm_node": 6041677891,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.6242,
+        "lon": 117.584668,
+        "osm_node": 6041677896,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Tammin",
       "osm_id": 11689484
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

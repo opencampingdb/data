@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "798",
       "street": "Ruthven Street"
     },
+    "entrances": [
+      {
+        "lat": -27.5849,
+        "lon": 151.949866,
+        "osm_node": 4184533457,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.585278,
+        "lon": 151.949154,
+        "osm_node": 4184533460,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,14 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -25.621326,
+        "lon": 151.603027,
+        "osm_node": 1590387327,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "North Burnett Regional",
       "osm_id": 11676093
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

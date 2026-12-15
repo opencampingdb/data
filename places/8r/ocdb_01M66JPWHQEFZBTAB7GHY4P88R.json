@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,26 @@
       "street": "Stud Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.971464,
+        "lon": 145.223478,
+        "osm_node": 1253885090,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.971762,
+        "lon": 145.223414,
+        "osm_node": 1253885100,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.971135,
+        "lon": 145.224159,
+        "osm_node": 7397028663,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Dandenong",
       "osm_id": 3333235
@@ -49,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

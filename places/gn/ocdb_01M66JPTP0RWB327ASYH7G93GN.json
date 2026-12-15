@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.936266,
+        "lon": 150.935616,
+        "osm_node": 1834449599,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.9359,
+        "lon": 150.935309,
+        "osm_node": 4388540042,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool City Council",
       "osm_id": 6212442
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

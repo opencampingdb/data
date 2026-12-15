@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "298",
       "street": "Benara Road"
     },
+    "entrances": [
+      {
+        "lat": -31.875619,
+        "lon": 115.925349,
+        "osm_node": 2657068048,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.875616,
+        "lon": 115.925692,
+        "osm_node": 2657068053,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.876009,
+        "lon": 115.924921,
+        "osm_node": 6427401172,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Bayswater",
       "osm_id": 11689261
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

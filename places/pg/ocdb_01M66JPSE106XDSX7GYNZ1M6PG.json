@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "150",
       "street": "Castlereagh Highway"
     },
+    "entrances": [
+      {
+        "lat": -30.965857,
+        "lon": 148.388521,
+        "osm_node": 279433394,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.965213,
+        "lon": 148.388985,
+        "osm_node": 2629305729,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Coonamble Shire Council",
       "osm_id": 7145506
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

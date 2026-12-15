@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,20 @@
       "street": "Sullivan Road",
       "suburb": "Tallebudgera"
     },
+    "entrances": [
+      {
+        "lat": -28.120418,
+        "lon": 153.437673,
+        "osm_node": 313098554,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.120294,
+        "lon": 153.436806,
+        "osm_node": 4261957702,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

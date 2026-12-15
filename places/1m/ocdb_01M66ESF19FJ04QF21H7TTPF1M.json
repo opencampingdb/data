@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -33.701776,
+        "lon": 136.490773,
+        "osm_node": 9676347535,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.701731,
+        "lon": 136.490198,
+        "osm_node": 9676347538,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Cleve",
       "osm_id": 9108362
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.303866,
+        "lon": 146.135641,
+        "osm_node": 3590336997,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.304374,
+        "lon": 146.136915,
+        "osm_node": 3590337006,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mansfield",
       "osm_id": 3350291
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

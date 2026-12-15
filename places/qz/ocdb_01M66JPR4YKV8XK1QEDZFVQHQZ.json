@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,50 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -23.380641,
+        "lon": 150.494075,
+        "osm_node": 6981368610,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.37908,
+        "lon": 150.493489,
+        "osm_node": 8763010361,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.380089,
+        "lon": 150.493673,
+        "osm_node": 8763051140,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.378711,
+        "lon": 150.493848,
+        "osm_node": 8797762016,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.378434,
+        "lon": 150.494122,
+        "osm_node": 8797771917,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.378326,
+        "lon": 150.495082,
+        "osm_node": 9650780047,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.379744,
+        "lon": 150.49615,
+        "osm_node": 13632450699,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rockhampton Regional",
       "osm_id": 11676441
@@ -42,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,29 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -34.918088,
+        "lon": 138.610604,
+        "osm_node": 12440057394,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.918176,
+        "lon": 138.610754,
+        "osm_node": 12440057395,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.918073,
+        "lon": 138.610879,
+        "osm_node": 12440057396,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Adelaide City Council",
       "osm_id": 3093825
@@ -60,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

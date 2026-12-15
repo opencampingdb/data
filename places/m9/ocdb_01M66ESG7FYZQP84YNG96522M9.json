@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,15 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.997577,
+        "lon": 115.946514,
+        "osm_node": 13478649808,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Canning",
@@ -56,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.807033,
+        "lon": 148.403312,
+        "osm_node": 1882204350,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Snowy Monaro Regional Council",
       "osm_id": 6239422
@@ -42,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

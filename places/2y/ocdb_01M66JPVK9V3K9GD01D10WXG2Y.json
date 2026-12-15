@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "25",
       "street": "Fulham Road"
     },
+    "entrances": [
+      {
+        "lat": -19.288494,
+        "lon": 146.786113,
+        "osm_node": 8954141068,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.289289,
+        "lon": 146.786738,
+        "osm_node": 12074335012,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Townsville City",
       "osm_id": 11676862
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

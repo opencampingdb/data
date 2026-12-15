@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -27,6 +28,20 @@
       "suburb": "Bicheno"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -41.871108,
+        "lon": 148.294993,
+        "osm_node": 11752099793,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.871446,
+        "lon": 148.295455,
+        "osm_node": 11752099795,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/229885504029485",
     "fuels": [
       "diesel",
@@ -78,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

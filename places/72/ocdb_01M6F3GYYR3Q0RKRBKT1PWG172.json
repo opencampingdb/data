@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "housenumber": "309",
       "street": "Maitland Road"
     },
+    "entrances": [
+      {
+        "lat": -32.891013,
+        "lon": 151.728125,
+        "osm_node": 10127177275,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.891163,
+        "lon": 151.728329,
+        "osm_node": 10127177279,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/103340184378302",
     "lga": {
       "name": "City of Newcastle",
@@ -62,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,21 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.340557,
+        "lon": 143.589381,
+        "osm_node": 14081363344,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Colac Otway",
       "osm_id": 3291847
@@ -40,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "kitchen": "osm",
     "laundry": "osm",
@@ -32,6 +33,20 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -41.332889,
+        "lon": 148.253452,
+        "osm_node": 1872310507,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.332952,
+        "lon": 148.253465,
+        "osm_node": 6766101495,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "kitchen": true,
     "laundry": true,
@@ -80,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

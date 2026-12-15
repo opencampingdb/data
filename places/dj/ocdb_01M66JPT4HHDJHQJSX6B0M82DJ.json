@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "56",
       "street": "Doyle Street"
     },
+    "entrances": [
+      {
+        "lat": -29.962257,
+        "lon": 146.86393,
+        "osm_node": 1708134033,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.962114,
+        "lon": 146.863597,
+        "osm_node": 3774386082,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Brewarrina Shire Council",
       "osm_id": 6076330
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

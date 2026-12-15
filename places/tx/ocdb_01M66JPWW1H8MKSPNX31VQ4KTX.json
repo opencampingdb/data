@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "188-192",
       "street": "Kingston Road"
     },
+    "entrances": [
+      {
+        "lat": -27.624261,
+        "lon": 153.116524,
+        "osm_node": 14288189544,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.624781,
+        "lon": 153.117318,
+        "osm_node": 14288189552,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.624604,
+        "lon": 153.116639,
+        "osm_node": 14288189554,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/378774555959998",
     "fuels": [
       "diesel",
@@ -59,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,20 @@
   "facts": {
     "bbq": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -17.285865,
+        "lon": 145.629894,
+        "osm_node": 288042038,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.285334,
+        "lon": 145.629804,
+        "osm_node": 288042043,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tablelands Regional",
       "osm_id": 11677293
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

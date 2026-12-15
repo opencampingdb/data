@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -12,6 +13,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.244136,
+        "lon": 147.35836,
+        "osm_node": 10368390837,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

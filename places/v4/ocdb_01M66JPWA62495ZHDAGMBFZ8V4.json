@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -9,6 +10,32 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.128639,
+        "lon": 145.846914,
+        "osm_node": 7059967864,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.128811,
+        "lon": 145.847359,
+        "osm_node": 7059967872,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.128566,
+        "lon": 145.847708,
+        "osm_node": 7060025690,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.128193,
+        "lon": 145.847271,
+        "osm_node": 7060025696,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
@@ -42,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

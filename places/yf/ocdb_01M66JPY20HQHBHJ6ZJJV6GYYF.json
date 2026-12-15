@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -23,6 +24,20 @@
       "street": "Point Nepean Road",
       "suburb": "Rosebud"
     },
+    "entrances": [
+      {
+        "lat": -38.353604,
+        "lon": 144.914132,
+        "osm_node": 10181798459,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.353389,
+        "lon": 144.913601,
+        "osm_node": 10181798462,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

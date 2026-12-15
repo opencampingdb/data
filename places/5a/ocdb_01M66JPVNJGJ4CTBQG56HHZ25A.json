@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -25,6 +26,26 @@
       "street": "Cormorant Road",
       "suburb": "Kooragang"
     },
+    "entrances": [
+      {
+        "lat": -32.883954,
+        "lon": 151.761184,
+        "osm_node": 12123247914,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.884277,
+        "lon": 151.762481,
+        "osm_node": 12123247918,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.883718,
+        "lon": 151.762864,
+        "osm_node": 12123247939,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -72,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

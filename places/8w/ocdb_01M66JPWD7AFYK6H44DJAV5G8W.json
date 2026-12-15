@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,26 @@
       "suburb": "Old Reynella"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.096537,
+        "lon": 138.536462,
+        "osm_node": 9557087340,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.096294,
+        "lon": 138.536764,
+        "osm_node": 9557087341,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.095362,
+        "lon": 138.536414,
+        "osm_node": 11863485731,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Onkaparinga",
       "osm_id": 7262204
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,20 @@
       "street": "Reservoir Road",
       "suburb": "Manoora"
     },
+    "entrances": [
+      {
+        "lat": -16.917062,
+        "lon": 145.735397,
+        "osm_node": 11644732559,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.916983,
+        "lon": 145.735019,
+        "osm_node": 11644747169,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cairns Regional",
       "osm_id": 11677109
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -24,6 +25,26 @@
       "street": "Lismore Rd",
       "suburb": "Wollongbar"
     },
+    "entrances": [
+      {
+        "lat": -28.82587,
+        "lon": 153.414843,
+        "osm_node": 12231392389,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.826146,
+        "lon": 153.415281,
+        "osm_node": 12231392392,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.825496,
+        "lon": 153.414906,
+        "osm_node": 12231392393,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/178975456268414",
     "fuels": [
       "diesel",
@@ -71,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-21T02:08:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -26,6 +27,26 @@
       "suburb": "Kingsford"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.919644,
+        "lon": 151.226595,
+        "osm_node": 6207828858,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.91984,
+        "lon": 151.226622,
+        "osm_node": 6207828859,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919501,
+        "lon": 151.226968,
+        "osm_node": 6207828863,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/247132042529321",
     "lga": {
       "name": "Randwick City Council",
@@ -68,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

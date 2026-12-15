@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Victoria Street",
       "suburb": "East Gosford"
     },
+    "entrances": [
+      {
+        "lat": -33.437758,
+        "lon": 151.353467,
+        "osm_node": 4755896409,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.438049,
+        "lon": 151.353718,
+        "osm_node": 14301919726,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

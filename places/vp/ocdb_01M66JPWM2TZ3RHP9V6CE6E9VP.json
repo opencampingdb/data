@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Warrego Highway"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -26.573942,
+        "lon": 148.82473,
+        "osm_node": 11028922601,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.574204,
+        "lon": 148.824966,
+        "osm_node": 11028932511,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

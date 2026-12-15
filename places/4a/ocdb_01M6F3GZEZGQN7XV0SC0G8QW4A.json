@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -30.008916,
+        "lon": 115.318843,
+        "osm_node": 10264320996,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.01057,
+        "lon": 115.320206,
+        "osm_node": 10264320999,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Coorow",
       "osm_id": 11689760
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

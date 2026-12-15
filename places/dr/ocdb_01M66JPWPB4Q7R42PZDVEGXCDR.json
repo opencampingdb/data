@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Rode Road",
       "suburb": "Chermside"
     },
+    "entrances": [
+      {
+        "lat": -27.392159,
+        "lon": 153.023708,
+        "osm_node": 559926739,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.391366,
+        "lon": 153.02281,
+        "osm_node": 608090449,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.391611,
+        "lon": 153.023136,
+        "osm_node": 11237559250,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/981462128910537",
     "lga": {
       "name": "City of Brisbane",
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

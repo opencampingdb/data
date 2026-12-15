@@ -3,6 +3,7 @@
     "bbq": "osm",
     "dump_station": "osm",
     "email": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
     "bbq": true,
     "dump_station": true,
     "email": "info@berricaravanpark.com.au",
+    "entrances": [
+      {
+        "lat": -34.286778,
+        "lon": 140.60996,
+        "osm_node": 3119913167,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.28686,
+        "lon": 140.609776,
+        "osm_node": 3119913171,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "The Berri Barmera Council",
@@ -290,5 +305,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

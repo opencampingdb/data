@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -15,6 +16,22 @@
       "housenumber": "195-197",
       "street": "Beardy Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -30.512147,
+        "lon": 151.664349,
+        "osm_node": 5909532099,
+        "source": "entrance"
+      },
+      {
+        "entrance": "service",
+        "lat": -30.512258,
+        "lon": 151.664376,
+        "osm_node": 11804005910,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -55,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,38 @@
       "street": "Hospital Road",
       "suburb": "Nambour"
     },
+    "entrances": [
+      {
+        "lat": -26.619569,
+        "lon": 152.951101,
+        "osm_node": 377544426,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.622127,
+        "lon": 152.9532,
+        "osm_node": 5315863926,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.620572,
+        "lon": 152.952049,
+        "osm_node": 6605912580,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.621271,
+        "lon": 152.952846,
+        "osm_node": 6605929090,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.621653,
+        "lon": 152.952972,
+        "osm_node": 13602143964,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -57,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

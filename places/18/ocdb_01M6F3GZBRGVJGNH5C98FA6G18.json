@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,15 @@
       "street": "Commercial Avenue",
       "suburb": "Dubbo"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -32.261264,
+        "lon": 148.653369,
+        "osm_node": 6648482855,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Dubbo Regional Council",
       "osm_id": 6268489
@@ -48,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

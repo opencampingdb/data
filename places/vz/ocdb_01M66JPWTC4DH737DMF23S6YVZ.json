@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.82066,
+        "lon": 138.891443,
+        "osm_node": 366027737,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.821103,
+        "lon": 138.892243,
+        "osm_node": 390035508,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Adelaide Hills Council",
       "osm_id": 9105845
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

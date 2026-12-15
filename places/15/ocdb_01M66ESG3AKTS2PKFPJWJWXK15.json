@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,15 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.841971,
+        "lon": 151.218954,
+        "osm_node": 11607687115,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "North Sydney Council",
       "osm_id": 6275976
@@ -55,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

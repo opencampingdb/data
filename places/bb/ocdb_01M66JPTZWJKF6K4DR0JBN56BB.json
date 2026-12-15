@@ -3,6 +3,7 @@
     "name": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -11,6 +12,14 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -12.394635,
+        "lon": 130.878195,
+        "osm_node": 7719011820,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darwin",
       "osm_id": 5515884
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

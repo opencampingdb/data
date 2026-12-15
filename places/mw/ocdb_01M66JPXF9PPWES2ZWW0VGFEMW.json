@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,14 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -28.065202,
+        "lon": 153.40378,
+        "osm_node": 1925220008,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Gold Coast City",
@@ -56,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

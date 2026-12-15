@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Nerang Street",
       "suburb": "Southport"
     },
+    "entrances": [
+      {
+        "lat": -27.974361,
+        "lon": 153.402574,
+        "osm_node": 10258412742,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.973951,
+        "lon": 153.402745,
+        "osm_node": 10258412747,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.974093,
+        "lon": 153.402497,
+        "osm_node": 10258412748,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

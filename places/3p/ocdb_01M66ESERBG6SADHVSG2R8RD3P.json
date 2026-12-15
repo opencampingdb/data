@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -17,6 +18,15 @@
     "address": {
       "street": "Beach Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -32.041809,
+        "lon": 115.75659,
+        "osm_node": 12091135115,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -70,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

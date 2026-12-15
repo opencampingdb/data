@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,14 @@
       "housenumber": "215",
       "street": "Heidelberg Road"
     },
+    "entrances": [
+      {
+        "lat": -37.783561,
+        "lon": 145.009723,
+        "osm_node": 9768669143,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darebin",
       "osm_id": 2404379
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

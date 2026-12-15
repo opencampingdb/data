@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "opening_hours": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "471",
       "street": "Upton Road"
     },
+    "entrances": [
+      {
+        "lat": -36.899059,
+        "lon": 145.280791,
+        "osm_node": 6298884057,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.898671,
+        "lon": 145.279507,
+        "osm_node": 6298884061,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Strathbogie",
       "osm_id": 3345839
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.847484,
+        "lon": 138.563861,
+        "osm_node": 1691545273,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Adelaide Enfield",
       "osm_id": 9108064
@@ -35,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

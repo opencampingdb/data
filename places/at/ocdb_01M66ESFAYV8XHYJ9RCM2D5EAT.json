@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.804262,
+        "lon": 115.902722,
+        "osm_node": 9920184687,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.805393,
+        "lon": 115.903273,
+        "osm_node": 9920184690,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Waroona",
       "osm_id": 11690511
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

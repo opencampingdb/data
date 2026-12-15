@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,50 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.137483,
+        "lon": 144.746582,
+        "osm_node": 13719969082,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.138673,
+        "lon": 144.746201,
+        "osm_node": 13719969089,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.139453,
+        "lon": 144.747514,
+        "osm_node": 13719969497,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.139213,
+        "lon": 144.748909,
+        "osm_node": 13719969565,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.139281,
+        "lon": 144.748518,
+        "osm_node": 13719969572,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.137935,
+        "lon": 144.746014,
+        "osm_node": 13719969641,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.13818,
+        "lon": 144.746076,
+        "osm_node": 13719969646,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Campaspe",
       "osm_id": 3347273
@@ -45,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

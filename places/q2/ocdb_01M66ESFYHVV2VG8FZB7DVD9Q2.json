@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -31.861243,
+        "lon": 132.862384,
+        "osm_node": 2003927444,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.862327,
+        "lon": 132.864561,
+        "osm_node": 2003927450,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.861516,
+        "lon": 132.862933,
+        "osm_node": 10226868345,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Pastoral Unincorporated Area",
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

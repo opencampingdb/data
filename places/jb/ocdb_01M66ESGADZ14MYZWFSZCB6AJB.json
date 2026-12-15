@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "picnic_tables": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.598801,
+        "lon": 120.224355,
+        "osm_node": 4000013577,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.5973,
+        "lon": 120.223344,
+        "osm_node": 4000013583,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Wiluna",
       "osm_id": 11690170
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

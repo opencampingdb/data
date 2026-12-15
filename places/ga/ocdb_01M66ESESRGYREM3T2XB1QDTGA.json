@@ -3,6 +3,7 @@
     "cabins": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "kitchen": "osm",
@@ -18,6 +19,14 @@
     "cabins": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -30.818783,
+        "lon": 117.862453,
+        "osm_node": 10297524993,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "kitchen": true,
@@ -56,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

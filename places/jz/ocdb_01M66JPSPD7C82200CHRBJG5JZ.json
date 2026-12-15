@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -23,6 +24,32 @@
       "suburb": "Dingley Village"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.990345,
+        "lon": 145.140917,
+        "osm_node": 137127812,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.990301,
+        "lon": 145.140561,
+        "osm_node": 623003282,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.989349,
+        "lon": 145.141408,
+        "osm_node": 623003693,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.989854,
+        "lon": 145.141519,
+        "osm_node": 623003702,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

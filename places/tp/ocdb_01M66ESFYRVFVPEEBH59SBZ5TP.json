@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -14,6 +15,20 @@
   },
   "facts": {
     "charge": "$5/p/n",
+    "entrances": [
+      {
+        "lat": -29.82245,
+        "lon": 115.264566,
+        "osm_node": 2381998364,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.82354,
+        "lon": 115.265111,
+        "osm_node": 2637864102,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Emily Street"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -37.021187,
+        "lon": 145.126974,
+        "osm_node": 3374205617,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.02097,
+        "lon": 145.125783,
+        "osm_node": 3374205625,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/261934210497190",
     "lga": {
       "name": "Shire of Mitchell",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

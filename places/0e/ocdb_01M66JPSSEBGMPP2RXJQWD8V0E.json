@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.748918,
+        "lon": 144.862188,
+        "osm_node": 3226316369,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.748751,
+        "lon": 144.862216,
+        "osm_node": 3226316370,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Moonee Valley",
       "osm_id": 3329056
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

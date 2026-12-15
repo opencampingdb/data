@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.403092,
+        "lon": 152.213565,
+        "osm_node": 8044097128,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.403703,
+        "lon": 152.213037,
+        "osm_node": 8044097137,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -39,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

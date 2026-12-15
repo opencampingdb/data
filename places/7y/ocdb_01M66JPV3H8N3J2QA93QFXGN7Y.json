@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "62-68",
       "street": "Pimpama Jacobs Well Road"
     },
+    "entrances": [
+      {
+        "lat": -27.816035,
+        "lon": 153.290672,
+        "osm_node": 9981465823,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.81662,
+        "lon": 153.290007,
+        "osm_node": 9981465842,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

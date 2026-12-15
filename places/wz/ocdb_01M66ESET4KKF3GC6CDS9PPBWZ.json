@@ -36,6 +36,7 @@
     "drive_through": "feedback",
     "dump_station": "feedback",
     "ensuite_sites": "feedback",
+    "entrances": "osm",
     "entry": "feedback",
     "fee": "feedback",
     "kitchen": "feedback",
@@ -69,6 +70,20 @@
     "drive_through": true,
     "dump_station": true,
     "ensuite_sites": true,
+    "entrances": [
+      {
+        "lat": -35.55857,
+        "lon": 138.612898,
+        "osm_node": 4406721192,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.558541,
+        "lon": 138.612985,
+        "osm_node": 4406721232,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "kitchen": true,
@@ -126,5 +141,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

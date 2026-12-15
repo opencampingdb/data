@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,15 @@
       "street": "Burnett Street",
       "suburb": "New Norfolk"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -42.780493,
+        "lon": 147.062201,
+        "osm_node": 3939103557,
+        "source": "entrance"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

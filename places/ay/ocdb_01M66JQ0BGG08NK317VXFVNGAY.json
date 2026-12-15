@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "housenumber": "13-15",
       "street": "Searipple Road"
     },
+    "entrances": [
+      {
+        "lat": -20.735369,
+        "lon": 116.849573,
+        "osm_node": 6660410851,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.7355,
+        "lon": 116.84874,
+        "osm_node": 14295390817,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.735081,
+        "lon": 116.849335,
+        "osm_node": 14295390820,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.735785,
+        "lon": 116.849408,
+        "osm_node": 14295390824,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -63,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

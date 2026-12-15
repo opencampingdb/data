@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,14 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -34.403445,
+        "lon": 116.00305,
+        "osm_node": 247015624,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Manjimup",
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

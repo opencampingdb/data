@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Marine Parade",
       "suburb": "Elwood"
     },
+    "entrances": [
+      {
+        "lat": -37.876239,
+        "lon": 144.976927,
+        "osm_node": 628216535,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.875638,
+        "lon": 144.976844,
+        "osm_node": 628216745,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.876173,
+        "lon": 144.976916,
+        "osm_node": 9728767915,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Phillip",
       "osm_id": 2404889
@@ -69,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

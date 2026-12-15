@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "2",
       "street": "The Lakes Way"
     },
+    "entrances": [
+      {
+        "lat": -32.194455,
+        "lon": 152.514255,
+        "osm_node": 14289741747,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.194262,
+        "lon": 152.514751,
+        "osm_node": 14289741752,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.194706,
+        "lon": 152.514206,
+        "osm_node": 14289741753,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

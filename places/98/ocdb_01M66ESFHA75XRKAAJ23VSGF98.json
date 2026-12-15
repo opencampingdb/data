@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "kind": "feedback",
     "lga": "osm",
@@ -16,6 +17,14 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -32.033251,
+        "lon": 147.976988,
+        "osm_node": 1992114858,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Narromine Shire Council",
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T05:26:56Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

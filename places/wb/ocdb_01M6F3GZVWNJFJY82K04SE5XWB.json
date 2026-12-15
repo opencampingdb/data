@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,14 @@
       "street": "Freeth Street East",
       "suburb": "Ormiston"
     },
+    "entrances": [
+      {
+        "lat": -27.522132,
+        "lon": 153.258878,
+        "osm_node": 249941739,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Redland City",
       "osm_id": 11677885
@@ -58,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

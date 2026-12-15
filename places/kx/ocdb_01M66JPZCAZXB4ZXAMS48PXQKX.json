@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,26 @@
       "suburb": "Boolaroo"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -32.940179,
+        "lon": 151.636867,
+        "osm_node": 13595149704,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.939851,
+        "lon": 151.636527,
+        "osm_node": 13595149711,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.93993,
+        "lon": 151.635792,
+        "osm_node": 13595210541,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

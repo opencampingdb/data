@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,14 @@
       "suburb": "Kioloa"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.556123,
+        "lon": 150.378155,
+        "osm_node": 2110547218,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -76,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

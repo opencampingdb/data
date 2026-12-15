@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.31825,
+        "lon": 149.094046,
+        "osm_node": 2266476431,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.319253,
+        "lon": 149.09403,
+        "osm_node": 2266476441,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 2480,
       "name": "Canberra",
@@ -41,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

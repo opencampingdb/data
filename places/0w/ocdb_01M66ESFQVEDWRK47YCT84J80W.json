@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,20 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.124799,
+        "lon": 142.028663,
+        "osm_node": 8831745037,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.124318,
+        "lon": 142.028345,
+        "osm_node": 8831746017,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -22.258123,
+        "lon": 119.934485,
+        "osm_node": 4059796209,
+        "source": "road_join"
+      },
+      {
+        "lat": -22.260146,
+        "lon": 119.935256,
+        "osm_node": 4059796212,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of East Pilbara",
       "osm_id": 11690247
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

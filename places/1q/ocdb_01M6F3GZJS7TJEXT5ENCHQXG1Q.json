@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "873-879",
       "street": "Mount Alexander Road"
     },
+    "entrances": [
+      {
+        "lat": -37.755861,
+        "lon": 144.917822,
+        "osm_node": 2666851941,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.755717,
+        "lon": 144.917749,
+        "osm_node": 4746044098,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Moonee Valley",
       "osm_id": 3329056
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

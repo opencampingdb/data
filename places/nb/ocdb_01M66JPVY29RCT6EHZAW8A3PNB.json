@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,14 @@
       "state": "VIC",
       "street": "Great Ocean Road"
     },
+    "entrances": [
+      {
+        "lat": -38.659947,
+        "lon": 143.104832,
+        "osm_node": 3101641294,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Corangamite",
       "osm_id": 3291894
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

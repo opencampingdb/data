@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,38 @@
       "street": "The Boulevard",
       "suburb": "Theodore"
     },
+    "entrances": [
+      {
+        "lat": -24.942501,
+        "lon": 150.075984,
+        "osm_node": 14019242057,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.942647,
+        "lon": 150.075966,
+        "osm_node": 14019242058,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.942664,
+        "lon": 150.076101,
+        "osm_node": 14019242059,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.942519,
+        "lon": 150.076123,
+        "osm_node": 14019242060,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.942259,
+        "lon": 150.076352,
+        "osm_node": 14019242063,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

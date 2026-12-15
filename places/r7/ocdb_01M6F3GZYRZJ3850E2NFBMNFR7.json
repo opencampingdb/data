@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "email": "contactus@apollomotel.com.au",
+    "entrances": [
+      {
+        "lat": -24.399601,
+        "lon": 150.516215,
+        "osm_node": 1825868674,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.399448,
+        "lon": 150.51683,
+        "osm_node": 12385619505,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.399633,
+        "lon": 150.517008,
+        "osm_node": 12385619508,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Banana Shire",
       "osm_id": 11674950
@@ -42,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

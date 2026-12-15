@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.980241,
+        "lon": 121.642668,
+        "osm_node": 10083733263,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.980659,
+        "lon": 121.642996,
+        "osm_node": 10083733267,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Esperance",
       "osm_id": 11689020
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

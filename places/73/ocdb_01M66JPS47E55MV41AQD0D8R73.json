@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,26 @@
       "street": "Graham Street",
       "suburb": "Wonthaggi"
     },
+    "entrances": [
+      {
+        "lat": -38.607084,
+        "lon": 145.580949,
+        "osm_node": 2290943065,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.609463,
+        "lon": 145.581695,
+        "osm_node": 2305685636,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.60944,
+        "lon": 145.581952,
+        "osm_node": 2305685641,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

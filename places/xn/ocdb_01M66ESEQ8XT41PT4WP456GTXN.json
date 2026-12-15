@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.847147,
+        "lon": 145.596069,
+        "osm_node": 6065832545,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Berrigan Shire Council",
       "osm_id": 6230406
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

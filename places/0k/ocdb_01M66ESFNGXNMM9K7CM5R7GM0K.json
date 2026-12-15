@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -20.896082,
+        "lon": 117.346323,
+        "osm_node": 8015622706,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.896811,
+        "lon": 117.347319,
+        "osm_node": 8015622713,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Karratha",
       "osm_id": 11690037
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

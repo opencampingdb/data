@@ -2,6 +2,7 @@
   "fact_sources": {
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,26 @@
   "facts": {
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -33.791761,
+        "lon": 151.131257,
+        "osm_node": 954424244,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.790993,
+        "lon": 151.130848,
+        "osm_node": 2917281554,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.791456,
+        "lon": 151.130867,
+        "osm_node": 3924598329,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Council of the City of Ryde",
       "osm_id": 6218884
@@ -49,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

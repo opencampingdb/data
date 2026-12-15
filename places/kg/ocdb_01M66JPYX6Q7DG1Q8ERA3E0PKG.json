@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.697686,
+        "lon": 117.559779,
+        "osm_node": 11742196486,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.697877,
+        "lon": 117.560688,
+        "osm_node": 11742196489,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Shire of Katanning",
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

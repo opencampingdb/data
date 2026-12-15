@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "laundry": "osm",
     "lga": "osm",
@@ -30,6 +31,20 @@
       "suburb": "Bribie Island"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -27.080896,
+        "lon": 153.159399,
+        "osm_node": 6648003328,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.08127,
+        "lon": 153.158492,
+        "osm_node": 6648043672,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/158253670882759",
     "laundry": true,
     "lga": {
@@ -79,5 +94,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

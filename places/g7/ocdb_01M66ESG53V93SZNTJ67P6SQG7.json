@@ -2,6 +2,7 @@
   "fact_sources": {
     "campfires": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
   "facts": {
     "campfires": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -29.451093,
+        "lon": 152.493575,
+        "osm_node": 3134378447,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.454702,
+        "lon": 152.492096,
+        "osm_node": 3134378454,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Clarence Valley Council",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -20,6 +21,20 @@
       "housenumber": "26-30",
       "street": "King Street"
     },
+    "entrances": [
+      {
+        "lat": -34.482624,
+        "lon": 150.887213,
+        "osm_node": 14283361240,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.482934,
+        "lon": 150.887249,
+        "osm_node": 14283361247,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/157459908288120",
     "fuels": [
       "unleaded_91",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

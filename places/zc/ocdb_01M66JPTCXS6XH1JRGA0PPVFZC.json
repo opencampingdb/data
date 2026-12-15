@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Bomaderry"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.845438,
+        "lon": 150.594969,
+        "osm_node": 2489281125,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.845894,
+        "lon": 150.595108,
+        "osm_node": 9932797404,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/100148855470485",
     "fuels": [
       "unleaded_91",
@@ -73,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

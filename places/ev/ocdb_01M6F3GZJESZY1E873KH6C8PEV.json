@@ -1,12 +1,21 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -18.188003,
+        "lon": 144.005292,
+        "osm_node": 4829336477,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Etheridge Shire",
       "osm_id": 11676973
@@ -38,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

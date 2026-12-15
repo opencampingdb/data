@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -32.078153,
+        "lon": 141.001823,
+        "osm_node": 9733986491,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.078162,
+        "lon": 141.003253,
+        "osm_node": 9733986497,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Unincorporated Far West Area",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -21,6 +22,20 @@
       "housenumber": "2",
       "street": "Liebig Street"
     },
+    "entrances": [
+      {
+        "lat": -37.093008,
+        "lon": 143.467324,
+        "osm_node": 6161023602,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.093199,
+        "lon": 143.468515,
+        "osm_node": 10055190529,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/152141211502305",
     "fee": true,
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

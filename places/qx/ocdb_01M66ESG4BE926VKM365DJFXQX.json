@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,15 @@
     "address": {
       "street": "Benjamin Way"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -35.238772,
+        "lon": 149.064821,
+        "osm_node": 11941997769,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "locality": {
       "distance_m": 2330,
@@ -50,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

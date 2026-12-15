@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.753697,
+        "lon": 117.132031,
+        "osm_node": 6680899105,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.752822,
+        "lon": 117.131691,
+        "osm_node": 6680899110,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Kojonup",
       "osm_id": 11690464
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "suburb": "Cleveland"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -27.524031,
+        "lon": 153.253988,
+        "osm_node": 7141779356,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.524405,
+        "lon": 153.253266,
+        "osm_node": 7946246976,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.524833,
+        "lon": 153.253244,
+        "osm_node": 7946246987,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

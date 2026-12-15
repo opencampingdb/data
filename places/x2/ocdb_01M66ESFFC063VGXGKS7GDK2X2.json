@@ -7,6 +7,7 @@
     "address": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
     },
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -27.569183,
+        "lon": 151.963701,
+        "osm_node": 1099602348,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.568818,
+        "lon": 151.962115,
+        "osm_node": 11909699256,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/293214484390492",
     "fee": true,
     "lga": {
@@ -71,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

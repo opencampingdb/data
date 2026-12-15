@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "1",
       "street": "Bungoona Road"
     },
+    "entrances": [
+      {
+        "lat": -33.467587,
+        "lon": 151.383613,
+        "osm_node": 13112302124,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.468127,
+        "lon": 151.384492,
+        "osm_node": 13112302134,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.468056,
+        "lon": 151.384107,
+        "osm_node": 13112302136,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

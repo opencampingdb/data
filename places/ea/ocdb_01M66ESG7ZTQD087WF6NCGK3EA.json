@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -26,6 +27,20 @@
       "suburb": "Biboohra"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -16.898828,
+        "lon": 145.400221,
+        "osm_node": 12984245775,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.895475,
+        "lon": 145.400742,
+        "osm_node": 12984245778,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/1976161149096670",
     "fee": true,
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

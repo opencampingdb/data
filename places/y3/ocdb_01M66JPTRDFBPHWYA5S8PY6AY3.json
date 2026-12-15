@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,14 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -43.141957,
+        "lon": 147.9673,
+        "osm_node": 269290871,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tasman",
       "osm_id": 10625162
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

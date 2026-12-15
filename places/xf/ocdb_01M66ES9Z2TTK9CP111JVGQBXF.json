@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
     },
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -26.643612,
+        "lon": 149.763484,
+        "osm_node": 13288824985,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.643217,
+        "lon": 149.763545,
+        "osm_node": 13288824990,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Western Downs Regional",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

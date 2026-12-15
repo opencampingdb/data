@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.827467,
+        "lon": 151.684148,
+        "osm_node": 2509855597,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.827774,
+        "lon": 151.68431,
+        "osm_node": 2509855620,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.827903,
+        "lon": 151.684855,
+        "osm_node": 2509855623,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Newcastle",
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

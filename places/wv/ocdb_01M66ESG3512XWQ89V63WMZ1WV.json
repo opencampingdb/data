@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "cabins": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
   },
   "facts": {
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -32.099197,
+        "lon": 152.472177,
+        "osm_node": 2442335530,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/315430655558097",
     "lga": {
       "name": "Mid-Coast Council",
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

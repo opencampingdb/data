@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "suburb": "Mount Magnet"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -28.061325,
+        "lon": 117.849397,
+        "osm_node": 304949069,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.061891,
+        "lon": 117.849313,
+        "osm_node": 7936408031,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/205584143151403",
     "lga": {
       "name": "Shire of Mount Magnet",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

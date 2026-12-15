@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -21,6 +22,20 @@
       "street": "Brookview St",
       "suburb": "Trundle"
     },
+    "entrances": [
+      {
+        "lat": -32.921214,
+        "lon": 147.704908,
+        "osm_node": 3560052308,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.921518,
+        "lon": 147.704864,
+        "osm_node": 3560052319,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Parkes Shire Council",
       "osm_id": 6271674
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

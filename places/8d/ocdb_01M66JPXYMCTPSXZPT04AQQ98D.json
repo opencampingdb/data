@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
       "housenumber": "171",
       "street": "Sydney Road"
     },
+    "entrances": [
+      {
+        "lat": -33.419465,
+        "lon": 149.617993,
+        "osm_node": 3782608516,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.419461,
+        "lon": 149.617708,
+        "osm_node": 3782608518,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

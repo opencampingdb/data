@@ -4,6 +4,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -23.72105,
+        "lon": 149.671282,
+        "osm_node": 1360227460,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.721031,
+        "lon": 149.671134,
+        "osm_node": 1360227705,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.722148,
+        "lon": 149.672205,
+        "osm_node": 3388686037,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.722254,
+        "lon": 149.673367,
+        "osm_node": 3388686050,
+        "source": "road_join"
+      }
+    ],
     "hot_water": true,
     "lga": {
       "name": "Central Highlands Regional",
@@ -56,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

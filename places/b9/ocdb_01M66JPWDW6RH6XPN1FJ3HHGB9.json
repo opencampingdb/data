@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,14 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.992206,
+        "lon": 152.537224,
+        "osm_node": 7338921395,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Scenic Rim Regional",
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

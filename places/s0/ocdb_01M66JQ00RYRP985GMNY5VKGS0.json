@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "Old Northern Road",
       "suburb": "Dural"
     },
+    "entrances": [
+      {
+        "lat": -33.694267,
+        "lon": 151.031663,
+        "osm_node": 148712135,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.694618,
+        "lon": 151.031461,
+        "osm_node": 12147177015,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Hills Shire Council",
       "osm_id": 6219220
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

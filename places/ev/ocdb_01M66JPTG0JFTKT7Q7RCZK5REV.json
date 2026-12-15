@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -18,6 +19,26 @@
       "street": "Princes Highway",
       "suburb": "Trafalgar"
     },
+    "entrances": [
+      {
+        "lat": -38.208211,
+        "lon": 146.153619,
+        "osm_node": 1630797652,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.208002,
+        "lon": 146.153145,
+        "osm_node": 3424574290,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.208006,
+        "lon": 146.152611,
+        "osm_node": 3424574406,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
@@ -51,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

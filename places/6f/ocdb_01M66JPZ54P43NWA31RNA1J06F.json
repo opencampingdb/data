@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,14 @@
       "housenumber": "46",
       "street": "Philip Highway"
     },
+    "entrances": [
+      {
+        "lat": -34.727412,
+        "lon": 138.665062,
+        "osm_node": 13942362386,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Playford",
       "osm_id": 9108093
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

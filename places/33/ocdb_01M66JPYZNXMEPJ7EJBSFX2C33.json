@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,32 @@
       "street": "Todd Street",
       "suburb": "Merredin"
     },
+    "entrances": [
+      {
+        "lat": -31.484287,
+        "lon": 118.290995,
+        "osm_node": 11917614425,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.484691,
+        "lon": 118.29148,
+        "osm_node": 12155510306,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.484232,
+        "lon": 118.290433,
+        "osm_node": 12155510310,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.484298,
+        "lon": 118.291357,
+        "osm_node": 12155510313,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

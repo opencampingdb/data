@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -41.877487,
+        "lon": 148.303635,
+        "osm_node": 251567472,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.877908,
+        "lon": 148.303286,
+        "osm_node": 7940656302,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Glamorgan-Spring Bay",
       "osm_id": 10621831
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-27T02:13:56Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,22 @@
     "address": {
       "street": "Macquarie Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.860306,
+        "lon": 151.215179,
+        "osm_node": 11415829154,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.860074,
+        "lon": 151.21531,
+        "osm_node": 12629533935,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -62,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

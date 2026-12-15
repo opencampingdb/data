@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "power": "osm",
@@ -11,6 +12,14 @@
   "facts": {
     "caravans": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -29.005829,
+        "lon": 134.755396,
+        "osm_node": 1860598911,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Coober Pedy",
       "osm_id": 6799901
@@ -41,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

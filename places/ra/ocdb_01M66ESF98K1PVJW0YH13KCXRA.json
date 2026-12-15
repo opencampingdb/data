@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.246665,
+        "lon": 141.840045,
+        "osm_node": 1765964509,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.24579,
+        "lon": 141.841059,
+        "osm_node": 1765965184,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.246815,
+        "lon": 141.840227,
+        "osm_node": 4605182047,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Southern Grampians",
       "osm_id": 3349959
@@ -42,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

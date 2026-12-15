@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.473727,
+        "lon": 145.944949,
+        "osm_node": 11199636009,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.474199,
+        "lon": 145.945527,
+        "osm_node": 11199636016,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of South Gippsland",
       "osm_id": 3335917
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -24.406442,
+        "lon": 150.49887,
+        "osm_node": 1822868802,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.405556,
+        "lon": 150.497781,
+        "osm_node": 3070074957,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Banana Shire",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

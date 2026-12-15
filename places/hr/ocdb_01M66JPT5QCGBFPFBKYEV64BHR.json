@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,15 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.886509,
+        "lon": 150.597566,
+        "osm_node": 3824005089,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Wollondilly Shire Council",
       "osm_id": 6287823
@@ -43,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

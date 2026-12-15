@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,14 @@
     "phone": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.122304,
+        "lon": 148.173815,
+        "osm_node": 6956670569,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Parkes Shire Council",
       "osm_id": 6271674
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -23,6 +24,15 @@
       "suburb": "Annerley"
     },
     "air": true,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -27.504213,
+        "lon": 153.034826,
+        "osm_node": 13683464638,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -63,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -7,6 +8,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.284533,
+        "lon": 143.532083,
+        "osm_node": 1842029383,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Swan Hill",
       "osm_id": 3345551
@@ -51,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

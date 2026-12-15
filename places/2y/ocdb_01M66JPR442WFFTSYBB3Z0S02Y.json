@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,26 @@
       "street": "Liverpool Street",
       "suburb": "Hobart"
     },
+    "entrances": [
+      {
+        "lat": -42.879443,
+        "lon": 147.329284,
+        "osm_node": 3257776370,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.879766,
+        "lon": 147.328877,
+        "osm_node": 3257776383,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.880118,
+        "lon": 147.328455,
+        "osm_node": 13810435134,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/345779152175430",
     "lga": {
       "name": "City of Hobart",
@@ -78,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

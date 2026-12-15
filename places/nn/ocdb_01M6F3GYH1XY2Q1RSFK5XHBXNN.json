@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "opening_hours": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.188514,
+        "lon": 152.65769,
+        "osm_node": 11796313450,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.188091,
+        "lon": 152.658223,
+        "osm_node": 11796313451,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gympie Regional",
       "osm_id": 11675079
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

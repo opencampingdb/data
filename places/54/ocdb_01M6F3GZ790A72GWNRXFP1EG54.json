@@ -1,11 +1,21 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.676873,
+        "lon": 152.901351,
+        "osm_node": 5510279779,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -40,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

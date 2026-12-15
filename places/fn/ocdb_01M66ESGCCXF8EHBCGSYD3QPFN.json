@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,14 @@
     "bbq": true,
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.549579,
+        "lon": 145.660842,
+        "osm_node": 14272635135,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

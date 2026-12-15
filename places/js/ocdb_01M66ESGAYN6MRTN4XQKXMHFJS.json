@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -13,6 +14,14 @@
   "facts": {
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.163918,
+        "lon": 145.523725,
+        "osm_node": 13608716771,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,32 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.627627,
+        "lon": 150.285984,
+        "osm_node": 5825322018,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.62551,
+        "lon": 150.285668,
+        "osm_node": 8077623087,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.622593,
+        "lon": 150.28749,
+        "osm_node": 8846152115,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.62282,
+        "lon": 150.287479,
+        "osm_node": 13027438710,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Blue Mountains City Council",
       "osm_id": 6299568
@@ -49,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

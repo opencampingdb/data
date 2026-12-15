@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.925268,
+        "lon": 117.994459,
+        "osm_node": 9369902143,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.925772,
+        "lon": 117.995093,
+        "osm_node": 9369902147,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Gnowangerup",
       "osm_id": 11690325
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

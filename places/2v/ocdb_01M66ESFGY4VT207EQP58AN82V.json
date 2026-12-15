@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,32 @@
     "bbq": true,
     "bins": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -33.659396,
+        "lon": 151.15891,
+        "osm_node": 1865838543,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.658422,
+        "lon": 151.160132,
+        "osm_node": 4059117455,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.660193,
+        "lon": 151.159499,
+        "osm_node": 4059240445,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.659481,
+        "lon": 151.158975,
+        "osm_node": 11832210445,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -72,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

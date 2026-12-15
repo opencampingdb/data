@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,14 @@
       "street": "Horsburgh Drive",
       "suburb": "Altona North"
     },
+    "entrances": [
+      {
+        "lat": -37.846123,
+        "lon": 144.809542,
+        "osm_node": 6206873271,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hobsons Bay",
       "osm_id": 2432415
@@ -53,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

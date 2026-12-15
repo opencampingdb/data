@@ -8,6 +8,7 @@
     "bins": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -29,6 +30,14 @@
     "bins": true,
     "caravans": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.352159,
+        "lon": 152.55158,
+        "osm_node": 600866116,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/241467269258546",
     "fee": true,
@@ -77,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

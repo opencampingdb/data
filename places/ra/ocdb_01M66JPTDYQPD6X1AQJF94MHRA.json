@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "street": "Glenroy Rd",
       "suburb": "Glenroy"
     },
+    "entrances": [
+      {
+        "lat": -37.706168,
+        "lon": 144.916656,
+        "osm_node": 1381268259,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.706444,
+        "lon": 144.916166,
+        "osm_node": 1381310584,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.706651,
+        "lon": 144.916216,
+        "osm_node": 1381310607,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Merri-bek",
       "osm_id": 3327767
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

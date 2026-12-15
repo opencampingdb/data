@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,32 @@
       "housenumber": "492",
       "street": "Alexander Drive"
     },
+    "entrances": [
+      {
+        "lat": -31.863216,
+        "lon": 115.878777,
+        "osm_node": 14279147190,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.863803,
+        "lon": 115.879441,
+        "osm_node": 14279147199,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.863744,
+        "lon": 115.879122,
+        "osm_node": 14279147200,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.863483,
+        "lon": 115.878789,
+        "osm_node": 14279309901,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

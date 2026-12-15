@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "housenumber": "41",
       "street": "McMahons Road"
     },
+    "entrances": [
+      {
+        "lat": -38.149393,
+        "lon": 145.134498,
+        "osm_node": 623723331,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.148845,
+        "lon": 145.134731,
+        "osm_node": 623723336,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

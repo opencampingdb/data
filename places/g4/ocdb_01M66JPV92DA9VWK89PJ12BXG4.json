@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "suburb": "Traralgon"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.189701,
+        "lon": 146.566374,
+        "osm_node": 2729771125,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.189305,
+        "lon": 146.565949,
+        "osm_node": 14319880393,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.189596,
+        "lon": 146.566859,
+        "osm_node": 14319880396,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/466243663435049",
     "lga": {
       "name": "City of Latrobe",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

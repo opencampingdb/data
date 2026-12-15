@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.00112,
+        "lon": 150.738823,
+        "osm_node": 2592371631,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.001098,
+        "lon": 150.738287,
+        "osm_node": 3745407047,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Camden Council",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

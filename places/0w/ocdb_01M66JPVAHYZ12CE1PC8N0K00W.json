@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "2-6",
       "street": "Greenvale Drive"
     },
+    "entrances": [
+      {
+        "lat": -37.639996,
+        "lon": 144.881614,
+        "osm_node": 600652049,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.640009,
+        "lon": 144.881226,
+        "osm_node": 10908117481,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.640038,
+        "lon": 144.881597,
+        "osm_node": 10908117515,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hume",
       "osm_id": 3327634
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

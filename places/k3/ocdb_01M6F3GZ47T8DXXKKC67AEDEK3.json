@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -32.10599,
+        "lon": 149.211043,
+        "osm_node": 4870832679,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.106005,
+        "lon": 149.209716,
+        "osm_node": 4870832682,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

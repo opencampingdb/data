@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Lee Point Road",
       "suburb": "Lee Point"
     },
+    "entrances": [
+      {
+        "lat": -12.34212,
+        "lon": 130.89171,
+        "osm_node": 892669651,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.342252,
+        "lon": 130.891665,
+        "osm_node": 1770043591,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/107687830967383",
     "lga": {
       "name": "City of Darwin",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

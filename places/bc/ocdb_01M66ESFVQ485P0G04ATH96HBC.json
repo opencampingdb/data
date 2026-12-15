@@ -3,6 +3,7 @@
     "booking_required": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
     "booking_required": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -31.276336,
+        "lon": 148.997365,
+        "osm_node": 987502178,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.276351,
+        "lon": 148.997667,
+        "osm_node": 987502183,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Coonamble Shire Council",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

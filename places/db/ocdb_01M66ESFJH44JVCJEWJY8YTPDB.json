@@ -3,6 +3,7 @@
     "bbq": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,32 @@
     "bbq": true,
     "caravans": false,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -42.13014,
+        "lon": 148.302353,
+        "osm_node": 1555516293,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.1264,
+        "lon": 148.299417,
+        "osm_node": 7083775631,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.128219,
+        "lon": 148.301017,
+        "osm_node": 7083775633,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.132576,
+        "lon": 148.303051,
+        "osm_node": 7083775634,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Glamorgan-Spring Bay",
@@ -85,5 +112,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

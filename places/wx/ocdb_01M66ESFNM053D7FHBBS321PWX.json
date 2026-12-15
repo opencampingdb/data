@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -28.851203,
+        "lon": 150.219651,
+        "osm_node": 4847374002,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.849506,
+        "lon": 150.220837,
+        "osm_node": 4847374007,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Moree Plains Shire Council",
       "osm_id": 6088821
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

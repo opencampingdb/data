@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Johnson Road",
       "suburb": "Tuggerah"
     },
+    "entrances": [
+      {
+        "lat": -33.294471,
+        "lon": 151.420786,
+        "osm_node": 6694847307,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.294552,
+        "lon": 151.421352,
+        "osm_node": 6694847312,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

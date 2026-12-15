@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,20 @@
       "street": "Wishart Road",
       "suburb": "Wishart"
     },
+    "entrances": [
+      {
+        "lat": -12.461819,
+        "lon": 130.929823,
+        "osm_node": 11889146896,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.461549,
+        "lon": 130.928908,
+        "osm_node": 11889146898,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

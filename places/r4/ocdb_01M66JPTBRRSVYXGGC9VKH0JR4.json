@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "21-25",
       "street": "Church Street"
     },
+    "entrances": [
+      {
+        "lat": -38.13203,
+        "lon": 144.349203,
+        "osm_node": 634714234,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.131969,
+        "lon": 144.348726,
+        "osm_node": 634714548,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

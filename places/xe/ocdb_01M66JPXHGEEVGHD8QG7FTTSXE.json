@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
       "street": "Newell Highway",
       "suburb": "Peak Hill"
     },
+    "entrances": [
+      {
+        "lat": -32.73464,
+        "lon": 148.199405,
+        "osm_node": 2472146838,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.736401,
+        "lon": 148.197621,
+        "osm_node": 2494870659,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Parkes Shire Council",
       "osm_id": 6271674
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

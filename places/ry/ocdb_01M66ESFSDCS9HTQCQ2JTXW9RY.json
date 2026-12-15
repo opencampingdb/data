@@ -4,6 +4,7 @@
     "caravans": "osm",
     "charge": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "laundry": "osm",
@@ -21,6 +22,20 @@
     "caravans": true,
     "charge": "Donation Box",
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -27.967023,
+        "lon": 144.632375,
+        "osm_node": 2049294075,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.9674,
+        "lon": 144.633401,
+        "osm_node": 2049294080,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "laundry": true,
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

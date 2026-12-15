@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,32 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.728053,
+        "lon": 144.9237,
+        "osm_node": 3017902124,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.728384,
+        "lon": 144.92383,
+        "osm_node": 3017906543,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.728555,
+        "lon": 144.924138,
+        "osm_node": 3017906549,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.728566,
+        "lon": 144.924278,
+        "osm_node": 9373985524,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Merri-bek",
       "osm_id": 3327767
@@ -48,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

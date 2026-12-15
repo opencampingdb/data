@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.436182,
+        "lon": 118.072091,
+        "osm_node": 9116016958,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.435534,
+        "lon": 118.072828,
+        "osm_node": 9116016961,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Plantagenet",
       "osm_id": 11690400
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

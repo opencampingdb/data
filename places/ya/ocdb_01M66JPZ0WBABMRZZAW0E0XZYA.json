@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Kungala Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -29.919806,
+        "lon": 153.069558,
+        "osm_node": 652348979,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.919743,
+        "lon": 153.069612,
+        "osm_node": 11963679974,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

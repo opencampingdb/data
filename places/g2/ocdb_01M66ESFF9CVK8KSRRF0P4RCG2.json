@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.046597,
+        "lon": 137.727541,
+        "osm_node": 5987979478,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Yorke Peninsula Council",
       "osm_id": 6673799
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T08:36:35Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

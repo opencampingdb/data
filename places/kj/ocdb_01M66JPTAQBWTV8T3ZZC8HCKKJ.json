@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "street": "Cranbourne Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.154322,
+        "lon": 145.163074,
+        "osm_node": 605268691,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.154461,
+        "lon": 145.163582,
+        "osm_node": 605268747,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-14T02:30:50Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

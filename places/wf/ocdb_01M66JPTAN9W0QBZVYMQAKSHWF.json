@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Frankston Dandenong Road",
       "suburb": "Seaford"
     },
+    "entrances": [
+      {
+        "lat": -38.119535,
+        "lon": 145.146977,
+        "osm_node": 365544113,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.119218,
+        "lon": 145.147426,
+        "osm_node": 623927784,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.119737,
+        "lon": 145.146383,
+        "osm_node": 623928828,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1884831644902366",
     "lga": {
       "name": "City of Frankston",
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

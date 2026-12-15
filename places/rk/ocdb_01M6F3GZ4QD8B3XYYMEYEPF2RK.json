@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -21.714427,
+        "lon": 143.37375,
+        "osm_node": 13956819381,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.713441,
+        "lon": 143.374536,
+        "osm_node": 13956819384,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Winton Shire",
       "osm_id": 11676713
@@ -39,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

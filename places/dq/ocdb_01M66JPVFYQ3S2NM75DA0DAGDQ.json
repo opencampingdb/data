@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "housenumber": "154-172",
       "street": "Springvale Road"
     },
+    "entrances": [
+      {
+        "lat": -37.947083,
+        "lon": 145.152683,
+        "osm_node": 5214368900,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.946548,
+        "lon": 145.153178,
+        "osm_node": 5214368901,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.947001,
+        "lon": 145.153093,
+        "osm_node": 5214368907,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/104734335482947",
     "lga": {
       "name": "City of Greater Dandenong",
@@ -51,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

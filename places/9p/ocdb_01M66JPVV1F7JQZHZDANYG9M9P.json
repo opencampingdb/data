@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Bruce Highway",
       "suburb": "Cluden"
     },
+    "entrances": [
+      {
+        "lat": -19.320433,
+        "lon": 146.828033,
+        "osm_node": 10823495458,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.320099,
+        "lon": 146.828923,
+        "osm_node": 10823495463,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.3199,
+        "lon": 146.828944,
+        "osm_node": 10823495475,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

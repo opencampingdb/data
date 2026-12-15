@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,50 @@
   "facts": {
     "bins": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -34.981231,
+        "lon": 138.738158,
+        "osm_node": 327637444,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.986171,
+        "lon": 138.732376,
+        "osm_node": 2518179127,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.98664,
+        "lon": 138.743669,
+        "osm_node": 4013685792,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.987762,
+        "lon": 138.736602,
+        "osm_node": 4013685799,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.987977,
+        "lon": 138.738593,
+        "osm_node": 5579865147,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.988766,
+        "lon": 138.739127,
+        "osm_node": 5579865156,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.987892,
+        "lon": 138.737789,
+        "osm_node": 12289486157,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Adelaide Hills Council",
       "osm_id": 9105845
@@ -52,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

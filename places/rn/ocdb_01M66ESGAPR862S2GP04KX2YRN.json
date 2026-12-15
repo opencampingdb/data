@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,20 @@
   "facts": {
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -35.998506,
+        "lon": 145.826215,
+        "osm_node": 3646953621,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.998295,
+        "lon": 145.82672,
+        "osm_node": 9780446265,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moira",
       "osm_id": 3365119
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

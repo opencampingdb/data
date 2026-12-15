@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -28.514781,
+        "lon": 150.919138,
+        "osm_node": 1960392546,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.515446,
+        "lon": 150.917346,
+        "osm_node": 1960392551,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.515662,
+        "lon": 150.916764,
+        "osm_node": 11092548351,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Goondiwindi Regional",
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

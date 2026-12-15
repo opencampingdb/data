@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,15 @@
     "address": {
       "street": "Avoca Drive"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.463281,
+        "lon": 151.431468,
+        "osm_node": 12508580128,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Central Coast Council",
@@ -64,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

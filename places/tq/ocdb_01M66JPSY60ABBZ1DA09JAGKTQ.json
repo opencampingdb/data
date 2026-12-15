@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Frankston - Flinders Road",
       "suburb": "Frankston South"
     },
+    "entrances": [
+      {
+        "lat": -38.174915,
+        "lon": 145.1393,
+        "osm_node": 31657579,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.174121,
+        "lon": 145.139463,
+        "osm_node": 631465301,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.173805,
+        "lon": 145.140216,
+        "osm_node": 9349994553,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -62,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

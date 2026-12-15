@@ -3,6 +3,7 @@
     "address": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
     },
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -17.927928,
+        "lon": 122.21351,
+        "osm_node": 896863558,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.926951,
+        "lon": 122.213516,
+        "osm_node": 4774448205,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.92675,
+        "lon": 122.218697,
+        "osm_node": 4774500612,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Broome",
@@ -62,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

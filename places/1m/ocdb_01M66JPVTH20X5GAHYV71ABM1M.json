@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,15 @@
       "housenumber": "390",
       "street": "Victoria Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.879793,
+        "lon": 151.222151,
+        "osm_node": 11715811655,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -54,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

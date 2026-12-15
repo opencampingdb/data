@@ -5,6 +5,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -32,6 +33,26 @@
     "caravans": true,
     "drinking_water": true,
     "email": "surfside@warrnambool.vic.gov.au",
+    "entrances": [
+      {
+        "lat": -38.391939,
+        "lon": 142.48338,
+        "osm_node": 1213279055,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.391529,
+        "lon": 142.483558,
+        "osm_node": 10288832616,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.391963,
+        "lon": 142.483359,
+        "osm_node": 10288832618,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Warrnambool",
       "osm_id": 3347796
@@ -84,5 +105,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

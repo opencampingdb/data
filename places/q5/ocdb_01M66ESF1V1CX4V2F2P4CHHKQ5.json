@@ -5,6 +5,7 @@
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
     "cabins": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -30.493558,
+        "lon": 151.670032,
+        "osm_node": 198752475,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.493825,
+        "lon": 151.66996,
+        "osm_node": 5326362976,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Armidale Regional Council",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,9 +1,18 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -22.051776,
+        "lon": 118.802578,
+        "osm_node": 1839912990,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Ashburton",
       "osm_id": 11690012
@@ -29,5 +38,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "picnic_tables": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.613984,
+        "lon": 138.895504,
+        "osm_node": 8991660847,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.612948,
+        "lon": 138.894708,
+        "osm_node": 8991660852,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Regional Council of Goyder",
       "osm_id": 9107816
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

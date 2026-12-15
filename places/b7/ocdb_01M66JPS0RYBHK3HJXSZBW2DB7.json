@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "street": "Burns Bay Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.814721,
+        "lon": 151.154151,
+        "osm_node": 13124201775,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.814809,
+        "lon": 151.154394,
+        "osm_node": 13124301926,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.814379,
+        "lon": 151.154435,
+        "osm_node": 13124301930,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Lane Cove Municipal Council",
       "osm_id": 6275980
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,29 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -38.447857,
+        "lon": 145.238935,
+        "osm_node": 309589034,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.447874,
+        "lon": 145.239039,
+        "osm_node": 2183450647,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.447873,
+        "lon": 145.2389,
+        "osm_node": 2183450664,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Bass Coast Shire",
@@ -65,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

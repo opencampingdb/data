@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.333293,
+        "lon": 115.688464,
+        "osm_node": 1768297132,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.333659,
+        "lon": 115.687515,
+        "osm_node": 1768297133,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Bunbury",
       "osm_id": 11688799
@@ -44,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

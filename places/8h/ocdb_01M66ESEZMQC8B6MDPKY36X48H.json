@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,14 @@
       "housenumber": "1",
       "street": "Jubilee Pocket Road"
     },
+    "entrances": [
+      {
+        "lat": -20.281345,
+        "lon": 148.728694,
+        "osm_node": 13918891505,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Whitsunday Regional",
       "osm_id": 11676670
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

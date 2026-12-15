@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,14 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -28.632965,
+        "lon": 148.868753,
+        "osm_node": 4926389038,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Balonne Shire",
@@ -40,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

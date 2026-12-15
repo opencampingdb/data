@@ -1,11 +1,50 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.898833,
+        "lon": 151.679196,
+        "osm_node": 287155406,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.900396,
+        "lon": 151.678988,
+        "osm_node": 352993196,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.899407,
+        "lon": 151.677146,
+        "osm_node": 1835375018,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.898944,
+        "lon": 151.678555,
+        "osm_node": 8614539910,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.898971,
+        "lon": 151.678392,
+        "osm_node": 8614548518,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.900458,
+        "lon": 151.678551,
+        "osm_node": 8614548535,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -40,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

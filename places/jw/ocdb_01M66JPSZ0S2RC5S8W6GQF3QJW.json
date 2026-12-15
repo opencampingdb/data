@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "opening_hours": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.965761,
+        "lon": 115.071909,
+        "osm_node": 3509425706,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.966315,
+        "lon": 115.071878,
+        "osm_node": 3509425707,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Augusta Margaret River",
       "osm_id": 11688657
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -12,6 +13,32 @@
       "housenumber": "14",
       "street": "Nott Street"
     },
+    "entrances": [
+      {
+        "lat": -24.576331,
+        "lon": 149.975237,
+        "osm_node": 518261953,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.575845,
+        "lon": 149.977206,
+        "osm_node": 3583080782,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.57657,
+        "lon": 149.976235,
+        "osm_node": 3583082166,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.576646,
+        "lon": 149.975528,
+        "osm_node": 3583082169,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Banana Shire",
       "osm_id": 11674950
@@ -42,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

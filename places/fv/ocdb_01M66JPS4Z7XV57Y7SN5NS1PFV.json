@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,20 @@
       "postcode": "2153",
       "street": "Century Circuit"
     },
+    "entrances": [
+      {
+        "lat": -33.734064,
+        "lon": 150.963541,
+        "osm_node": 3337593266,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.733667,
+        "lon": 150.96399,
+        "osm_node": 3337593797,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Hills Shire Council",
       "osm_id": 6219220
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

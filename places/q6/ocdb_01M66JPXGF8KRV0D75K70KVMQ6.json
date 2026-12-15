@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "104-106",
       "street": "Princes Highway"
     },
+    "entrances": [
+      {
+        "lat": -35.317705,
+        "lon": 150.438611,
+        "osm_node": 6427656895,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.316826,
+        "lon": 150.438869,
+        "osm_node": 6427656901,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.316789,
+        "lon": 150.438576,
+        "osm_node": 6427656920,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/109158262509498",
     "lga": {
       "name": "Shoalhaven City Council",
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

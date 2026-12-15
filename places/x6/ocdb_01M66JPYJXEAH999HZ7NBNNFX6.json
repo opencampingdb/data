@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.882754,
+        "lon": 143.858694,
+        "osm_node": 11149842433,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Loddon",
       "osm_id": 3344106
@@ -36,5 +45,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

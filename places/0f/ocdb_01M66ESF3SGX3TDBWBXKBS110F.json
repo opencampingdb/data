@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "email": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -20,6 +21,20 @@
   "facts": {
     "caravans": true,
     "email": "massygreene@reflectionsholidays.com.au",
+    "entrances": [
+      {
+        "lat": -28.536787,
+        "lon": 153.548705,
+        "osm_node": 7165110248,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.537043,
+        "lon": 153.548656,
+        "osm_node": 7165110253,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -77,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

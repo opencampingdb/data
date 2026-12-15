@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,38 @@
       "housenumber": "35",
       "street": "Alice Street"
     },
+    "entrances": [
+      {
+        "lat": -29.470214,
+        "lon": 149.840475,
+        "osm_node": 12062276661,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.471268,
+        "lon": 149.839166,
+        "osm_node": 13253059386,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.470885,
+        "lon": 149.841581,
+        "osm_node": 13253996732,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.469737,
+        "lon": 149.839344,
+        "osm_node": 14335326875,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.469571,
+        "lon": 149.838938,
+        "osm_node": 14335326893,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/103258404828746",
     "lga": {
       "name": "Moree Plains Shire Council",
@@ -57,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

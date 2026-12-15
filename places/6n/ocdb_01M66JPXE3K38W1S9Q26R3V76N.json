@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Enoggera Road",
       "suburb": "Alderley"
     },
+    "entrances": [
+      {
+        "lat": -27.426641,
+        "lon": 153.001927,
+        "osm_node": 9297291487,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.427087,
+        "lon": 153.001672,
+        "osm_node": 9297291490,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

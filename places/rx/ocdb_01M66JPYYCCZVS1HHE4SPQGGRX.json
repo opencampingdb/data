@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Mann Street",
       "suburb": "Nambucca Heads"
     },
+    "entrances": [
+      {
+        "lat": -30.639046,
+        "lon": 152.988497,
+        "osm_node": 13778455666,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.639591,
+        "lon": 152.988518,
+        "osm_node": 13778455675,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Nambucca Valley Council",
       "osm_id": 6165979
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

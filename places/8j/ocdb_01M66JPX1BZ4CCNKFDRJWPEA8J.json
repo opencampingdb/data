@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Clayton Road",
       "suburb": "Clayton South"
     },
+    "entrances": [
+      {
+        "lat": -37.942999,
+        "lon": 145.116947,
+        "osm_node": 9161487614,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.943227,
+        "lon": 145.116233,
+        "osm_node": 9161487616,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.943578,
+        "lon": 145.116163,
+        "osm_node": 9161523319,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/100468212472767",
     "lga": {
       "name": "City of Kingston",
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

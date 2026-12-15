@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "bbq": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "suburb": "North Ryde"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -33.791198,
+        "lon": 151.152622,
+        "osm_node": 247696662,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.791519,
+        "lon": 151.152456,
+        "osm_node": 3393618566,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Council of the City of Ryde",
@@ -85,5 +100,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

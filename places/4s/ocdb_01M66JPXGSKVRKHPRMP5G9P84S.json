@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -9,6 +10,20 @@
     "address": {
       "street": "Swift Street"
     },
+    "entrances": [
+      {
+        "lat": -34.556396,
+        "lon": 148.359282,
+        "osm_node": 12062320423,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.556679,
+        "lon": 148.360245,
+        "osm_node": 12062320429,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Hilltops Council",
       "osm_id": 6256597
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

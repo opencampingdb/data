@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
     "bbq": false,
     "bins": false,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.006152,
+        "lon": 142.707947,
+        "osm_node": 11637483976,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.006353,
+        "lon": 142.708623,
+        "osm_node": 11637483985,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

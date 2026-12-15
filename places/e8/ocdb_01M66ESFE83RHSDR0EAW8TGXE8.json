@@ -1,9 +1,18 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -12.818773,
+        "lon": 131.571755,
+        "osm_node": 5665442209,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 9960,
       "name": "Corroboree Park",
@@ -31,5 +40,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -22.970498,
+        "lon": 147.554799,
+        "osm_node": 3184350703,
+        "source": "road_join"
+      },
+      {
+        "lat": -22.97079,
+        "lon": 147.55383,
+        "osm_node": 3184357537,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Isaac Regional",
       "osm_id": 11676584
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

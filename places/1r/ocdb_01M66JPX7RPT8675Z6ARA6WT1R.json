@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.693813,
+        "lon": 151.020411,
+        "osm_node": 308900367,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.693701,
+        "lon": 151.020038,
+        "osm_node": 11710139012,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Hills Shire Council",
       "osm_id": 6219220
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.837105,
+        "lon": 116.025665,
+        "osm_node": 3323723235,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.836413,
+        "lon": 116.026757,
+        "osm_node": 3760400259,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/200954390268487",
     "lga": {
       "name": "Shire of Manjimup",
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

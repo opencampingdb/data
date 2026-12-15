@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -16,6 +17,32 @@
   "facts": {
     "bbq": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -31.856181,
+        "lon": 151.877917,
+        "osm_node": 392661046,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.857954,
+        "lon": 151.877887,
+        "osm_node": 392661047,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.858336,
+        "lon": 151.877735,
+        "osm_node": 392661048,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.857023,
+        "lon": 151.877948,
+        "osm_node": 717573494,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -58,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

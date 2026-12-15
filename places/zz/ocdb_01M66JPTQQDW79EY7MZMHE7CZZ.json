@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Centre Road",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.928707,
+        "lon": 145.120306,
+        "osm_node": 118270050,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.929127,
+        "lon": 145.120719,
+        "osm_node": 1132775579,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.928756,
+        "lon": 145.120631,
+        "osm_node": 1132775606,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/100879825081035",
     "lga": {
       "name": "City of Kingston",
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

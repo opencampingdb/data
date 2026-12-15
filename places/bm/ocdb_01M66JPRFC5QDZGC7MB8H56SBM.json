@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,32 @@
       "housenumber": "36",
       "street": "Cemetery Road"
     },
+    "entrances": [
+      {
+        "lat": -37.15907,
+        "lon": 142.854876,
+        "osm_node": 3599958400,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.158986,
+        "lon": 142.854125,
+        "osm_node": 3599958445,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.157041,
+        "lon": 142.852469,
+        "osm_node": 7085719819,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.158857,
+        "lon": 142.852987,
+        "osm_node": 7085719874,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -43,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

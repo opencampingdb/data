@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
     "bbq": false,
     "bins": false,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.226795,
+        "lon": 142.895797,
+        "osm_node": 14222269196,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.226111,
+        "lon": 142.895363,
+        "osm_node": 14222269199,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Ararat",
       "osm_id": 3347614
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

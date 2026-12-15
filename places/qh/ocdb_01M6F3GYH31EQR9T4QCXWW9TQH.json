@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,29 @@
       "street": "Federation Square",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -37.817757,
+        "lon": 144.969728,
+        "osm_node": 7265594443,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -37.817705,
+        "lon": 144.969723,
+        "osm_node": 7265664808,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.817841,
+        "lon": 144.969736,
+        "osm_node": 6573650966,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Melbourne",
@@ -64,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

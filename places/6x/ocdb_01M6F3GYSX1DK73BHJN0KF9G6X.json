@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,20 @@
       "street": "North Terrace",
       "suburb": "Adelaide"
     },
+    "entrances": [
+      {
+        "lat": -34.921145,
+        "lon": 138.608975,
+        "osm_node": 2626608458,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.921096,
+        "lon": 138.609624,
+        "osm_node": 3427832776,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Adelaide City Council",
       "osm_id": 3093825
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

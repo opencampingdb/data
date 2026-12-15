@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
       "housenumber": "122-200",
       "street": "Winzor Street"
     },
+    "entrances": [
+      {
+        "lat": -34.767615,
+        "lon": 138.622819,
+        "osm_node": 8988984607,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -49,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

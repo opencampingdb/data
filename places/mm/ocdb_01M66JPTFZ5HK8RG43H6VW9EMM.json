@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,26 @@
       "street": "Queen Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.164997,
+        "lon": 145.936744,
+        "osm_node": 3362459944,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.165179,
+        "lon": 145.936371,
+        "osm_node": 3362459945,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.165081,
+        "lon": 145.936122,
+        "osm_node": 3362459946,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
@@ -49,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

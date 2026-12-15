@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
       "postcode": "5355",
       "street": "Sturt Highway"
     },
+    "entrances": [
+      {
+        "lat": -34.439616,
+        "lon": 139.032864,
+        "osm_node": 2320570095,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.438058,
+        "lon": 139.03784,
+        "osm_node": 8434647017,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Barossa Council",
       "osm_id": 9105938
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

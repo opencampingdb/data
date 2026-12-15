@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "346",
       "street": "Ingham Road"
     },
+    "entrances": [
+      {
+        "lat": -19.264513,
+        "lon": 146.770582,
+        "osm_node": 14283192788,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.26467,
+        "lon": 146.770997,
+        "osm_node": 14283192794,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

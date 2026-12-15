@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -34.244862,
+        "lon": 150.820258,
+        "osm_node": 11135209188,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.244725,
+        "lon": 150.819677,
+        "osm_node": 11135209191,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Wollondilly Shire Council",
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

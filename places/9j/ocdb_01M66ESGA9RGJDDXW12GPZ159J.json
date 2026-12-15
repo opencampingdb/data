@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -16,6 +17,38 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -43.5823,
+        "lon": 146.891343,
+        "osm_node": 5925955238,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.582032,
+        "lon": 146.89084,
+        "osm_node": 5925955250,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.58171,
+        "lon": 146.89028,
+        "osm_node": 5925955253,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.58133,
+        "lon": 146.889669,
+        "osm_node": 5925955258,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.581175,
+        "lon": 146.88942,
+        "osm_node": 5925955262,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -76,5 +109,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

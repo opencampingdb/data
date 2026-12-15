@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
   "facts": {
     "caravans": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -32.153403,
+        "lon": 151.484053,
+        "osm_node": 2270159522,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.153661,
+        "lon": 151.484279,
+        "osm_node": 5964045683,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Dungog Shire Council",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

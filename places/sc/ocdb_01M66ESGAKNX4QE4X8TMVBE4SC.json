@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
   "facts": {
     "bins": false,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -34.786622,
+        "lon": 149.187218,
+        "osm_node": 13773979146,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.786931,
+        "lon": 149.188951,
+        "osm_node": 13773979149,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Upper Lachlan Shire Council",
       "osm_id": 6257920
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

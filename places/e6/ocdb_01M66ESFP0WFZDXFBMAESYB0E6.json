@@ -1,11 +1,28 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.344457,
+        "lon": 148.982383,
+        "osm_node": 8120332955,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.344474,
+        "lon": 148.98236,
+        "osm_node": 8120332956,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Cabonne Council",
       "osm_id": 6268804
@@ -41,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

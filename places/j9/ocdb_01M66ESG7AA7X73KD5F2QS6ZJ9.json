@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.459675,
+        "lon": 138.974494,
+        "osm_node": 1911360659,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.459235,
+        "lon": 138.973499,
+        "osm_node": 6604920197,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Light Regional Council",
       "osm_id": 9108117
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

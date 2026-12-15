@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "picnic_tables": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.782708,
+        "lon": 117.69109,
+        "osm_node": 10074095416,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.782709,
+        "lon": 117.690011,
+        "osm_node": 10074098021,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Wickepin",
       "osm_id": 11688936
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

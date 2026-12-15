@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "218",
       "street": "John Street"
     },
+    "entrances": [
+      {
+        "lat": -33.893743,
+        "lon": 150.922247,
+        "osm_node": 1838244406,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.893105,
+        "lon": 150.92203,
+        "osm_node": 14270286647,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.893409,
+        "lon": 150.92231,
+        "osm_node": 14270286649,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

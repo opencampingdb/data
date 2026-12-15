@@ -8,6 +8,7 @@
   "fact_sources": {
     "access": "feedback",
     "caravans": "community_report",
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
   "facts": {
     "access": "4wd",
     "caravans": "offroad",
+    "entrances": [
+      {
+        "lat": -35.340654,
+        "lon": 150.217319,
+        "osm_node": 6001782145,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.33959,
+        "lon": 150.217124,
+        "osm_node": 6001782151,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

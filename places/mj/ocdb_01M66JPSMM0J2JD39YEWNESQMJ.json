@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.550806,
+        "lon": 145.976165,
+        "osm_node": 684869928,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.552835,
+        "lon": 145.976924,
+        "osm_node": 684869946,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.55287,
+        "lon": 145.976772,
+        "osm_node": 14023587344,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Benalla",
       "osm_id": 3351593
@@ -43,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

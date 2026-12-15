@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "max_stay": "osm",
@@ -11,6 +12,26 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -25.45941,
+        "lon": 114.057996,
+        "osm_node": 1843387899,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.460284,
+        "lon": 114.058866,
+        "osm_node": 1843387904,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.458562,
+        "lon": 114.057152,
+        "osm_node": 2002141866,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Shire of Carnarvon",
@@ -41,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

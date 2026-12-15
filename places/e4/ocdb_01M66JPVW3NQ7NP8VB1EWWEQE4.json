@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,26 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.742609,
+        "lon": 150.692204,
+        "osm_node": 11193808914,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.743466,
+        "lon": 150.692775,
+        "osm_node": 11193808918,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.743366,
+        "lon": 150.692512,
+        "osm_node": 11193808919,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Penrith City Council",
       "osm_id": 6282698
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

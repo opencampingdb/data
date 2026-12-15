@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Warrigal Rd",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.884302,
+        "lon": 145.089581,
+        "osm_node": 661041449,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.884739,
+        "lon": 145.089734,
+        "osm_node": 661041455,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.884459,
+        "lon": 145.08979,
+        "osm_node": 661042213,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/596253864100235",
     "lga": {
       "name": "City of Stonnington",
@@ -61,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

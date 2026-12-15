@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.926502,
+        "lon": 138.649509,
+        "osm_node": 9871399093,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.926522,
+        "lon": 138.649115,
+        "osm_node": 9871399096,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "The City of Norwood Payneham and St Peters",
@@ -44,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

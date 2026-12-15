@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,26 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.7877,
+        "lon": 151.179232,
+        "osm_node": 7579505342,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.787992,
+        "lon": 151.179452,
+        "osm_node": 7579505343,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.787346,
+        "lon": 151.179665,
+        "osm_node": 7579505348,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Willoughby City Council",
       "osm_id": 6230051
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

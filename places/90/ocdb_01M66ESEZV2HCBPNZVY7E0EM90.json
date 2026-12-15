@@ -9,6 +9,7 @@
     "cabins": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -34,6 +35,20 @@
     "cabins": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.361793,
+        "lon": 117.082896,
+        "osm_node": 10605604802,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.3615,
+        "lon": 117.082892,
+        "osm_node": 10605604803,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/2086052961653983",
     "fee": true,
@@ -81,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

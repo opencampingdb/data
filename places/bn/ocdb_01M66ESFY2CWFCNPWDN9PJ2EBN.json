@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -7,6 +8,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.872901,
+        "lon": 151.23952,
+        "osm_node": 3658412803,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Toowoomba Regional",
       "osm_id": 11675821
@@ -40,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

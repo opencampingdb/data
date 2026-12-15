@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -26.395124,
+        "lon": 151.243397,
+        "osm_node": 13908738377,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.394311,
+        "lon": 151.24376,
+        "osm_node": 13908738379,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "South Burnett Regional",
       "osm_id": 11675024
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

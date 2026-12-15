@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,32 @@
       "housenumber": "110",
       "street": "Lakes Road"
     },
+    "entrances": [
+      {
+        "lat": -32.531325,
+        "lon": 115.762677,
+        "osm_node": 1865062278,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.532435,
+        "lon": 115.761859,
+        "osm_node": 1865062336,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.531948,
+        "lon": 115.762217,
+        "osm_node": 12813731154,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.531847,
+        "lon": 115.762306,
+        "osm_node": 12813731156,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Mandurah",
       "osm_id": 11690490
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

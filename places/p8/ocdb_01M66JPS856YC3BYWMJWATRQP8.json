@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,15 @@
       "housenumber": "110",
       "street": "George Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.858889,
+        "lon": 151.209236,
+        "osm_node": 13202050000,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -65,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

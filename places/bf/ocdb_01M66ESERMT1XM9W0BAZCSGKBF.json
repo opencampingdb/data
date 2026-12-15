@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,20 @@
       "street": "Anderson Street",
       "suburb": "Kyabram"
     },
+    "entrances": [
+      {
+        "lat": -36.315084,
+        "lon": 145.057627,
+        "osm_node": 639341643,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.315084,
+        "lon": 145.057509,
+        "osm_node": 704259028,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Campaspe",
       "osm_id": 3347273
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "locality": "osm",
@@ -23,6 +24,32 @@
       "street": "Soward Way"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.418292,
+        "lon": 149.068744,
+        "osm_node": 7074354172,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.418363,
+        "lon": 149.068801,
+        "osm_node": 7074354175,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.418206,
+        "lon": 149.06911,
+        "osm_node": 7074354178,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.418325,
+        "lon": 149.069659,
+        "osm_node": 7074354180,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/195980930446914",
     "fuels": [
       "diesel",
@@ -74,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

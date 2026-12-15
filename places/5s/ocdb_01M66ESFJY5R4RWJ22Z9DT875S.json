@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.389568,
+        "lon": 139.431607,
+        "osm_node": 569028399,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.38957,
+        "lon": 139.432537,
+        "osm_node": 569028403,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mid Murray Council",
       "osm_id": 6811114
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

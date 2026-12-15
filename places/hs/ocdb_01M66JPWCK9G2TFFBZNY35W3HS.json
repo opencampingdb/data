@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
       "street": "Argyle Street",
       "suburb": "Moss Vale"
     },
+    "entrances": [
+      {
+        "lat": -34.546425,
+        "lon": 150.374595,
+        "osm_node": 11416342437,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.546325,
+        "lon": 150.374782,
+        "osm_node": 11416342443,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

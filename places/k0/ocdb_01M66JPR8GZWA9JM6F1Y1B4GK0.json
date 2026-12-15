@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.791827,
+        "lon": 144.918834,
+        "osm_node": 266857015,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.792073,
+        "lon": 144.918337,
+        "osm_node": 373067061,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.792174,
+        "lon": 144.918157,
+        "osm_node": 1108942150,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "street": "High Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -32.038768,
+        "lon": 115.904246,
+        "osm_node": 10763708255,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.038744,
+        "lon": 115.904561,
+        "osm_node": 10763708260,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/863262207209897",
     "fuels": [
       "unleaded_91",
@@ -71,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -23,6 +24,26 @@
       "street": "Hume Highway",
       "suburb": "Lansvale"
     },
+    "entrances": [
+      {
+        "lat": -33.894722,
+        "lon": 150.957039,
+        "osm_node": 5541431686,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.894103,
+        "lon": 150.957408,
+        "osm_node": 5541431691,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.894556,
+        "lon": 150.957412,
+        "osm_node": 5541431696,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Fairfield City Council",
       "osm_id": 6212438
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

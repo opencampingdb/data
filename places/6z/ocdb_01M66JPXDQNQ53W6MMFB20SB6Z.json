@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Depot Road",
       "suburb": "Deagon"
     },
+    "entrances": [
+      {
+        "lat": -27.33032,
+        "lon": 153.047742,
+        "osm_node": 9269069691,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.330427,
+        "lon": 153.04721,
+        "osm_node": 9269069698,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -73,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

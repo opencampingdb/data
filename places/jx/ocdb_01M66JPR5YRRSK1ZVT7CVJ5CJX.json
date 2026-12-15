@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,38 @@
     "address": {
       "street": "Pechey Street"
     },
+    "entrances": [
+      {
+        "lat": -27.570883,
+        "lon": 151.946671,
+        "osm_node": 21497800,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.57082,
+        "lon": 151.946683,
+        "osm_node": 496968500,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.56879,
+        "lon": 151.941852,
+        "osm_node": 4692393925,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.56927,
+        "lon": 151.946929,
+        "osm_node": 4692413709,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.56958,
+        "lon": 151.941719,
+        "osm_node": 4692431548,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Toowoomba Regional",
       "osm_id": 11675821
@@ -46,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

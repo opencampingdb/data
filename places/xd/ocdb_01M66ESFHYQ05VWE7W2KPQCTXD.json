@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.286473,
+        "lon": 143.845886,
+        "osm_node": 6298251433,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.285272,
+        "lon": 143.848825,
+        "osm_node": 6298251434,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

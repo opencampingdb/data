@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Kaleen"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.233471,
+        "lon": 149.103837,
+        "osm_node": 10141510081,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.233518,
+        "lon": 149.103524,
+        "osm_node": 14123932247,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

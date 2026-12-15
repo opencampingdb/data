@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "cabins": "osm",
+    "entrances": "osm",
     "kitchen": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,14 @@
       "suburb": "Lake Bolac"
     },
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -37.720743,
+        "lon": 142.840615,
+        "osm_node": 7181561366,
+        "source": "road_join"
+      }
+    ],
     "kitchen": true,
     "lga": {
       "name": "Rural City of Ararat",
@@ -68,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

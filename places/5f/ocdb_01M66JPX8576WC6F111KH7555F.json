@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Main Street",
       "suburb": "Meekatharra"
     },
+    "entrances": [
+      {
+        "lat": -26.59776,
+        "lon": 118.491384,
+        "osm_node": 4755915167,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.598432,
+        "lon": 118.490815,
+        "osm_node": 4755915182,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91"
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

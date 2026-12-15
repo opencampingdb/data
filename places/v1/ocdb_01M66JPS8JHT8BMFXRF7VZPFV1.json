@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -10,6 +11,56 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.893989,
+        "lon": 116.006596,
+        "osm_node": 709495098,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.893912,
+        "lon": 116.006632,
+        "osm_node": 1736286609,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.894893,
+        "lon": 116.006316,
+        "osm_node": 1842634465,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.894908,
+        "lon": 116.006326,
+        "osm_node": 1842634474,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.896147,
+        "lon": 116.010862,
+        "osm_node": 3944217299,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.896115,
+        "lon": 116.010675,
+        "osm_node": 3944217322,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.895038,
+        "lon": 116.012275,
+        "osm_node": 3944232229,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.895717,
+        "lon": 116.009213,
+        "osm_node": 3944232233,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Swan",
       "osm_id": 11689336
@@ -56,5 +107,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

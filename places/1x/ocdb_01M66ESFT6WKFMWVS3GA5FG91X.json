@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -22,6 +23,14 @@
       "street": "Peppin Drive",
       "suburb": "Bonnie Doon"
     },
+    "entrances": [
+      {
+        "lat": -37.080745,
+        "lon": 145.85998,
+        "osm_node": 3892788795,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mansfield",
       "osm_id": 3350291
@@ -62,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

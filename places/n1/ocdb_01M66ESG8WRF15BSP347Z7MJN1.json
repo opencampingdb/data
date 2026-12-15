@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,26 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -35.26264,
+        "lon": 141.183987,
+        "osm_node": 2918525911,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.262578,
+        "lon": 141.183813,
+        "osm_node": 2965816279,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.262439,
+        "lon": 141.183426,
+        "osm_node": 2965816288,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

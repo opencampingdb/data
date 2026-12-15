@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,14 @@
       "suburb": "Cooyar"
     },
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -26.981646,
+        "lon": 151.832788,
+        "osm_node": 1755946148,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Toowoomba Regional",
@@ -53,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

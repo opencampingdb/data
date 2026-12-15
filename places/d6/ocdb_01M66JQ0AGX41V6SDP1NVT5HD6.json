@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "120-138",
       "street": "Birrell Street"
     },
+    "entrances": [
+      {
+        "lat": -33.895774,
+        "lon": 151.248444,
+        "osm_node": 14272937437,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.895815,
+        "lon": 151.248749,
+        "osm_node": 14272937442,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.895509,
+        "lon": 151.248328,
+        "osm_node": 14272937447,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

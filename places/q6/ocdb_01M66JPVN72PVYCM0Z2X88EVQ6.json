@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,32 @@
       "housenumber": "2",
       "street": "Kite Street"
     },
+    "entrances": [
+      {
+        "lat": -27.403561,
+        "lon": 153.16421,
+        "osm_node": 1345483814,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.40539,
+        "lon": 153.163769,
+        "osm_node": 1345483871,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.405175,
+        "lon": 153.1647,
+        "osm_node": 1345483884,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.405318,
+        "lon": 153.163614,
+        "osm_node": 5646571544,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

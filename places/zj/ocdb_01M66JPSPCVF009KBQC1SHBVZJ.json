@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -21,6 +22,32 @@
       "housenumber": "358-364",
       "street": "Police Road"
     },
+    "entrances": [
+      {
+        "lat": -37.938228,
+        "lon": 145.192351,
+        "osm_node": 266913140,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.937559,
+        "lon": 145.191691,
+        "osm_node": 704132890,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.937632,
+        "lon": 145.192167,
+        "osm_node": 704132905,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.937873,
+        "lon": 145.192411,
+        "osm_node": 704133149,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/387137441375061",
     "fuels": [
       "diesel",
@@ -69,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

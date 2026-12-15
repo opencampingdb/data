@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,22 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -42.894087,
+        "lon": 147.299277,
+        "osm_node": 13985151619,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -42.893543,
+        "lon": 147.299155,
+        "osm_node": 13985151620,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Hobart",
       "osm_id": 10625466
@@ -46,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

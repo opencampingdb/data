@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,14 @@
       "street": "Shute Harbour Road"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -20.274899,
+        "lon": 148.702414,
+        "osm_node": 1414478041,
+        "source": "road_join"
+      }
+    ],
     "laundry": true,
     "lga": {
       "name": "Whitsunday Regional",
@@ -70,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

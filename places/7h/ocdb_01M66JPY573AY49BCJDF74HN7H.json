@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "street": "Urana Street",
       "suburb": "Jindera"
     },
+    "entrances": [
+      {
+        "lat": -35.954605,
+        "lon": 146.88854,
+        "osm_node": 12675374213,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.954757,
+        "lon": 146.88922,
+        "osm_node": 12675374216,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.954831,
+        "lon": 146.889018,
+        "osm_node": 12675374217,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Greater Hume Shire Council",
       "osm_id": 3487850
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

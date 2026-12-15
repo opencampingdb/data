@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "street": "High Street",
       "suburb": "Epping"
     },
+    "entrances": [
+      {
+        "lat": -37.659486,
+        "lon": 145.019084,
+        "osm_node": 632180661,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.659123,
+        "lon": 145.019238,
+        "osm_node": 632180677,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Whittlesea",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

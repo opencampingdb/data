@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,26 @@
       "street": "Newbridge Rd",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "lat": -33.9285,
+        "lon": 150.976847,
+        "osm_node": 3937108660,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.928214,
+        "lon": 150.977597,
+        "osm_node": 3937108674,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.928635,
+        "lon": 150.977274,
+        "osm_node": 3937108681,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/401871986922680",
     "lga": {
       "name": "Liverpool City Council",
@@ -71,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

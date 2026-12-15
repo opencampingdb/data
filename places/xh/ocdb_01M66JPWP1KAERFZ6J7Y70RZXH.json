@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Ewingsdale Road",
       "suburb": "Ewingsdale"
     },
+    "entrances": [
+      {
+        "lat": -28.636985,
+        "lon": 153.557054,
+        "osm_node": 26010138,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.636773,
+        "lon": 153.555134,
+        "osm_node": 4417340820,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/142170189902724",
     "lga": {
       "name": "Byron Shire Council",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

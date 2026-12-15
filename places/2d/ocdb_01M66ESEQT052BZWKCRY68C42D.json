@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,26 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.47765,
+        "lon": 140.018147,
+        "osm_node": 427932009,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.477275,
+        "lon": 140.017831,
+        "osm_node": 1119646683,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.478866,
+        "lon": 140.015032,
+        "osm_node": 1811160669,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/150869601629220",
     "lga": {
       "name": "Wattle Range Council",
@@ -56,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

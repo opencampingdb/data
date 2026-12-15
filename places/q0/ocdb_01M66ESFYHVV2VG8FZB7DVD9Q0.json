@@ -3,6 +3,7 @@
     "bins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
     "bins": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -30.978566,
+        "lon": 150.240073,
+        "osm_node": 5426471020,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.978437,
+        "lon": 150.240566,
+        "osm_node": 5426471821,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gunnedah Shire Council",
       "osm_id": 6389934
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

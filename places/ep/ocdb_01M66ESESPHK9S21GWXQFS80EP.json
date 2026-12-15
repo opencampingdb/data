@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Campbell Road",
       "suburb": "Cobram"
     },
+    "entrances": [
+      {
+        "lat": -35.930855,
+        "lon": 145.659858,
+        "osm_node": 1837836220,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.929442,
+        "lon": 145.659857,
+        "osm_node": 6061078954,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Moira",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

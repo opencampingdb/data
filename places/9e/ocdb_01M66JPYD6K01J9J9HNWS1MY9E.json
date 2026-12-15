@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "nearest_feature": "osm",
@@ -19,6 +20,14 @@
       "suburb": "Bauhinia"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -24.569999,
+        "lon": 149.292527,
+        "osm_node": 11005253355,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

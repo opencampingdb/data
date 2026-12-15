@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "street": "Wallarah Road",
       "suburb": "Gorokan"
     },
+    "entrances": [
+      {
+        "lat": -33.256144,
+        "lon": 151.508222,
+        "osm_node": 11952780710,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.256288,
+        "lon": 151.507332,
+        "osm_node": 11952780717,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Central Coast Council",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

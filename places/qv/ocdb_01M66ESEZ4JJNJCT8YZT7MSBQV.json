@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -17,6 +18,50 @@
       "state": "VIC",
       "street": "Banksia Bluff Road"
     },
+    "entrances": [
+      {
+        "lat": -37.795104,
+        "lon": 148.747533,
+        "osm_node": 3132467215,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.795796,
+        "lon": 148.746117,
+        "osm_node": 3132467436,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.796225,
+        "lon": 148.744998,
+        "osm_node": 3132467455,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.796843,
+        "lon": 148.743807,
+        "osm_node": 4144049134,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.797404,
+        "lon": 148.74274,
+        "osm_node": 4144049136,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.798049,
+        "lon": 148.741809,
+        "osm_node": 4144049140,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.797553,
+        "lon": 148.742492,
+        "osm_node": 4144049142,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -61,5 +106,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "15",
       "street": "Old Gin Gin Road"
     },
+    "entrances": [
+      {
+        "lat": -24.85191,
+        "lon": 152.292747,
+        "osm_node": 3629137802,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.852002,
+        "lon": 152.293175,
+        "osm_node": 3629137806,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1123214977719892",
     "lga": {
       "name": "Bundaberg Region",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

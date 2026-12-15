@@ -6,6 +6,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.89303,
+        "lon": 145.089896,
+        "osm_node": 631473779,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.893078,
+        "lon": 145.090362,
+        "osm_node": 1584612793,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Monash",
       "osm_id": 2905535
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

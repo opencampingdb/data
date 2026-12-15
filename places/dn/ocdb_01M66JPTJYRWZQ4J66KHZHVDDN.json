@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "51-55",
       "street": "Balfour Street"
     },
+    "entrances": [
+      {
+        "lat": -35.666937,
+        "lon": 147.04224,
+        "osm_node": 12069178249,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.667033,
+        "lon": 147.041672,
+        "osm_node": 12069178252,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Greater Hume Shire Council",
       "osm_id": 3487850
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

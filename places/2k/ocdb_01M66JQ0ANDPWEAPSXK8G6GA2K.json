@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "71",
       "street": "Cranford Avenue"
     },
+    "entrances": [
+      {
+        "lat": -32.041112,
+        "lon": 115.848711,
+        "osm_node": 2957960353,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.041506,
+        "lon": 115.848536,
+        "osm_node": 6191827197,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.041261,
+        "lon": 115.848542,
+        "osm_node": 6191827198,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -72,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

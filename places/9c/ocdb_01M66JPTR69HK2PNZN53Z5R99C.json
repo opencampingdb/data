@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -21,6 +22,32 @@
       "street": "Snowy Mountains Highway",
       "suburb": "Tumut"
     },
+    "entrances": [
+      {
+        "lat": -35.302649,
+        "lon": 148.201789,
+        "osm_node": 4476504148,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.302259,
+        "lon": 148.201878,
+        "osm_node": 8628806796,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.302928,
+        "lon": 148.202374,
+        "osm_node": 8628806805,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.30289,
+        "lon": 148.202089,
+        "osm_node": 8628806807,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Snowy Valleys Council",
       "osm_id": 6239423
@@ -57,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

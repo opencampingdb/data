@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,32 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.688891,
+        "lon": 144.926557,
+        "osm_node": 1984216361,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.689169,
+        "lon": 144.926205,
+        "osm_node": 2526463477,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.688949,
+        "lon": 144.927013,
+        "osm_node": 13572571272,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.688979,
+        "lon": 144.927255,
+        "osm_node": 13572571286,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -44,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

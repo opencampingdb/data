@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.005083,
+        "lon": 118.213332,
+        "osm_node": 9164571388,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.007013,
+        "lon": 118.212031,
+        "osm_node": 9164571393,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cue",
       "osm_id": 11690055
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

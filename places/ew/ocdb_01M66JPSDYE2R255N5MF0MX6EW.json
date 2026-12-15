@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "housenumber": "2",
       "street": "Cohoe Street"
     },
+    "entrances": [
+      {
+        "lat": -27.566686,
+        "lon": 151.97596,
+        "osm_node": 1556720216,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.566945,
+        "lon": 151.976216,
+        "osm_node": 2627995755,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.566785,
+        "lon": 151.975602,
+        "osm_node": 5988882773,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.567067,
+        "lon": 151.975558,
+        "osm_node": 5988883715,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

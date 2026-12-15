@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,32 @@
       "housenumber": "21",
       "street": "Bapaume Road"
     },
+    "entrances": [
+      {
+        "lat": -27.526928,
+        "lon": 153.056151,
+        "osm_node": 174223029,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.526454,
+        "lon": 153.055907,
+        "osm_node": 10538417096,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.526819,
+        "lon": 153.055433,
+        "osm_node": 10969011322,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.526532,
+        "lon": 153.05562,
+        "osm_node": 10969011344,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

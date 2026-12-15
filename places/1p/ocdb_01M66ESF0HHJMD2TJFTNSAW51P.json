@@ -3,6 +3,7 @@
     "bbq": "osm",
     "cabins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
     "bbq": true,
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.448468,
+        "lon": 140.552177,
+        "osm_node": 202505137,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.44818,
+        "lon": 140.550237,
+        "osm_node": 202505160,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "The District Council of Loxton Waikerie",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

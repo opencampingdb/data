@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,26 @@
       "housenumber": "132",
       "street": "Allambie Road"
     },
+    "entrances": [
+      {
+        "lat": -33.764969,
+        "lon": 151.249327,
+        "osm_node": 7880420379,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.76524,
+        "lon": 151.24944,
+        "osm_node": 9704880058,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.765298,
+        "lon": 151.249762,
+        "osm_node": 9704880060,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Northern Beaches Council",
       "osm_id": 2978550
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

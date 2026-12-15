@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -16,6 +17,14 @@
       "street": "Punt Road",
       "suburb": "Barham"
     },
+    "entrances": [
+      {
+        "lat": -35.62408,
+        "lon": 144.13426,
+        "osm_node": 12034938663,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Murray River Council",
       "osm_id": 6134295
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

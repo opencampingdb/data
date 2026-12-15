@@ -8,6 +8,7 @@
     "address": "overture",
     "booking_required": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -28,6 +29,20 @@
     },
     "booking_required": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -37.217301,
+        "lon": 150.016454,
+        "osm_node": 246016767,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.217782,
+        "lon": 150.016634,
+        "osm_node": 12466411059,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

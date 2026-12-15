@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Frank Street",
       "suburb": "Boulder"
     },
+    "entrances": [
+      {
+        "lat": -30.767763,
+        "lon": 121.484247,
+        "osm_node": 344526674,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.767175,
+        "lon": 121.48426,
+        "osm_node": 4864076732,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

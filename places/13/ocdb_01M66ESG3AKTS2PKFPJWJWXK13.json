@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -11,6 +12,15 @@
   },
   "facts": {
     "drinking_water": false,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -37.703603,
+        "lon": 147.3603,
+        "osm_node": 12628114042,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -47,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

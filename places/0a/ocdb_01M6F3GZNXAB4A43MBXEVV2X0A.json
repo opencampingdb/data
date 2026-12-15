@@ -1,11 +1,26 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -29.501288,
+        "lon": 145.811188,
+        "osm_node": 4832495781,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.503853,
+        "lon": 145.81211,
+        "osm_node": 4832495784,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bourke Shire Council",
       "osm_id": 5892186
@@ -31,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

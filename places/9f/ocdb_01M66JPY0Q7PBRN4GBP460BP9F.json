@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.756045,
+        "lon": 145.000765,
+        "osm_node": 5733076917,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.755863,
+        "lon": 145.001057,
+        "osm_node": 5733077021,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darebin",
       "osm_id": 2404379
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Ferny Avenue",
       "suburb": "Surfers Paradise"
     },
+    "entrances": [
+      {
+        "lat": -27.995416,
+        "lon": 153.427673,
+        "osm_node": 246707583,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.995841,
+        "lon": 153.427375,
+        "osm_node": 9953870129,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

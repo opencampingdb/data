@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.09337,
+        "lon": 141.913316,
+        "osm_node": 1978806232,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.094019,
+        "lon": 141.913883,
+        "osm_node": 13654256232,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wentworth Shire Council",
       "osm_id": 5884892
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

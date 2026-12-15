@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
       "housenumber": "25",
       "street": "Rosenberg Street"
     },
+    "entrances": [
+      {
+        "lat": -35.186839,
+        "lon": 149.164967,
+        "osm_node": 10967040770,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.187134,
+        "lon": 149.165819,
+        "osm_node": 10967040783,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 3900,
       "name": "Gungahlin",
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -22,6 +23,26 @@
       "suburb": "Cranbourne"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.111569,
+        "lon": 145.270361,
+        "osm_node": 2243613701,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.112237,
+        "lon": 145.27118,
+        "osm_node": 2243613709,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.111638,
+        "lon": 145.270915,
+        "osm_node": 2243613740,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

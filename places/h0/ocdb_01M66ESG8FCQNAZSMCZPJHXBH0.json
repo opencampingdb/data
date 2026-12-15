@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -32.303791,
+        "lon": 142.497493,
+        "osm_node": 4345334570,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Central Darling Shire Council",
@@ -51,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "tents": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.723695,
+        "lon": 151.888932,
+        "osm_node": 2331293818,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Southern Downs Regional",
       "osm_id": 11677975
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

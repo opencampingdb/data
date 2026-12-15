@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -16,6 +17,15 @@
       "street": "Main Street",
       "suburb": "Huonville"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -43.031204,
+        "lon": 147.048369,
+        "osm_node": 7152736590,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Huon Valley",
       "osm_id": 10627315
@@ -52,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

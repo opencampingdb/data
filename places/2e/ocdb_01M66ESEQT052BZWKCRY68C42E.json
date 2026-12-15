@@ -29,6 +29,7 @@
     "cycling_tracks": "feedback",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "feedback",
     "facebook": "overture",
     "fee": "osm",
@@ -68,6 +69,26 @@
     "cycling_tracks": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -37.164122,
+        "lon": 139.78328,
+        "osm_node": 1658967448,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.163752,
+        "lon": 139.783768,
+        "osm_node": 2760133131,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.164039,
+        "lon": 139.783334,
+        "osm_node": 2760133138,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "facebook": "https://www.facebook.com/1739594269645630",
     "fee": true,
@@ -131,5 +152,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

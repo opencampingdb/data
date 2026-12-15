@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,26 @@
       "housenumber": "22-24",
       "street": "Thuringowa Drive"
     },
+    "entrances": [
+      {
+        "lat": -19.314798,
+        "lon": 146.728878,
+        "osm_node": 12234286516,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.314398,
+        "lon": 146.729005,
+        "osm_node": 12234286522,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.313952,
+        "lon": 146.728666,
+        "osm_node": 12234286526,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

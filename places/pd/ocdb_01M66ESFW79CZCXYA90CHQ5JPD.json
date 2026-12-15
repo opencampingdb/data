@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.115776,
+        "lon": 116.147611,
+        "osm_node": 9821283129,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.114999,
+        "lon": 116.146046,
+        "osm_node": 9821283135,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Armadale",
       "osm_id": 11689426
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

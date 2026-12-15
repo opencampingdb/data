@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "42",
       "street": "Padstow Road"
     },
+    "entrances": [
+      {
+        "lat": -27.573862,
+        "lon": 153.077957,
+        "osm_node": 14276042203,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.573937,
+        "lon": 153.07847,
+        "osm_node": 14276042208,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,36 @@
       "postcode": "2000",
       "street": "George Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.87261,
+        "lon": 151.206722,
+        "osm_node": 2768731146,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -33.870927,
+        "lon": 151.206645,
+        "osm_node": 3460538724,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.871784,
+        "lon": 151.206527,
+        "osm_node": 3460538728,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.871789,
+        "lon": 151.206848,
+        "osm_node": 3460538729,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -57,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

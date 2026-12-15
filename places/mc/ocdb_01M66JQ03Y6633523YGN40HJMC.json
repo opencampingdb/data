@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "fuels": "osm",
     "lga": "osm",
@@ -20,6 +21,14 @@
       "street": "Victoria Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.558416,
+        "lon": 138.613393,
+        "osm_node": 13973948189,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/libertyvicharbor/",
     "fuels": [
       "diesel",
@@ -72,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "Main Street",
       "suburb": "Grenfell"
     },
+    "entrances": [
+      {
+        "lat": -33.894502,
+        "lon": 148.157801,
+        "osm_node": 295250092,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.894171,
+        "lon": 148.157886,
+        "osm_node": 6453634421,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

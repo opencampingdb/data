@@ -3,6 +3,7 @@
     "facebook": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -10,6 +11,14 @@
     "phone": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -21.174432,
+        "lon": 119.745251,
+        "osm_node": 5312721102,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/438886533155534",
     "lga": {
       "name": "Shire of East Pilbara",
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

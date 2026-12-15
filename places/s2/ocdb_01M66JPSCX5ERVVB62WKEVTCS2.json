@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,22 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -35.311616,
+        "lon": 149.143925,
+        "osm_node": 3630380975,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -35.311717,
+        "lon": 149.143803,
+        "osm_node": 3630387796,
+        "source": "entrance"
+      }
+    ],
     "locality": {
       "distance_m": 1240,
       "name": "South Canberra",
@@ -47,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

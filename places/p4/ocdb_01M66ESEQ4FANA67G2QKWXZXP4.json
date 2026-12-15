@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.808705,
+        "lon": 135.860965,
+        "osm_node": 3213913901,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.807872,
+        "lon": 135.863794,
+        "osm_node": 5919879624,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Lower Eyre Peninsula",
       "osm_id": 9110112
@@ -41,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

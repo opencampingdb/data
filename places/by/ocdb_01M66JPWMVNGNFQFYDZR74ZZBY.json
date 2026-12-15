@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -19,6 +20,26 @@
       "street": "Princess Hwy Cnr Tannery St",
       "suburb": "Unanderra"
     },
+    "entrances": [
+      {
+        "lat": -34.455079,
+        "lon": 150.844705,
+        "osm_node": 7814125070,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.454965,
+        "lon": 150.844807,
+        "osm_node": 7814125073,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.455069,
+        "lon": 150.84442,
+        "osm_node": 7814125074,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

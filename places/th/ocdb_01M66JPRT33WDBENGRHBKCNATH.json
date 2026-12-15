@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "74-76",
       "street": "Surf Coast Highway"
     },
+    "entrances": [
+      {
+        "lat": -38.330455,
+        "lon": 144.316885,
+        "osm_node": 1274289950,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.330725,
+        "lon": 144.316834,
+        "osm_node": 1311674304,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

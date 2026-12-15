@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -14,6 +15,14 @@
       "housenumber": "15",
       "street": "Websters Lane"
     },
+    "entrances": [
+      {
+        "lat": -36.77465,
+        "lon": 147.032939,
+        "osm_node": 610630322,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Alpine Shire",
       "osm_id": 3361217
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

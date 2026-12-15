@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Minjungbal Drive"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -28.194956,
+        "lon": 153.542198,
+        "osm_node": 8122926447,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.19461,
+        "lon": 153.54245,
+        "osm_node": 10226879492,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.194238,
+        "lon": 153.542124,
+        "osm_node": 10226879497,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -74,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

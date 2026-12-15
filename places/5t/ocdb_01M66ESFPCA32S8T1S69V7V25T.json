@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -13,6 +14,15 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.726618,
+        "lon": 150.490519,
+        "osm_node": 7962010172,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Blue Mountains City Council",
       "osm_id": 6299568
@@ -62,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

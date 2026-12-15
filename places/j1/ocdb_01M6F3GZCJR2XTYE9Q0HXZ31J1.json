@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -17,6 +18,14 @@
       "street": "Midland Highway",
       "suburb": "Creswick"
     },
+    "entrances": [
+      {
+        "lat": -37.444915,
+        "lon": 143.889561,
+        "osm_node": 2494625653,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -58,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

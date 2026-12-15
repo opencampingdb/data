@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "instagram": "osm",
     "lga": "osm",
@@ -14,6 +15,22 @@
       "housenumber": "78",
       "street": "Mountain View Drive"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -16.510925,
+        "lon": 145.37878,
+        "osm_node": 13093852779,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -16.510917,
+        "lon": 145.378689,
+        "osm_node": 13093852778,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://facebook.com/AustralianChocolateFarm",
     "instagram": "https://instagram.com/theaustralianchocolatefarm/",
     "lga": {
@@ -46,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

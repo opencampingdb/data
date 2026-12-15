@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "street": "Old Bathurst Road",
       "suburb": "Emu Plains"
     },
+    "entrances": [
+      {
+        "lat": -33.742929,
+        "lon": 150.655141,
+        "osm_node": 7174219118,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.743008,
+        "lon": 150.655126,
+        "osm_node": 7174219140,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.742592,
+        "lon": 150.656185,
+        "osm_node": 14262269814,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.742598,
+        "lon": 150.655749,
+        "osm_node": 14262269819,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Penrith City Council",
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

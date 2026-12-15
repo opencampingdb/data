@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.712433,
+        "lon": 150.174121,
+        "osm_node": 7657430150,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.712473,
+        "lon": 150.174398,
+        "osm_node": 7657430153,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Eurobodalla Shire Council",
       "osm_id": 6239661
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

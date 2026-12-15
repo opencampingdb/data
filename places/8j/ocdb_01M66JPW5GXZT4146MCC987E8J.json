@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "housenumber": "34",
       "street": "Ferry Road"
     },
+    "entrances": [
+      {
+        "lat": -27.975091,
+        "lon": 153.410802,
+        "osm_node": 1865961322,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.974714,
+        "lon": 153.410782,
+        "osm_node": 6592686736,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.974637,
+        "lon": 153.411443,
+        "osm_node": 6592686739,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

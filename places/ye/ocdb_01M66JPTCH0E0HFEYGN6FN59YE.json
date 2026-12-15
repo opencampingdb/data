@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,26 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.047546,
+        "lon": 144.198307,
+        "osm_node": 4874067041,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.048235,
+        "lon": 144.199014,
+        "osm_node": 4874067043,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.048483,
+        "lon": 144.197691,
+        "osm_node": 4874067051,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Golden Plains Shire",
       "osm_id": 3290692
@@ -46,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

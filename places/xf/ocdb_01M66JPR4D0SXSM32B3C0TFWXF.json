@@ -1,9 +1,36 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.229983,
+        "lon": 149.151167,
+        "osm_node": 831309332,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.229369,
+        "lon": 149.144662,
+        "osm_node": 6293102306,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.23228,
+        "lon": 149.145009,
+        "osm_node": 6293102308,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.232234,
+        "lon": 149.145006,
+        "osm_node": 6293102309,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 4150,
       "name": "North Canberra",
@@ -31,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

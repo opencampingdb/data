@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Eyre Highway",
       "suburb": "Ceduna"
     },
+    "entrances": [
+      {
+        "lat": -32.113166,
+        "lon": 133.673051,
+        "osm_node": 10221078554,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.113586,
+        "lon": 133.673105,
+        "osm_node": 10221078559,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.114344,
+        "lon": 133.673193,
+        "osm_node": 10221078579,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

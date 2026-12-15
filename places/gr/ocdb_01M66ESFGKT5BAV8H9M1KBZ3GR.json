@@ -6,6 +6,7 @@
     "address": "osm",
     "cabins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
     },
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -37.648962,
+        "lon": 142.344782,
+        "osm_node": 7944268129,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.649826,
+        "lon": 142.345892,
+        "osm_node": 7944268134,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/385726061798606",
     "fee": true,
     "lga": {
@@ -71,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

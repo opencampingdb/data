@@ -4,6 +4,7 @@
     "booking_required": "osm",
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "hot_water": "osm",
     "lga": "osm",
@@ -24,6 +25,20 @@
     "booking_required": true,
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -35.629416,
+        "lon": 150.323026,
+        "osm_node": 10567023409,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.628035,
+        "lon": 150.322022,
+        "osm_node": 10567023430,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "hot_water": true,
     "lga": {
@@ -78,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

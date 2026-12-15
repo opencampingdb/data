@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "Mickleham Road",
       "suburb": "Gladstone Park"
     },
+    "entrances": [
+      {
+        "lat": -37.686879,
+        "lon": 144.882853,
+        "osm_node": 632806367,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.686613,
+        "lon": 144.882894,
+        "osm_node": 881824870,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hume",
       "osm_id": 3327634
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

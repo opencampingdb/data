@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Holmes St",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.758572,
+        "lon": 144.974547,
+        "osm_node": 9101318080,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.758827,
+        "lon": 144.974828,
+        "osm_node": 9101318084,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.758766,
+        "lon": 144.974835,
+        "osm_node": 10872919246,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/196591460709003",
     "lga": {
       "name": "City of Merri-bek",
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

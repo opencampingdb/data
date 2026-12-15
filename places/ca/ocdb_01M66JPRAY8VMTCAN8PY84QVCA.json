@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -21,6 +22,20 @@
       "street": "Hospital Rd",
       "suburb": "Bulli"
     },
+    "entrances": [
+      {
+        "lat": -34.335842,
+        "lon": 150.907348,
+        "osm_node": 321978466,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.337654,
+        "lon": 150.908048,
+        "osm_node": 856510814,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

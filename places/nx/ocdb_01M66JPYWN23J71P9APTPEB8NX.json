@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -10,6 +11,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.114462,
+        "lon": 144.348465,
+        "osm_node": 891335692,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.114665,
+        "lon": 144.349168,
+        "osm_node": 11697355282,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.114549,
+        "lon": 144.349191,
+        "osm_node": 11697355284,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://facebook.com/geelongcollisioncare",
     "lga": {
       "name": "City of Greater Geelong",
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

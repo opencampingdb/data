@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "bbq": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,14 @@
       "suburb": "Robertson"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -34.619244,
+        "lon": 150.656566,
+        "osm_node": 856045759,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Wingecarribee Shire Council",
@@ -73,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

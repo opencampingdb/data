@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -38.215967,
+        "lon": 145.502266,
+        "osm_node": 1737134197,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.216165,
+        "lon": 145.502904,
+        "osm_node": 2263689837,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

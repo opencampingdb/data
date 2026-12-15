@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -13,6 +14,22 @@
   },
   "facts": {
     "drinking_water": false,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.321162,
+        "lon": 145.036736,
+        "osm_node": 9216035966,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.321185,
+        "lon": 145.036684,
+        "osm_node": 9216035967,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "hot_water": false,
@@ -50,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

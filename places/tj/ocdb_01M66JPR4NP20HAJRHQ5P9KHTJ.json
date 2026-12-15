@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,44 @@
       "street": "Cooper Street",
       "suburb": "Epping"
     },
+    "entrances": [
+      {
+        "lat": -37.65396,
+        "lon": 145.015427,
+        "osm_node": 775715536,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.654523,
+        "lon": 145.015407,
+        "osm_node": 775715539,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.650965,
+        "lon": 145.013527,
+        "osm_node": 2089582996,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.650947,
+        "lon": 145.013327,
+        "osm_node": 2089583001,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.655893,
+        "lon": 145.014242,
+        "osm_node": 5370190748,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.652809,
+        "lon": 145.015552,
+        "osm_node": 13571451905,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whittlesea",
       "osm_id": 3327768
@@ -47,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

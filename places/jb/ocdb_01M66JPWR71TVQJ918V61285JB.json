@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "96",
       "street": "Finucane Road"
     },
+    "entrances": [
+      {
+        "lat": -27.521437,
+        "lon": 153.211939,
+        "osm_node": 8017499645,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.521487,
+        "lon": 153.212294,
+        "osm_node": 8017499648,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.521065,
+        "lon": 153.211542,
+        "osm_node": 8017499651,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

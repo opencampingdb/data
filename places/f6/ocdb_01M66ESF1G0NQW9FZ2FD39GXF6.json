@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
@@ -8,6 +9,20 @@
     "address": {
       "street": "Commercial Road"
     },
+    "entrances": [
+      {
+        "lat": -33.642212,
+        "lon": 150.867415,
+        "osm_node": 2902680953,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.642483,
+        "lon": 150.868308,
+        "osm_node": 12984935388,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Hawkesbury City Council",
       "osm_id": 6222206
@@ -35,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

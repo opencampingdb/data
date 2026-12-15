@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "street": "Fernberg Road",
       "suburb": "Paddington"
     },
+    "entrances": [
+      {
+        "lat": -27.462282,
+        "lon": 152.991646,
+        "osm_node": 4972090670,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.461679,
+        "lon": 152.989881,
+        "osm_node": 5235887558,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.462228,
+        "lon": 152.99267,
+        "osm_node": 5235887578,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

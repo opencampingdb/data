@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -27.038546,
+        "lon": 151.071887,
+        "osm_node": 9254906013,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.039508,
+        "lon": 151.072855,
+        "osm_node": 9254906016,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Western Downs Regional",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -29.589923,
+        "lon": 148.493604,
+        "osm_node": 4841406817,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.590689,
+        "lon": 148.492685,
+        "osm_node": 4841406823,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Walgett Shire Council",
       "osm_id": 6079201
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

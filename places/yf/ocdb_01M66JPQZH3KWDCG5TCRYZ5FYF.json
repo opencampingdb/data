@@ -3,6 +3,7 @@
     "facebook": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,22 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.474626,
+        "lon": 153.020016,
+        "osm_node": 13360709364,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.47517,
+        "lon": 153.020346,
+        "osm_node": 13363178355,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/768316083546930",
     "lga": {
       "name": "City of Brisbane",
@@ -63,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

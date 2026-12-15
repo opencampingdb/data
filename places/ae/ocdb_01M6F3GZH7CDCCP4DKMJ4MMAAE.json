@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -26.068884,
+        "lon": 148.60545,
+        "osm_node": 12047072248,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.06776,
+        "lon": 148.604945,
+        "osm_node": 12047072251,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Maranoa Regional",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

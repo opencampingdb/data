@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.598466,
+        "lon": 153.109425,
+        "osm_node": 94518609,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.598835,
+        "lon": 153.10955,
+        "osm_node": 11508503190,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Logan City",
       "osm_id": 11675411
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

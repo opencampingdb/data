@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,22 @@
       "street": "Lackey Street",
       "suburb": "Summer Hill"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.890439,
+        "lon": 151.138334,
+        "osm_node": 3665497621,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.890554,
+        "lon": 151.13837,
+        "osm_node": 3665504337,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Inner West Council",
       "osm_id": 1251053
@@ -57,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

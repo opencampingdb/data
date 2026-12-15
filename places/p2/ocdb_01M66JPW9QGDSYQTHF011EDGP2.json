@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.088662,
+        "lon": 151.006481,
+        "osm_node": 11414416030,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.088173,
+        "lon": 151.007082,
+        "osm_node": 11414416033,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sutherland Shire Council",
       "osm_id": 6206752
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,14 @@
   "facts": {
     "bins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -31.482342,
+        "lon": 118.281343,
+        "osm_node": 1302687576,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Merredin",
       "osm_id": 11689039
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

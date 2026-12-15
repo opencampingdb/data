@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "80",
       "street": "Grassy Road"
     },
+    "entrances": [
+      {
+        "lat": -29.025519,
+        "lon": 167.94109,
+        "osm_node": 288989491,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.024674,
+        "lon": 167.940701,
+        "osm_node": 288989533,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.026045,
+        "lon": 167.942092,
+        "osm_node": 4465532142,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 910,
       "name": "Burnt Pine",
@@ -43,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

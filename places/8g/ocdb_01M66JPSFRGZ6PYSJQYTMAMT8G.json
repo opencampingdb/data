@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
       "housenumber": "189",
       "street": "Winton Road"
     },
+    "entrances": [
+      {
+        "lat": -31.744493,
+        "lon": 115.762795,
+        "osm_node": 2673168548,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.744862,
+        "lon": 115.763038,
+        "osm_node": 2673168555,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

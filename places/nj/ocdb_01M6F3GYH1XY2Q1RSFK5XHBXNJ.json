@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,29 @@
       "street": "Macquarie Street",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.869577,
+        "lon": 151.212586,
+        "osm_node": 12548469041,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.869511,
+        "lon": 151.212761,
+        "osm_node": 12905225769,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.869677,
+        "lon": 151.212735,
+        "osm_node": 12905225778,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Sydney",
@@ -75,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

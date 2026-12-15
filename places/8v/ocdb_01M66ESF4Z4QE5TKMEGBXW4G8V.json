@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.250872,
+        "lon": 148.599223,
+        "osm_node": 10586689238,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.250778,
+        "lon": 148.598491,
+        "osm_node": 13362726407,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Dubbo Regional Council",
       "osm_id": 6268489
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

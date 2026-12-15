@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "88",
       "street": "Champion Drive"
     },
+    "entrances": [
+      {
+        "lat": -32.130273,
+        "lon": 116.001174,
+        "osm_node": 12985867932,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.13024,
+        "lon": 116.000717,
+        "osm_node": 14200614535,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

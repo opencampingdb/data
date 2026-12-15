@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "suburb": "Noble Park North"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.953758,
+        "lon": 145.179981,
+        "osm_node": 10285708552,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.954007,
+        "lon": 145.180264,
+        "osm_node": 10285708555,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/132877683948830",
     "lga": {
       "name": "City of Greater Dandenong",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

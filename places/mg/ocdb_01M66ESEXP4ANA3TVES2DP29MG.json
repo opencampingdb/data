@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.122397,
+        "lon": 133.690457,
+        "osm_node": 2269294407,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Ceduna",
       "osm_id": 7106028
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:37:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

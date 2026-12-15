@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Halpine Drive",
       "suburb": "Mango Hill"
     },
+    "entrances": [
+      {
+        "lat": -27.244341,
+        "lon": 153.025699,
+        "osm_node": 7229693223,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.243861,
+        "lon": 153.026319,
+        "osm_node": 7229693229,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

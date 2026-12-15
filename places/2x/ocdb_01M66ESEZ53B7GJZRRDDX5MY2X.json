@@ -2,6 +2,7 @@
   "fact_sources": {
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
   "facts": {
     "drinking_water": false,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -22.983578,
+        "lon": 114.612109,
+        "osm_node": 579252643,
+        "source": "road_join"
+      },
+      {
+        "lat": -22.982591,
+        "lon": 114.613775,
+        "osm_node": 579252646,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shire of Ashburton",
@@ -41,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,56 @@
       "street": "Davey Drive",
       "suburb": "Ringwood East"
     },
+    "entrances": [
+      {
+        "lat": -37.80715,
+        "lon": 145.255715,
+        "osm_node": 6449256165,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.807682,
+        "lon": 145.255011,
+        "osm_node": 6449256173,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.806128,
+        "lon": 145.254465,
+        "osm_node": 6449256178,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.806595,
+        "lon": 145.255828,
+        "osm_node": 6449257393,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.807593,
+        "lon": 145.254323,
+        "osm_node": 6449257433,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.807663,
+        "lon": 145.254878,
+        "osm_node": 6449257441,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.807534,
+        "lon": 145.253822,
+        "osm_node": 9351719585,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.807581,
+        "lon": 145.25422,
+        "osm_node": 9351719592,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Maroondah",
       "osm_id": 3333992
@@ -52,5 +103,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

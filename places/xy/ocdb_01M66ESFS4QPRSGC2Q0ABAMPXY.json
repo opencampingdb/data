@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -15.790954,
+        "lon": 128.532951,
+        "osm_node": 9143419648,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.791548,
+        "lon": 128.5319,
+        "osm_node": 9143419653,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Wyndham-East Kimberley",
       "osm_id": 11690289
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

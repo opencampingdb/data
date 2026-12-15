@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -26,6 +27,20 @@
       "suburb": "South Grafton"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -29.705952,
+        "lon": 152.939744,
+        "osm_node": 14065333718,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.705795,
+        "lon": 152.940108,
+        "osm_node": 14065333721,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

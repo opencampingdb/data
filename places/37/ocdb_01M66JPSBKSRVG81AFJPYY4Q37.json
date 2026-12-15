@@ -1,11 +1,38 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.062624,
+        "lon": 144.21168,
+        "osm_node": 324867429,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.061409,
+        "lon": 144.211414,
+        "osm_node": 324867451,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.061471,
+        "lon": 144.210693,
+        "osm_node": 8063000581,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.062632,
+        "lon": 144.211667,
+        "osm_node": 14021178424,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mount Alexander",
       "osm_id": 3339104
@@ -39,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

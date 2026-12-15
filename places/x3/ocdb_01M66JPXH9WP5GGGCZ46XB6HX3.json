@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "Church Street",
       "suburb": "Glen Innes"
     },
+    "entrances": [
+      {
+        "lat": -29.747449,
+        "lon": 151.73631,
+        "osm_node": 10250609817,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.747218,
+        "lon": 151.736079,
+        "osm_node": 10250609818,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

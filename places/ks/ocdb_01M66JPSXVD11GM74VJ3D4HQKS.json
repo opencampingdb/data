@@ -1,11 +1,56 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.127524,
+        "lon": 139.280661,
+        "osm_node": 830074111,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.129909,
+        "lon": 139.27983,
+        "osm_node": 837410339,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.128094,
+        "lon": 139.280027,
+        "osm_node": 837410375,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.128255,
+        "lon": 139.279859,
+        "osm_node": 837410641,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.131301,
+        "lon": 139.280986,
+        "osm_node": 12048671648,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.131109,
+        "lon": 139.281903,
+        "osm_node": 12048705374,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.131169,
+        "lon": 139.281616,
+        "osm_node": 12048705377,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Rural City of Murray Bridge",
       "osm_id": 7071420
@@ -40,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

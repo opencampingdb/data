@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "Ruthven Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.568307,
+        "lon": 151.952079,
+        "osm_node": 4691782349,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.56869,
+        "lon": 151.95179,
+        "osm_node": 4691782353,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.568664,
+        "lon": 151.951591,
+        "osm_node": 4691782354,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

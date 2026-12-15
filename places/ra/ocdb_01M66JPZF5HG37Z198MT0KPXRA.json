@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Warragul"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.168142,
+        "lon": 145.939519,
+        "osm_node": 1199961597,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.168585,
+        "lon": 145.940468,
+        "osm_node": 11380591035,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/307044902500174",
     "lga": {
       "name": "Shire of Baw Baw",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

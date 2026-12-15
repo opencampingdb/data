@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,14 @@
     "phone": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.917046,
+        "lon": 137.796229,
+        "osm_node": 9504377555,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/117374788433161",
     "lga": {
       "name": "Yorke Peninsula Council",
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

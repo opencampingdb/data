@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -36.344264,
+        "lon": 140.965847,
+        "osm_node": 465227307,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.344381,
+        "lon": 140.968622,
+        "osm_node": 465227315,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tatiara District Council",
       "osm_id": 6706440
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

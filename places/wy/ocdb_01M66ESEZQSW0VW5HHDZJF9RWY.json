@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "kitchen": "osm",
     "laundry": "osm",
     "lga": "osm",
@@ -15,6 +16,14 @@
     "wifi": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.987779,
+        "lon": 116.720739,
+        "osm_node": 13481636064,
+        "source": "road_join"
+      }
+    ],
     "kitchen": true,
     "laundry": true,
     "lga": {
@@ -64,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,10 +1,31 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.772291,
+        "lon": 115.789114,
+        "osm_node": 2511144312,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.771925,
+        "lon": 115.789658,
+        "osm_node": 2511144344,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.772178,
+        "lon": 115.789523,
+        "osm_node": 2511144346,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Joondalup",
       "osm_id": 11689618
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

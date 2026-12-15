@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.326076,
+        "lon": 151.553069,
+        "osm_node": 5328618103,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gladstone Regional",
       "osm_id": 11676351
@@ -36,5 +45,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

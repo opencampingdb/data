@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "The River Road",
       "suburb": "Revesby"
     },
+    "entrances": [
+      {
+        "lat": -33.955374,
+        "lon": 151.016693,
+        "osm_node": 1136509786,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.955799,
+        "lon": 151.016876,
+        "osm_node": 1136509817,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.955609,
+        "lon": 151.016894,
+        "osm_node": 1136509828,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/535559526846097",
     "lga": {
       "name": "Canterbury-Bankstown Council",
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

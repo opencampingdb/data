@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,15 @@
       "suburb": "Seaton"
     },
     "air": true,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -34.902,
+        "lon": 138.5141,
+        "osm_node": 12463701167,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Charles Sturt",
       "osm_id": 9108013
@@ -58,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

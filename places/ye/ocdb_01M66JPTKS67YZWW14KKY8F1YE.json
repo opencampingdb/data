@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -41.442681,
+        "lon": 147.138283,
+        "osm_node": 3033858457,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.443125,
+        "lon": 147.138434,
+        "osm_node": 3033865938,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Launceston",
       "osm_id": 10581631
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

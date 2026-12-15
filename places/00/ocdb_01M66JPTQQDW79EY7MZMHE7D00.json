@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -22,6 +23,26 @@
       "street": "Cameron St",
       "suburb": "Cranbourne"
     },
+    "entrances": [
+      {
+        "lat": -38.119132,
+        "lon": 145.287443,
+        "osm_node": 3506190857,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.119253,
+        "lon": 145.288676,
+        "osm_node": 3506190860,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.11983,
+        "lon": 145.287703,
+        "osm_node": 3506190868,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

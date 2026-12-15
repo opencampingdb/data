@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -24,6 +25,26 @@
       "street": "Meninya St",
       "suburb": "Moama"
     },
+    "entrances": [
+      {
+        "lat": -36.108337,
+        "lon": 144.753195,
+        "osm_node": 3959033865,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.10819,
+        "lon": 144.752433,
+        "osm_node": 3959033866,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.108415,
+        "lon": 144.752549,
+        "osm_node": 3959033873,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Murray River Council",
       "osm_id": 6134295
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Avoca Drive",
       "suburb": "Kincumber"
     },
+    "entrances": [
+      {
+        "lat": -33.467578,
+        "lon": 151.380625,
+        "osm_node": 14488917639,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.46752,
+        "lon": 151.380186,
+        "osm_node": 14488917645,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T04:08:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

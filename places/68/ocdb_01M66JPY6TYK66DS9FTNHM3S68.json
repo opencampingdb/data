@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "street": "Hooker Boulevard"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -28.035105,
+        "lon": 153.425609,
+        "osm_node": 10560740880,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.03515,
+        "lon": 153.425226,
+        "osm_node": 10560740881,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.035476,
+        "lon": 153.424894,
+        "osm_node": 10560740883,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.035833,
+        "lon": 153.424893,
+        "osm_node": 10660648777,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -77,5 +104,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

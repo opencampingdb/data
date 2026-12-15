@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Dyson Road",
       "suburb": "Christies Beach"
     },
+    "entrances": [
+      {
+        "lat": -35.129952,
+        "lon": 138.485537,
+        "osm_node": 5404606234,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.129447,
+        "lon": 138.485222,
+        "osm_node": 5404606237,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Onkaparinga",
       "osm_id": 7262204
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }
