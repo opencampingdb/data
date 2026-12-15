@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,10 @@
     "operator": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "2A",
+      "street": "Linda Street"
+    },
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -30,17 +35,23 @@
   "id": "ocdb_01M66JPEKBQ85RM195DQZKXZZ1",
   "kind": "mechanic",
   "location": {
-    "lat": -33.70062,
-    "lon": 151.100407
+    "lat": -33.700608,
+    "lon": 151.100404
   },
+  "merged_osm": [
+    {
+      "id": 8856555903,
+      "type": "node"
+    }
+  ],
   "name": "Midas car care centre",
   "osm": {
-    "id": 8856555903,
-    "timestamp": "2025-08-25T22:34:14Z",
-    "type": "node",
-    "version": 2
+    "id": 309410822,
+    "timestamp": "2026-12-14T02:47:37Z",
+    "type": "way",
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

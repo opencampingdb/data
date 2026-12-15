@@ -1,26 +1,24 @@
 {
   "fact_dates": {
     "facebook": "2026-11-15T00:00:00Z",
-    "phone": "2026-11-15T00:00:00Z",
-    "website": "2026-11-15T00:00:00Z"
+    "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
     "address": "osm",
+    "car_wash": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
-    "website": "overture"
+    "website": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "1237",
-      "postcode": "3124",
-      "state": "VIC",
-      "street": "Toorak Road",
-      "suburb": "Camberwell"
+      "street": "Toorak Road"
     },
+    "car_wash": true,
     "facebook": "https://www.facebook.com/168371440506916",
     "lga": {
       "name": "City of Boroondara",
@@ -33,27 +31,33 @@
       "type": "city"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "Highfield Road"
     },
     "phone": "+61390675886",
-    "website": "https://map.bp.com/en-AU/AU/gas-station/camberwell/aa-camberwell/9076"
+    "website": "https://map.bp.com/en-AU/AU/gas-station/camberwell/bp-aa-camberwell/9076"
   },
   "group": "services",
   "id": "ocdb_01M66JPFC3PJ7GMWFRF2A8WDE5",
   "kind": "fuel",
   "location": {
-    "lat": -37.848503,
-    "lon": 145.082026
+    "lat": -37.848492,
+    "lon": 145.08197
   },
+  "merged_osm": [
+    {
+      "id": 9405932505,
+      "type": "node"
+    }
+  ],
   "name": "BP",
   "osm": {
-    "id": 9405932505,
-    "timestamp": "2022-01-09T22:18:48Z",
-    "type": "node",
-    "version": 2
+    "id": 105708582,
+    "timestamp": "2026-12-14T17:41:40Z",
+    "type": "way",
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

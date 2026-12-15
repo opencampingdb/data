@@ -1,23 +1,28 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "1225",
+      "street": "Toorak Road"
+    },
     "lga": {
       "name": "City of Boroondara",
       "osm_id": 2404473
     },
     "locality": {
-      "distance_m": 11070,
+      "distance_m": 11060,
       "name": "Melbourne",
       "osm_id": 21579127,
       "type": "city"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "Toorak Road"
     },
     "website": "https://yyauto.com.au/"
@@ -26,17 +31,23 @@
   "id": "ocdb_01M8ZDEDG26XDQ1QDP2EXHNTQJ",
   "kind": "mechanic",
   "location": {
-    "lat": -37.848587,
-    "lon": 145.081452
+    "lat": -37.848464,
+    "lon": 145.081435
   },
+  "merged_osm": [
+    {
+      "id": 14446090885,
+      "type": "node"
+    }
+  ],
   "name": "YY Auto Prestige Service",
   "osm": {
-    "id": 14446090885,
-    "timestamp": "2026-12-03T11:23:44Z",
-    "type": "node",
+    "id": 1594373053,
+    "timestamp": "2026-12-14T17:41:40Z",
+    "type": "way",
     "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-04T02:16:14Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

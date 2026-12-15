@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "146",
+      "street": "George Street"
+    },
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -17,10 +22,10 @@
       "type": "town"
     },
     "nearest_boat_ramp": {
-      "distance_m": 670
+      "distance_m": 660
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "George Street"
     }
   },
@@ -28,17 +33,23 @@
   "id": "ocdb_01M66JP5RWRW52E167WJ4HV1HH",
   "kind": "mechanic",
   "location": {
-    "lat": -33.698698,
-    "lon": 151.10054
+    "lat": -33.698712,
+    "lon": 151.100713
   },
+  "merged_osm": [
+    {
+      "id": 3163982507,
+      "type": "node"
+    }
+  ],
   "name": "S&R Auto Action Car Repairs",
   "osm": {
-    "id": 3163982507,
-    "timestamp": "2025-09-15T23:13:49Z",
-    "type": "node",
-    "version": 3
+    "id": 310456406,
+    "timestamp": "2026-12-14T02:24:59Z",
+    "type": "way",
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

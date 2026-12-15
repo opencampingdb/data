@@ -1,28 +1,24 @@
 {
   "fact_sources": {
-    "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm",
-    "showers": "osm",
-    "tents": "osm"
+    "protected_area": "osm"
   },
   "facts": {
-    "caravans": false,
     "lga": {
       "name": "Shire of East Gippsland",
       "osm_id": 3359756
     },
     "locality": {
-      "distance_m": 16250,
+      "distance_m": 16380,
       "name": "Mallacoota",
       "osm_id": 2410630288,
       "type": "town"
     },
     "nearest_beach": {
-      "distance_m": 3570,
+      "distance_m": 3680,
       "name": "Gabo-Tullabergo"
     },
     "nearest_feature": {
@@ -36,25 +32,29 @@
       "name": "Cape Howe Wilderness Zone",
       "osm_id": 16486379,
       "osm_type": "relation"
-    },
-    "showers": false,
-    "tents": true
+    }
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9PTNPAQ1PAZ369B7CP1",
   "kind": "national_park_campsite",
   "location": {
-    "lat": -37.52052,
-    "lon": 149.934197
+    "lat": -37.52025,
+    "lon": 149.935691
   },
-  "name": "Lake Wau Wauka campsite",
+  "merged_osm": [
+    {
+      "id": 1516156768,
+      "type": "node"
+    }
+  ],
+  "name": "Lake Wau Wauka Campsite",
   "osm": {
-    "id": 1516156768,
-    "timestamp": "2026-04-11T23:05:06Z",
+    "id": 13724259569,
+    "timestamp": "2026-12-14T03:56:18Z",
     "type": "node",
-    "version": 4
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T04:08:41Z"
 }
