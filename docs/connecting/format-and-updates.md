@@ -101,6 +101,9 @@ separately.
 
 What each format changed, newest first:
 
+- **13.7**: the fact `entrances`, where a place that is an OSM area is
+  entered from the road (see [facts](facts.md)). A new optional fact, so a
+  reader of 13.6 is unaffected.
 - **13.6**: every place's `address` is completed from G-NAF and Geoscape's
   suburb boundaries (see [facts](facts.md)). The source `gnaf` in `fact_sources`
   marks an address taken wholly from G-NAF, and an address may now hold only

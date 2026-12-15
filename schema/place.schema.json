@@ -315,6 +315,26 @@
             "name": {"type": "string", "minLength": 1, "maxLength": 100}
           }
         },
+        "entrances": {
+          "x-ocdb-class": "mapped",
+          "x-osm": "entrance=* nodes on the outline, or where a highway=service/track/residential/unclassified way inside the outline meets a public road",
+          "description": "Where a place that is an OSM area (a closed way or multipolygon) is entered from the road, from the extract only, for apps that aim street imagery or directions at the way in rather than the place's location. Each entry is a node within 5 m of the outline tagged entrance=* (source entrance, with the tag's value), or, when the outline has none, a node within 30 m of the outline where a vehicle way that runs inside the area meets a public road that does not (source road_join). A place may have several and the list does not say which is the main way in: an app picks one. Sorted with entrance=main first, then by node id, at most 8. Places that are a single point have none.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lat", "lon", "source", "osm_node"],
+            "properties": {
+              "lat": {"type": "number", "minimum": -90, "maximum": 90},
+              "lon": {"type": "number", "minimum": -180, "maximum": 180},
+              "source": {"enum": ["entrance", "road_join"]},
+              "osm_node": {"type": "integer", "minimum": 1},
+              "entrance": {"type": "string", "minLength": 1, "maxLength": 50}
+            }
+          }
+        },
         "locality": {
           "x-ocdb-class": "mapped",
           "x-osm": "place=city/town/village (a node) within 50 km",
@@ -454,7 +474,7 @@
       "type": "object",
       "additionalProperties": false,
       "patternProperties": {
-        "^(fee|power|pets|pets_months|tents|caravans|toilets|showers|drinking_water|dump_station|max_stay|opening_hours|charge|charge_conditional|charge_powered|website|phone|access|entry|water_type|booking_url|booking_required|wheelchair|generators|motorhomes|camper_trailers|motorbikes|big_rigs|non_drinking_water|laundry|kitchen|bbq|drive_through|ensuite_sites|bins|picnic_tables|campfires|cabins|pub|swimming|fishing|walking_tracks|scenery|wildlife|playground|games_room|shade|cycling_tracks|offroad_tracks|boat_ramp_nearby|near_road|telstra_signal|mobile_signal|wifi|tv_reception|pet_sitting|fuel|lpg|car_wash|vehicle_storage|self_contained_only|crocodiles|sharks|marine_stingers|seasonal_closure|dangerous_when_wet|over_50s|nudist|brand|address|fuels|air|hot_water|toilet_type|operator|email|phone_2|facebook|instagram|tiktok|x|vehicle_access|nearest_beach|nearest_boat_ramp|nearest_major_road|locality|lga|protected_area|nearest_waterway|nearest_feature|kind|name|location|status|description)$": {
+        "^(fee|power|pets|pets_months|tents|caravans|toilets|showers|drinking_water|dump_station|max_stay|opening_hours|charge|charge_conditional|charge_powered|website|phone|access|entry|water_type|booking_url|booking_required|wheelchair|generators|motorhomes|camper_trailers|motorbikes|big_rigs|non_drinking_water|laundry|kitchen|bbq|drive_through|ensuite_sites|bins|picnic_tables|campfires|cabins|pub|swimming|fishing|walking_tracks|scenery|wildlife|playground|games_room|shade|cycling_tracks|offroad_tracks|boat_ramp_nearby|near_road|telstra_signal|mobile_signal|wifi|tv_reception|pet_sitting|fuel|lpg|car_wash|vehicle_storage|self_contained_only|crocodiles|sharks|marine_stingers|seasonal_closure|dangerous_when_wet|over_50s|nudist|brand|address|fuels|air|hot_water|toilet_type|operator|email|phone_2|facebook|instagram|tiktok|x|vehicle_access|nearest_beach|nearest_boat_ramp|nearest_major_road|entrances|locality|lga|protected_area|nearest_waterway|nearest_feature|kind|name|location|status|description)$": {
           "enum": ["osm", "feedback", "contributed", "owner", "community_report", "overture", "rule", "gnaf"]
         }
       }
@@ -465,7 +485,7 @@
       "additionalProperties": false,
       "minProperties": 1,
       "patternProperties": {
-        "^(fee|power|pets|pets_months|tents|caravans|toilets|showers|drinking_water|dump_station|max_stay|opening_hours|charge|charge_conditional|charge_powered|website|phone|access|entry|water_type|booking_url|booking_required|wheelchair|generators|motorhomes|camper_trailers|motorbikes|big_rigs|non_drinking_water|laundry|kitchen|bbq|drive_through|ensuite_sites|bins|picnic_tables|campfires|cabins|pub|swimming|fishing|walking_tracks|scenery|wildlife|playground|games_room|shade|cycling_tracks|offroad_tracks|boat_ramp_nearby|near_road|telstra_signal|mobile_signal|wifi|tv_reception|pet_sitting|fuel|lpg|car_wash|vehicle_storage|self_contained_only|crocodiles|sharks|marine_stingers|seasonal_closure|dangerous_when_wet|over_50s|nudist|brand|address|fuels|air|hot_water|toilet_type|operator|email|phone_2|facebook|instagram|tiktok|x|vehicle_access|nearest_beach|nearest_boat_ramp|nearest_major_road|locality|lga|protected_area|nearest_waterway|nearest_feature|kind|name|location|status|description)$": {
+        "^(fee|power|pets|pets_months|tents|caravans|toilets|showers|drinking_water|dump_station|max_stay|opening_hours|charge|charge_conditional|charge_powered|website|phone|access|entry|water_type|booking_url|booking_required|wheelchair|generators|motorhomes|camper_trailers|motorbikes|big_rigs|non_drinking_water|laundry|kitchen|bbq|drive_through|ensuite_sites|bins|picnic_tables|campfires|cabins|pub|swimming|fishing|walking_tracks|scenery|wildlife|playground|games_room|shade|cycling_tracks|offroad_tracks|boat_ramp_nearby|near_road|telstra_signal|mobile_signal|wifi|tv_reception|pet_sitting|fuel|lpg|car_wash|vehicle_storage|self_contained_only|crocodiles|sharks|marine_stingers|seasonal_closure|dangerous_when_wet|over_50s|nudist|brand|address|fuels|air|hot_water|toilet_type|operator|email|phone_2|facebook|instagram|tiktok|x|vehicle_access|nearest_beach|nearest_boat_ramp|nearest_major_road|entrances|locality|lga|protected_area|nearest_waterway|nearest_feature|kind|name|location|status|description)$": {
           "type": "string",
           "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
         }

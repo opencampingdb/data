@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Ways in to places, for pipeline.entrances (entrances).
+At latitude -30 one degree of latitude is 111,195 m and one degree of
+longitude about 96,298 m (111,195 m times cos 30).
+-->
+<osm version="0.6" generator="fixture">
+  <!-- Park 1001: a caravan park outline, 0.002 degrees square, west edge at lon 150.0. -->
+  <node id="1" version="1" lat="-30.000" lon="150.000"/>
+  <node id="2" version="1" lat="-30.000" lon="150.002"/>
+  <node id="3" version="1" lat="-30.002" lon="150.002"/>
+  <node id="4" version="1" lat="-30.002" lon="150.000"/>
+  <way id="1001" version="1">
+    <nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="1"/>
+    <tag k="tourism" v="caravan_site"/>
+    <tag k="name" v="Fixture Two Driveway Park"/>
+  </way>
+
+  <!-- A public road outside the west edge, at lon 149.9998 (about 19 m west). -->
+  <node id="210" version="1" lat="-30.001" lon="149.9998"/>
+  <node id="211" version="1" lat="-30.0015" lon="149.9998"/>
+  <node id="208" version="1" lat="-29.998" lon="149.9998"/>
+  <node id="209" version="1" lat="-30.004" lon="149.9998"/>
+  <way id="601" version="1">
+    <nd ref="208"/><nd ref="210"/><nd ref="211"/><nd ref="209"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="name" v="Fixture Road"/>
+  </way>
+
+  <!-- Two driveways from the road into the park: two road joins, nodes 210 and 211. -->
+  <node id="221" version="1" lat="-30.001" lon="150.0008"/>
+  <way id="602" version="1">
+    <nd ref="210"/><nd ref="221"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <node id="222" version="1" lat="-30.0015" lon="150.0008"/>
+  <way id="603" version="1">
+    <nd ref="211"/><nd ref="222"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+
+  <!-- A private road outside the south edge, and a track from it into the park: not a join. -->
+  <node id="230" version="1" lat="-30.0022" lon="150.0001"/>
+  <node id="231" version="1" lat="-30.0022" lon="150.0015"/>
+  <way id="604" version="1">
+    <nd ref="230"/><nd ref="231"/>
+    <tag k="highway" v="residential"/>
+    <tag k="access" v="private"/>
+  </way>
+  <node id="232" version="1" lat="-30.0012" lon="150.0015"/>
+  <way id="605" version="1">
+    <nd ref="231"/><nd ref="232"/>
+    <tag k="highway" v="track"/>
+  </way>
+
+  <!-- A residential street that runs only inside the park, crossing driveway 602 at node 221: not a join. -->
+  <node id="241" version="1" lat="-30.0005" lon="150.0008"/>
+  <way id="606" version="1">
+    <nd ref="241"/><nd ref="221"/><nd ref="222"/>
+    <tag k="highway" v="residential"/>
+  </way>
+
+  <!-- Park 1002: a caravan park whose gate is drawn on its outline, at lat -30.01. -->
+  <node id="11" version="1" lat="-30.010" lon="150.000"/>
+  <node id="12" version="1" lat="-30.010" lon="150.002"/>
+  <node id="13" version="1" lat="-30.012" lon="150.002"/>
+  <node id="14" version="1" lat="-30.012" lon="150.000"/>
+  <node id="15" version="1" lat="-30.011" lon="150.000">
+    <tag k="entrance" v="main"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <way id="1002" version="1">
+    <nd ref="11"/><nd ref="12"/><nd ref="13"/><nd ref="14"/><nd ref="15"/><nd ref="11"/>
+    <tag k="tourism" v="caravan_site"/>
+    <tag k="name" v="Fixture Gate Park"/>
+  </way>
+  <!-- A building door inside, about 96 m from the edge: not an entrance of the park. -->
+  <node id="16" version="1" lat="-30.011" lon="150.001">
+    <tag k="entrance" v="yes"/>
+  </node>
+  <!-- A road and a driveway to the gate: the entrance node is listed, not the join. -->
+  <node id="250" version="1" lat="-30.008" lon="149.9998"/>
+  <node id="251" version="1" lat="-30.011" lon="149.9998"/>
+  <node id="252" version="1" lat="-30.014" lon="149.9998"/>
+  <way id="607" version="1">
+    <nd ref="250"/><nd ref="251"/><nd ref="252"/>
+    <tag k="highway" v="unclassified"/>
+  </way>
+  <node id="253" version="1" lat="-30.011" lon="150.0006"/>
+  <way id="608" version="1">
+    <nd ref="251"/><nd ref="15"/><nd ref="253"/>
+    <tag k="highway" v="service"/>
+  </way>
+
+  <!-- Place 3: a camp site that is a point beside the road: no outline, no entrances. -->
+  <node id="31" version="1" lat="-30.0012" lon="149.9996">
+    <tag k="tourism" v="camp_site"/>
+  </node>
+</osm>

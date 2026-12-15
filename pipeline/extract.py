@@ -36,6 +36,7 @@ import shapely
 from shapely import MultiPolygon, Polygon, STRtree
 
 from .common import KIND_GROUP, dump_line, pets_months_ok, round_coord, write_text
+from . import entrances
 from .geometry import SidecarBuilder
 from .kinds import (
     CONTAINER_TAG_PAIRS,
@@ -1148,6 +1149,9 @@ def extract_file(
     ]
     inside_by_index = dict(zip(camp_indexes, containers_for(camp_points, containers)))
 
+    # Ways in from the road, for the places that are areas (pipeline.entrances).
+    entrances_by_index = entrances.find(path, outlines)
+
     records = []
     for i, (record, tags) in enumerate(places):
         record["kind"] = classify(tags, frozenset(inside_by_index.get(i, ())))
@@ -1161,6 +1165,8 @@ def extract_file(
         water.set_facts(record, key)
         inside.set_facts(record, outlines.pop(i, None), key)
         roads.set_facts(record)
+        if i in entrances_by_index:
+            record["facts"]["entrances"] = entrances_by_index[i]
         records.append(record)
     localities.set_facts(records)
     surroundings.set_facts(records)
@@ -1170,6 +1176,7 @@ def extract_file(
     stats["water"] = {kind: water.count(kind) for kind in ("beach", "crocodiles", "boat_ramp")}
     stats["inside"] = {fact: inside.count(fact) for fact in ("pub", "fuel", "car_wash", *sorted(FACILITY_FACTS))}
     stats["major_roads"] = roads.count()
+    stats["entrances"] = len(entrances_by_index)
     stats["localities"] = localities.counts()
     stats["surroundings"] = surroundings.counts()
     records.sort(key=lambda r: (r["osm"]["type"], r["osm"]["id"]))

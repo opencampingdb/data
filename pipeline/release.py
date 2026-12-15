@@ -102,6 +102,7 @@ from .common import (
 # 13.6: every address is completed from G-NAF and the suburb boundaries (pipeline.addresses):
 # fact_sources may be gnaf, and an address may hold only suburb, state and postcode.
 # Raised as a minor change by decision (opencampingdb/data#349).
+# 13.7: the fact entrances, where a place that is an area is entered from the road.
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
 # existing field. Announce it in an issue first ("Format versions" in
@@ -109,7 +110,7 @@ from .common import (
 # field or file, records left out, a new kind)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
-FORMAT_MINOR = 6
+FORMAT_MINOR = 7
 # New places with these standings wait for a person or were taken down.
 UNRELEASED_STANDINGS = {"held", "hidden"}
 DEFAULT_REPOSITORY = "opencampingdb/data"
@@ -171,7 +172,7 @@ def cell_of(location: dict) -> tuple[int, int]:
 
 # Facts the place index leaves out: only the extract sets them (OSM_ONLY_FACTS), so no
 # feedback is ever decided against them, and they would double the size of a city's map cell.
-INDEX_LEFT_OUT = ("locality", "lga", "protected_area", "nearest_waterway", "nearest_feature")
+INDEX_LEFT_OUT = ("locality", "lga", "protected_area", "nearest_waterway", "nearest_feature", "entrances")
 
 
 def index_part(values: dict) -> dict:

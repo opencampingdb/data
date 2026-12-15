@@ -18,7 +18,7 @@ exits 1. Checks:
   appear only in released records (pipeline.release), never in places/,
   and so does label (pipeline.labels)
 - the nearby facts nearest_beach, nearest_boat_ramp, nearest_major_road,
-  locality, lga, protected_area, nearest_waterway and nearest_feature have
+  entrances, locality, lga, protected_area, nearest_waterway and nearest_feature have
   the source osm: no fact report sets them
 - fact_dates has a date for exactly the fact_sources entries whose source is
   not osm, none of them later than updated
