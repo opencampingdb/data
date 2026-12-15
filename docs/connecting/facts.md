@@ -243,6 +243,19 @@ Some points to keep in mind:
   is always `osm` and fact reports cannot set it. The traveller fact
   `near_road`, that road noise carries, is separate and unchanged: a road
   can be close and quiet, or further away and still heard.
+- `entrances` says where a place that is an OSM area is entered from the
+  road, for an app that aims street imagery or directions at the way in
+  rather than at the place's location. It is a list of entries such as
+  `{"lat": -38.741764, "lon": 143.675319, "source": "road_join",
+  "osm_node": 4327926598}`. An entry with `source` `entrance` is a node
+  tagged `entrance=*` on the place's outline, with the tag's value as
+  `entrance` (`main`, `yes`, `service` and so on). When the outline has
+  none, each entry with `source` `road_join` is where a driveway or track
+  inside the place meets a public road. A caravan park with two driveways
+  has two, and the list does not say which is the main way in: pick the
+  one that suits, such as the one nearest the street imagery you found.
+  Places drawn in OSM as a single point have none. Its source is always
+  `osm` and fact reports cannot set it.
 - `locality` is the nearest OSM town to the place: a node tagged
   `place=city`, `place=town` or `place=village` with a name, within 50 km,
   as `{"name": "Winton", "osm_id": 247811870, "type": "town", "distance_m":
@@ -481,6 +494,7 @@ this table and the schema differ.
 | `nearest_beach` | object | mapped | natural=beach within 5 km | The nearest OSM natural=beach within 5 km of the place's location, from the extract only. distance_m is to the nearest point of the beach (0 inside it), rounded to 10 m. |
 | `nearest_boat_ramp` | object | mapped | leisure=slipway within 5 km | The nearest OSM leisure=slipway within 5 km of the place's location, other than the place itself, from the extract only. distance_m is to the nearest point of the boat ramp (0 inside it), rounded to 10 m. |
 | `nearest_major_road` | object | mapped | highway=motorway/trunk/primary/secondary (and _link), or a oneway tertiary, within 500 m | The nearest OSM major road within 500 m of the place's location, from the extract only: a highway=motorway, trunk, primary or secondary way, their _link roads, or a one-way tertiary road. distance_m is to the nearest point of the road's line, rounded to 10 m. name is the road's name, or its ref when it has no name. Separate from near_road, a traveller's report that road noise carries. |
+| `entrances` | list of object | mapped | entrance=\* nodes on the outer edge, or where a highway=service/track/unclassified/residential/living_street/road way inside the outline meets a public road | Where a place that is an OSM area (a closed way or multipolygon) is entered from the road, from the extract only, for apps that aim street imagery or directions at the way in rather than the place's location. Each entry is a node within 5 m of the outline's outer edge tagged entrance=\* (not the edge of a hole, such as a building) (source entrance, with the tag's value), or, when the outline has none, a node within 30 m of the outline where a vehicle way that runs inside the area meets a public road that does not (source road_join). A place may have several and the list does not say which is the main way in: an app picks one. Sorted with entrance=main first, then by node id, at most 8. Places that are a single point have none. |
 | `locality` | object | mapped | place=city/town/village (a node) within 50 km | The nearest OSM locality to the place's location within 50 km, from the extract only: a node tagged place=city, town or village with a name. distance_m is the great circle distance to the node, rounded to 10 m. type is the node's place value. |
 | `lga` | object | mapped | boundary=administrative + admin_level=6 (a relation) the place lies in | The local government area (council, shire, city or municipality) the place's location lies in, from the extract only: the name and relation id of the OSM boundary=administrative, admin_level=6 relation around it. |
 | `protected_area` | object | mapped | boundary=protected_area/national_park, leisure=nature_reserve, or landuse=forest named State Forest (an area) the place lies in | The smallest named protected area the place's location lies in, from the extract only: an OSM area (a closed way or a multipolygon) tagged boundary=protected_area, boundary=national_park or leisure=nature_reserve, or landuse=forest with State Forest in its name. name is as tagged. For describing a place that has no name of its own. |

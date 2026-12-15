@@ -76,7 +76,9 @@ A place can carry many more facts than this one: site features such as
 carries what it lies in or beside (`protected_area`, `nearest_waterway`,
 `nearest_feature`), and one with no name of its own gets a `label` built
 from them, such as "Campground by Black Bobs Creek": a description, never a
-name. The [facts reference](docs/connecting/facts.md) describes them, and
+name. A place drawn in OSM as an area lists its ways in from the road in
+`entrances`, so an app can aim street imagery or directions at the gate
+rather than the middle of the park. The [facts reference](docs/connecting/facts.md) describes them, and
 [Format versions](docs/connecting/format-and-updates.md#format-versions) has
 the format changelog. The current format is 13.
 

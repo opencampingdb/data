@@ -349,6 +349,23 @@ collected in the same read (`pipeline/water.py`, `pipeline/nearby.py` and
   same read as the places, and the sidecar's road lines are written from
   them. Ties go to the road read first. It is separate from `near_road`, a
   traveller's report that road noise carries.
+- `entrances`: where a place that is an area (a closed way or a
+  multipolygon) is entered from the road (`pipeline/entrances.py`), as a
+  list of `{"lat", "lon", "source", "osm_node"}`. A node tagged
+  `entrance=*` within 5 m of the outline's outer edge (not a hole's edge,
+  such as a building) is listed with `source`
+  `entrance` and the tag's value as `entrance`. When the outline has no
+  such node, every node within 30 m of the outline where an access way
+  meets a public road is listed with `source` `road_join`. An access way
+  is a `highway=service`, `track`, `unclassified`, `residential`,
+  `living_street` or `road` way with at least 5 m of its line inside the
+  outline. A public road is a `highway=motorway` to `tertiary` way (and
+  their `_link` roads), or `unclassified`, `residential`, `living_street`
+  or `road`, whose `access` is not `private`, `no`, `customers`,
+  `destination` or `permit`, and that is not an access way of the same
+  place. Entries are sorted with `entrance=main` first, then by node id,
+  at most 8. The read takes two more passes over the file once the places
+  are known. A place drawn as a node has no outline and gets none.
 - `pub`, `fuel` and `car_wash: true` when an `amenity=pub`, `amenity=fuel`
   or `amenity=car_wash` lies inside the place's area (a closed way or a
   multipolygon) or on its edge. A node counts at its position, a closed way
@@ -1406,7 +1423,7 @@ was, so the first run with them in place puts every tile the bucket lacks.
   `overture`. No file holds a `rule` source, `fact_rules` or `label`: only
   the release sets those;
 - that the nearby facts `nearest_beach`, `nearest_boat_ramp`,
-  `nearest_major_road`, `locality`, `lga`, `protected_area`,
+  `nearest_major_road`, `entrances`, `locality`, `lga`, `protected_area`,
   `nearest_waterway` and `nearest_feature` have the source `osm`;
 - that `localities/localities.ndjson`, when present, matches its schema, in
   canonical form and sorted by `osm_id`, each town once;
