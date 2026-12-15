@@ -23,10 +23,21 @@ def test_every_driveway_from_a_public_road_is_listed():
 
 def test_an_entrance_node_on_the_outline_is_listed_instead_of_road_joins():
     park = by_id(extract_file(ENTRANCES))[1002]
-    # The gate (node 15) is on the outline. The door of a building inside is not,
+    # The gate (node 15) is on the outline, and the service gate (node 17) is
+    # 4.5 m out, measured east-west. The door of a building inside is not,
     # and the driveway's join with the road is left out once there is a gate.
     assert park["facts"]["entrances"] == [
         {"lat": -30.011, "lon": 150.0, "source": "entrance", "osm_node": 15, "entrance": "main"},
+        {"lat": -30.0115, "lon": 150.002047, "source": "entrance", "osm_node": 17, "entrance": "service"},
+    ]
+
+
+def test_a_door_on_the_edge_of_a_hole_is_not_an_entrance():
+    park = by_id(extract_file(ENTRANCES))[2001]
+    # The door (node 49) is on the building cut out of the park, so the
+    # driveway's join with the road is listed instead.
+    assert park["facts"]["entrances"] == [
+        {"lat": -30.021, "lon": 149.9998, "source": "road_join", "osm_node": 260},
     ]
 
 
@@ -38,4 +49,4 @@ def test_a_place_that_is_a_point_has_no_entrances():
 def test_entrance_count_is_in_the_stats():
     stats = {}
     extract_file(ENTRANCES, stats)
-    assert stats["entrances"] == 2
+    assert stats["entrances"] == 3

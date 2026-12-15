@@ -11,7 +11,8 @@ extract records the ways in OSM gives:
 The source of an entry is one of:
 
     entrance   a node tagged entrance=* within ENTRANCE_NODE_M of the
-               area's outline, such as a gate drawn on the fence line
+               area's outer edge, such as a gate drawn on the fence line
+               (the edge of a hole, such as a building, does not count)
     road_join  a node where a vehicle way that runs inside the area (an
                access way) meets a public road that does not, within
                JOIN_M of the outline: the end of a driveway
@@ -31,10 +32,14 @@ _link roads), unclassified, residential, living_street or road way whose
 access is not private, no, customers, destination or permit, and that is
 not an access way of the same place.
 
+Distances are in metres on the flat projection pipeline.water uses,
+around each outline's centre.
+
 The read takes two passes over the file after the places are known: ways
 and entrance nodes with locations, then the public roads by node id.
 """
 
+import math
 from collections import defaultdict
 from pathlib import Path
 
@@ -52,7 +57,9 @@ JOIN_M = 30
 # An access way runs at least this far inside the outline.
 INSIDE_M = 5
 MAX_ENTRANCES = 8
-METRES_PER_DEGREE = 111_320.0
+# Distances are on the flat projection pipeline.water uses: degrees of
+# latitude in metres, longitude scaled by the cosine of the latitude.
+METRES_PER_DEGREE = 111_195.0
 
 ACCESS_WAYS = frozenset({"service", "track", "unclassified", "residential", "living_street", "road"})
 PUBLIC_ROADS = frozenset({
@@ -71,10 +78,9 @@ def find(path: Path, outlines: dict) -> dict:
     keys = [key for key, outline in outlines.items() if outline is not None and not outline.is_empty]
     if not keys:
         return {}
-    polygons = [outlines[key] for key in keys]
-    edges = [shapely.boundary(polygon) for polygon in polygons]
-    margin = JOIN_M / METRES_PER_DEGREE
-    tree = STRtree([shapely.buffer(polygon, margin) for polygon in polygons])
+    frames = [Frame(outlines[key]) for key in keys]
+    # The search box is wide enough in longitude too, where a degree is shorter.
+    tree = STRtree([shapely.buffer(outlines[key], frame.margin_deg) for key, frame in zip(keys, frames)])
 
     entrance_nodes: list[tuple[int, str, float, float]] = []
     access: list[tuple[int, int, list[tuple[int, float, float]]]] = []  # way id, outline, nodes
@@ -100,8 +106,7 @@ def find(path: Path, outlines: dict) -> dict:
             continue
         line = shapely.linestrings([(lon, lat) for _, lon, lat in nodes])
         for o in tree.query(line, predicate="intersects"):
-            inside = shapely.intersection(line, polygons[o]).length * METRES_PER_DEGREE
-            if inside >= INSIDE_M:
+            if frames[o].inside_m(line) >= INSIDE_M:
                 access.append((obj.id, int(o), nodes))
     del processor, locations
 
@@ -110,7 +115,7 @@ def find(path: Path, outlines: dict) -> dict:
         points = shapely.points([(lon, lat) for _, _, lon, lat in entrance_nodes])
         for e, o in zip(*tree.query(points, predicate="intersects")):
             node_id, value, lon, lat = entrance_nodes[e]
-            if shapely.distance(edges[o], points[e]) * METRES_PER_DEGREE <= ENTRANCE_NODE_M:
+            if frames[o].edge_m(points[e]) <= ENTRANCE_NODE_M:
                 found[int(o)].append({
                     "lat": round_coord(lat), "lon": round_coord(lon),
                     "source": "entrance", "osm_node": node_id, "entrance": value[:50],
@@ -137,13 +142,46 @@ def find(path: Path, outlines: dict) -> dict:
         for ref, lon, lat in nodes:
             if not roads_at.get(ref, set()) - access_ids[o]:
                 continue
-            if shapely.distance(edges[o], shapely.Point(lon, lat)) * METRES_PER_DEGREE <= JOIN_M:
+            if frames[o].edge_m(shapely.Point(lon, lat)) <= JOIN_M:
                 joins[o][ref] = (lon, lat)
     for o, nodes in joins.items():
         for ref, (lon, lat) in nodes.items():
             found[o].append({"lat": round_coord(lat), "lon": round_coord(lon), "source": "road_join", "osm_node": ref})
 
     return {keys[o]: sorted(entries, key=order)[:MAX_ENTRANCES] for o, entries in found.items()}
+
+
+class Frame:
+    """One outline on a flat projection in metres around its centre.
+
+    Its edge is the outer rings only: the edge of a hole is inside the place,
+    such as a building, and a door there is not a way in.
+    """
+
+    def __init__(self, outline) -> None:
+        centre = outline.centroid
+        self.lon, self.lat = centre.x, centre.y
+        self.scale = max(math.cos(math.radians(self.lat)), 0.01)
+        self.margin_deg = JOIN_M / (METRES_PER_DEGREE * self.scale)
+        self.polygon = self.project(outline)
+        polygons = [g for g in shapely.get_parts(self.polygon) if g.geom_type == "Polygon"]
+        self.edge = shapely.MultiLineString([g.exterior for g in polygons])
+
+    def project(self, geometry):
+        def to_metres(coords):
+            out = coords.copy()
+            out[:, 0] = (coords[:, 0] - self.lon) * self.scale * METRES_PER_DEGREE
+            out[:, 1] = (coords[:, 1] - self.lat) * METRES_PER_DEGREE
+            return out
+        return shapely.transform(geometry, to_metres)
+
+    def edge_m(self, geometry) -> float:
+        """Metres from a geometry in lon, lat to the outline's outer edge."""
+        return shapely.distance(self.edge, self.project(geometry))
+
+    def inside_m(self, line) -> float:
+        """Metres of a line in lon, lat that lie inside the outline."""
+        return shapely.intersection(self.project(line), self.polygon).length
 
 
 def order(entry: dict) -> tuple:

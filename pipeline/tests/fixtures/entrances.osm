@@ -93,6 +93,51 @@ longitude about 96,298 m (111,195 m times cos 30).
     <tag k="highway" v="service"/>
   </way>
 
+  <!-- A service gate 4.5 m east of park 1002's east edge (0.0000467 degrees of
+       longitude at latitude -30): within 5 m, so it is listed after the main gate. -->
+  <node id="17" version="1" lat="-30.0115" lon="150.0020467">
+    <tag k="entrance" v="service"/>
+  </node>
+
+  <!-- Park 2001: a multipolygon caravan park at lat -30.02 with a building as a hole.
+       The building's door is on the hole's edge, inside the park: not an entrance. -->
+  <node id="41" version="1" lat="-30.020" lon="150.000"/>
+  <node id="42" version="1" lat="-30.020" lon="150.002"/>
+  <node id="43" version="1" lat="-30.022" lon="150.002"/>
+  <node id="44" version="1" lat="-30.022" lon="150.000"/>
+  <way id="2101" version="1">
+    <nd ref="41"/><nd ref="42"/><nd ref="43"/><nd ref="44"/><nd ref="41"/>
+  </way>
+  <node id="45" version="1" lat="-30.0205" lon="150.0005"/>
+  <node id="46" version="1" lat="-30.0205" lon="150.0015"/>
+  <node id="47" version="1" lat="-30.0215" lon="150.0015"/>
+  <node id="48" version="1" lat="-30.0215" lon="150.0005"/>
+  <node id="49" version="1" lat="-30.021" lon="150.0005">
+    <tag k="entrance" v="main"/>
+  </node>
+  <way id="2102" version="1">
+    <nd ref="45"/><nd ref="46"/><nd ref="47"/><nd ref="48"/><nd ref="49"/><nd ref="45"/>
+  </way>
+  <relation id="2001" version="1">
+    <member type="way" ref="2101" role="outer"/>
+    <member type="way" ref="2102" role="inner"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="tourism" v="caravan_site"/>
+    <tag k="name" v="Fixture Hole Park"/>
+  </relation>
+  <node id="259" version="1" lat="-30.018" lon="149.9998"/>
+  <node id="260" version="1" lat="-30.021" lon="149.9998"/>
+  <node id="262" version="1" lat="-30.024" lon="149.9998"/>
+  <way id="610" version="1">
+    <nd ref="259"/><nd ref="260"/><nd ref="262"/>
+    <tag k="highway" v="residential"/>
+  </way>
+  <node id="261" version="1" lat="-30.021" lon="150.0003"/>
+  <way id="609" version="1">
+    <nd ref="260"/><nd ref="261"/>
+    <tag k="highway" v="service"/>
+  </way>
+
   <!-- Place 3: a camp site that is a point beside the road: no outline, no entrances. -->
   <node id="31" version="1" lat="-30.0012" lon="149.9996">
     <tag k="tourism" v="camp_site"/>

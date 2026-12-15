@@ -317,8 +317,8 @@
         },
         "entrances": {
           "x-ocdb-class": "mapped",
-          "x-osm": "entrance=* nodes on the outline, or where a highway=service/track/residential/unclassified way inside the outline meets a public road",
-          "description": "Where a place that is an OSM area (a closed way or multipolygon) is entered from the road, from the extract only, for apps that aim street imagery or directions at the way in rather than the place's location. Each entry is a node within 5 m of the outline tagged entrance=* (source entrance, with the tag's value), or, when the outline has none, a node within 30 m of the outline where a vehicle way that runs inside the area meets a public road that does not (source road_join). A place may have several and the list does not say which is the main way in: an app picks one. Sorted with entrance=main first, then by node id, at most 8. Places that are a single point have none.",
+          "x-osm": "entrance=* nodes on the outer edge, or where a highway=service/track/unclassified/residential/living_street/road way inside the outline meets a public road",
+          "description": "Where a place that is an OSM area (a closed way or multipolygon) is entered from the road, from the extract only, for apps that aim street imagery or directions at the way in rather than the place's location. Each entry is a node within 5 m of the outline's outer edge tagged entrance=* (not the edge of a hole, such as a building) (source entrance, with the tag's value), or, when the outline has none, a node within 30 m of the outline where a vehicle way that runs inside the area meets a public road that does not (source road_join). A place may have several and the list does not say which is the main way in: an app picks one. Sorted with entrance=main first, then by node id, at most 8. Places that are a single point have none.",
           "type": "array",
           "minItems": 1,
           "maxItems": 8,

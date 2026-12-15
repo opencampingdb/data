@@ -352,7 +352,8 @@ collected in the same read (`pipeline/water.py`, `pipeline/nearby.py` and
 - `entrances`: where a place that is an area (a closed way or a
   multipolygon) is entered from the road (`pipeline/entrances.py`), as a
   list of `{"lat", "lon", "source", "osm_node"}`. A node tagged
-  `entrance=*` within 5 m of the outline is listed with `source`
+  `entrance=*` within 5 m of the outline's outer edge (not a hole's edge,
+  such as a building) is listed with `source`
   `entrance` and the tag's value as `entrance`. When the outline has no
   such node, every node within 30 m of the outline where an access way
   meets a public road is listed with `source` `road_join`. An access way
