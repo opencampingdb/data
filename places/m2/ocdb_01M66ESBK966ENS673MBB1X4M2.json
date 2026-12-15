@@ -1,14 +1,30 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "drinking_water": "osm",
+    "dump_station": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
+    "max_stay": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
+    "power": "osm",
     "showers": "osm",
-    "toilets": "osm"
+    "tents": "osm",
+    "toilets": "osm",
+    "website": "osm",
+    "wifi": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "97",
+      "street": "Lincoln Highway"
+    },
+    "drinking_water": true,
+    "dump_station": false,
+    "fee": true,
     "lga": {
       "name": "City of Port Lincoln",
       "osm_id": 9110111
@@ -19,35 +35,40 @@
       "osm_id": 253012105,
       "type": "town"
     },
+    "max_stay": "24h",
     "nearest_beach": {
       "distance_m": 1370
     },
     "nearest_boat_ramp": {
-      "distance_m": 110,
+      "distance_m": 100,
       "name": "Boat Ramp"
     },
     "nearest_major_road": {
-      "distance_m": 60,
+      "distance_m": 70,
       "name": "Lincoln Highway"
     },
+    "power": false,
     "showers": false,
-    "toilets": true
+    "tents": false,
+    "toilets": true,
+    "website": "https://portlincoln.com.au/self-contained-vehicle-camping/",
+    "wifi": false
   },
   "group": "overnight",
   "id": "ocdb_01M66ESBK966ENS673MBB1X4M2",
-  "kind": "campground",
+  "kind": "caravan_park",
   "location": {
-    "lat": -34.704133,
-    "lon": 135.854472
+    "lat": -34.704112,
+    "lon": 135.854561
   },
-  "name": null,
+  "name": "Axel Stenross Boat Ramp Campsite",
   "osm": {
     "id": 5484083421,
-    "timestamp": "2022-04-28T23:31:38Z",
+    "timestamp": "2026-12-14T07:00:01Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T04:08:41Z"
 }
