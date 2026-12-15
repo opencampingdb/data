@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,32 @@
       "street": "Gidley Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.090128,
+        "lon": 148.869217,
+        "osm_node": 8151985387,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.090014,
+        "lon": 148.869798,
+        "osm_node": 8151985390,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.089975,
+        "lon": 148.86953,
+        "osm_node": 8151985392,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.090304,
+        "lon": 148.869177,
+        "osm_node": 8151986245,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -62,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

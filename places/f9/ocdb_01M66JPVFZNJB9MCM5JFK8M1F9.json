@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -18,6 +19,20 @@
       "street": "North Road",
       "suburb": "Huntingdale"
     },
+    "entrances": [
+      {
+        "lat": -37.912198,
+        "lon": 145.109352,
+        "osm_node": 2928753486,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.912161,
+        "lon": 145.108946,
+        "osm_node": 2928753487,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Monash",
       "osm_id": 2905535
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

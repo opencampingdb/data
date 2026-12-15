@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -16.905036,
+        "lon": 145.709229,
+        "osm_node": 11233442320,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cairns Regional",
       "osm_id": 11677109
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

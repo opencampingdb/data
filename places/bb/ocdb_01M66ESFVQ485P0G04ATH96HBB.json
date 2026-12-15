@@ -7,6 +7,7 @@
     "address": "overture",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,14 @@
     },
     "caravans": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -31.276161,
+        "lon": 148.994829,
+        "osm_node": 987502126,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Coonamble Shire Council",
@@ -62,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

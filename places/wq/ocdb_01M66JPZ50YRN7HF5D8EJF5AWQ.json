@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -15,6 +16,20 @@
       "housenumber": "194",
       "street": "Canning Road"
     },
+    "entrances": [
+      {
+        "lat": -31.991104,
+        "lon": 116.064104,
+        "osm_node": 12121533481,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.991412,
+        "lon": 116.064611,
+        "osm_node": 12121533484,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kalamunda",
       "osm_id": 11689431
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

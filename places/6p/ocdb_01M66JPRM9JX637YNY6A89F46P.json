@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.52784,
+        "lon": 153.2836,
+        "osm_node": 1677032303,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.527947,
+        "lon": 153.283549,
+        "osm_node": 1677032315,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.527249,
+        "lon": 153.283844,
+        "osm_node": 8068798733,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Redland City",
       "osm_id": 11677885
@@ -48,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

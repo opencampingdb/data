@@ -4,6 +4,7 @@
     "bins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -16,6 +17,20 @@
     "bins": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.353473,
+        "lon": 143.561964,
+        "osm_node": 462223285,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.354045,
+        "lon": 143.561971,
+        "osm_node": 12165185420,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Swan Hill",
       "osm_id": 3345551
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

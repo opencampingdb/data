@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -43.029341,
+        "lon": 146.350078,
+        "osm_node": 2429791185,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.029418,
+        "lon": 146.34933,
+        "osm_node": 5456990722,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Derwent Valley",
       "osm_id": 10603742
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

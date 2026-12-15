@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,56 @@
       "street": "Shenton Avenue",
       "suburb": "Joondalup"
     },
+    "entrances": [
+      {
+        "lat": -31.740193,
+        "lon": 115.772752,
+        "osm_node": 31047561,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.739097,
+        "lon": 115.770108,
+        "osm_node": 427886170,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.737805,
+        "lon": 115.770767,
+        "osm_node": 691699969,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.737425,
+        "lon": 115.771109,
+        "osm_node": 691716567,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.737475,
+        "lon": 115.77458,
+        "osm_node": 691716762,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.7367,
+        "lon": 115.774613,
+        "osm_node": 2511162986,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.737423,
+        "lon": 115.774582,
+        "osm_node": 6189902498,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.737426,
+        "lon": 115.774665,
+        "osm_node": 6189902499,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Joondalup",
       "osm_id": 11689618
@@ -48,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

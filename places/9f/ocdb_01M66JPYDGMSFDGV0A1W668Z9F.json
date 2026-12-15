@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -13,6 +14,26 @@
       "street": "Dawson Highway",
       "suburb": "Moura"
     },
+    "entrances": [
+      {
+        "lat": -24.568393,
+        "lon": 149.9728,
+        "osm_node": 11018988359,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.568629,
+        "lon": 149.972497,
+        "osm_node": 11018988362,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.568669,
+        "lon": 149.973263,
+        "osm_node": 11018988368,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Banana Shire",
       "osm_id": 11674950
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

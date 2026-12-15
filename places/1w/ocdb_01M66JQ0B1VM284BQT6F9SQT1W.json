@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "164",
       "street": "Williams Street"
     },
+    "entrances": [
+      {
+        "lat": -31.951775,
+        "lon": 141.453858,
+        "osm_node": 4895024307,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.951389,
+        "lon": 141.454032,
+        "osm_node": 4895024311,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/164633756885121",
     "fuels": [
       "unleaded_91",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Manning Street",
       "suburb": "Taree"
     },
+    "entrances": [
+      {
+        "lat": -31.909746,
+        "lon": 152.458655,
+        "osm_node": 5806812434,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.909799,
+        "lon": 152.459235,
+        "osm_node": 14435870760,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

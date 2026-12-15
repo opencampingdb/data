@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,26 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.874691,
+        "lon": 146.622926,
+        "osm_node": 13685539956,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.87553,
+        "lon": 146.62311,
+        "osm_node": 13685539959,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.875546,
+        "lon": 146.622843,
+        "osm_node": 13685539970,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Bland Shire Council",
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T02:16:20Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

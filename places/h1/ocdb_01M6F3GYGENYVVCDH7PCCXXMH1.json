@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.491213,
+        "lon": 138.817769,
+        "osm_node": 1129029659,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Alexandrina Council",
       "osm_id": 7231567
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

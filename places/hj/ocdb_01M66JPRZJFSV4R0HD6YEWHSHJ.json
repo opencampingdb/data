@@ -6,6 +6,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -21,6 +22,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.339918,
+        "lon": 149.051956,
+        "osm_node": 1808456097,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.340414,
+        "lon": 149.052294,
+        "osm_node": 1808456105,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.33986,
+        "lon": 149.051945,
+        "osm_node": 10770052992,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

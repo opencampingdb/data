@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "street": "Arthur Street",
       "suburb": "Grafton"
     },
+    "entrances": [
+      {
+        "lat": -29.675829,
+        "lon": 152.940931,
+        "osm_node": 12060467301,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.676081,
+        "lon": 152.941339,
+        "osm_node": 12060467306,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/101391518159443",
     "lga": {
       "name": "Clarence Valley Council",
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

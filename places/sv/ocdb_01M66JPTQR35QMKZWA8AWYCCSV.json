@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "street": "Commercial Street",
       "suburb": "Korumburra"
     },
+    "entrances": [
+      {
+        "lat": -38.433197,
+        "lon": 145.825076,
+        "osm_node": 887563477,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.433189,
+        "lon": 145.825412,
+        "osm_node": 2777212648,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.432971,
+        "lon": 145.82485,
+        "osm_node": 3911719953,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "1",
       "street": "Princep Street"
     },
+    "entrances": [
+      {
+        "lat": -32.18944,
+        "lon": 121.778785,
+        "osm_node": 3408076437,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.18996,
+        "lon": 121.778803,
+        "osm_node": 3408076438,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-04T02:16:14Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

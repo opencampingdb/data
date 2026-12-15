@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -8,6 +9,22 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -41.381657,
+        "lon": 146.325982,
+        "osm_node": 14363607401,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -41.381639,
+        "lon": 146.325914,
+        "osm_node": 14363607403,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -48,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

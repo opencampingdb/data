@@ -4,6 +4,7 @@
     "charge": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,14 @@
     "charge": "11.00 AUD/person",
     "drinking_water": false,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -24.488241,
+        "lon": 113.412324,
+        "osm_node": 287774962,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Carnarvon",
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

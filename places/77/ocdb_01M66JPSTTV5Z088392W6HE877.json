@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.973743,
+        "lon": 145.242098,
+        "osm_node": 2149821432,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.973173,
+        "lon": 145.243009,
+        "osm_node": 9236554744,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Casey",
@@ -37,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

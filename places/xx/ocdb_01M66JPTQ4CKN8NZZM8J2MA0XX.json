@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,20 @@
       "street": "Raglan Street",
       "suburb": "Daylesford"
     },
+    "entrances": [
+      {
+        "lat": -37.339916,
+        "lon": 144.146386,
+        "osm_node": 1241976066,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.339921,
+        "lon": 144.146839,
+        "osm_node": 1241976073,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
     "caravans": "osm",
     "charge": "osm",
     "dump_station": "contributed",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -24,6 +25,20 @@
     "caravans": true,
     "charge": "$15 Genstore or Pub",
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -32.403785,
+        "lon": 134.531811,
+        "osm_node": 940925762,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.404344,
+        "lon": 134.532633,
+        "osm_node": 940925763,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "hot_water": true,
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

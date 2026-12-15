@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.619565,
+        "lon": 144.927248,
+        "osm_node": 180042927,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.619418,
+        "lon": 144.92826,
+        "osm_node": 1093099337,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.619262,
+        "lon": 144.928079,
+        "osm_node": 5690513652,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hume",
       "osm_id": 3327634
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

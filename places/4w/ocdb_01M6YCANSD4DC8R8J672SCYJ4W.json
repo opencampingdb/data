@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,29 @@
       "street": "Phillip Street"
     },
     "email": "info@powerhouse.com.au",
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.812159,
+        "lon": 151.005891,
+        "osm_node": 14385349819,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -33.812198,
+        "lon": 151.005937,
+        "osm_node": 14385349822,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -33.812019,
+        "lon": 151.005943,
+        "osm_node": 14385349825,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Parramatta Council",
@@ -77,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-25T02:08:07Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

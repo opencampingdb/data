@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -30.101699,
+        "lon": 153.197703,
+        "osm_node": 390145693,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.101219,
+        "lon": 153.197393,
+        "osm_node": 6520587994,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Coffs Harbour City Council",
       "osm_id": 6165983
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

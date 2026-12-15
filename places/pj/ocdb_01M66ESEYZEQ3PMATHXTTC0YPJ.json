@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.093105,
+        "lon": 144.67919,
+        "osm_node": 2457915738,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.092615,
+        "lon": 144.679188,
+        "osm_node": 9819152384,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Campaspe",
       "osm_id": 3347273
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

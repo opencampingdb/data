@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,14 @@
       "street": "Cambridge Street",
       "suburb": "Mitchell"
     },
+    "entrances": [
+      {
+        "lat": -26.486902,
+        "lon": 147.977424,
+        "osm_node": 11854339924,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Maranoa Regional",
       "osm_id": 11674862
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

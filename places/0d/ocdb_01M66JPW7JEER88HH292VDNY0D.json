@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Nicklin Way",
       "suburb": "Buddina"
     },
+    "entrances": [
+      {
+        "lat": -26.704895,
+        "lon": 153.129724,
+        "osm_node": 13038500500,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.705266,
+        "lon": 153.12987,
+        "osm_node": 13038553505,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.704919,
+        "lon": 153.130363,
+        "osm_node": 13038553507,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

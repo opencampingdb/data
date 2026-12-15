@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,32 @@
       "street": "McGregor Terrace",
       "suburb": "Stanthorpe"
     },
+    "entrances": [
+      {
+        "lat": -28.659528,
+        "lon": 151.928445,
+        "osm_node": 1260753763,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.660942,
+        "lon": 151.929989,
+        "osm_node": 1288836297,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.660278,
+        "lon": 151.927409,
+        "osm_node": 3401500882,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.661604,
+        "lon": 151.927189,
+        "osm_node": 3401500922,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Southern Downs Regional",
       "osm_id": 11677975
@@ -50,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "New England Highway",
       "suburb": "Greta"
     },
+    "entrances": [
+      {
+        "lat": -32.676013,
+        "lon": 151.386941,
+        "osm_node": 11953185721,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.676444,
+        "lon": 151.387953,
+        "osm_node": 11953185724,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cessnock City Council",
       "osm_id": 6191219
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

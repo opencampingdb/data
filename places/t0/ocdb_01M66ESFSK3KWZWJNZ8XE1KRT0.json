@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -17,6 +18,26 @@
   "facts": {
     "caravans": true,
     "charge": "Donation Box",
+    "entrances": [
+      {
+        "lat": -25.29475,
+        "lon": 150.300443,
+        "osm_node": 9217172008,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.295085,
+        "lon": 150.300822,
+        "osm_node": 9217172015,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.294252,
+        "lon": 150.301686,
+        "osm_node": 9217172023,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "hot_water": true,
@@ -56,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

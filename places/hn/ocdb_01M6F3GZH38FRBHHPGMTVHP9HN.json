@@ -1,12 +1,45 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -27.6335,
+        "lon": 142.682558,
+        "osm_node": 9163903608,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.632795,
+        "lon": 142.68378,
+        "osm_node": 9163903610,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.632923,
+        "lon": 142.683814,
+        "osm_node": 9163903611,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.633501,
+        "lon": 142.682695,
+        "osm_node": 9163903612,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.63348,
+        "lon": 142.682223,
+        "osm_node": 9163918735,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Bulloo Shire",
@@ -33,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

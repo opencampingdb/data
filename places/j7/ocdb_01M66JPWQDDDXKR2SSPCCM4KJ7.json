@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.309149,
+        "lon": 151.415164,
+        "osm_node": 1650267607,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.309369,
+        "lon": 151.415116,
+        "osm_node": 1650267619,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

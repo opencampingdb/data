@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -30,6 +31,26 @@
       "suburb": "Nanango"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -26.680096,
+        "lon": 151.999583,
+        "osm_node": 1584210410,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.680579,
+        "lon": 151.998926,
+        "osm_node": 12627047195,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.680285,
+        "lon": 151.997958,
+        "osm_node": 12627047196,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/746810535185488",
     "fee": true,
     "lga": {
@@ -74,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

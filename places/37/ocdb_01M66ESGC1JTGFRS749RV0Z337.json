@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -13,6 +14,14 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -36.786716,
+        "lon": 142.298594,
+        "osm_node": 14222212302,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Horsham",
       "osm_id": 3359337
@@ -56,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "kitchen": "osm",
@@ -14,6 +15,20 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -33.707716,
+        "lon": 115.892674,
+        "osm_node": 10598391602,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.707715,
+        "lon": 115.892348,
+        "osm_node": 10598479109,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "kitchen": true,
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

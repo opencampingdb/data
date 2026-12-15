@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -23.119244,
+        "lon": 114.523691,
+        "osm_node": 9078985581,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.120379,
+        "lon": 114.523481,
+        "osm_node": 9078985584,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Carnarvon",
       "osm_id": 11689991
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

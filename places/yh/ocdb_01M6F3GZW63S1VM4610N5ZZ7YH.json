@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,22 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.868324,
+        "lon": 151.218493,
+        "osm_node": 12192153382,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868214,
+        "lon": 151.218742,
+        "osm_node": 12743395791,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Sydney",
@@ -61,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

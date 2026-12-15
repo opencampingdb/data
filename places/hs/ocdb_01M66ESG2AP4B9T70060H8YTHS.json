@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.913213,
+        "lon": 115.367818,
+        "osm_node": 2452644393,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.915025,
+        "lon": 115.367818,
+        "osm_node": 2452644399,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Gingin",
       "osm_id": 11689578
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

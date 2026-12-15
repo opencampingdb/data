@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "suburb": "Burnewang"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -36.459597,
+        "lon": 144.670348,
+        "osm_node": 2293395508,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.458081,
+        "lon": 144.673079,
+        "osm_node": 2293395552,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.460707,
+        "lon": 144.668282,
+        "osm_node": 2293395559,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.459019,
+        "lon": 144.671389,
+        "osm_node": 4797582883,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shire of Campaspe",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

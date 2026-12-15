@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Kremzow Road",
       "suburb": "Brendale"
     },
+    "entrances": [
+      {
+        "lat": -27.318204,
+        "lon": 152.987914,
+        "osm_node": 6273363799,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.31819,
+        "lon": 152.987818,
+        "osm_node": 6273363806,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

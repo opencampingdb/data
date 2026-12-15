@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -33.010269,
+        "lon": 136.285576,
+        "osm_node": 9717022061,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.010604,
+        "lon": 136.286097,
+        "osm_node": 9717022064,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Kimba",
       "osm_id": 9108325
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

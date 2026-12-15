@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,26 @@
       "suburb": "Pymble"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.740514,
+        "lon": 151.138277,
+        "osm_node": 1183945153,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.740828,
+        "lon": 151.137928,
+        "osm_node": 1834900962,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.740621,
+        "lon": 151.137669,
+        "osm_node": 1835668709,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Ku-ring-gai Council",
       "osm_id": 6228261
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

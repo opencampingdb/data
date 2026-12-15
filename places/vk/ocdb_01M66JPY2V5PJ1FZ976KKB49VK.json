@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,32 @@
       "street": "Deviation Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -36.959272,
+        "lon": 140.731356,
+        "osm_node": 13114233065,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.958656,
+        "lon": 140.732312,
+        "osm_node": 13114233070,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.959908,
+        "lon": 140.731505,
+        "osm_node": 13114233071,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.958711,
+        "lon": 140.731936,
+        "osm_node": 13114233088,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

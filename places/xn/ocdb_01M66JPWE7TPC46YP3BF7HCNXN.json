@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "street": "Church Street",
       "suburb": "Glen Innes"
     },
+    "entrances": [
+      {
+        "lat": -29.743129,
+        "lon": 151.737128,
+        "osm_node": 7387684121,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.742963,
+        "lon": 151.737159,
+        "osm_node": 7387684124,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.743314,
+        "lon": 151.736494,
+        "osm_node": 7387684125,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.743366,
+        "lon": 151.736864,
+        "osm_node": 7387684130,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Glen Innes Severn Council",
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

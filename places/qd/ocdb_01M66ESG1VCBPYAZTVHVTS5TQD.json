@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.607098,
+        "lon": 142.579572,
+        "osm_node": 12958841997,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Yarriambiack",
       "osm_id": 3345545
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

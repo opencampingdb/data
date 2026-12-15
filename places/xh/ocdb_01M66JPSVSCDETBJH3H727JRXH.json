@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.0659,
+        "lon": 144.33683,
+        "osm_node": 3347017216,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.064737,
+        "lon": 144.335098,
+        "osm_node": 3349753536,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.065443,
+        "lon": 144.337099,
+        "osm_node": 3349772530,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -38,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

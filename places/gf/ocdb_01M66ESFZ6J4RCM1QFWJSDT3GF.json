@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,15 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.897999,
+        "lon": 151.239204,
+        "osm_node": 10571956476,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Randwick City Council",
@@ -55,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "street": "Nebo Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -21.166,
+        "lon": 149.15371,
+        "osm_node": 1830743867,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.166272,
+        "lon": 149.153925,
+        "osm_node": 2038136535,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.165855,
+        "lon": 149.154321,
+        "osm_node": 9869372720,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -71,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

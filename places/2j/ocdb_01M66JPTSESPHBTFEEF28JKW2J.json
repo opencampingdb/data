@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,20 @@
       "street": "Tasman Terrace",
       "suburb": "Port Lincoln"
     },
+    "entrances": [
+      {
+        "lat": -34.721376,
+        "lon": 135.86038,
+        "osm_node": 7709471087,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.720987,
+        "lon": 135.860365,
+        "osm_node": 7709471093,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Lincoln",
       "osm_id": 9110111
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

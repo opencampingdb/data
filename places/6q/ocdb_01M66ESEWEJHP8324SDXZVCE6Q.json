@@ -3,6 +3,7 @@
     "address": "osm",
     "bbq": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
     },
     "bbq": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.581207,
+        "lon": 150.872351,
+        "osm_node": 8150182830,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.581274,
+        "lon": 150.872384,
+        "osm_node": 8150182872,
+        "source": "road_join"
+      }
+    ],
     "laundry": true,
     "lga": {
       "name": "Shellharbour City Council",
@@ -73,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

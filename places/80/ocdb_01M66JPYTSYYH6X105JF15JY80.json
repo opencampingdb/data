@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Ramsgate Beach"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.985666,
+        "lon": 151.146919,
+        "osm_node": 14272921272,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.98527,
+        "lon": 151.147448,
+        "osm_node": 14272921281,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -77,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

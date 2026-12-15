@@ -1,10 +1,43 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.534344,
+        "lon": 115.760379,
+        "osm_node": 7709413160,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.534876,
+        "lon": 115.759783,
+        "osm_node": 7709413162,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.535134,
+        "lon": 115.75954,
+        "osm_node": 7709413185,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.534178,
+        "lon": 115.76057,
+        "osm_node": 7709413196,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.534549,
+        "lon": 115.760151,
+        "osm_node": 10279910164,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Three Springs",
       "osm_id": 11689752
@@ -36,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

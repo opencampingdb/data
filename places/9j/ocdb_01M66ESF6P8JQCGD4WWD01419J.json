@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Carnamah"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -29.68634,
+        "lon": 115.89116,
+        "osm_node": 3918202220,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.686101,
+        "lon": 115.891949,
+        "osm_node": 3918488005,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1640860226198893",
     "lga": {
       "name": "Shire of Carnamah",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

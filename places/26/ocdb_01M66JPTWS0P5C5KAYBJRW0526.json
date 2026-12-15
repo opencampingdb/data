@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.619955,
+        "lon": 146.668198,
+        "osm_node": 13030816495,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.619449,
+        "lon": 146.667897,
+        "osm_node": 13030816497,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Wellington",
       "osm_id": 3351438
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,29 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.651892,
+        "lon": 152.79645,
+        "osm_node": 12802184902,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.651891,
+        "lon": 152.796494,
+        "osm_node": 12802184903,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.651891,
+        "lon": 152.796541,
+        "osm_node": 12802184904,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Port Macquarie-Hastings Council",
       "osm_id": 6180709
@@ -53,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "115",
       "street": "Edwards Street"
     },
+    "entrances": [
+      {
+        "lat": -19.572344,
+        "lon": 147.403558,
+        "osm_node": 14292011191,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.572321,
+        "lon": 147.40403,
+        "osm_node": 14292011194,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

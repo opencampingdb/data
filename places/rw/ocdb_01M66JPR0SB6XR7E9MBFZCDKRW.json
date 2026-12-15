@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,38 @@
       "street": "Mount Cotton Road",
       "suburb": "Mount Cotton"
     },
+    "entrances": [
+      {
+        "lat": -27.597763,
+        "lon": 153.229036,
+        "osm_node": 1372054211,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.59805,
+        "lon": 153.229044,
+        "osm_node": 1372113505,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.590776,
+        "lon": 153.242865,
+        "osm_node": 1888749351,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.590464,
+        "lon": 153.228642,
+        "osm_node": 4887821985,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.596842,
+        "lon": 153.229,
+        "osm_node": 12149436260,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Redland City",
@@ -47,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

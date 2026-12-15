@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Orange Grove Rd",
       "suburb": "Liverpool"
     },
+    "entrances": [
+      {
+        "lat": -33.906806,
+        "lon": 150.918217,
+        "osm_node": 3937116477,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.907223,
+        "lon": 150.918335,
+        "osm_node": 3937116484,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Liverpool City Council",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

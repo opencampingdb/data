@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -12,6 +13,32 @@
   "facts": {
     "bbq": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -30.804175,
+        "lon": 150.753645,
+        "osm_node": 3646145427,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.80368,
+        "lon": 150.752969,
+        "osm_node": 9487990737,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.804145,
+        "lon": 150.753604,
+        "osm_node": 10158802004,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.803732,
+        "lon": 150.75304,
+        "osm_node": 10158802007,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -52,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

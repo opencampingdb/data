@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -19,6 +20,20 @@
     "address": {
       "street": "Hearn Road"
     },
+    "entrances": [
+      {
+        "lat": -38.291567,
+        "lon": 145.008088,
+        "osm_node": 3797521513,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.29295,
+        "lon": 145.009611,
+        "osm_node": 13173311303,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/206799356779531",
     "fee": true,
     "lga": {
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "kitchen": "osm",
@@ -27,6 +28,20 @@
     },
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -28.971383,
+        "lon": 147.795684,
+        "osm_node": 12189422403,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.971086,
+        "lon": 147.796122,
+        "osm_node": 12189422406,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "kitchen": true,
@@ -74,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

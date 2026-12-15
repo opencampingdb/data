@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,32 @@
       "housenumber": "435",
       "street": "Stud Road"
     },
+    "entrances": [
+      {
+        "lat": -37.877046,
+        "lon": 145.234031,
+        "osm_node": 39505126,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.8774,
+        "lon": 145.233057,
+        "osm_node": 347937642,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.877044,
+        "lon": 145.23386,
+        "osm_node": 3879060319,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.8778,
+        "lon": 145.233045,
+        "osm_node": 3879060330,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

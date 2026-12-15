@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.114918,
+        "lon": 144.755593,
+        "osm_node": 9803008605,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Murray River Council",
       "osm_id": 6134295
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

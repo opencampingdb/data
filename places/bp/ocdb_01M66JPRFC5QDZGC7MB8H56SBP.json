@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Stawell Road",
       "suburb": "Horsham"
     },
+    "entrances": [
+      {
+        "lat": -36.732294,
+        "lon": 142.205147,
+        "osm_node": 1119552734,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.732971,
+        "lon": 142.205231,
+        "osm_node": 1119552740,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -8,6 +8,7 @@
     "address": "overture",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -25,6 +26,20 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -34.016749,
+        "lon": 151.012674,
+        "osm_node": 6334903779,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.01689,
+        "lon": 151.012505,
+        "osm_node": 6339166636,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sutherland Shire Council",
       "osm_id": 6206752
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

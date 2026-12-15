@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.382182,
+        "lon": 118.734598,
+        "osm_node": 9796315682,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.381832,
+        "lon": 118.733871,
+        "osm_node": 9796315685,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Westonia",
       "osm_id": 11690078
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

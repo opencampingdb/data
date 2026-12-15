@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,32 @@
       "street": "Cheltenham Road",
       "suburb": "Dandenong"
     },
+    "entrances": [
+      {
+        "lat": -37.990642,
+        "lon": 145.207985,
+        "osm_node": 631466313,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.991183,
+        "lon": 145.208409,
+        "osm_node": 631466316,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.991133,
+        "lon": 145.20806,
+        "osm_node": 631466317,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.990314,
+        "lon": 145.208047,
+        "osm_node": 631466352,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Dandenong",
       "osm_id": 3333235
@@ -53,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

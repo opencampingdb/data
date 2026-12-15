@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,22 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -35.280605,
+        "lon": 149.130997,
+        "osm_node": 6615484911,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.28088,
+        "lon": 149.130827,
+        "osm_node": 6615484912,
+        "source": "entrance"
+      }
+    ],
     "locality": {
       "distance_m": 1820,
       "name": "North Canberra",
@@ -51,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

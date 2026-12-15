@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "5-9",
       "street": "Macquarie Street"
     },
+    "entrances": [
+      {
+        "lat": -30.945186,
+        "lon": 149.067505,
+        "osm_node": 4578217875,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.945568,
+        "lon": 149.065836,
+        "osm_node": 12034937747,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.94565,
+        "lon": 149.067409,
+        "osm_node": 13717787330,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -45,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

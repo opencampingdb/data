@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
       "housenumber": "30a",
       "street": "Central Coast Highway"
     },
+    "entrances": [
+      {
+        "lat": -33.427507,
+        "lon": 151.318889,
+        "osm_node": 9491330874,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -63,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

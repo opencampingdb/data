@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Cohen Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.239516,
+        "lon": 149.060895,
+        "osm_node": 6784261136,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.239724,
+        "lon": 149.061237,
+        "osm_node": 6784261144,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.239642,
+        "lon": 149.061634,
+        "osm_node": 6784261146,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1722112704697063",
     "fuels": [
       "diesel",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

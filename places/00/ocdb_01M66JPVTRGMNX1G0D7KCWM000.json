@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -23,6 +24,26 @@
       "street": "Old Pacific Highway"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.855436,
+        "lon": 153.310182,
+        "osm_node": 4763270903,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.854519,
+        "lon": 153.309298,
+        "osm_node": 5057433209,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.85549,
+        "lon": 153.310605,
+        "osm_node": 7447433680,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/275585513141390",
     "fuels": [
       "diesel",
@@ -72,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

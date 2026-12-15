@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,38 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.564461,
+        "lon": 143.886249,
+        "osm_node": 1415117235,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.565151,
+        "lon": 143.882967,
+        "osm_node": 1415117310,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.564324,
+        "lon": 143.883186,
+        "osm_node": 1415117327,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.565632,
+        "lon": 143.882838,
+        "osm_node": 1415117334,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.564696,
+        "lon": 143.883085,
+        "osm_node": 1415117348,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Ballarat",
@@ -42,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

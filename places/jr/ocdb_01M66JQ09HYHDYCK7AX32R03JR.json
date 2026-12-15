@@ -3,6 +3,7 @@
     "name": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -10,6 +11,14 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.75144,
+        "lon": 145.002264,
+        "osm_node": 3098610612,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Darebin",
@@ -42,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

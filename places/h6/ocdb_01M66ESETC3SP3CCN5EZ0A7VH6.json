@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,32 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.069616,
+        "lon": 146.204156,
+        "osm_node": 1474024129,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.06949,
+        "lon": 146.203512,
+        "osm_node": 6510996933,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.068109,
+        "lon": 146.202484,
+        "osm_node": 6510996937,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.069732,
+        "lon": 146.205054,
+        "osm_node": 8407196529,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Indigo",
       "osm_id": 3365369
@@ -48,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

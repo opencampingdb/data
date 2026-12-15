@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -9,6 +10,22 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -38.533785,
+        "lon": 145.340221,
+        "osm_node": 11005617219,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.533855,
+        "lon": 145.340222,
+        "osm_node": 11005617220,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -53,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

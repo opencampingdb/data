@@ -2,12 +2,39 @@
   "fact_sources": {
     "bbq": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
     "bbq": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.46669,
+        "lon": 152.541606,
+        "osm_node": 622983334,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.467204,
+        "lon": 152.541352,
+        "osm_node": 622983344,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.466326,
+        "lon": 152.543173,
+        "osm_node": 622983365,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.466854,
+        "lon": 152.541468,
+        "osm_node": 648756779,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Somerset Regional",
       "osm_id": 11677661
@@ -35,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

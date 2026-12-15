@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -19,6 +20,20 @@
       "street": "Frankston - Flinders Road",
       "suburb": "Somerville"
     },
+    "entrances": [
+      {
+        "lat": -38.222332,
+        "lon": 145.17456,
+        "osm_node": 3351266431,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.222667,
+        "lon": 145.174809,
+        "osm_node": 9981338116,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

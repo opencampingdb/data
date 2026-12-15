@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "housenumber": "48C",
       "street": "Burns Street"
     },
+    "entrances": [
+      {
+        "lat": -33.478919,
+        "lon": 145.538171,
+        "osm_node": 12070794696,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.478588,
+        "lon": 145.538225,
+        "osm_node": 12070794702,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.478725,
+        "lon": 145.539697,
+        "osm_node": 12070794704,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/107035125565286",
     "lga": {
       "name": "Carrathool Shire Council",
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

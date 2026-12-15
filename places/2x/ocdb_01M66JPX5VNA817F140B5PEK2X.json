@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.012171,
+        "lon": 145.194729,
+        "osm_node": 268551154,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.012246,
+        "lon": 145.195234,
+        "osm_node": 11529651322,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Dandenong",
       "osm_id": 3333235
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

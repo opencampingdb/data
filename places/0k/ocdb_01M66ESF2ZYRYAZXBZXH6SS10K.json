@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "housenumber": "135",
       "street": "Scout Road"
     },
+    "entrances": [
+      {
+        "lat": -27.243481,
+        "lon": 152.944788,
+        "osm_node": 332513761,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.237113,
+        "lon": 152.944063,
+        "osm_node": 883806955,
+        "source": "road_join"
+      }
+    ],
     "entry": "private",
     "fee": false,
     "lga": {
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

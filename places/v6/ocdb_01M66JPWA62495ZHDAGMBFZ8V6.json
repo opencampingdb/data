@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.952632,
+        "lon": 145.076789,
+        "osm_node": 7066184914,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.953046,
+        "lon": 145.075659,
+        "osm_node": 7066184920,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.953108,
+        "lon": 145.076183,
+        "osm_node": 7066184922,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "opening_hours": "osm"
@@ -13,6 +14,15 @@
       "street": "Monarto Road",
       "suburb": "Monarto"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -35.088025,
+        "lon": 139.158044,
+        "osm_node": 14229728499,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "The Rural City of Murray Bridge",
       "osm_id": 7071420
@@ -41,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

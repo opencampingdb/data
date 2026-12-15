@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Collier Road",
       "suburb": "Bassendean"
     },
+    "entrances": [
+      {
+        "lat": -31.9061,
+        "lon": 115.930705,
+        "osm_node": 13207884508,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.906363,
+        "lon": 115.931317,
+        "osm_node": 13207884512,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Town of Bassendean",
       "osm_id": 11689280
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

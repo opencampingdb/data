@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.8721,
+        "lon": 135.169571,
+        "osm_node": 268419012,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "District Council of Elliston",
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

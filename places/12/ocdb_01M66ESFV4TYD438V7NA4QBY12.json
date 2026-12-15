@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.735238,
+        "lon": 116.570282,
+        "osm_node": 3213645522,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.732638,
+        "lon": 116.568281,
+        "osm_node": 3213647311,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Boddington",
       "osm_id": 11689095
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

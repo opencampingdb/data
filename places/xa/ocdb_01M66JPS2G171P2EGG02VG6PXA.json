@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -12,6 +13,32 @@
       "housenumber": "112",
       "street": "Court Street"
     },
+    "entrances": [
+      {
+        "lat": -30.746029,
+        "lon": 150.732305,
+        "osm_node": 1842214963,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.746109,
+        "lon": 150.732065,
+        "osm_node": 2196663633,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.746238,
+        "lon": 150.731676,
+        "osm_node": 2196663643,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.7461,
+        "lon": 150.732094,
+        "osm_node": 12062320411,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -42,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

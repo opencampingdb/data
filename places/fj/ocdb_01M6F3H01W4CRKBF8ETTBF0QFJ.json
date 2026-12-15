@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "email": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
   },
   "facts": {
     "email": "echopointmotel@equeva.com.au",
+    "entrances": [
+      {
+        "lat": -33.730869,
+        "lon": 150.311915,
+        "osm_node": 20973747,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.731559,
+        "lon": 150.312358,
+        "osm_node": 13383217631,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1536905609897038",
     "lga": {
       "name": "Blue Mountains City Council",
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

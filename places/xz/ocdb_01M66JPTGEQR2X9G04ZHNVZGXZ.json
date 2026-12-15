@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,38 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.854683,
+        "lon": 144.983095,
+        "osm_node": 628476056,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.85466,
+        "lon": 144.983288,
+        "osm_node": 628476462,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.854228,
+        "lon": 144.98337,
+        "osm_node": 628476765,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.85466,
+        "lon": 144.982934,
+        "osm_node": 6207069393,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.854053,
+        "lon": 144.983028,
+        "osm_node": 6207069395,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Phillip",
       "osm_id": 2404889
@@ -46,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -15,6 +16,44 @@
       "state": "QLD",
       "street": "Armstrong Road"
     },
+    "entrances": [
+      {
+        "lat": -27.671216,
+        "lon": 153.140279,
+        "osm_node": 214535078,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.671101,
+        "lon": 153.140719,
+        "osm_node": 1424890152,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.671502,
+        "lon": 153.142332,
+        "osm_node": 7154852477,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.668721,
+        "lon": 153.139427,
+        "osm_node": 7154892502,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.671265,
+        "lon": 153.140757,
+        "osm_node": 9395610090,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.668841,
+        "lon": 153.139401,
+        "osm_node": 14142369371,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Logan City",
       "osm_id": 11675411
@@ -52,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

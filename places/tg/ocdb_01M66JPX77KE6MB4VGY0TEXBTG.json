@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -24,6 +25,26 @@
       "street": "Northwood Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.82444,
+        "lon": 151.172922,
+        "osm_node": 10075151498,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.824282,
+        "lon": 151.172776,
+        "osm_node": 12189508564,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.824556,
+        "lon": 151.172178,
+        "osm_node": 12189508569,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2073265829666121",
     "fuels": [
       "diesel",
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

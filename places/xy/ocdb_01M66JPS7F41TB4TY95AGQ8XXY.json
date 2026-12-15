@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "state": "SA",
       "street": "Hackney Road"
     },
+    "entrances": [
+      {
+        "lat": -34.918371,
+        "lon": 138.614895,
+        "osm_node": 7631002698,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.918593,
+        "lon": 138.614937,
+        "osm_node": 14444300753,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-04T02:16:14Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

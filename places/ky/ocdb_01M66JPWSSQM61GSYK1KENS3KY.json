@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -10.848242,
+        "lon": 142.367918,
+        "osm_node": 4638961916,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Northern Peninsula Area Regional",
       "osm_id": 11677448
@@ -39,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

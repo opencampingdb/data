@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,14 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.529398,
+        "lon": 159.067418,
+        "osm_node": 13605897913,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Unincorporated Lord Howe Island",
       "osm_id": 18183904
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

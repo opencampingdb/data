@@ -1,11 +1,28 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -41.638651,
+        "lon": 145.943731,
+        "osm_node": 8563449719,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -41.638618,
+        "lon": 145.943591,
+        "osm_node": 8563449720,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Kentish",
       "osm_id": 10597614
@@ -41,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

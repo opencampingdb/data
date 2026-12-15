@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.098848,
+        "lon": 116.198653,
+        "osm_node": 736009661,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.095613,
+        "lon": 116.199174,
+        "osm_node": 11016073887,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Chittering",
       "osm_id": 11689602
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

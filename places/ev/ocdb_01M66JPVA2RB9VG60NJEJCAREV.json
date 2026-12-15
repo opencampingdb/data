@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,14 @@
       "street": "Martins Road",
       "suburb": "Parafield Gardens"
     },
+    "entrances": [
+      {
+        "lat": -34.780994,
+        "lon": 138.608943,
+        "osm_node": 4120008811,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -49,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

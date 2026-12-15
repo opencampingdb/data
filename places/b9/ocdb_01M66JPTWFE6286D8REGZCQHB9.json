@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,32 @@
       "housenumber": "78",
       "street": "Pacific Highway"
     },
+    "entrances": [
+      {
+        "lat": -33.346652,
+        "lon": 151.37071,
+        "osm_node": 4650584219,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.347013,
+        "lon": 151.370686,
+        "osm_node": 4650584222,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.346393,
+        "lon": 151.370935,
+        "osm_node": 9958548340,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.34645,
+        "lon": 151.370941,
+        "osm_node": 10005982173,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

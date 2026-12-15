@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "power": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -27.637512,
+        "lon": 152.598666,
+        "osm_node": 9757075323,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.638768,
+        "lon": 152.597798,
+        "osm_node": 9757075337,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.640525,
+        "lon": 152.599388,
+        "osm_node": 9757075348,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -39,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

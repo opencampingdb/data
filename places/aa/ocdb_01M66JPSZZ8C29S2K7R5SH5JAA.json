@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,15 @@
       "street": "Liverpool Road",
       "suburb": "Ashfield"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.890613,
+        "lon": 151.129544,
+        "osm_node": 6840592783,
+        "source": "entrance"
+      }
+    ],
     "fuels": [
       "e10",
       "unleaded_98",
@@ -60,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

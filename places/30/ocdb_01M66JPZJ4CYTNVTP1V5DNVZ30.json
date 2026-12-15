@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -19,6 +20,26 @@
       "street": "Ipswich Street",
       "suburb": "Fyshwick"
     },
+    "entrances": [
+      {
+        "lat": -35.330431,
+        "lon": 149.162455,
+        "osm_node": 42878677,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.329749,
+        "lon": 149.162455,
+        "osm_node": 9930740445,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.329982,
+        "lon": 149.162301,
+        "osm_node": 10030974225,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

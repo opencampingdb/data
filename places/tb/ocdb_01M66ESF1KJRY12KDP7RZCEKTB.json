@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "playground": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.040813,
+        "lon": 153.189096,
+        "osm_node": 25981365,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Coffs Harbour City Council",
       "osm_id": 6165983
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "street": "Mackenzie Street",
       "suburb": "Blackwater"
     },
+    "entrances": [
+      {
+        "lat": -23.571875,
+        "lon": 148.877497,
+        "osm_node": 1839451775,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.572245,
+        "lon": 148.877571,
+        "osm_node": 1839451785,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.572829,
+        "lon": 148.878909,
+        "osm_node": 2830623321,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/188368254661878",
     "lga": {
       "name": "Central Highlands Regional",
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

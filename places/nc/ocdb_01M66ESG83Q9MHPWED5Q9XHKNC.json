@@ -6,6 +6,7 @@
     "charge": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -33,6 +34,14 @@
     "charge": "40 AUD",
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -25.540173,
+        "lon": 152.70744,
+        "osm_node": 13005890736,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -90,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -20,6 +21,20 @@
       "street": "Riverway Drive",
       "suburb": "Condon"
     },
+    "entrances": [
+      {
+        "lat": -19.331135,
+        "lon": 146.727499,
+        "osm_node": 13568358619,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.331584,
+        "lon": 146.727413,
+        "osm_node": 13568358624,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Townsville City",
       "osm_id": 11676862
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

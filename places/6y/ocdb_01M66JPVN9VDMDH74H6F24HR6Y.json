@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Foxwell Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.852681,
+        "lon": 153.327121,
+        "osm_node": 10142061380,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.85246,
+        "lon": 153.32719,
+        "osm_node": 10142061385,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

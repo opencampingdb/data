@@ -8,6 +8,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -36,6 +37,20 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -28.532947,
+        "lon": 153.536549,
+        "osm_node": 271280563,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.533681,
+        "lon": 153.538073,
+        "osm_node": 1889747608,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/128847257169125",
     "fee": true,
@@ -94,5 +109,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:38:47Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

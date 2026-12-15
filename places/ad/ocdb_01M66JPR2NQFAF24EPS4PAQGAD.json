@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,32 @@
       "street": "Wickham Terrace",
       "suburb": "Spring Hill"
     },
+    "entrances": [
+      {
+        "lat": -27.462005,
+        "lon": 153.021349,
+        "osm_node": 26335115,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.460421,
+        "lon": 153.021608,
+        "osm_node": 75124479,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.461912,
+        "lon": 153.021085,
+        "osm_node": 7432130278,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.461431,
+        "lon": 153.020629,
+        "osm_node": 7432144694,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/268919576463747",
     "lga": {
       "name": "City of Brisbane",
@@ -71,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Thomastown"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.695461,
+        "lon": 145.022786,
+        "osm_node": 791163486,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.695996,
+        "lon": 145.021904,
+        "osm_node": 2797866075,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/432383407164947",
     "lga": {
       "name": "City of Whittlesea",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

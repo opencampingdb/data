@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -18,6 +19,20 @@
       "street": "Moranbah Access Road",
       "suburb": "Moranbah"
     },
+    "entrances": [
+      {
+        "lat": -22.011592,
+        "lon": 148.042231,
+        "osm_node": 2718436875,
+        "source": "road_join"
+      },
+      {
+        "lat": -22.011632,
+        "lon": 148.043422,
+        "osm_node": 2733171657,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Isaac Regional",
       "osm_id": 11676584
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

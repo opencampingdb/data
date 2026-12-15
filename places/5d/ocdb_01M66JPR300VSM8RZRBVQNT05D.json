@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,32 @@
       "street": "Albany Highway",
       "suburb": "Mount Nasura"
     },
+    "entrances": [
+      {
+        "lat": -32.133418,
+        "lon": 116.017987,
+        "osm_node": 5592736032,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.131933,
+        "lon": 116.01813,
+        "osm_node": 12568266054,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.131927,
+        "lon": 116.017963,
+        "osm_node": 12568266055,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.131414,
+        "lon": 116.018181,
+        "osm_node": 12568266059,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Armadale",
       "osm_id": 11689426
@@ -49,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

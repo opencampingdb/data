@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
       "street": "Racecourse Road",
       "suburb": "Casterton"
     },
+    "entrances": [
+      {
+        "lat": -37.583451,
+        "lon": 141.410295,
+        "osm_node": 14311264041,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.582981,
+        "lon": 141.410321,
+        "osm_node": 14311264044,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Glenelg",
       "osm_id": 3357380
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:37:33Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

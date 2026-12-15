@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,14 @@
       "street": "Red Hill Road",
       "suburb": "Gympie"
     },
+    "entrances": [
+      {
+        "lat": -26.195162,
+        "lon": 152.673239,
+        "osm_node": 11959415694,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gympie Regional",
       "osm_id": 11675079
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

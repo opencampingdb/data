@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Eyre Highway",
       "suburb": "Port Augusta West"
     },
+    "entrances": [
+      {
+        "lat": -32.48085,
+        "lon": 137.755064,
+        "osm_node": 256652437,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.480598,
+        "lon": 137.755054,
+        "osm_node": 2730007707,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.481271,
+        "lon": 137.755674,
+        "osm_node": 2730007718,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

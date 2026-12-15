@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.378106,
+        "lon": 142.478599,
+        "osm_node": 11232994405,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/138391089567439",
     "lga": {
       "name": "City of Warrnambool",
@@ -56,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

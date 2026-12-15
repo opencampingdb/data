@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,14 @@
       "street": "Middleton Drive"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.072858,
+        "lon": 148.106487,
+        "osm_node": 2378580324,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/428788653870340",
     "lga": {
       "name": "Cootamundra-Gundagai Regional Council",
@@ -62,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

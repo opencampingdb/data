@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "289-297",
       "street": "Murray Street"
     },
+    "entrances": [
+      {
+        "lat": -38.337772,
+        "lon": 143.580098,
+        "osm_node": 13423028430,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.338992,
+        "lon": 143.580125,
+        "osm_node": 13423028434,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/103589417931890",
     "lga": {
       "name": "Shire of Colac Otway",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

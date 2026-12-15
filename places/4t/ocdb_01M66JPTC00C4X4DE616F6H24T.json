@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,32 @@
       "street": "Boundary Road",
       "unit": "2"
     },
+    "entrances": [
+      {
+        "lat": -37.973206,
+        "lon": 145.111718,
+        "osm_node": 623027173,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.973641,
+        "lon": 145.111647,
+        "osm_node": 623033795,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.973842,
+        "lon": 145.11246,
+        "osm_node": 623033901,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.973795,
+        "lon": 145.112025,
+        "osm_node": 623033921,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -58,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

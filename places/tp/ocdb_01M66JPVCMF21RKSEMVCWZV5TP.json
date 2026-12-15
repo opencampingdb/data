@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "housenumber": "208-212",
       "street": "Pacific Highway"
     },
+    "entrances": [
+      {
+        "lat": -30.286836,
+        "lon": 153.124247,
+        "osm_node": 5305961061,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.286402,
+        "lon": 153.124613,
+        "osm_node": 5305961064,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/157268841333631",
     "fuels": [
       "diesel",
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T04:08:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

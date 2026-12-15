@@ -8,6 +8,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -32,6 +33,14 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.736671,
+        "lon": 150.470252,
+        "osm_node": 1125565236,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -83,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

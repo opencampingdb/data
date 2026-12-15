@@ -1,11 +1,20 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -28.003512,
+        "lon": 143.837398,
+        "osm_node": 8757367436,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bulloo Shire",
       "osm_id": 11676708
@@ -33,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

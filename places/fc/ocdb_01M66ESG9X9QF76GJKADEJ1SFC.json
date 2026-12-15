@@ -10,6 +10,7 @@
     "booking_required": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -35,6 +36,20 @@
     "booking_required": true,
     "caravans": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -28.598485,
+        "lon": 153.378331,
+        "osm_node": 3677204675,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.59903,
+        "lon": 153.377956,
+        "osm_node": 13531381663,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Byron Shire Council",
@@ -81,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

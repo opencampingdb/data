@@ -5,6 +5,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "osm",
     "fee": "osm",
@@ -33,6 +34,20 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -23.53133,
+        "lon": 148.158201,
+        "osm_node": 7097887452,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.530924,
+        "lon": 148.15731,
+        "osm_node": 7097887454,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/emeraldtouristpark/",
     "fee": true,
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

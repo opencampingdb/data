@@ -1,12 +1,21 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -37.571162,
+        "lon": 149.275827,
+        "osm_node": 11430086382,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of East Gippsland",
       "osm_id": 3359756
@@ -38,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

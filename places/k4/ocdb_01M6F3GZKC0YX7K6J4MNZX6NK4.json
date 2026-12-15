@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "41",
       "street": "Canley Vale Road"
     },
+    "entrances": [
+      {
+        "lat": -33.886797,
+        "lon": 150.941556,
+        "osm_node": 2302110709,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.886897,
+        "lon": 150.941944,
+        "osm_node": 9173759423,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Fairfield City Council",
       "osm_id": 6212438
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Bega"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -36.673605,
+        "lon": 149.838355,
+        "osm_node": 35766906,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.673578,
+        "lon": 149.838156,
+        "osm_node": 7616964908,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

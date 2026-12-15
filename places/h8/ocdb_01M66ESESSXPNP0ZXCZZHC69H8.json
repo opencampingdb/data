@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "picnic_tables": "osm",
@@ -8,6 +9,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.330093,
+        "lon": 150.611797,
+        "osm_node": 700864548,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

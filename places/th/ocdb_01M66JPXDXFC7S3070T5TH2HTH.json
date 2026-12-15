@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Anzac Avenue",
       "suburb": "Kallangur"
     },
+    "entrances": [
+      {
+        "lat": -27.249161,
+        "lon": 153.000775,
+        "osm_node": 353728723,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.24907,
+        "lon": 153.001297,
+        "osm_node": 353728922,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

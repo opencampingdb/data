@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.556829,
+        "lon": 152.14839,
+        "osm_node": 3270280894,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.554847,
+        "lon": 152.150106,
+        "osm_node": 5552028827,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

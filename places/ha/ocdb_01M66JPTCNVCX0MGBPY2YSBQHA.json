@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -26,6 +27,26 @@
       "suburb": "Frankston"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.140301,
+        "lon": 145.122793,
+        "osm_node": 604281365,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.140437,
+        "lon": 145.12239,
+        "osm_node": 604281677,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.140351,
+        "lon": 145.122949,
+        "osm_node": 604282151,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

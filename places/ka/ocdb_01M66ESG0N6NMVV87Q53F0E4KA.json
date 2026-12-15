@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.464057,
+        "lon": 116.51833,
+        "osm_node": 8089349787,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.464042,
+        "lon": 116.52201,
+        "osm_node": 8089349789,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Dalwallinu",
       "osm_id": 11689810
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

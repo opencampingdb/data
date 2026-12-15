@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,29 @@
       "housenumber": "248",
       "street": "King Avenue"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -27.592845,
+        "lon": 152.991885,
+        "osm_node": 12231169759,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -27.592781,
+        "lon": 152.991496,
+        "osm_node": 12231169760,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.592993,
+        "lon": 152.991919,
+        "osm_node": 12231169768,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/636707729692729",
     "lga": {
       "name": "City of Brisbane",
@@ -64,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

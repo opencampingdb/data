@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -31.233487,
+        "lon": 149.31778,
+        "osm_node": 10172389401,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.232191,
+        "lon": 149.318589,
+        "osm_node": 10172389404,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Warrumbungle Shire Council",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

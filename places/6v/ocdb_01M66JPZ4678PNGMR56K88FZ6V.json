@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.297534,
+        "lon": 140.75654,
+        "osm_node": 12084905923,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.298129,
+        "lon": 140.757396,
+        "osm_node": 12084905937,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tatiara District Council",
       "osm_id": 6706440
@@ -35,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

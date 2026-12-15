@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.524283,
+        "lon": 148.259717,
+        "osm_node": 2541186232,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.523985,
+        "lon": 148.260459,
+        "osm_node": 2541186255,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Snowy Valleys Council",
       "osm_id": 6239423
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

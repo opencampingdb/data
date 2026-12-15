@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -20.565874,
+        "lon": 148.616925,
+        "osm_node": 2053706922,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mackay Regional",
       "osm_id": 11677563
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

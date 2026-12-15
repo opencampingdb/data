@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.721847,
+        "lon": 114.67577,
+        "osm_node": 36231295,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.720899,
+        "lon": 114.675849,
+        "osm_node": 9052947925,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Northampton",
       "osm_id": 11689854
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

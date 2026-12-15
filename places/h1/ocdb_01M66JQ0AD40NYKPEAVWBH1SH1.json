@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "48-50",
       "street": "Railway Street"
     },
+    "entrances": [
+      {
+        "lat": -23.585659,
+        "lon": 148.885323,
+        "osm_node": 14272358141,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.585653,
+        "lon": 148.885782,
+        "osm_node": 14272358147,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95"
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

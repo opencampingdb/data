@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "suburb": "Tuggeranong"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.419344,
+        "lon": 149.066701,
+        "osm_node": 7074319269,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.41885,
+        "lon": 149.066917,
+        "osm_node": 7074319273,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.418644,
+        "lon": 149.066759,
+        "osm_node": 7074319282,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

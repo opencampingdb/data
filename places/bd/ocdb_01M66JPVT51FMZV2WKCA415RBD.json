@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "James Street",
       "suburb": "Harristown"
     },
+    "entrances": [
+      {
+        "lat": -27.566085,
+        "lon": 151.931901,
+        "osm_node": 14256942479,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.566043,
+        "lon": 151.931568,
+        "osm_node": 14256942490,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

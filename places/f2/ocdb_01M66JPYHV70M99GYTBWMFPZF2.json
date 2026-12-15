@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "suburb": "Enoggera"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.42535,
+        "lon": 152.989983,
+        "osm_node": 11419029840,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.425073,
+        "lon": 152.990216,
+        "osm_node": 11419029842,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.425319,
+        "lon": 152.989761,
+        "osm_node": 11419029845,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.425208,
+        "lon": 152.990194,
+        "osm_node": 11419029849,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,15 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "staircase",
+        "lat": -32.017617,
+        "lon": 115.756368,
+        "osm_node": 13464267229,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Town of Mosman Park",
       "osm_id": 11343560
@@ -47,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

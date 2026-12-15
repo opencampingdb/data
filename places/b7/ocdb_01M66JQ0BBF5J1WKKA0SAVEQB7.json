@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "1874",
       "street": "Creek Road"
     },
+    "entrances": [
+      {
+        "lat": -27.471398,
+        "lon": 153.095983,
+        "osm_node": 14293200239,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.471726,
+        "lon": 153.095923,
+        "osm_node": 14293200246,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.471156,
+        "lon": 153.095742,
+        "osm_node": 14293200247,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

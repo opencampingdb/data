@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Yamba"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -29.435206,
+        "lon": 153.34385,
+        "osm_node": 5894338566,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.435327,
+        "lon": 153.344126,
+        "osm_node": 5894338571,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1747157965347485",
     "lga": {
       "name": "Clarence Valley Council",
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

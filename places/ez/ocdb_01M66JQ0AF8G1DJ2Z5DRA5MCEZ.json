@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.880159,
+        "lon": 113.660091,
+        "osm_node": 3858699557,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.880032,
+        "lon": 113.660782,
+        "osm_node": 3858699559,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Shire of Carnarvon",
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

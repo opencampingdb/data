@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.107915,
+        "lon": 151.552705,
+        "osm_node": 6941617785,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.108024,
+        "lon": 151.55306,
+        "osm_node": 6941617793,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -3,6 +3,7 @@
     "fee": "2024-01-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.257041,
+        "lon": 141.703507,
+        "osm_node": 2034238695,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Glenelg",
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

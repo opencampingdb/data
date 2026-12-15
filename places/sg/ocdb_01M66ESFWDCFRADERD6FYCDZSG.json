@@ -5,6 +5,7 @@
   "fact_sources": {
     "bbq": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "hot_water": "osm",
     "lga": "osm",
@@ -23,6 +24,26 @@
   "facts": {
     "bbq": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -36.26075,
+        "lon": 143.194554,
+        "osm_node": 1242918760,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.260349,
+        "lon": 143.196048,
+        "osm_node": 1242918875,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.260846,
+        "lon": 143.194197,
+        "osm_node": 3401296140,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/943847305705538",
     "hot_water": true,
     "lga": {
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

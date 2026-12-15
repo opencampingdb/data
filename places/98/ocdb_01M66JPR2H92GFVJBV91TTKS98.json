@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -15,6 +16,22 @@
       "housenumber": "25",
       "street": "Parkes Place West"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -35.296778,
+        "lon": 149.13001,
+        "osm_node": 7147596069,
+        "source": "entrance"
+      },
+      {
+        "entrance": "shop",
+        "lat": -35.29646,
+        "lon": 149.129969,
+        "osm_node": 10573941330,
+        "source": "entrance"
+      }
+    ],
     "locality": {
       "distance_m": 2200,
       "name": "South Canberra",
@@ -58,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

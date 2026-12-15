@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.328553,
+        "lon": 144.978143,
+        "osm_node": 12405686904,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.328487,
+        "lon": 144.977585,
+        "osm_node": 12405686909,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

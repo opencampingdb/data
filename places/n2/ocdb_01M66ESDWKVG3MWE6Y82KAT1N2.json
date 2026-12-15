@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -13,6 +14,14 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -35.067743,
+        "lon": 149.373794,
+        "osm_node": 82492765,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Queanbeyan-Palerang Regional Council",
       "osm_id": 6137309
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Deception Bay Road",
       "suburb": "Deception Bay"
     },
+    "entrances": [
+      {
+        "lat": -27.199429,
+        "lon": 153.032465,
+        "osm_node": 613393421,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.199057,
+        "lon": 153.03206,
+        "osm_node": 613393431,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

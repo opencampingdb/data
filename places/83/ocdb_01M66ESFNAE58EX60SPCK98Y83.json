@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -16,6 +17,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -35.23722,
+        "lon": 136.838058,
+        "osm_node": 1105804267,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.236949,
+        "lon": 136.840621,
+        "osm_node": 1105804325,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/813567862177213",
     "fee": true,
     "lga": {
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -20,6 +21,14 @@
   "facts": {
     "caravans": true,
     "charge": "Free/Donation at visitor centre",
+    "entrances": [
+      {
+        "lat": -26.798174,
+        "lon": 150.576842,
+        "osm_node": 2094595975,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "lga": {
@@ -75,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,10 +1,27 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.433487,
+        "lon": 149.568961,
+        "osm_node": 6574665274,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.433484,
+        "lon": 149.568892,
+        "osm_node": 6574665275,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "lga": {
       "name": "Bathurst Regional Council",
@@ -33,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

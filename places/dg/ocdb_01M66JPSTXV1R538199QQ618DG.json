@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "King Street",
       "suburb": "Port Lincoln"
     },
+    "entrances": [
+      {
+        "lat": -34.723009,
+        "lon": 135.866995,
+        "osm_node": 4522282628,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.723388,
+        "lon": 135.866725,
+        "osm_node": 13685995530,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -62,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

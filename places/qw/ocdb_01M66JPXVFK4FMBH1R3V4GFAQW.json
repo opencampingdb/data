@@ -1,9 +1,30 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.400666,
+        "lon": 115.712924,
+        "osm_node": 212815645,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.399465,
+        "lon": 115.712924,
+        "osm_node": 9903004249,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.397894,
+        "lon": 115.712923,
+        "osm_node": 9942001672,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Dardanup",
       "osm_id": 11688826
@@ -31,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

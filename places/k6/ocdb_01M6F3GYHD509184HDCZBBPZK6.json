@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,15 @@
       "housenumber": "10",
       "street": "High Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.486448,
+        "lon": 152.99251,
+        "osm_node": 12088023551,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/158538560840330",
     "lga": {
       "name": "City of Brisbane",
@@ -72,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

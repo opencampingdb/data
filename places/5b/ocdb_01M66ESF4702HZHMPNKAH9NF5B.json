@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
@@ -12,6 +13,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -18.69115,
+        "lon": 138.531604,
+        "osm_node": 3456938749,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/244846892211502",
     "fuel": true,
     "lga": {
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

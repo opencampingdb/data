@@ -3,6 +3,7 @@
     "bins": "osm",
     "charge": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -18,6 +19,14 @@
     "bins": true,
     "charge": "Pay at Longreach Shire Isisford ofice M-F or Whitman's Cafe S-S",
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -24.258514,
+        "lon": 144.446245,
+        "osm_node": 2273238494,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

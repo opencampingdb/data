@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -13,6 +14,29 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -35.725963,
+        "lon": 147.313999,
+        "osm_node": 13470077319,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.725921,
+        "lon": 147.313915,
+        "osm_node": 13470077320,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.7259,
+        "lon": 147.313989,
+        "osm_node": 13470077327,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "hot_water": false,
@@ -56,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

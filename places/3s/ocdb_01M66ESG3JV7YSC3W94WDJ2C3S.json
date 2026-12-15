@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "cabins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -13,6 +14,20 @@
   },
   "facts": {
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -33.658345,
+        "lon": 115.236802,
+        "osm_node": 11696260627,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.658511,
+        "lon": 115.237932,
+        "osm_node": 11696260644,
+        "source": "road_join"
+      }
+    ],
     "entry": "private",
     "fee": true,
     "lga": {
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

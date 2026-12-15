@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Belconnen"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.253099,
+        "lon": 149.072861,
+        "osm_node": 9748315088,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.253353,
+        "lon": 149.07344,
+        "osm_node": 9748315096,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/283472212183346",
     "fuels": [
       "e10",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

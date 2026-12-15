@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,15 @@
     "opening_hours": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -43.161595,
+        "lon": 147.076693,
+        "osm_node": 14346352955,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Huon Valley",
       "osm_id": 10627315
@@ -42,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

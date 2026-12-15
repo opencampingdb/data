@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.091863,
+        "lon": 148.671427,
+        "osm_node": 606290286,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Yass Valley Council",
       "osm_id": 6247446
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

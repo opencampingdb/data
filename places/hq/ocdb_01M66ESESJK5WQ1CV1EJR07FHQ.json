@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "91",
       "street": "Esplanade"
     },
+    "entrances": [
+      {
+        "lat": -34.624786,
+        "lon": 135.474316,
+        "osm_node": 811463000,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.623207,
+        "lon": 135.472776,
+        "osm_node": 3421140482,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Lower Eyre Peninsula",
       "osm_id": 9110112
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

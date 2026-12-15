@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,56 @@
       "state": "NSW",
       "street": "Howick Street"
     },
+    "entrances": [
+      {
+        "lat": -33.406839,
+        "lon": 149.573312,
+        "osm_node": 330193957,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.4052,
+        "lon": 149.571774,
+        "osm_node": 340186194,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.407124,
+        "lon": 149.572886,
+        "osm_node": 340188328,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.406984,
+        "lon": 149.571435,
+        "osm_node": 340367869,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.407294,
+        "lon": 149.57174,
+        "osm_node": 2391677267,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.405301,
+        "lon": 149.571627,
+        "osm_node": 3122478624,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.40569,
+        "lon": 149.571055,
+        "osm_node": 3122480134,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.406725,
+        "lon": 149.571188,
+        "osm_node": 3122480186,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -47,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

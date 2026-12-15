@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,36 @@
       "street": "Winthrop Avenue",
       "suburb": "Nedlands"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.969619,
+        "lon": 115.816644,
+        "osm_node": 7196685505,
+        "source": "entrance"
+      },
+      {
+        "entrance": "service",
+        "lat": -31.969211,
+        "lon": 115.817575,
+        "osm_node": 8292011409,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.968307,
+        "lon": 115.81727,
+        "osm_node": 8292011410,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.970422,
+        "lon": 115.816846,
+        "osm_node": 13028056871,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/656183444533078",
     "lga": {
       "name": "City of Perth",
@@ -65,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

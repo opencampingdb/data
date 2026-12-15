@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "street": "Calder Highway",
       "suburb": "Inglewood"
     },
+    "entrances": [
+      {
+        "lat": -36.565564,
+        "lon": 143.863721,
+        "osm_node": 2390343196,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.565656,
+        "lon": 143.861349,
+        "osm_node": 2390343199,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Loddon",
       "osm_id": 3344106
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

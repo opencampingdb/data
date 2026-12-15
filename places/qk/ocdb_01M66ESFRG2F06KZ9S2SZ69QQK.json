@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.289246,
+        "lon": 138.241674,
+        "osm_node": 6639899541,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.29228,
+        "lon": 138.242253,
+        "osm_node": 6639899556,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wakefield Regional Council",
       "osm_id": 9108133
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

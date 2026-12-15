@@ -1,11 +1,38 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.946404,
+        "lon": 141.455866,
+        "osm_node": 6283702906,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.948939,
+        "lon": 141.454207,
+        "osm_node": 6283702919,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.946788,
+        "lon": 141.453422,
+        "osm_node": 6308064858,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.946015,
+        "lon": 141.454748,
+        "osm_node": 6308064895,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Broken Hill City Council",
       "osm_id": 5892296
@@ -38,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

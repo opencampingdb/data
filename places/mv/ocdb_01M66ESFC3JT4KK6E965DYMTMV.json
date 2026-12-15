@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fee": "community_report",
     "fuel": "osm",
     "lga": "osm",
@@ -23,6 +24,20 @@
       "street": "Murray River Caravan Park",
       "suburb": "Boundary Bend"
     },
+    "entrances": [
+      {
+        "lat": -34.715089,
+        "lon": 143.148289,
+        "osm_node": 5209454222,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.715038,
+        "lon": 143.147105,
+        "osm_node": 9796111445,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "fuel": true,
     "lga": {
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

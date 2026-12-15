@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -38.529979,
+        "lon": 143.980993,
+        "osm_node": 832508769,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.531777,
+        "lon": 143.979351,
+        "osm_node": 832509637,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Surf Coast Shire",
       "osm_id": 3290432
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

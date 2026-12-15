@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "bbq": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -30,6 +31,20 @@
       "suburb": "Huskisson"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -35.045726,
+        "lon": 150.675566,
+        "osm_node": 36419781,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.047918,
+        "lon": 150.675118,
+        "osm_node": 36419818,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/686049551428361",
     "lga": {
       "name": "Shoalhaven City Council",
@@ -81,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

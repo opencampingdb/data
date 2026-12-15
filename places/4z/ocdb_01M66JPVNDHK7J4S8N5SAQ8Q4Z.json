@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Fernvale"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.452044,
+        "lon": 152.649191,
+        "osm_node": 540137215,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.451745,
+        "lon": 152.648941,
+        "osm_node": 5662974905,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

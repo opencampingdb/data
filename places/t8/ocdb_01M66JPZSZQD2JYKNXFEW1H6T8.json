@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "63-67",
       "street": "McKenzie Street"
     },
+    "entrances": [
+      {
+        "lat": -38.602137,
+        "lon": 145.593021,
+        "osm_node": 10594049279,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.602527,
+        "lon": 145.59267,
+        "osm_node": 13394190546,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

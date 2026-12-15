@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.411895,
+        "lon": 115.989679,
+        "osm_node": 9920200314,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.413325,
+        "lon": 115.989042,
+        "osm_node": 9920255018,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Serpentine-Jarrahdale",
       "osm_id": 11689420
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Dunne Street"
     },
     "email": "aonefuels@gmail.com",
+    "entrances": [
+      {
+        "lat": -37.713459,
+        "lon": 145.03416,
+        "osm_node": 14279293076,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.713443,
+        "lon": 145.033915,
+        "osm_node": 14279293081,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

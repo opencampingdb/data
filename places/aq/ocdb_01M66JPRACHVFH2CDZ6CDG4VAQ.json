@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,29 @@
       "street": "St Georges Terrace",
       "suburb": "Perth"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.956923,
+        "lon": 115.86167,
+        "osm_node": 10778955785,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.957151,
+        "lon": 115.861764,
+        "osm_node": 10778955786,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.956795,
+        "lon": 115.861343,
+        "osm_node": 10778955811,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Perth",
       "osm_id": 11343564
@@ -52,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

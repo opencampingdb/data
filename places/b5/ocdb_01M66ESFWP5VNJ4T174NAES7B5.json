@@ -5,6 +5,7 @@
   "fact_sources": {
     "bbq": "osm",
     "dump_station": "contributed",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
   "facts": {
     "bbq": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -23.466302,
+        "lon": 147.719787,
+        "osm_node": 9943959058,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Central Highlands Regional",
@@ -55,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -27,6 +28,29 @@
       "street": "George St",
       "suburb": "The Rocks"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.85965,
+        "lon": 151.209362,
+        "osm_node": 11369749593,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.860091,
+        "lon": 151.209112,
+        "osm_node": 11369749591,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.859617,
+        "lon": 151.208836,
+        "osm_node": 12081873625,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/42320265665",
     "fee": true,
     "lga": {
@@ -77,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

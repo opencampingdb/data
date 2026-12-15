@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -22,6 +23,15 @@
       "street": "Smith Street",
       "suburb": "Cleveland"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.534454,
+        "lon": 153.259978,
+        "osm_node": 12469929365,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/1390581474497552",
     "fee": true,
     "lga": {
@@ -76,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

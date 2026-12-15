@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,29 @@
       "street": "Boundary Road",
       "suburb": "Archerfield"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.56516,
+        "lon": 152.998621,
+        "osm_node": 10699323985,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.565268,
+        "lon": 152.997663,
+        "osm_node": 10699323986,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.566495,
+        "lon": 152.997429,
+        "osm_node": 10699323989,
+        "source": "entrance"
+      }
+    ],
     "fuels": [
       "e10",
       "unleaded_95",
@@ -61,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

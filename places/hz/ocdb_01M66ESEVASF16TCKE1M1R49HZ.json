@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -27,6 +28,14 @@
       "suburb": "Emu Plains"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -33.743685,
+        "lon": 150.677083,
+        "osm_node": 1871307702,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Penrith City Council",
@@ -70,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.819067,
+        "lon": 151.698192,
+        "osm_node": 4143574607,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.81919,
+        "lon": 151.698279,
+        "osm_node": 4143574622,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Port Stephens Council",
       "osm_id": 6185732
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

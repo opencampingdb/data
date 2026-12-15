@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -43.548796,
+        "lon": 146.887221,
+        "osm_node": 253879465,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.548471,
+        "lon": 146.887498,
+        "osm_node": 13680887515,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Huon Valley",
       "osm_id": 10627315
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

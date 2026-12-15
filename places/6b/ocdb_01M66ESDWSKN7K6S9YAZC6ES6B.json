@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
   "facts": {
     "bbq": false,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -35.142803,
+        "lon": 149.334418,
+        "osm_node": 1701049490,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.143665,
+        "lon": 149.333861,
+        "osm_node": 1701049549,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Yass Valley Council",
       "osm_id": 6247446
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

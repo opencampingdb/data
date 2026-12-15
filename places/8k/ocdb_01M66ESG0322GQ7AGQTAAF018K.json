@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -26,6 +27,20 @@
       "suburb": "Etty Bay"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -17.557615,
+        "lon": 146.089817,
+        "osm_node": 315627034,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.557711,
+        "lon": 146.089828,
+        "osm_node": 13725100670,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/915005075205410",
     "lga": {
       "name": "Cassowary Coast Regional",
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

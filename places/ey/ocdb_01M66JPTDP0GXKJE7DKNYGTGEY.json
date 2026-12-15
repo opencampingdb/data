@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.429301,
+        "lon": 143.380925,
+        "osm_node": 2083938133,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.429538,
+        "lon": 143.380786,
+        "osm_node": 9528418652,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.42948,
+        "lon": 143.380159,
+        "osm_node": 9528418653,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Pyrenees",
       "osm_id": 3291903
@@ -42,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

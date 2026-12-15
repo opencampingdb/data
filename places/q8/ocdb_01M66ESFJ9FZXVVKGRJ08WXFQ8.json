@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
       "street": "Durras Road"
     },
     "caravans": false,
+    "entrances": [
+      {
+        "lat": -35.6376,
+        "lon": 150.301613,
+        "osm_node": 10312084795,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -63,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

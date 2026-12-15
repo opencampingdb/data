@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "street": "Progress Drive",
       "suburb": "Nightcliff"
     },
+    "entrances": [
+      {
+        "lat": -12.388351,
+        "lon": 130.852246,
+        "osm_node": 13358569929,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.388425,
+        "lon": 130.852251,
+        "osm_node": 13584031484,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Darwin",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

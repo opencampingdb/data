@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -8,6 +9,15 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -32.763481,
+        "lon": 116.929283,
+        "osm_node": 2545540068,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Williams",
       "osm_id": 11690476
@@ -43,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

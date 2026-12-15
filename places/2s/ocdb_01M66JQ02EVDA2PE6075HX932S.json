@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "suburb": "Glen Forrest",
       "unit": "1"
     },
+    "entrances": [
+      {
+        "lat": -31.903342,
+        "lon": 116.104301,
+        "osm_node": 13158993251,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.903055,
+        "lon": 116.105052,
+        "osm_node": 13922495335,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91"
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

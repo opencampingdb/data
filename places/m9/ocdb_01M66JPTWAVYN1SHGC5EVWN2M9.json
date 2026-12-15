@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "suburb": "Wynnum West"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.459224,
+        "lon": 153.151611,
+        "osm_node": 8109663480,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.45943,
+        "lon": 153.150929,
+        "osm_node": 8109663482,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.459161,
+        "lon": 153.151317,
+        "osm_node": 8109663483,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

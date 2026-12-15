@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "1007 Western Highway",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.762013,
+        "lon": 144.753131,
+        "osm_node": 981953074,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.761721,
+        "lon": 144.752486,
+        "osm_node": 3373045291,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2515271792031902",
     "lga": {
       "name": "City of Melton",
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

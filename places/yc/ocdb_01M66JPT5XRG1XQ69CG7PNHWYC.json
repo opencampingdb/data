@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Manchester Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.786897,
+        "lon": 145.310738,
+        "osm_node": 3833802533,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.787174,
+        "lon": 145.310682,
+        "osm_node": 3833802542,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-25T02:08:07Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

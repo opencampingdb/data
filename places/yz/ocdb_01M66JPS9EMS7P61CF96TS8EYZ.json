@@ -3,6 +3,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -21,6 +22,20 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -34.851241,
+        "lon": 138.525481,
+        "osm_node": 1950588171,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.851548,
+        "lon": 138.525023,
+        "osm_node": 1950588194,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Adelaide Enfield",
       "osm_id": 9108064
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

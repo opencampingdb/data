@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Dandenong Road",
       "suburb": "Oakleigh"
     },
+    "entrances": [
+      {
+        "lat": -37.893329,
+        "lon": 145.09013,
+        "osm_node": 838187423,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.893259,
+        "lon": 145.089657,
+        "osm_node": 838187870,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/215589282517541",
     "lga": {
       "name": "City of Monash",
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -14,6 +15,20 @@
       "street": "Union Lane",
       "suburb": "Bylands"
     },
+    "entrances": [
+      {
+        "lat": -37.353977,
+        "lon": 144.965745,
+        "osm_node": 1676776325,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.354046,
+        "lon": 144.966319,
+        "osm_node": 1676776492,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mitchell",
       "osm_id": 3327815
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

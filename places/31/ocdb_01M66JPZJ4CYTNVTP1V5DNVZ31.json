@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Falcon Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.828496,
+        "lon": 151.20617,
+        "osm_node": 13613570958,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.828466,
+        "lon": 151.20595,
+        "osm_node": 13613570961,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.828759,
+        "lon": 151.206337,
+        "osm_node": 13613570962,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

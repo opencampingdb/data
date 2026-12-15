@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "street": "Horace St",
       "suburb": "Sea Lake"
     },
+    "entrances": [
+      {
+        "lat": -35.496526,
+        "lon": 142.848012,
+        "osm_node": 4520485759,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.497247,
+        "lon": 142.848405,
+        "osm_node": 4520485775,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.496842,
+        "lon": 142.847459,
+        "osm_node": 6832772326,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

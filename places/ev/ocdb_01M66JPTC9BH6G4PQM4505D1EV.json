@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -19,6 +20,20 @@
       "postcode": "2731",
       "street": "Meninya Street"
     },
+    "entrances": [
+      {
+        "lat": -36.111405,
+        "lon": 144.755068,
+        "osm_node": 3959036559,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.111244,
+        "lon": 144.754532,
+        "osm_node": 3959036590,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Murray River Council",
       "osm_id": 6134295
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

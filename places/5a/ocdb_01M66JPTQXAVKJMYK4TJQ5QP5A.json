@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.953806,
+        "lon": 145.020946,
+        "osm_node": 6120735064,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.953839,
+        "lon": 145.02123,
+        "osm_node": 6120735078,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.953566,
+        "lon": 145.020741,
+        "osm_node": 6131712905,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Bayside",
@@ -49,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

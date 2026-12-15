@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Robert Street",
       "suburb": "Whitemark"
     },
+    "entrances": [
+      {
+        "lat": -40.12001,
+        "lon": 148.01575,
+        "osm_node": 566510207,
+        "source": "road_join"
+      },
+      {
+        "lat": -40.120207,
+        "lon": 148.015399,
+        "osm_node": 3987808207,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95"
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

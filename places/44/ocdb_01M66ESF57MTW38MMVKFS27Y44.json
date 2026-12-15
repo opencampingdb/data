@@ -3,6 +3,7 @@
     "address": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -24,6 +25,32 @@
     },
     "bins": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -23.142236,
+        "lon": 113.772392,
+        "osm_node": 321972150,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.142415,
+        "lon": 113.771896,
+        "osm_node": 3353458416,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.142066,
+        "lon": 113.772858,
+        "osm_node": 3353639046,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.141836,
+        "lon": 113.773497,
+        "osm_node": 10046456609,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Carnarvon",
       "osm_id": 11689991
@@ -68,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -34.770241,
+        "lon": 149.694722,
+        "osm_node": 1394258259,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.770174,
+        "lon": 149.694673,
+        "osm_node": 5515905424,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Goulburn Mulwaree Council",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

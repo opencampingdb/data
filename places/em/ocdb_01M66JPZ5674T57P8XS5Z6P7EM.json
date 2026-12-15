@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,14 @@
       "housenumber": "107-109",
       "street": "Womma Road"
     },
+    "entrances": [
+      {
+        "lat": -34.697861,
+        "lon": 138.656809,
+        "osm_node": 13114495878,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Playford",
       "osm_id": 9108093
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "street": "Pound Road",
       "suburb": "Clyde North"
     },
+    "entrances": [
+      {
+        "lat": -38.07611,
+        "lon": 145.335273,
+        "osm_node": 5575989203,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.076351,
+        "lon": 145.33523,
+        "osm_node": 6206894863,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.077136,
+        "lon": 145.33507,
+        "osm_node": 6207063257,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

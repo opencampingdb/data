@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.259116,
+        "lon": 149.114117,
+        "osm_node": 6622993389,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.258426,
+        "lon": 149.113262,
+        "osm_node": 7314269509,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Orange City Council",
       "osm_id": 6427044
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -28,6 +29,26 @@
       "suburb": "Dorset"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -40.875785,
+        "lon": 147.772217,
+        "osm_node": 1568914558,
+        "source": "road_join"
+      },
+      {
+        "lat": -40.875867,
+        "lon": 147.771909,
+        "osm_node": 13197816947,
+        "source": "road_join"
+      },
+      {
+        "lat": -40.875786,
+        "lon": 147.772804,
+        "osm_node": 13197816993,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/283175008523226",
     "fee": true,
     "lga": {
@@ -76,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

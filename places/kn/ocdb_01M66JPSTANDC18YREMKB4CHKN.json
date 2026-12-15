@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "1152-1154",
       "street": "Centre Road"
     },
+    "entrances": [
+      {
+        "lat": -37.926533,
+        "lon": 145.100662,
+        "osm_node": 3270416973,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.926329,
+        "lon": 145.101072,
+        "osm_node": 3270416977,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

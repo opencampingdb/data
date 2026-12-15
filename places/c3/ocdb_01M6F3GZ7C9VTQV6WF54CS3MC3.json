@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,22 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "restaurant",
+        "lat": -41.160072,
+        "lon": 146.541782,
+        "osm_node": 13240199449,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -41.160296,
+        "lon": 146.541766,
+        "osm_node": 13240199450,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Latrobe",
       "osm_id": 10586170
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

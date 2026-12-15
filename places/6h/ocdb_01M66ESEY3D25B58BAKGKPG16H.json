@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,20 @@
   "facts": {
     "bbq": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -36.498351,
+        "lon": 146.108526,
+        "osm_node": 325582550,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.498567,
+        "lon": 146.106563,
+        "osm_node": 325582551,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Rural City of Benalla",
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

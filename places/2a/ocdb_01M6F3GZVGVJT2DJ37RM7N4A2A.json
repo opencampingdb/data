@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.846284,
+        "lon": 152.996213,
+        "osm_node": 11555381134,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Kempsey Shire Council",
       "osm_id": 6178731
@@ -39,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

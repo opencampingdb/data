@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,15 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "service",
+        "lat": -32.038103,
+        "lon": 115.967269,
+        "osm_node": 12124196733,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "lga": {
       "name": "City of Gosnells",
@@ -48,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

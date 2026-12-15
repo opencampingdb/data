@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -32.702936,
+        "lon": 137.942285,
+        "osm_node": 9719475960,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.704619,
+        "lon": 137.942138,
+        "osm_node": 9719475965,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Port Augusta City Council",
       "osm_id": 6805282
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

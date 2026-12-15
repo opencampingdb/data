@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.879069,
+        "lon": 152.328254,
+        "osm_node": 1852302360,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.878894,
+        "lon": 152.328413,
+        "osm_node": 3619896945,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bundaberg Region",
       "osm_id": 5656285
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

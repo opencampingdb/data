@@ -1,10 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -35.842729,
+        "lon": 138.132326,
+        "osm_node": 12993813886,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Kangaroo Island Council",
       "osm_id": 6671370
@@ -37,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

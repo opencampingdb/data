@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -13,6 +14,20 @@
       "postcode": "2899",
       "street": "Taylors Road"
     },
+    "entrances": [
+      {
+        "lat": -29.0412,
+        "lon": 167.956006,
+        "osm_node": 289290816,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.040818,
+        "lon": 167.956118,
+        "osm_node": 6385474212,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 1350,
       "name": "Burnt Pine",
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

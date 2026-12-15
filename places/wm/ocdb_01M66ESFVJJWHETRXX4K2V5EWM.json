@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "cabins": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
   },
   "facts": {
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -33.917667,
+        "lon": 136.573361,
+        "osm_node": 1163268718,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/198487870688780",
     "lga": {
       "name": "The District Council of Cleve",
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

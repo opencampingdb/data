@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,15 @@
       "housenumber": "50",
       "street": "Church Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.452071,
+        "lon": 145.241082,
+        "osm_node": 10744974703,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -56,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

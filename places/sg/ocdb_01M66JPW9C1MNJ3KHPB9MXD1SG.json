@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "suburb": "Riverview"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.589943,
+        "lon": 152.829621,
+        "osm_node": 6936215385,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.590057,
+        "lon": 152.830211,
+        "osm_node": 8760854843,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

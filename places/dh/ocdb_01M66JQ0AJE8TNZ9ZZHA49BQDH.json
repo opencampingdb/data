@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,32 @@
       "housenumber": "740",
       "street": "Rode Road"
     },
+    "entrances": [
+      {
+        "lat": -27.391844,
+        "lon": 153.011347,
+        "osm_node": 9309334630,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.391552,
+        "lon": 153.011405,
+        "osm_node": 9309334631,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.391386,
+        "lon": 153.011645,
+        "osm_node": 9309334634,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.391353,
+        "lon": 153.011896,
+        "osm_node": 12328149976,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

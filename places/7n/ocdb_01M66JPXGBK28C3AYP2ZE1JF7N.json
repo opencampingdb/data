@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "44-48",
       "street": "Sole Street"
     },
+    "entrances": [
+      {
+        "lat": -30.211972,
+        "lon": 151.679116,
+        "osm_node": 1146882926,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.213168,
+        "lon": 151.678319,
+        "osm_node": 12070738825,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.212448,
+        "lon": 151.678452,
+        "osm_node": 12070738833,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Armidale Regional Council",
       "osm_id": 6165969
@@ -45,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -33.146244,
+        "lon": 149.457271,
+        "osm_node": 364945341,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.146373,
+        "lon": 149.456796,
+        "osm_node": 364946256,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

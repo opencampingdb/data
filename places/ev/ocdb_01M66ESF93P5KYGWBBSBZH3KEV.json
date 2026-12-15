@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,20 @@
       "street": "Church St",
       "suburb": "Rochester"
     },
+    "entrances": [
+      {
+        "lat": -36.361353,
+        "lon": 144.705301,
+        "osm_node": 4008289539,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.360395,
+        "lon": 144.704741,
+        "osm_node": 4008289548,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2762477867311156",
     "lga": {
       "name": "Shire of Campaspe",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

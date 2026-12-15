@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Nepean Highway",
       "suburb": "Mornington"
     },
+    "entrances": [
+      {
+        "lat": -38.226805,
+        "lon": 145.048489,
+        "osm_node": 2172665564,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.227058,
+        "lon": 145.048144,
+        "osm_node": 2172665572,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.227047,
+        "lon": 145.048876,
+        "osm_node": 9984802871,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -62,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

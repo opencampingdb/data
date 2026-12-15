@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.78222,
+        "lon": 145.499468,
+        "osm_node": 3013888081,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.780188,
+        "lon": 145.502524,
+        "osm_node": 3423256447,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Strathbogie",
       "osm_id": 3345839
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

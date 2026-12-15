@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Wynnum Road",
       "suburb": "Cannon Hill"
     },
+    "entrances": [
+      {
+        "lat": -27.46945,
+        "lon": 153.095556,
+        "osm_node": 7240932362,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.46992,
+        "lon": 153.096229,
+        "osm_node": 7385527280,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.469511,
+        "lon": 153.095906,
+        "osm_node": 7385527281,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/501570893594920",
     "lga": {
       "name": "City of Brisbane",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

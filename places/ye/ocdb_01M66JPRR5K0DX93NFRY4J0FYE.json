@@ -1,11 +1,21 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "opening_hours": "osm",
     "protected_area": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -22.480435,
+        "lon": 118.462367,
+        "osm_node": 580020716,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Ashburton",
       "osm_id": 11690012
@@ -34,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

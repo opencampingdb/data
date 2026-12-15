@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Hopkins Street",
       "suburb": "Lancelin"
     },
+    "entrances": [
+      {
+        "lat": -31.024362,
+        "lon": 115.330606,
+        "osm_node": 2509016430,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.024124,
+        "lon": 115.329758,
+        "osm_node": 14098588944,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/109767706361771",
     "lga": {
       "name": "Shire of Gingin",
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

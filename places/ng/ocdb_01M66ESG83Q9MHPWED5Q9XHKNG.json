@@ -1,12 +1,21 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.422059,
+        "lon": 117.899572,
+        "osm_node": 354536104,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cue",
       "osm_id": 11690055
@@ -38,5 +47,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

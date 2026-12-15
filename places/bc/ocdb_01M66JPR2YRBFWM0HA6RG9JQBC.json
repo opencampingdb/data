@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.765678,
+        "lon": 144.982404,
+        "osm_node": 30238837,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.766433,
+        "lon": 144.98311,
+        "osm_node": 244660309,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Merri-bek",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

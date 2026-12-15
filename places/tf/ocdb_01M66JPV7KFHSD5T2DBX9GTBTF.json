@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.390364,
+        "lon": 116.404612,
+        "osm_node": 5117392980,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.390647,
+        "lon": 116.404543,
+        "osm_node": 5117392981,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Manjimup",
       "osm_id": 11690439
@@ -37,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

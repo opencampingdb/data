@@ -5,6 +5,7 @@
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.841013,
+        "lon": 153.439215,
+        "osm_node": 11365478987,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.840806,
+        "lon": 153.438963,
+        "osm_node": 11365478990,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Ballina Shire Council",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

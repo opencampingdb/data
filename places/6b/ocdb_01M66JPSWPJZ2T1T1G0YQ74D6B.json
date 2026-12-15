@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Canada Street",
       "suburb": "Lake Cargelligo"
     },
+    "entrances": [
+      {
+        "lat": -33.293132,
+        "lon": 146.372869,
+        "osm_node": 13679783176,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.292905,
+        "lon": 146.372822,
+        "osm_node": 13679783179,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "suburb": "Cambridge"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -42.832699,
+        "lon": 147.491791,
+        "osm_node": 2086066743,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.833231,
+        "lon": 147.491096,
+        "osm_node": 12213888357,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2063352757319141",
     "lga": {
       "name": "City of Clarence",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.730916,
+        "lon": 151.157461,
+        "osm_node": 2294596350,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.731085,
+        "lon": 151.157208,
+        "osm_node": 2294596353,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Ku-ring-gai Council",
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

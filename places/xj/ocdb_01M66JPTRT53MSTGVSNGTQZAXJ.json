@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "street": "Tasman Highway",
       "suburb": "Triabunna"
     },
+    "entrances": [
+      {
+        "lat": -42.501702,
+        "lon": 147.914682,
+        "osm_node": 4491433653,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.501754,
+        "lon": 147.914262,
+        "osm_node": 4491433656,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Glamorgan-Spring Bay",
       "osm_id": 10621831
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

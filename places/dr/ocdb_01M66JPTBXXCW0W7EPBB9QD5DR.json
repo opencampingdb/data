@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -24,6 +25,26 @@
       "suburb": "Spotswood"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.827424,
+        "lon": 144.881175,
+        "osm_node": 681295753,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.827841,
+        "lon": 144.881215,
+        "osm_node": 681295773,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.827267,
+        "lon": 144.881427,
+        "osm_node": 681295775,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hobsons Bay",
       "osm_id": 2432415
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

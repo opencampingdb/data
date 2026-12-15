@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
       "street": "Andy Poole Drive"
     },
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -36.728278,
+        "lon": 149.982633,
+        "osm_node": 1451209023,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

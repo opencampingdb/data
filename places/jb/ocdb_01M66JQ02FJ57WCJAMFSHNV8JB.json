@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -23,6 +24,20 @@
       "suburb": "Melbourne"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.763796,
+        "lon": 145.169677,
+        "osm_node": 4688109033,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.763752,
+        "lon": 145.169316,
+        "osm_node": 4688109034,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/305070153662928",
     "fuels": [
       "diesel",
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

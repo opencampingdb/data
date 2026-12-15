@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "street": "Main South Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.024934,
+        "lon": 138.56088,
+        "osm_node": 9791600711,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.025225,
+        "lon": 138.560493,
+        "osm_node": 9791600714,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "fuels": [
       "unleaded_91",
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

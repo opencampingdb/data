@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,15 @@
       "street": "Sturt Street",
       "suburb": "Southbank"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -37.826774,
+        "lon": 144.966542,
+        "osm_node": 10177606930,
+        "source": "entrance"
+      }
+    ],
     "fee": "donation",
     "lga": {
       "name": "City of Melbourne",
@@ -61,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

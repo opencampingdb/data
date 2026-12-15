@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "brand": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -20,6 +21,20 @@
       "suburb": "Mildura"
     },
     "brand": "big4",
+    "entrances": [
+      {
+        "lat": -34.175802,
+        "lon": 142.12442,
+        "osm_node": 2389283985,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.175465,
+        "lon": 142.124831,
+        "osm_node": 9840564813,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

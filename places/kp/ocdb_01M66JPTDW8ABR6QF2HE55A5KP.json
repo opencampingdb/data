@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "street": "Glen Huntly Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.887364,
+        "lon": 145.028869,
+        "osm_node": 13327875475,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.887595,
+        "lon": 145.028825,
+        "osm_node": 13327875478,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.887794,
+        "lon": 145.029037,
+        "osm_node": 13327875481,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.887824,
+        "lon": 145.029265,
+        "osm_node": 13327875486,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

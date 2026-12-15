@@ -7,6 +7,7 @@
     "cabins": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -33,6 +34,26 @@
     "cabins": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -28.542893,
+        "lon": 153.549497,
+        "osm_node": 21679881,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.540808,
+        "lon": 153.552443,
+        "osm_node": 21681189,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.540773,
+        "lon": 153.552166,
+        "osm_node": 4976332138,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -84,5 +105,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

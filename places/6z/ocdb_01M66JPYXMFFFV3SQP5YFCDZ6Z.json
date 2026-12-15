@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.975239,
+        "lon": 145.261263,
+        "osm_node": 3291761768,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.975368,
+        "lon": 145.26235,
+        "osm_node": 3291761770,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

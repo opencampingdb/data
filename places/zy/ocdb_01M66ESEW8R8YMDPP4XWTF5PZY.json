@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "laundry": "osm",
     "lga": "osm",
@@ -23,6 +24,14 @@
       "street": "Hesse Street"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -38.272939,
+        "lon": 144.658068,
+        "osm_node": 1866808663,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "laundry": true,
     "lga": {
@@ -76,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

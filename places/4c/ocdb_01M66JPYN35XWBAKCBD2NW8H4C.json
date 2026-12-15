@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "Mount Glorious Road",
       "suburb": "Samford Village"
     },
+    "entrances": [
+      {
+        "lat": -27.373166,
+        "lon": 152.886614,
+        "osm_node": 1723456363,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.373487,
+        "lon": 152.88607,
+        "osm_node": 7598938234,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

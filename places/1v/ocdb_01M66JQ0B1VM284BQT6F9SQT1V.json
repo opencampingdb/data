@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "9850",
       "street": "Forrest Highway"
     },
+    "entrances": [
+      {
+        "lat": -33.334683,
+        "lon": 115.682518,
+        "osm_node": 14286703680,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.334927,
+        "lon": 115.681683,
+        "osm_node": 14286703687,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,22 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -38.493163,
+        "lon": 144.888745,
+        "osm_node": 12973035840,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.493165,
+        "lon": 144.888818,
+        "osm_node": 12973035842,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shire of Mornington Peninsula",
@@ -47,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

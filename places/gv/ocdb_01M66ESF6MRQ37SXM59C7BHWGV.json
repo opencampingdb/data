@@ -8,6 +8,7 @@
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "hot_water": "osm",
@@ -30,6 +31,26 @@
     "cabins": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -33.978605,
+        "lon": 114.994123,
+        "osm_node": 3908756981,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.979136,
+        "lon": 114.994378,
+        "osm_node": 3908757001,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.97929,
+        "lon": 114.994365,
+        "osm_node": 3908757008,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/486767371335341",
     "fee": true,
     "hot_water": true,
@@ -74,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

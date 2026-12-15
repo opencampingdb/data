@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Cnr Duosa Rd & Langshaw St",
       "suburb": "Altona North"
     },
+    "entrances": [
+      {
+        "lat": -37.827003,
+        "lon": 144.848327,
+        "osm_node": 4824351220,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.826554,
+        "lon": 144.847826,
+        "osm_node": 13616296028,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.826953,
+        "lon": 144.847943,
+        "osm_node": 13616296034,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

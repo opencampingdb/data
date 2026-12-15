@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -18,6 +19,22 @@
       "street": "Barry Marshall Parade",
       "suburb": "Murdoch"
     },
+    "entrances": [
+      {
+        "entrance": "parking",
+        "lat": -32.068849,
+        "lon": 115.846085,
+        "osm_node": 4691663950,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.066912,
+        "lon": 115.846985,
+        "osm_node": 4691758603,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -67,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

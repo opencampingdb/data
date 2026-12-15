@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "housenumber": "469-472",
       "street": "Nepean Highway"
     },
+    "entrances": [
+      {
+        "lat": -38.056368,
+        "lon": 145.117707,
+        "osm_node": 635182174,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.05663,
+        "lon": 145.117791,
+        "osm_node": 635182570,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.056816,
+        "lon": 145.117587,
+        "osm_node": 635182613,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -76,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

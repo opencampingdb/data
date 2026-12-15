@@ -3,6 +3,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,14 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.287014,
+        "lon": 150.948116,
+        "osm_node": 1105596892,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Wollongong City Council",
@@ -75,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

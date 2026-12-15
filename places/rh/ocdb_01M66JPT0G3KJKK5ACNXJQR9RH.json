@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.50193,
+        "lon": 153.011979,
+        "osm_node": 25976206,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.501657,
+        "lon": 153.012286,
+        "osm_node": 11380477092,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Bellingen Shire Council",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

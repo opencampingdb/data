@@ -5,6 +5,7 @@
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.951617,
+        "lon": 115.083106,
+        "osm_node": 2562515676,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/541834779202182",
     "lga": {
       "name": "Shire of Augusta Margaret River",
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

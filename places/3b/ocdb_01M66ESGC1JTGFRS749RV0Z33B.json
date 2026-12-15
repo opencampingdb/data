@@ -4,6 +4,7 @@
     "bins": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,14 @@
     "bins": true,
     "caravans": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.145266,
+        "lon": 142.842777,
+        "osm_node": 811295947,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -56,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

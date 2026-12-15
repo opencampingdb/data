@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "387-427",
       "street": "Wattle Street"
     },
+    "entrances": [
+      {
+        "lat": -33.881419,
+        "lon": 151.197082,
+        "osm_node": 1833228337,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.881184,
+        "lon": 151.196946,
+        "osm_node": 1833228360,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,20 @@
     "bbq": false,
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -37.602127,
+        "lon": 144.275547,
+        "osm_node": 718486324,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.601575,
+        "lon": 144.273481,
+        "osm_node": 718486485,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moorabool",
       "osm_id": 3291957
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

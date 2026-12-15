@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,22 @@
       "street": "Noble Street",
       "suburb": "Newtown"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -38.154235,
+        "lon": 144.350788,
+        "osm_node": 10948873366,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.154437,
+        "lon": 144.350844,
+        "osm_node": 10948873374,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/112161771850099",
     "lga": {
       "name": "City of Greater Geelong",
@@ -69,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

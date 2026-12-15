@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "street": "North West Coastal Highway",
       "suburb": "Wonthella"
     },
+    "entrances": [
+      {
+        "lat": -28.769379,
+        "lon": 114.624637,
+        "osm_node": 6937078373,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.768843,
+        "lon": 114.624651,
+        "osm_node": 6937078380,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Greater Geraldton",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-12T02:19:06Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

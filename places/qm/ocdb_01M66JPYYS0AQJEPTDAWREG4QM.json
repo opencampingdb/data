@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,32 @@
       "street": "Pacific Highway",
       "suburb": "Belmont North"
     },
+    "entrances": [
+      {
+        "lat": -33.02498,
+        "lon": 151.662552,
+        "osm_node": 5591102670,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.024705,
+        "lon": 151.662772,
+        "osm_node": 12953079211,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.024685,
+        "lon": 151.66201,
+        "osm_node": 12953079212,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.024903,
+        "lon": 151.662055,
+        "osm_node": 12953079216,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -52,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

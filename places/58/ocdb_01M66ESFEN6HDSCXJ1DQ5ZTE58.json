@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -16,6 +17,14 @@
   "facts": {
     "bbq": true,
     "charge": "7.50 AUD",
+    "entrances": [
+      {
+        "lat": -18.98,
+        "lon": 146.257109,
+        "osm_node": 885886281,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "lga": {
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

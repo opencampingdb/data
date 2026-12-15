@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -26,6 +27,26 @@
       "street": "Great Western Hwy",
       "suburb": "Wentworth Falls"
     },
+    "entrances": [
+      {
+        "lat": -33.711743,
+        "lon": 150.3604,
+        "osm_node": 400017478,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.711055,
+        "lon": 150.3599,
+        "osm_node": 4004983320,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.711151,
+        "lon": 150.360491,
+        "osm_node": 4004983324,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/347703632402141",
     "fuels": [
       "diesel",
@@ -80,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

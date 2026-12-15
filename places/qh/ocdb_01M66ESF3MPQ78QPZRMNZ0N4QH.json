@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Maclean"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -29.448996,
+        "lon": 153.201327,
+        "osm_node": 1232378496,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.449141,
+        "lon": 153.20117,
+        "osm_node": 3501011167,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/101278775296750",
     "fee": true,
     "lga": {
@@ -74,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "fuels": "osm",
     "lga": "osm",
@@ -16,6 +17,20 @@
       "street": "Johnson Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -32.231606,
+        "lon": 115.848597,
+        "osm_node": 106276881,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.232426,
+        "lon": 115.847668,
+        "osm_node": 278126648,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "fuels": [
       "diesel",
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

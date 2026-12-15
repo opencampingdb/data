@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Warren Road",
       "suburb": "Gilgandra"
     },
+    "entrances": [
+      {
+        "lat": -31.709047,
+        "lon": 148.671943,
+        "osm_node": 11923746188,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.708688,
+        "lon": 148.671209,
+        "osm_node": 11923746191,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/108086100934971",
     "lga": {
       "name": "Gilgandra Shire Council",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

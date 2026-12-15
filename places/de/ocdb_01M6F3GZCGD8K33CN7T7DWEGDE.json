@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,29 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -32.710464,
+        "lon": 151.517562,
+        "osm_node": 9852340292,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -32.7103,
+        "lon": 151.51747,
+        "osm_node": 9852340293,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.710601,
+        "lon": 151.517668,
+        "osm_node": 11455177532,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Maitland City Council",
       "osm_id": 6189782
@@ -42,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

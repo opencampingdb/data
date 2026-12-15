@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "373",
       "street": "Glen Osmond Road"
     },
+    "entrances": [
+      {
+        "lat": -34.960217,
+        "lon": 138.642163,
+        "osm_node": 13945229444,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.960761,
+        "lon": 138.64188,
+        "osm_node": 13945229451,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1798947833693667",
     "lga": {
       "name": "City of Burnside",
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

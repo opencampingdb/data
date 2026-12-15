@@ -5,6 +5,7 @@
   "fact_sources": {
     "bbq": "osm",
     "brand": "osm",
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,14 @@
   "facts": {
     "bbq": true,
     "brand": "big4",
+    "entrances": [
+      {
+        "lat": -29.394916,
+        "lon": 153.311079,
+        "osm_node": 25983363,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Clarence Valley Council",
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

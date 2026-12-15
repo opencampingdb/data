@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Moggill & Cedarleigh Rds",
       "suburb": "Brisbane"
     },
+    "entrances": [
+      {
+        "lat": -27.508051,
+        "lon": 152.946939,
+        "osm_node": 212659605,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.507739,
+        "lon": 152.946849,
+        "osm_node": 5112027476,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.508303,
+        "lon": 152.946585,
+        "osm_node": 5112027478,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/213305429407667",
     "lga": {
       "name": "City of Brisbane",
@@ -59,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

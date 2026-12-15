@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,29 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.027844,
+        "lon": 145.337177,
+        "osm_node": 2104328941,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -38.027836,
+        "lon": 145.337068,
+        "osm_node": 12908518700,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -38.027763,
+        "lon": 145.33709,
+        "osm_node": 12908562078,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -48,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

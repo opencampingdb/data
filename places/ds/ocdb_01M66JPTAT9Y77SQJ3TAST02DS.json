@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.284607,
+        "lon": 145.184488,
+        "osm_node": 1675268967,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.285043,
+        "lon": 145.183577,
+        "osm_node": 2433706415,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.284609,
+        "lon": 145.184189,
+        "osm_node": 2433706418,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -42,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

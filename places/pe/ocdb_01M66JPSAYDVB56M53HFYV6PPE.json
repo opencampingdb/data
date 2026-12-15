@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,26 @@
       "housenumber": "1244",
       "street": "Marmion Avenue"
     },
+    "entrances": [
+      {
+        "lat": -31.742403,
+        "lon": 115.740243,
+        "osm_node": 576983425,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.742056,
+        "lon": 115.740164,
+        "osm_node": 576983470,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.741852,
+        "lon": 115.740413,
+        "osm_node": 2854466015,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

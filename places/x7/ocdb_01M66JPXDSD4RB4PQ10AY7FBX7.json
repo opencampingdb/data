@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,26 @@
       "suburb": "Sandgate"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.320968,
+        "lon": 153.06785,
+        "osm_node": 9269069938,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.321301,
+        "lon": 153.067968,
+        "osm_node": 9269069942,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.321356,
+        "lon": 153.068329,
+        "osm_node": 9269069947,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

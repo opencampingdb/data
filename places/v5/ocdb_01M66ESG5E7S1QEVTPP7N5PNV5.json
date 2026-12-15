@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,43 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "service",
+        "lat": -35.166771,
+        "lon": 149.15802,
+        "osm_node": 12224214981,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.166774,
+        "lon": 149.157989,
+        "osm_node": 12224214982,
+        "source": "entrance"
+      },
+      {
+        "entrance": "service",
+        "lat": -35.166799,
+        "lon": 149.157993,
+        "osm_node": 12224214983,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.166783,
+        "lon": 149.158028,
+        "osm_node": 12224215000,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.166787,
+        "lon": 149.157986,
+        "osm_node": 12224392601,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "locality": {
       "distance_m": 3400,
@@ -40,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

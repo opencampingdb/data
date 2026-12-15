@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -12.373245,
+        "lon": 130.884106,
+        "osm_node": 2471701397,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.373629,
+        "lon": 130.88351,
+        "osm_node": 5405059423,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.373341,
+        "lon": 130.883604,
+        "osm_node": 5405059426,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darwin",
       "osm_id": 5515884
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

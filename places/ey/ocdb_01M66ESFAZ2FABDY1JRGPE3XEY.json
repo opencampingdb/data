@@ -15,6 +15,7 @@
     "caravans": "osm",
     "drinking_water": "community_report",
     "dump_station": "community_report",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -43,6 +44,26 @@
     "caravans": true,
     "drinking_water": false,
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -32.74383,
+        "lon": 151.099937,
+        "osm_node": 2648990030,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.749455,
+        "lon": 151.102398,
+        "osm_node": 2648990061,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.746224,
+        "lon": 151.101061,
+        "osm_node": 10972018205,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/235389603206089",
     "fee": false,
     "lga": {
@@ -89,5 +110,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

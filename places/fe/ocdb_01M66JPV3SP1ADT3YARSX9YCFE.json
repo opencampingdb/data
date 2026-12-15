@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.443448,
+        "lon": 153.157883,
+        "osm_node": 86666599,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.443317,
+        "lon": 153.158156,
+        "osm_node": 6576547519,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.443825,
+        "lon": 153.157719,
+        "osm_node": 6576547522,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

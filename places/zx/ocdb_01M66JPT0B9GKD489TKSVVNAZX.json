@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,44 @@
       "street": "McClelland Drive"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.141491,
+        "lon": 145.176759,
+        "osm_node": 604245562,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.141793,
+        "lon": 145.176681,
+        "osm_node": 604245563,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.141063,
+        "lon": 145.176531,
+        "osm_node": 1353674759,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.141148,
+        "lon": 145.175975,
+        "osm_node": 1353674762,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.142076,
+        "lon": 145.175795,
+        "osm_node": 3344802635,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.141355,
+        "lon": 145.175893,
+        "osm_node": 9234821587,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -56,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
     "phone": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.166505,
+        "lon": 142.050892,
+        "osm_node": 9840597439,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/584257315071099",
     "lga": {
       "name": "Rural City of Mildura",
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

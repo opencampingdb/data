@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.089902,
+        "lon": 144.920872,
+        "osm_node": 2861409938,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moira",
       "osm_id": 3365119
@@ -33,5 +42,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

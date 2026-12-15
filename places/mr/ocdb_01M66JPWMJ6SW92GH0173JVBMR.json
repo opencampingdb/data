@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.486059,
+        "lon": 150.806215,
+        "osm_node": 7797499726,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.48619,
+        "lon": 150.806398,
+        "osm_node": 7797499729,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.485724,
+        "lon": 150.806178,
+        "osm_node": 7797499732,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

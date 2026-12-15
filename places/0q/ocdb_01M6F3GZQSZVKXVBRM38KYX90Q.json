@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -32.296764,
+        "lon": 134.24314,
+        "osm_node": 10222364881,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.295499,
+        "lon": 134.241607,
+        "osm_node": 10222364884,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Ceduna",
       "osm_id": 7106028
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

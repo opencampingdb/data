@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -17,6 +18,38 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -30.032628,
+        "lon": 114.961794,
+        "osm_node": 5428038832,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.034032,
+        "lon": 114.961619,
+        "osm_node": 5843840264,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.032941,
+        "lon": 114.961794,
+        "osm_node": 5843840273,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.031511,
+        "lon": 114.961851,
+        "osm_node": 5843840280,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.031145,
+        "lon": 114.961933,
+        "osm_node": 5843840281,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -65,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

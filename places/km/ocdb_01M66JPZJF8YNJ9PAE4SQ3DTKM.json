@@ -9,6 +9,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Rockingham"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -32.309802,
+        "lon": 115.732164,
+        "osm_node": 12944684702,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.310234,
+        "lon": 115.732173,
+        "osm_node": 12944684708,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2048891352017192",
     "fuel": true,
     "lga": {
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

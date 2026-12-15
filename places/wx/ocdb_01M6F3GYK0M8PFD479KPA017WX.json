@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,22 @@
       "street": "Airport Road and Boomerang Avenue",
       "suburb": "Albion Park Rail"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -34.56117,
+        "lon": 150.790621,
+        "osm_node": 4167495772,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.560919,
+        "lon": 150.790283,
+        "osm_node": 10780612961,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/1789691824652593",
     "lga": {
       "name": "Shellharbour City Council",
@@ -60,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

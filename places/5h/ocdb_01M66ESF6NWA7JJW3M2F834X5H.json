@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.268414,
+        "lon": 114.925516,
+        "osm_node": 3913449119,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/213691688664701",
     "lga": {
       "name": "Shire of Irwin",
@@ -55,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

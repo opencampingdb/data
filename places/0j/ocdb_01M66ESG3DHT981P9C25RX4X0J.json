@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.059856,
+        "lon": 142.539753,
+        "osm_node": 2471697074,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Northern Grampians",
       "osm_id": 3348880
@@ -37,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

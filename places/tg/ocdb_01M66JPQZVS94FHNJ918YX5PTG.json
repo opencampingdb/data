@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "30",
       "street": "Barolin Street"
     },
+    "entrances": [
+      {
+        "lat": -24.869413,
+        "lon": 152.35049,
+        "osm_node": 3507223912,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.869751,
+        "lon": 152.350111,
+        "osm_node": 3507223920,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.869935,
+        "lon": 152.350172,
+        "osm_node": 3507223933,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

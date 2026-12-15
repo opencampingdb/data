@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -33.001043,
+        "lon": 135.357851,
+        "osm_node": 9690474026,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.001606,
+        "lon": 135.358861,
+        "osm_node": 9690474029,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Wudinna District Council",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

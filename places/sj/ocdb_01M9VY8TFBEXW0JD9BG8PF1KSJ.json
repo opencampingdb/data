@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,22 @@
       "street": "Avoca Drive",
       "suburb": "Avoca Beach"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.466421,
+        "lon": 151.415583,
+        "osm_node": 14488762865,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -33.466477,
+        "lon": 151.415831,
+        "osm_node": 14488762880,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -64,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T04:08:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

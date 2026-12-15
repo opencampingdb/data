@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "street": "Meade Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -29.737149,
+        "lon": 151.73821,
+        "osm_node": 7387684109,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.736806,
+        "lon": 151.738276,
+        "osm_node": 7387684112,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.737265,
+        "lon": 151.737714,
+        "osm_node": 7387684113,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

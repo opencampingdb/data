@@ -1,11 +1,44 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.562132,
+        "lon": 147.202733,
+        "osm_node": 12032085965,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.56187,
+        "lon": 147.202774,
+        "osm_node": 12032085968,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.562302,
+        "lon": 147.202706,
+        "osm_node": 12032151369,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.561591,
+        "lon": 147.202818,
+        "osm_node": 12032151419,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.561466,
+        "lon": 147.202838,
+        "osm_node": 12032151422,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bogan Shire Council",
       "osm_id": 6086047
@@ -38,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,20 @@
     "bbq": false,
     "bins": false,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -34.783941,
+        "lon": 149.661209,
+        "osm_node": 2579348988,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.783297,
+        "lon": 149.66209,
+        "osm_node": 3232285391,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Goulburn Mulwaree Council",
       "osm_id": 6310493
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

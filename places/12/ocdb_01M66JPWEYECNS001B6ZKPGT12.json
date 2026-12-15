@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Browns Dip Road",
       "suburb": "Enoggera"
     },
+    "entrances": [
+      {
+        "lat": -27.429687,
+        "lon": 152.989385,
+        "osm_node": 7416326716,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.429222,
+        "lon": 152.989062,
+        "osm_node": 7416326724,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.453164,
+        "lon": 145.238965,
+        "osm_node": 8444721786,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.453417,
+        "lon": 145.238963,
+        "osm_node": 8444721789,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -34.02713,
+        "lon": 151.106188,
+        "osm_node": 727357946,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.027296,
+        "lon": 151.104071,
+        "osm_node": 1287219264,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Sutherland Shire Council",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-27T02:13:56Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

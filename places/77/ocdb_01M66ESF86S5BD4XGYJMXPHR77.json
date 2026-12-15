@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,26 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -26.947602,
+        "lon": 152.768033,
+        "osm_node": 4607614002,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.948145,
+        "lon": 152.769936,
+        "osm_node": 4607614011,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.947319,
+        "lon": 152.766862,
+        "osm_node": 4608666406,
+        "source": "road_join"
+      }
+    ],
     "hot_water": true,
     "lga": {
       "name": "City of Moreton Bay",
@@ -48,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

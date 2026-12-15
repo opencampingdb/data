@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.443855,
+        "lon": 149.568405,
+        "osm_node": 331797324,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.442388,
+        "lon": 149.561925,
+        "osm_node": 331801950,
+        "source": "road_join"
+      }
+    ],
     "hot_water": true,
     "lga": {
       "name": "Bathurst Regional Council",
@@ -37,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,20 @@
       "street": "Annie Street",
       "suburb": "St Helens"
     },
+    "entrances": [
+      {
+        "lat": -41.318011,
+        "lon": 148.240935,
+        "osm_node": 6967137554,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.31759,
+        "lon": 148.241032,
+        "osm_node": 6967137562,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Break O'Day",
       "osm_id": 10577618
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

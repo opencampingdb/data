@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,22 @@
       "street": "Grant Street",
       "suburb": "Ballina"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -28.869531,
+        "lon": 153.557569,
+        "osm_node": 9068987584,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -28.86942,
+        "lon": 153.556935,
+        "osm_node": 9068987586,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Ballina Shire Council",
       "osm_id": 6168644
@@ -62,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "Mickleham Road",
       "suburb": "Greenvale"
     },
+    "entrances": [
+      {
+        "lat": -37.634029,
+        "lon": 144.881614,
+        "osm_node": 180008981,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.634428,
+        "lon": 144.882921,
+        "osm_node": 7412886738,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.6335,
+        "lon": 144.881674,
+        "osm_node": 7822890024,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

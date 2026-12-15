@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "Commercial Street East"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.830771,
+        "lon": 140.786762,
+        "osm_node": 13624564144,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.830352,
+        "lon": 140.786708,
+        "osm_node": 13624564146,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.83024,
+        "lon": 140.786369,
+        "osm_node": 13624564147,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

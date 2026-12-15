@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -15.858226,
+        "lon": 133.404319,
+        "osm_node": 29371652,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.85952,
+        "lon": 133.404749,
+        "osm_node": 1672451515,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Roper Gulf Region",
       "osm_id": 11716437
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,38 @@
       "housenumber": "1-3",
       "street": "Sydney Avenue"
     },
+    "entrances": [
+      {
+        "lat": -33.521376,
+        "lon": 151.316503,
+        "osm_node": 4949871141,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.521168,
+        "lon": 151.316684,
+        "osm_node": 4949871142,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.520982,
+        "lon": 151.316721,
+        "osm_node": 4949871143,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.520774,
+        "lon": 151.316531,
+        "osm_node": 4949871144,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.521448,
+        "lon": 151.316298,
+        "osm_node": 4949871148,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

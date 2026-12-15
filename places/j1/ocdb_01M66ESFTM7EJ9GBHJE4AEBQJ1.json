@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -18,6 +19,26 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -30.744826,
+        "lon": 150.717487,
+        "osm_node": 6130892121,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.74393,
+        "lon": 150.718116,
+        "osm_node": 9494334737,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.743985,
+        "lon": 150.717972,
+        "osm_node": 9494334752,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/113708270011930",
     "fee": "donation",
     "lga": {
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

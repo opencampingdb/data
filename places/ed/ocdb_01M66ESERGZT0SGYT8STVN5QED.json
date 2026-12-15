@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Fred Courtice Avenue"
     },
     "email": "info@bargarabeach.com.au",
+    "entrances": [
+      {
+        "lat": -24.806707,
+        "lon": 152.45623,
+        "osm_node": 430111155,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.806805,
+        "lon": 152.456053,
+        "osm_node": 1937626179,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Bundaberg Region",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

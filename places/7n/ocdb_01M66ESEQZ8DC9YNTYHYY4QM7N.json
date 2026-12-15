@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.073034,
+        "lon": 152.614614,
+        "osm_node": 502860912,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/166537240223010",
     "lga": {
       "name": "Somerset Regional",
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-17T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

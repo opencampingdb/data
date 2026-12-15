@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -17.680982,
+        "lon": 127.813645,
+        "osm_node": 7902636653,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.679082,
+        "lon": 127.814292,
+        "osm_node": 7902636656,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Halls Creek",
       "osm_id": 11690294
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

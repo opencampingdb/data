@@ -1,9 +1,18 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.592083,
+        "lon": 153.460947,
+        "osm_node": 3187875321,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Byron Shire Council",
       "osm_id": 6170304
@@ -31,5 +40,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

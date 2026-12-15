@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -23,6 +24,26 @@
       "street": "Oakey Flat Road",
       "suburb": "Narangba"
     },
+    "entrances": [
+      {
+        "lat": -27.185602,
+        "lon": 152.934611,
+        "osm_node": 370822730,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.185436,
+        "lon": 152.935108,
+        "osm_node": 3318193813,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.186266,
+        "lon": 152.934985,
+        "osm_node": 5709165335,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2129899040630399",
     "fuels": [
       "diesel",
@@ -68,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

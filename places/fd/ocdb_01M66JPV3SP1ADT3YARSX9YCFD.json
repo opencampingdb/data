@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "suburb": "Norman Park"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.484121,
+        "lon": 153.063723,
+        "osm_node": 12533683776,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.483682,
+        "lon": 153.064044,
+        "osm_node": 12533683815,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

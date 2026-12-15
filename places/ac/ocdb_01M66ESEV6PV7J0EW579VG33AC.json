@@ -4,6 +4,7 @@
     "cabins": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
     "cabins": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -28.19711,
+        "lon": 153.566348,
+        "osm_node": 7147691355,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.197086,
+        "lon": 153.566473,
+        "osm_node": 7147691369,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://facebook.com/THPFingalHead",
     "lga": {
       "name": "Tweed Shire Council",
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

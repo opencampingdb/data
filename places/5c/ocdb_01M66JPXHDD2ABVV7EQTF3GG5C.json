@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,26 @@
       "street": "Digilah Street",
       "suburb": "Dunedoo"
     },
+    "entrances": [
+      {
+        "lat": -32.017308,
+        "lon": 149.396934,
+        "osm_node": 3529946861,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.017314,
+        "lon": 149.397221,
+        "osm_node": 12056447867,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.017321,
+        "lon": 149.397534,
+        "osm_node": 12056556170,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

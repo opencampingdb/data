@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -18,6 +19,14 @@
     "address": {
       "street": "Grampians Road"
     },
+    "entrances": [
+      {
+        "lat": -37.433266,
+        "lon": 142.475389,
+        "osm_node": 1010039422,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -66,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

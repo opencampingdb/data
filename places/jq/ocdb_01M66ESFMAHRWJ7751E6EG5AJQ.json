@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "kitchen": "osm",
     "laundry": "osm",
@@ -29,6 +30,14 @@
       "street": "Princes Highway"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.388731,
+        "lon": 150.443996,
+        "osm_node": 10125289666,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/111308211446246",
     "kitchen": true,
     "laundry": true,
@@ -85,5 +94,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

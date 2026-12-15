@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.700707,
+        "lon": 151.299494,
+        "osm_node": 13063095241,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.700917,
+        "lon": 151.29934,
+        "osm_node": 13063095248,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Northern Beaches Council",
       "osm_id": 2978550
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

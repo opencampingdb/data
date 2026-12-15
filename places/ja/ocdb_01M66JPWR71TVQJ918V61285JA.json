@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "South Pine Road",
       "suburb": "Brendale"
     },
+    "entrances": [
+      {
+        "lat": -27.325776,
+        "lon": 152.979692,
+        "osm_node": 273105556,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.32641,
+        "lon": 152.978666,
+        "osm_node": 1848484513,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.326462,
+        "lon": 152.97902,
+        "osm_node": 9268952285,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

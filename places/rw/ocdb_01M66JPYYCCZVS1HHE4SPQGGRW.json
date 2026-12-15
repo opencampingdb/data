@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -19,6 +20,20 @@
       "street": "High Street",
       "suburb": "Wauchope"
     },
+    "entrances": [
+      {
+        "lat": -31.458201,
+        "lon": 152.735654,
+        "osm_node": 12692474860,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.45794,
+        "lon": 152.735586,
+        "osm_node": 12692474864,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Port Macquarie-Hastings Council",
       "osm_id": 6180709
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

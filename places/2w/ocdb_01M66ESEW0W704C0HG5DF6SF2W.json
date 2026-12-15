@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -19.646987,
+        "lon": 134.199072,
+        "osm_node": 2183381671,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Barkly Region",
       "osm_id": 8878329
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

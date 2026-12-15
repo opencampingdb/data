@@ -3,6 +3,7 @@
     "bbq": "osm",
     "charge": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -17,6 +18,20 @@
     "bbq": true,
     "charge": "Donation Box",
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -31.13811,
+        "lon": 117.186117,
+        "osm_node": 2429912554,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.13903,
+        "lon": 117.184731,
+        "osm_node": 2429912593,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "lga": {
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

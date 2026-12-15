@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "street": "Great Alpine Road",
       "suburb": "Harrietville"
     },
+    "entrances": [
+      {
+        "lat": -36.891351,
+        "lon": 147.064131,
+        "osm_node": 34109801,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.890631,
+        "lon": 147.06345,
+        "osm_node": 1119638727,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Alpine Shire",
       "osm_id": 3361217
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

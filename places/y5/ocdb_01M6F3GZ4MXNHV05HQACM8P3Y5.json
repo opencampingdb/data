@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -20.656542,
+        "lon": 141.739279,
+        "osm_node": 290951549,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.656634,
+        "lon": 141.737634,
+        "osm_node": 4909852196,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "McKinlay Shire",
       "osm_id": 11677391
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

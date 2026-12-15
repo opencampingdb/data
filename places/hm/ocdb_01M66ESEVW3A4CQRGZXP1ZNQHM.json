@@ -2,6 +2,7 @@
   "fact_sources": {
     "cabins": "osm",
     "email": "osm",
+    "entrances": "osm",
     "kitchen": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
   "facts": {
     "cabins": true,
     "email": "lakesidecaravanpark@gmal.com",
+    "entrances": [
+      {
+        "lat": -35.085478,
+        "lon": 144.034677,
+        "osm_node": 9644769773,
+        "source": "road_join"
+      }
+    ],
     "kitchen": true,
     "lga": {
       "name": "Murray River Council",
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

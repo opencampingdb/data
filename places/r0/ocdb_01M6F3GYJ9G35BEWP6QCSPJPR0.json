@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "booking_required": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,15 @@
       "suburb": "Millers Point"
     },
     "booking_required": true,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.859651,
+        "lon": 151.204592,
+        "osm_node": 5836477145,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Sydney",
@@ -66,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

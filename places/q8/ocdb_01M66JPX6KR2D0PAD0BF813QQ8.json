@@ -1,10 +1,31 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.771905,
+        "lon": 138.632839,
+        "osm_node": 1619114470,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.771609,
+        "lon": 138.633108,
+        "osm_node": 1772136483,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.771197,
+        "lon": 138.632828,
+        "osm_node": 8981889781,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

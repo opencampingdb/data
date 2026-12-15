@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.28283,
+        "lon": 117.597941,
+        "osm_node": 1482459776,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.282856,
+        "lon": 117.592994,
+        "osm_node": 1482459781,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Yalgoo",
       "osm_id": 11690064
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

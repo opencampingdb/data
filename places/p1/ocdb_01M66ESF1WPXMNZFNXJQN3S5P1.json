@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "laundry": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
       "street": "Fenwick Drive"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -28.869446,
+        "lon": 153.585398,
+        "osm_node": 6363884506,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.869399,
+        "lon": 153.585436,
+        "osm_node": 6363884510,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/860392947438775",
     "laundry": true,
     "lga": {
@@ -82,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

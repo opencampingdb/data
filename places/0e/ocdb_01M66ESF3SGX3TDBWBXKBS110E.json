@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -8,6 +9,14 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.220656,
+        "lon": 146.712859,
+        "osm_node": 3533335864,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Lockhart Shire Council",
       "osm_id": 6322050
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

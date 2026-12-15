@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "street": "Great Alpine Road",
       "suburb": "Porepunkah"
     },
+    "entrances": [
+      {
+        "lat": -36.70521,
+        "lon": 146.916871,
+        "osm_node": 3365320304,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.705327,
+        "lon": 146.917169,
+        "osm_node": 3365320334,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Alpine Shire",
       "osm_id": 3361217
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

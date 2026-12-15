@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.842358,
+        "lon": 138.016399,
+        "osm_node": 1462113390,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1615254202132768",
     "lga": {
       "name": "The District Council of Mount Remarkable",
@@ -53,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

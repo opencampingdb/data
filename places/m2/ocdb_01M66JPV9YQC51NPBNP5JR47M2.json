@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Port Road",
       "suburb": "Woodville"
     },
+    "entrances": [
+      {
+        "lat": -34.87815,
+        "lon": 138.531715,
+        "osm_node": 14276091850,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.878288,
+        "lon": 138.531921,
+        "osm_node": 14276091858,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

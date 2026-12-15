@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "state": "VIC",
       "street": "Ballarat Road"
     },
+    "entrances": [
+      {
+        "lat": -37.776144,
+        "lon": 144.817784,
+        "osm_node": 2400010383,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.775883,
+        "lon": 144.81727,
+        "osm_node": 2400010389,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
     "caravans": "osm",
     "dump_station": "osm",
     "email": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "osm",
     "fee": "osm",
@@ -30,6 +31,20 @@
     "caravans": true,
     "dump_station": true,
     "email": "StateCentre@lachlan.nsw.gov.au",
+    "entrances": [
+      {
+        "lat": -32.245694,
+        "lon": 147.364712,
+        "osm_node": 10174861842,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.245249,
+        "lon": 147.363797,
+        "osm_node": 10174861851,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/TottenhamCaravanPark/",
     "fee": true,
@@ -71,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

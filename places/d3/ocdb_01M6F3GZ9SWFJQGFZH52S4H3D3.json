@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,36 @@
       "housenumber": "655A",
       "street": "Pacific Highway"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.762954,
+        "lon": 151.155594,
+        "osm_node": 6033809837,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.762978,
+        "lon": 151.155776,
+        "osm_node": 13514064591,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.762846,
+        "lon": 151.155904,
+        "osm_node": 13514064592,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.762738,
+        "lon": 151.155501,
+        "osm_node": 13514064593,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Ku-ring-gai Council",
       "osm_id": 6228261
@@ -58,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

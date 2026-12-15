@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Pialba"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -25.281617,
+        "lon": 152.839787,
+        "osm_node": 12281620705,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.281577,
+        "lon": 152.839482,
+        "osm_node": 12281620710,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Fraser Coast Regional",
       "osm_id": 11676269
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

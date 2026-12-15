@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.769596,
+        "lon": 144.897529,
+        "osm_node": 3613806819,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.769545,
+        "lon": 144.897092,
+        "osm_node": 3613806835,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.769175,
+        "lon": 144.897901,
+        "osm_node": 13185372513,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Maribyrnong",
       "osm_id": 3330965
@@ -48,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

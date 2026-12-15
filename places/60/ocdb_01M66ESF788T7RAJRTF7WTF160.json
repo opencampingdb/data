@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
@@ -7,6 +8,14 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.324375,
+        "lon": 145.86233,
+        "osm_node": 911298917,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -45,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
       "street": "Hogan Street",
       "suburb": "Tatura"
     },
+    "entrances": [
+      {
+        "lat": -36.440133,
+        "lon": 145.222248,
+        "osm_node": 12698448872,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.440096,
+        "lon": 145.222245,
+        "osm_node": 12698448875,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

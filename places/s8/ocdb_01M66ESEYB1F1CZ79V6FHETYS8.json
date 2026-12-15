@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -10,6 +11,14 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -36.448867,
+        "lon": 146.24135,
+        "osm_node": 3972477411,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Wangaratta",
       "osm_id": 3351439
@@ -44,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

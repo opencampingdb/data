@@ -8,6 +8,7 @@
     "bins": "osm",
     "cabins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "kitchen": "osm",
@@ -34,6 +35,26 @@
     "bins": true,
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -33.920476,
+        "lon": 137.633598,
+        "osm_node": 1332884618,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919846,
+        "lon": 137.633569,
+        "osm_node": 11521815244,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.920425,
+        "lon": 137.633599,
+        "osm_node": 13666217941,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/274172113851",
     "fee": true,
     "kitchen": true,
@@ -86,5 +107,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

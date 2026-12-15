@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -20.401826,
+        "lon": 148.587226,
+        "osm_node": 9993880965,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.40193,
+        "lon": 148.586721,
+        "osm_node": 9993880980,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Whitsunday Regional",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

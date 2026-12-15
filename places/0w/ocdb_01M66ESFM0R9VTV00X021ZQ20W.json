@@ -1,9 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -32.801179,
+        "lon": 151.656746,
+        "osm_node": 7608552048,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.801246,
+        "lon": 151.656732,
+        "osm_node": 7608552050,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -31,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

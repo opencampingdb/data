@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,36 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -37.8202,
+        "lon": 144.968334,
+        "osm_node": 664341266,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.821534,
+        "lon": 144.968677,
+        "osm_node": 13622320923,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.821733,
+        "lon": 144.968619,
+        "osm_node": 13626510203,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.820025,
+        "lon": 144.967653,
+        "osm_node": 13969926902,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Melbourne",
       "osm_id": 2404870
@@ -49,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

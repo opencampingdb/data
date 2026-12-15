@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -24,6 +25,14 @@
       "street": "Arthur Street"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -26.681343,
+        "lon": 151.99896,
+        "osm_node": 12627849448,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1727333834191410",
     "fee": true,
     "lga": {
@@ -65,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -16,6 +17,26 @@
       "street": "Martin Street",
       "suburb": "Coolah"
     },
+    "entrances": [
+      {
+        "lat": -31.820652,
+        "lon": 149.709962,
+        "osm_node": 2134461547,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.822338,
+        "lon": 149.708927,
+        "osm_node": 2134461647,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.822469,
+        "lon": 149.709913,
+        "osm_node": 2134461649,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

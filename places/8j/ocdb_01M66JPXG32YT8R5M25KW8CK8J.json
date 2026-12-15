@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,44 @@
       "housenumber": "41-43",
       "street": "Court Street"
     },
+    "entrances": [
+      {
+        "lat": -34.64381,
+        "lon": 143.568795,
+        "osm_node": 1950345364,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.643553,
+        "lon": 143.568466,
+        "osm_node": 1950345369,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.644729,
+        "lon": 143.567942,
+        "osm_node": 12045050159,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.644585,
+        "lon": 143.567752,
+        "osm_node": 12045050162,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.644253,
+        "lon": 143.569405,
+        "osm_node": 12045050163,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.64467,
+        "lon": 143.569558,
+        "osm_node": 12045050166,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Balranald Shire Council",
       "osm_id": 5897433
@@ -47,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

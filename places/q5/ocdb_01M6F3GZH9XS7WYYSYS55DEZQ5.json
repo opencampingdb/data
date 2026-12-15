@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -20.770515,
+        "lon": 145.017759,
+        "osm_node": 9902982641,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.77009,
+        "lon": 145.019348,
+        "osm_node": 9902982645,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Flinders Shire",
       "osm_id": 11676765
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

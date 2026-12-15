@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "127-129",
       "street": "Princess Street"
     },
+    "entrances": [
+      {
+        "lat": -35.325367,
+        "lon": 146.266607,
+        "osm_node": 12072601513,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.325675,
+        "lon": 146.26676,
+        "osm_node": 12072601516,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.325976,
+        "lon": 146.266909,
+        "osm_node": 12072601520,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Federation Council",
       "osm_id": 6232188
@@ -49,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

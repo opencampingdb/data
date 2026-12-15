@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -23.43725,
+        "lon": 144.250432,
+        "osm_node": 1837319866,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.438708,
+        "lon": 144.248451,
+        "osm_node": 7018759477,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Longreach Regional",
       "osm_id": 11676693
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

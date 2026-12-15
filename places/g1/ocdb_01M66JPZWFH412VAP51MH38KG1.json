@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Morgan Street",
       "suburb": "Mount Morgan"
     },
+    "entrances": [
+      {
+        "lat": -23.645275,
+        "lon": 150.391783,
+        "osm_node": 429736262,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.643999,
+        "lon": 150.391848,
+        "osm_node": 429736354,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/532967906570433",
     "lga": {
       "name": "Rockhampton Regional",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-13T02:32:19Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,22 @@
       "street": "Railway Parade",
       "suburb": "Bassendean"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -31.91003,
+        "lon": 115.938767,
+        "osm_node": 9162219108,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -31.910006,
+        "lon": 115.938737,
+        "osm_node": 12231186734,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Town of Bassendean",
       "osm_id": 11689280
@@ -50,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

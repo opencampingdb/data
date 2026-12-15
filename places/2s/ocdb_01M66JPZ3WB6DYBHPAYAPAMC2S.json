@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "290",
       "street": "Stuart Drive"
     },
+    "entrances": [
+      {
+        "lat": -19.328206,
+        "lon": 146.822631,
+        "osm_node": 12073728427,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.328653,
+        "lon": 146.822724,
+        "osm_node": 12073728431,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.32847,
+        "lon": 146.822569,
+        "osm_node": 12073728432,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

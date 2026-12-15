@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -12,6 +13,20 @@
       "street": "Main Street",
       "suburb": "Palmwoods"
     },
+    "entrances": [
+      {
+        "lat": -26.688764,
+        "lon": 152.959942,
+        "osm_node": 9671925312,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.688539,
+        "lon": 152.959375,
+        "osm_node": 9671925314,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

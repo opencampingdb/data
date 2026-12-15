@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -9,6 +10,14 @@
   },
   "facts": {
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -30.697274,
+        "lon": 151.468359,
+        "osm_node": 378711965,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Uralla Shire Council",
       "osm_id": 6260188
@@ -42,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

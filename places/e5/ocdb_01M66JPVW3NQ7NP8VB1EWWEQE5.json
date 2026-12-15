@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.995617,
+        "lon": 150.789877,
+        "osm_node": 6224109431,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.995685,
+        "lon": 150.790478,
+        "osm_node": 6224109433,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Camden Council",
       "osm_id": 6290069
@@ -35,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,20 @@
       "street": "Pine Ridge Road",
       "suburb": "Coombabah"
     },
+    "entrances": [
+      {
+        "lat": -27.926471,
+        "lon": 153.376283,
+        "osm_node": 3283368871,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.926991,
+        "lon": 153.37582,
+        "osm_node": 3283368912,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

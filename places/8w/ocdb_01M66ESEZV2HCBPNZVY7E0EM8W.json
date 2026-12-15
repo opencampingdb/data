@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,32 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.794344,
+        "lon": 153.104762,
+        "osm_node": 104953387,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.794569,
+        "lon": 153.105476,
+        "osm_node": 6948399386,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.794392,
+        "lon": 153.104915,
+        "osm_node": 6948399397,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.794301,
+        "lon": 153.104642,
+        "osm_node": 6948399414,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -45,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.198231,
+        "lon": 147.903243,
+        "osm_node": 2350156518,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.199674,
+        "lon": 147.901561,
+        "osm_node": 2350156547,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Towong",
       "osm_id": 3361220
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

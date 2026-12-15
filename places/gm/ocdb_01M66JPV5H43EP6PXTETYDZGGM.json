@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Sherbourne Road",
       "suburb": "Eltham"
     },
+    "entrances": [
+      {
+        "lat": -37.716441,
+        "lon": 145.13701,
+        "osm_node": 3649905675,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.716032,
+        "lon": 145.136588,
+        "osm_node": 11088482367,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

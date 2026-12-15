@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,15 @@
     "address": {
       "street": "Geograph Bay Road"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.656521,
+        "lon": 115.296571,
+        "osm_node": 1875165823,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Busselton",
@@ -56,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

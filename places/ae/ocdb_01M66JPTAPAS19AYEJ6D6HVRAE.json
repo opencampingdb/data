@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -22,6 +23,20 @@
       "street": "Clunes Road",
       "suburb": "Creswick"
     },
+    "entrances": [
+      {
+        "lat": -37.417574,
+        "lon": 143.894021,
+        "osm_node": 3924757114,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.417233,
+        "lon": 143.893798,
+        "osm_node": 3924757115,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

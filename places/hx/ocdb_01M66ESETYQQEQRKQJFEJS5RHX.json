@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "dump_station": "contributed",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,14 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -20.900457,
+        "lon": 148.96578,
+        "osm_node": 7710476865,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mackay Regional",
       "osm_id": 11677563
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -9,6 +10,36 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -32.350944,
+        "lon": 152.314552,
+        "osm_node": 7527587292,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.350923,
+        "lon": 152.31458,
+        "osm_node": 8852572168,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.350912,
+        "lon": 152.314594,
+        "osm_node": 8852572169,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -32.350933,
+        "lon": 152.314566,
+        "osm_node": 8852572170,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -44,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "Pilton Street",
       "suburb": "Greenmount"
     },
+    "entrances": [
+      {
+        "lat": -27.786634,
+        "lon": 151.904061,
+        "osm_node": 13898065610,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.786246,
+        "lon": 151.904619,
+        "osm_node": 13898065613,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/getchoppedpubgreenmount/",
     "lga": {
       "name": "Toowoomba Regional",
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

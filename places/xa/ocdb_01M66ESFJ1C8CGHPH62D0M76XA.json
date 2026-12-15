@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -18,6 +19,20 @@
       "street": "Holts Road"
     },
     "email": "cooroynoworries@gmail.com",
+    "entrances": [
+      {
+        "lat": -26.441671,
+        "lon": 152.919651,
+        "osm_node": 960115716,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.442145,
+        "lon": 152.918689,
+        "osm_node": 960115794,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Noosa Shire",
       "osm_id": 11676212
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

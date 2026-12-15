@@ -3,6 +3,7 @@
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,14 @@
     "cabins": false,
     "drinking_water": true,
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -35.557731,
+        "lon": 146.165108,
+        "osm_node": 8757111408,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Federation Council",
       "osm_id": 6232188
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

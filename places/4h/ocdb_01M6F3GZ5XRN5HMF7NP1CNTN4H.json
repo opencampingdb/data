@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,22 @@
       "street": "Christine Avenue",
       "suburb": "Burleigh Waters"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -28.079481,
+        "lon": 153.432101,
+        "osm_node": 6129869832,
+        "source": "entrance"
+      },
+      {
+        "entrance": "staircase",
+        "lat": -28.07946,
+        "lon": 153.43156,
+        "osm_node": 6129869833,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/255899647818029",
     "lga": {
       "name": "Gold Coast City",
@@ -71,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

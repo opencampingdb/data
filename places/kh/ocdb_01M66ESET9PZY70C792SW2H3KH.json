@@ -2,6 +2,7 @@
   "fact_sources": {
     "caravans": "osm",
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -18,6 +19,14 @@
   "facts": {
     "caravans": true,
     "charge": "$10/n Honesty/Donation Box",
+    "entrances": [
+      {
+        "lat": -25.795773,
+        "lon": 146.582444,
+        "osm_node": 9039085509,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "hot_water": true,
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

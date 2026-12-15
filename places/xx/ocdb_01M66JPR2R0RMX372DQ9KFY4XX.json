@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,64 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.86903,
+        "lon": 151.194855,
+        "osm_node": 4448711011,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.867109,
+        "lon": 151.194872,
+        "osm_node": 171388558,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.867695,
+        "lon": 151.195678,
+        "osm_node": 1839922753,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.869245,
+        "lon": 151.194975,
+        "osm_node": 2894967906,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.867409,
+        "lon": 151.195581,
+        "osm_node": 3850903960,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868136,
+        "lon": 151.195986,
+        "osm_node": 3850903965,
+        "source": "entrance"
+      },
+      {
+        "entrance": "service",
+        "lat": -33.86857,
+        "lon": 151.196205,
+        "osm_node": 3850903972,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868697,
+        "lon": 151.19618,
+        "osm_node": 5727334317,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -55,5 +114,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -41,6 +41,7 @@
     "drinking_water": "feedback",
     "dump_station": "feedback",
     "ensuite_sites": "feedback",
+    "entrances": "osm",
     "entry": "feedback",
     "fee": "feedback",
     "games_room": "feedback",
@@ -79,6 +80,14 @@
     "drinking_water": true,
     "dump_station": true,
     "ensuite_sites": true,
+    "entrances": [
+      {
+        "lat": -33.699585,
+        "lon": 151.028091,
+        "osm_node": 5759172352,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "games_room": true,
@@ -129,5 +138,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T01:59:45Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -17.866351,
+        "lon": 141.165793,
+        "osm_node": 6679747197,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.865862,
+        "lon": 141.164379,
+        "osm_node": 6679747213,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Carpentaria Shire",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

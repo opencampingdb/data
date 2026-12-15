@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,20 @@
       "street": "Military Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.829272,
+        "lon": 151.2159,
+        "osm_node": 3937072103,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.829355,
+        "lon": 151.216456,
+        "osm_node": 3937074417,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "North Sydney Council",
       "osm_id": 6275976
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

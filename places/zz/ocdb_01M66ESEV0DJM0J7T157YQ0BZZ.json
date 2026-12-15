@@ -3,6 +3,7 @@
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,44 @@
     "cabins": false,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -37.557067,
+        "lon": 149.758403,
+        "osm_node": 172925677,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.558307,
+        "lon": 149.760437,
+        "osm_node": 172926770,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.557148,
+        "lon": 149.758762,
+        "osm_node": 172926772,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.555351,
+        "lon": 149.756985,
+        "osm_node": 172926774,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.5546,
+        "lon": 149.756811,
+        "osm_node": 1784664601,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.554735,
+        "lon": 149.757237,
+        "osm_node": 1784664620,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -70,5 +109,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-19T02:09:46Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

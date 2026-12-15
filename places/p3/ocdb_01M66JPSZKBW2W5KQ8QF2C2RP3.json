@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Whitton Street",
       "suburb": "Narrandera"
     },
+    "entrances": [
+      {
+        "lat": -34.741238,
+        "lon": 146.555536,
+        "osm_node": 13533913368,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.741085,
+        "lon": 146.555951,
+        "osm_node": 13533913370,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Narrandera Shire Council",
       "osm_id": 6322034
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T02:16:20Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

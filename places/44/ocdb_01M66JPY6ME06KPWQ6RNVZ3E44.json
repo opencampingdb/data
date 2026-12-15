@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "151-153",
       "street": "Princes Highway"
     },
+    "entrances": [
+      {
+        "lat": -35.363061,
+        "lon": 150.473087,
+        "osm_node": 7681821948,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.362815,
+        "lon": 150.473138,
+        "osm_node": 7681821953,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

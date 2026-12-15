@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "street": "Gordons Hill Rd Cnr Cambridge Rd",
       "suburb": "Bellerive"
     },
+    "entrances": [
+      {
+        "lat": -42.86636,
+        "lon": 147.373181,
+        "osm_node": 3161942957,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.866064,
+        "lon": 147.373482,
+        "osm_node": 9643081946,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Clarence",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

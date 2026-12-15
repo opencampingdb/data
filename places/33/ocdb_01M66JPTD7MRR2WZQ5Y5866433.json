@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,20 @@
       "street": "Canarys Road",
       "suburb": "Roselands"
     },
+    "entrances": [
+      {
+        "lat": -33.933349,
+        "lon": 151.073346,
+        "osm_node": 7270796400,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.933786,
+        "lon": 151.073444,
+        "osm_node": 7270796403,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Canterbury-Bankstown Council",
       "osm_id": 2162244
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

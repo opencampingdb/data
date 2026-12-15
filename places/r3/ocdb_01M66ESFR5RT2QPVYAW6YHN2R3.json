@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "cabins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "facebook": "overture",
     "fee": "osm",
@@ -24,6 +25,14 @@
       "street": "Almaden Street"
     },
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -17.341778,
+        "lon": 144.67929,
+        "osm_node": 8914824385,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/104229068972534",
     "fee": true,
@@ -65,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

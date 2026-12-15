@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "housenumber": "37",
       "street": "Elizabeth Street"
     },
+    "entrances": [
+      {
+        "lat": -33.845484,
+        "lon": 150.89927,
+        "osm_node": 6471332994,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.846191,
+        "lon": 150.899993,
+        "osm_node": 14269986492,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.845503,
+        "lon": 150.899406,
+        "osm_node": 14270082904,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -59,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

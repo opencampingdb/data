@@ -3,6 +3,7 @@
     "name": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -10,6 +11,14 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.113357,
+        "lon": 146.859452,
+        "osm_node": 4854916645,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Wodonga",
       "osm_id": 3365492
@@ -45,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

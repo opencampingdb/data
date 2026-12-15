@@ -4,6 +4,7 @@
     "caravans": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
     "caravans": true,
     "drinking_water": false,
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -16.132967,
+        "lon": 145.451869,
+        "osm_node": 10020679896,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.135148,
+        "lon": 145.451285,
+        "osm_node": 10020679899,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Douglas Shire",
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

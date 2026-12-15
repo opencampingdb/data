@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "83",
       "street": "Baillie Street"
     },
+    "entrances": [
+      {
+        "lat": -36.713418,
+        "lon": 142.207349,
+        "osm_node": 1014996286,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.711858,
+        "lon": 142.207337,
+        "osm_node": 10951436022,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/135796299807902",
     "lga": {
       "name": "Rural City of Horsham",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

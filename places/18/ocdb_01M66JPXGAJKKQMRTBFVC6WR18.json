@@ -1,9 +1,30 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.051299,
+        "lon": 150.876223,
+        "osm_node": 1010813028,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.051924,
+        "lon": 150.876027,
+        "osm_node": 1010814553,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.049554,
+        "lon": 150.877404,
+        "osm_node": 12040855907,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Upper Hunter Shire Council",
       "osm_id": 6186848
@@ -31,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

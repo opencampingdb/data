@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,32 @@
       "street": "Brisbane Rd",
       "suburb": "Labrador"
     },
+    "entrances": [
+      {
+        "lat": -27.934688,
+        "lon": 153.39104,
+        "osm_node": 1368628729,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.934748,
+        "lon": 153.391312,
+        "osm_node": 10694291501,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.934939,
+        "lon": 153.390413,
+        "osm_node": 10694291502,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.935186,
+        "lon": 153.390366,
+        "osm_node": 10694301105,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Gold Coast City",
@@ -64,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

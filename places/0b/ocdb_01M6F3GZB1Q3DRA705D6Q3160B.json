@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -16,6 +17,20 @@
       "street": "Taylors Road"
     },
     "email": "res@aloha-apartments.com",
+    "entrances": [
+      {
+        "lat": -29.033108,
+        "lon": 167.95083,
+        "osm_node": 4465070531,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.033235,
+        "lon": 167.951168,
+        "osm_node": 6385443767,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 530,
       "name": "Burnt Pine",
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

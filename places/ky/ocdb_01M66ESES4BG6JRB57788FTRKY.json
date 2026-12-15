@@ -7,6 +7,7 @@
     "address": "contributed",
     "brand": "osm",
     "caravans": "contributed",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -26,6 +27,32 @@
     },
     "brand": "big4",
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -34.947919,
+        "lon": 138.505509,
+        "osm_node": 890832711,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.947844,
+        "lon": 138.505478,
+        "osm_node": 890832766,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.947816,
+        "lon": 138.505563,
+        "osm_node": 1843344265,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.947894,
+        "lon": 138.505596,
+        "osm_node": 1843344266,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Charles Sturt",
       "osm_id": 9108013
@@ -593,5 +620,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T06:07:58Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

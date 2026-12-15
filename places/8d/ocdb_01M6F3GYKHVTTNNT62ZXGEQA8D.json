@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.342945,
+        "lon": 144.154284,
+        "osm_node": 356591686,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.340571,
+        "lon": 144.152145,
+        "osm_node": 1667181133,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.340609,
+        "lon": 144.152481,
+        "osm_node": 2460138491,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -48,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "115",
       "street": "Fairford Road"
     },
+    "entrances": [
+      {
+        "lat": -33.943669,
+        "lon": 151.034788,
+        "osm_node": 9385550038,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.943331,
+        "lon": 151.034858,
+        "osm_node": 9385550041,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "e10",
       "unleaded_95",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

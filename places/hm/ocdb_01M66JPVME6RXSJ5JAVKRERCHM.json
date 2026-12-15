@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,32 @@
       "street": "Peats Ferry Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.6898,
+        "lon": 151.106527,
+        "osm_node": 5604415038,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.690257,
+        "lon": 151.10601,
+        "osm_node": 5604415039,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.689625,
+        "lon": 151.105858,
+        "osm_node": 5604415042,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.689424,
+        "lon": 151.106283,
+        "osm_node": 5604415045,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -49,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

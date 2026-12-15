@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.005812,
+        "lon": 115.328472,
+        "osm_node": 2509016292,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Gingin",
       "osm_id": 11689578
@@ -35,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

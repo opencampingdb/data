@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -10,6 +11,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.207797,
+        "lon": 149.048453,
+        "osm_node": 13198649594,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.2077,
+        "lon": 149.048155,
+        "osm_node": 13198649597,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

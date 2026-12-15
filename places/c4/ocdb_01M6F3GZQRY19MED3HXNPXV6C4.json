@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -32.552867,
+        "lon": 134.672555,
+        "osm_node": 2746727955,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.553563,
+        "lon": 134.673267,
+        "osm_node": 3523018197,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "The District Council of Streaky Bay",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

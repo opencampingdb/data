@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.028682,
+        "lon": 167.965776,
+        "osm_node": 3419488308,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 1910,
       "name": "Burnt Pine",
@@ -34,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }
