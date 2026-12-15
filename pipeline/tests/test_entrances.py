@@ -14,7 +14,8 @@ def by_id(records):
 def test_every_driveway_from_a_public_road_is_listed():
     park = by_id(extract_file(ENTRANCES))[1001]
     # Driveways 602 and 603 meet the public road at nodes 210 and 211. The track
-    # from the private road and the street inside the park are not joins.
+    # from the private road and the street inside the park are not joins, and
+    # the emergency exit on the north edge is not a way in.
     assert park["facts"]["entrances"] == [
         {"lat": -30.001, "lon": 149.9998, "source": "road_join", "osm_node": 210},
         {"lat": -30.0015, "lon": 149.9998, "source": "road_join", "osm_node": 211},
@@ -50,3 +51,16 @@ def test_entrance_count_is_in_the_stats():
     stats = {}
     extract_file(ENTRANCES, stats)
     assert stats["entrances"] == 3
+
+
+def test_a_repaired_outline_nested_in_a_collection_keeps_its_edge():
+    import shapely
+
+    from pipeline.entrances import Frame
+
+    square = shapely.Polygon([(150.0, -30.0), (150.001, -30.0), (150.001, -30.001), (150.0, -30.001)])
+    other = shapely.Polygon([(150.002, -30.0), (150.003, -30.0), (150.003, -30.001), (150.002, -30.001)])
+    nested = shapely.GeometryCollection([shapely.MultiPolygon([square, other]), shapely.LineString([(150.0, -30.0), (150.0, -29.999)])])
+    frame = Frame(nested)
+    assert not frame.edge.is_empty
+    assert frame.edge_m(shapely.Point(150.0, -30.0005)) < 1

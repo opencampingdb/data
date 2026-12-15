@@ -16,6 +16,11 @@ longitude about 96,298 m (111,195 m times cos 30).
     <tag k="name" v="Fixture Two Driveway Park"/>
   </way>
 
+  <!-- An emergency exit on park 1001's north edge: not a way in, so the road joins stay. -->
+  <node id="5" version="1" lat="-30.000" lon="150.001">
+    <tag k="entrance" v="emergency"/>
+  </node>
+
   <!-- A public road outside the west edge, at lon 149.9998 (about 19 m west). -->
   <node id="210" version="1" lat="-30.001" lon="149.9998"/>
   <node id="211" version="1" lat="-30.0015" lon="149.9998"/>

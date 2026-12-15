@@ -10,7 +10,8 @@ extract records the ways in OSM gives:
 
 The source of an entry is one of:
 
-    entrance   a node tagged entrance=* within ENTRANCE_NODE_M of the
+    entrance   a node tagged entrance=* (other than emergency, exit or no)
+               within ENTRANCE_NODE_M of the
                area's outer edge, such as a gate drawn on the fence line
                (the edge of a hole, such as a building, does not count)
     road_join  a node where a vehicle way that runs inside the area (an
@@ -68,6 +69,8 @@ PUBLIC_ROADS = frozenset({
     "unclassified", "residential", "living_street", "road",
 })
 NOT_PUBLIC = frozenset({"private", "no", "customers", "destination", "permit"})
+# entrance=* values that are not a way in.
+NOT_A_WAY_IN = frozenset({"emergency", "exit", "no"})
 
 
 def find(path: Path, outlines: dict) -> dict:
@@ -93,7 +96,7 @@ def find(path: Path, outlines: dict) -> dict:
     for obj in processor:
         if obj.is_node():
             value = obj.tags.get("entrance")
-            if value and obj.location.valid():
+            if value and value not in NOT_A_WAY_IN and obj.location.valid():
                 entrance_nodes.append((obj.id, value, obj.location.lon, obj.location.lat))
             continue
         if obj.tags.get("highway") not in ACCESS_WAYS:
@@ -164,8 +167,7 @@ class Frame:
         self.scale = max(math.cos(math.radians(self.lat)), 0.01)
         self.margin_deg = JOIN_M / (METRES_PER_DEGREE * self.scale)
         self.polygon = self.project(outline)
-        polygons = [g for g in shapely.get_parts(self.polygon) if g.geom_type == "Polygon"]
-        self.edge = shapely.MultiLineString([g.exterior for g in polygons])
+        self.edge = shapely.MultiLineString([g.exterior for g in polygons_in(self.polygon)])
 
     def project(self, geometry):
         def to_metres(coords):
@@ -182,6 +184,16 @@ class Frame:
     def inside_m(self, line) -> float:
         """Metres of a line in lon, lat that lie inside the outline."""
         return shapely.intersection(self.project(line), self.polygon).length
+
+
+def polygons_in(geometry) -> list:
+    """Every polygon in a geometry, at any depth: make_valid can nest a
+    multipolygon inside a geometry collection."""
+    if geometry.geom_type == "Polygon":
+        return [geometry]
+    if geometry.geom_type in ("MultiPolygon", "GeometryCollection"):
+        return [p for part in shapely.get_parts(geometry) for p in polygons_in(part)]
+    return []
 
 
 def order(entry: dict) -> tuple:
