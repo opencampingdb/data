@@ -16,7 +16,7 @@ set -euo pipefail
 
 dir="${1:?usage: tools/download-extract <dir>}"
 : "${USER_AGENT:?USER_AGENT is not set}"
-GEOFABRIK_URL="${GEOFABRIK_URL:-https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf}"
+GEOFABRIK_URL="${GEOFABRIK_URL:-https://download.geofabrik.de/australia-oceania/australia/australia-latest.osm.pbf}"
 MIRROR_URL="${MIRROR_URL:-https://download.openstreetmap.fr/extracts/oceania/australia.osm.pbf}"
 MAX_AGE_H="${MAX_AGE_H:-72}"
 PLACES_DIR="$(cd "${PLACES_DIR:-places}" 2>/dev/null && pwd || true)"
