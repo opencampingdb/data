@@ -8,21 +8,23 @@ permissions:
   contents: read
 
 jobs:
-  extract:
-    uses: ./.github/workflows/extract.yml
-
-  use:
-    needs: extract
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3, 4, 5, 6, 7, 8]
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: australia-extract
-          path: ${{ runner.temp }}
       - run: |
-          set -euo pipefail
-          ls -l "$RUNNER_TEMP"
-          cat "$RUNNER_TEMP/extract-source.txt"
-          test "$(stat -c %s "$RUNNER_TEMP/australia-latest.osm.pbf")" -gt 500000000
-          head -c 64 "$RUNNER_TEMP/australia-latest.osm.pbf" | od -c | head -2
+          echo "runner ip $(curl -s -4 -m 10 https://api.ipify.org || echo unknown)"
+          echo "v6 route: $(ip -6 route show default | head -1)"
+          for ip in $(getent ahostsv4 download.geofabrik.de | awk '{print $1}' | sort -u); do
+            r=$(curl -s -o /dev/null -w '%{http_code}' -m 10 -I -A "OpenCampingDB-pipeline (+https://github.com/opencampingdb/data)" --resolve "download.geofabrik.de:443:$ip" https://download.geofabrik.de/australia-oceania/australia/australia-latest.osm.pbf.md5 2>&1 || true)
+            echo "v4 $ip -> $r"
+          done
+          for ip in $(getent ahostsv6 download.geofabrik.de | awk '{print $1}' | sort -u); do
+            r=$(curl -s -o /dev/null -w '%{http_code}' -m 10 -I --resolve "download.geofabrik.de:443:[$ip]" https://download.geofabrik.de/ 2>&1 || true)
+            echo "v6 $ip -> $r"
+          done
+          echo "osmfr mirror: $(curl -s -o /dev/null -w '%{http_code}' -m 10 -I https://download.openstreetmap.fr/extracts/oceania/australia.osm.pbf)"
