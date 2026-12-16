@@ -42,6 +42,9 @@ jobs:
       - name: Download the Australia extract
         id: download
         continue-on-error: true
+        env:
+          GEOFABRIK_URL: https://download.geofabrik.de/test-refused.osm.pbf
+          MIRROR_URL: https://download.openstreetmap.fr/extracts/test-refused.osm.pbf
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/extract"

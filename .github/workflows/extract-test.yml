@@ -1,0 +1,28 @@
+name: Extract test (temporary)
+
+on:
+  push:
+    branches: [fix/extract-new-runner]
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    uses: ./.github/workflows/extract.yml
+
+  use:
+    needs: extract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: australia-extract
+          path: ${{ runner.temp }}
+      - run: |
+          set -euo pipefail
+          ls -l "$RUNNER_TEMP"
+          cat "$RUNNER_TEMP/extract-source.txt"
+          test "$(stat -c %s "$RUNNER_TEMP/australia-latest.osm.pbf")" -gt 500000000
+          head -c 64 "$RUNNER_TEMP/australia-latest.osm.pbf" | od -c | head -2
