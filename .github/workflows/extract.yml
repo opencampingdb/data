@@ -30,10 +30,11 @@ jobs:
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
-      - name: Check out main
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
           sparse-checkout: |
             .github/actions
@@ -54,10 +55,11 @@ jobs:
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
-      - name: Check out main
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
           sparse-checkout: |
             .github/actions
@@ -78,10 +80,11 @@ jobs:
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
-      - name: Check out main
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
           sparse-checkout: |
             .github/actions
@@ -100,10 +103,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - name: Check out main
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
           sparse-checkout: |
             .github/actions
