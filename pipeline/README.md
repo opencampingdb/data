@@ -1318,8 +1318,8 @@ tile, so the sea around it gets the same margin.
 `.github/workflows/geometry.yml` runs every Monday at 04:00 UTC and by
 hand. It:
 
-1. downloads the Australia extract with `tools/download-extract`, as the
-   nightly sync does, and OSM's water polygons from
+1. downloads the Australia extract with `tools/download-extract` through
+   `.github/workflows/extract.yml`, as the nightly sync does, and OSM's water polygons from
    <https://osmdata.openstreetmap.de/download/water-polygons-split-4326.zip>,
    unpacked to `water_polygons.shp`. The shapefile carries no date, so the
    download's `Last-Modified` header is kept for the manifest;

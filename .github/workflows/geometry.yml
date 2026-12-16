@@ -2,7 +2,7 @@ name: Place geometry
 
 # Weekly on Mondays at 04:00 UTC, after that day's OSM sync, and by hand.
 # Builds the water mask and every major road (pipeline.place_geometry) from
-# the Geofabrik extract for Australia (tools/download-extract) and OSM's
+# the Geofabrik extract for Australia (extract.yml) and OSM's
 # water polygons, checks and packs the build (pipeline.geometry_release),
 # replaces the files on the fixed `geometry` release, then makes the R2
 # bucket hold exactly the build's tiles (pipeline.tile_upload).
@@ -43,7 +43,11 @@ env:
   RELEASE_TAG: geometry
 
 jobs:
+  extract:
+    uses: ./.github/workflows/extract.yml
+
   geometry:
+    needs: extract
     name: Build and publish place geometry
     runs-on: ubuntu-24.04
     timeout-minutes: 120
@@ -66,10 +70,12 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt -r requirements-geometry.txt
 
+      # Downloaded by extract.yml, on a second runner when Geofabrik refuses the first.
       - name: Download the Australia extract
-        run: |
-          set -euo pipefail
-          tools/download-extract "$RUNNER_TEMP"
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: australia-extract
+          path: ${{ runner.temp }}
 
       # The shapefile carries no date, so the server's Last-Modified goes in the manifest.
       - name: Download OSM's water polygons

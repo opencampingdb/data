@@ -139,7 +139,8 @@ Anything that shows this data must show:
 1. **Daily OSM sync** (`.github/workflows/sync-osm.yml`, 02:00 UTC, or
    started by hand). Downloads the Geofabrik extract for Australia, or the
    OpenStreetMap France mirror's copy when Geofabrik cannot be reached
-   (`tools/download-extract`), keeps the
+   (`tools/download-extract`, run by `.github/workflows/extract.yml`, which
+   tries again on a new runner when the first gets neither), keeps the
    tags that map to a kind of place, classifies camp sites by the park, state
    forest, reserve or showground they lie in, merges the result into
    `places/`, rewrites the MapRoulette files and opens or updates one pull

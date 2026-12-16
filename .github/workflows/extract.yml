@@ -1,0 +1,93 @@
+name: Australia extract
+
+# Called by the workflows that read the OSM extract for Australia (sync-osm,
+# sync-overture, geometry). Downloads it with tools/download-extract and hands
+# it on as the artifact australia-extract: australia-latest.osm.pbf and
+# extract-source.txt, kept for one day. A caller downloads the artifact with
+# actions/download-artifact into the folder it would have downloaded to.
+#
+# Geofabrik refuses every connection from some GitHub runner addresses, for as
+# long as that runner lives, so curl's retries on the same runner do not help.
+# When the first runner gets the extract from neither Geofabrik nor the
+# OpenStreetMap France mirror, a second job tries again on a new runner, with
+# a new address. Only when both fail does the calling workflow stop.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+env:
+  USER_AGENT: OpenCampingDB-pipeline (+https://github.com/opencampingdb/data)
+
+jobs:
+  first:
+    name: Download the extract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      ok: ${{ steps.download.outcome == 'success' }}
+    steps:
+      # The mirror check reads the newest OSM edit in places/.
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+            places
+
+      # A failure here hands over to the next job instead of failing the run.
+      - name: Download the Australia extract
+        id: download
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/extract"
+          tools/download-extract "$RUNNER_TEMP/extract"
+
+      - name: Upload the extract
+        if: steps.download.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: australia-extract
+          path: |
+            ${{ runner.temp }}/extract/australia-latest.osm.pbf
+            ${{ runner.temp }}/extract/extract-source.txt
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+  again:
+    needs: first
+    if: needs.first.outputs.ok != 'true'
+    name: Download the extract on a new runner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+            places
+
+      - name: Download the Australia extract
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/extract"
+          tools/download-extract "$RUNNER_TEMP/extract"
+
+      - name: Upload the extract
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: australia-extract
+          path: |
+            ${{ runner.temp }}/extract/australia-latest.osm.pbf
+            ${{ runner.temp }}/extract/extract-source.txt
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
