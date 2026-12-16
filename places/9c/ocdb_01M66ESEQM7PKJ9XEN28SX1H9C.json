@@ -1,29 +1,62 @@
 {
   "fact_dates": {
-    "phone": "2026-12-16T19:59:57Z"
+    "access": "2026-12-16T20:11:10Z",
+    "bbq": "2026-12-16T20:11:10Z",
+    "big_rigs": "2026-12-16T20:11:10Z",
+    "bins": "2026-12-16T20:11:10Z",
+    "booking_required": "2026-12-16T20:11:10Z",
+    "camper_trailers": "2026-12-16T20:11:10Z",
+    "campfires": "2026-12-16T20:11:10Z",
+    "caravans": "2026-12-16T20:11:10Z",
+    "entry": "2026-12-16T20:11:10Z",
+    "max_stay": "2026-12-16T20:11:10Z",
+    "motorbikes": "2026-12-16T20:11:10Z",
+    "motorhomes": "2026-12-16T20:11:10Z",
+    "opening_hours": "2026-12-16T20:11:10Z",
+    "pets": "2026-12-16T20:11:10Z",
+    "phone": "2026-12-16T19:59:57Z",
+    "tents": "2026-12-16T20:11:10Z",
+    "wheelchair": "2026-12-16T20:11:10Z"
   },
   "fact_sources": {
+    "access": "feedback",
     "address": "osm",
+    "bbq": "feedback",
+    "big_rigs": "feedback",
+    "bins": "feedback",
+    "booking_required": "feedback",
     "cabins": "osm",
+    "camper_trailers": "feedback",
+    "campfires": "feedback",
+    "caravans": "feedback",
     "dump_station": "osm",
     "email": "osm",
     "entrances": "osm",
+    "entry": "feedback",
     "fee": "osm",
     "kitchen": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
+    "max_stay": "feedback",
+    "motorbikes": "feedback",
+    "motorhomes": "feedback",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
+    "opening_hours": "feedback",
+    "pets": "feedback",
     "phone": "feedback",
     "power": "osm",
     "showers": "osm",
+    "tents": "feedback",
     "toilets": "osm",
     "website": "osm",
+    "wheelchair": "feedback",
     "wifi": "osm"
   },
   "facts": {
+    "access": "2wd",
     "address": {
       "housenumber": "35",
       "postcode": "7054",
@@ -31,7 +64,14 @@
       "street": "Beach Road",
       "suburb": "Snug"
     },
+    "bbq": true,
+    "big_rigs": true,
+    "bins": true,
+    "booking_required": true,
     "cabins": true,
+    "camper_trailers": true,
+    "campfires": true,
+    "caravans": true,
     "dump_station": true,
     "email": "stay@snugpark.com.au",
     "entrances": [
@@ -42,6 +82,7 @@
         "source": "road_join"
       }
     ],
+    "entry": "customers",
     "fee": true,
     "kitchen": true,
     "laundry": true,
@@ -55,6 +96,9 @@
       "osm_id": 1446236187,
       "type": "town"
     },
+    "max_stay": "14d",
+    "motorbikes": true,
+    "motorhomes": true,
     "nearest_beach": {
       "distance_m": 90,
       "name": "Snug Beach"
@@ -69,16 +113,21 @@
       "osm_type": "way",
       "type": "beach"
     },
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa-Su 10:00-15:00; PH 10:00-15:00",
+    "pets": "leashed",
     "phone": "0447 572 131",
     "power": true,
     "showers": true,
+    "tents": true,
     "toilets": true,
     "website": "https://www.snugpark.com.au/",
+    "wheelchair": true,
     "wifi": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEQM7PKJ9XEN28SX1H9C",
   "kind": "caravan_park",
+  "last_confirmed": "2026-12-16T20:11:10Z",
   "location": {
     "lat": -43.064337,
     "lon": 147.262134
@@ -92,5 +141,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-16T19:59:57Z"
+  "updated": "2026-12-16T20:11:10Z"
 }
