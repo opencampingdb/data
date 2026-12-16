@@ -1,14 +1,17 @@
 {
   "fact_sources": {
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "pets": "osm",
     "water_type": "osm"
   },
   "facts": {
+    "fee": false,
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -37,6 +40,7 @@
       "distance_m": 50,
       "name": "Cliff Road"
     },
+    "pets": "yes",
     "water_type": "fountain"
   },
   "group": "utility",
@@ -49,11 +53,11 @@
   "name": null,
   "osm": {
     "id": 1601743919,
-    "timestamp": "2012-01-22T21:53:16Z",
+    "timestamp": "2026-12-15T06:01:34Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-16T14:01:44Z"
 }
