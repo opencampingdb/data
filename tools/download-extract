@@ -27,7 +27,9 @@ PLACES_DIR="$(cd "${PLACES_DIR:-places}" 2>/dev/null && pwd || true)"
 out="australia-latest.osm.pbf"
 cd "$dir"
 
-fetch() { curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors -o "$2" "$1"; }
+# Geofabrik serves runners at about 0.5 MB/s, so the 1 GB extract takes 25 to
+# 40 minutes. Under 50 kB/s for two minutes counts as stalled and fails.
+fetch() { curl -fsSL -A "$USER_AGENT" --retry 3 --retry-delay 30 --retry-all-errors --speed-limit 50000 --speed-time 120 -o "$2" "$1"; }
 
 # The md5 file names the file as the server calls it, so check against our name.
 check_md5() { awk -v f="$out" '{ print $1 "  " f }' "$out.md5" | md5sum -c -; }

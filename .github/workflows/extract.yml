@@ -12,7 +12,8 @@ name: Australia extract
 # runner never help. Each try runs on a new runner: the first three ask
 # Geofabrik first and hand over within seconds when it refuses them. The
 # last also falls back to the OpenStreetMap France mirror. Only when all four
-# fail does the calling workflow stop.
+# fail does the calling workflow stop. Geofabrik serves runners slowly (the
+# download takes 25 to 40 minutes), so each try gets 75 minutes.
 on:
   workflow_call:
 
@@ -26,7 +27,7 @@ jobs:
   try1:
     name: Download the extract
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 75
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
@@ -51,7 +52,7 @@ jobs:
     if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' }}
     name: Download the extract, second runner
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 75
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
@@ -76,7 +77,7 @@ jobs:
     if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' && needs.try2.outputs.ok != 'true' }}
     name: Download the extract, third runner
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 75
     outputs:
       ok: ${{ steps.try.outputs.ok }}
     steps:
@@ -101,7 +102,7 @@ jobs:
     if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' && needs.try2.outputs.ok != 'true' && needs.try3.outputs.ok != 'true' }}
     name: Download the extract, last runner or the mirror
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       # The run's own commit: main for the scheduled and dispatched callers.
       - name: Check out the run's commit
