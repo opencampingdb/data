@@ -47,7 +47,7 @@ jobs:
       # so the next try runs. The step limit ends before the job's own.
       - name: Try this runner
         id: try
-        timeout-minutes: 1
+        timeout-minutes: 70
         continue-on-error: true
         uses: ./.github/actions/download-extract
         with:
