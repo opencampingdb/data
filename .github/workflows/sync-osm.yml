@@ -2,10 +2,9 @@ name: OSM sync
 
 # Daily at 02:00 UTC (12:00 or 13:00 in Melbourne and Sydney), within an hour
 # of Geofabrik publishing the day's extract (about 01:20 UTC). Downloads the
-# Geofabrik extract for Australia (extract.yml, which falls back to the
-# OpenStreetMap France mirror and then to a new runner when Geofabrik refuses
-# the first), merges
-# it into places/, rewrites the
+# Geofabrik extract for Australia (extract.yml, which tries again on a new
+# runner when Geofabrik refuses one, and falls back to the OpenStreetMap
+# France mirror last), merges it into places/, rewrites the
 # MapRoulette challenge files in maproulette/ and opens or updates one pull
 # request from the osm-sync branch. Auto-merge is turned on only when every
 # merge check in pipeline/sync_gate.py passes (no traveller's, contributor's

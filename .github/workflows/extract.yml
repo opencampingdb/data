@@ -41,8 +41,14 @@ jobs:
             .github/actions
             tools
 
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
       - name: Try this runner
         id: try
+        timeout-minutes: 70
+        continue-on-error: true
         uses: ./.github/actions/download-extract
         with:
           mirror: "false"
@@ -66,8 +72,14 @@ jobs:
             .github/actions
             tools
 
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
       - name: Try this runner
         id: try
+        timeout-minutes: 70
+        continue-on-error: true
         uses: ./.github/actions/download-extract
         with:
           mirror: "false"
@@ -91,8 +103,14 @@ jobs:
             .github/actions
             tools
 
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
       - name: Try this runner
         id: try
+        timeout-minutes: 70
+        continue-on-error: true
         uses: ./.github/actions/download-extract
         with:
           mirror: "false"
