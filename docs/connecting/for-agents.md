@@ -58,8 +58,9 @@ If you are changing the Open Camping DB repositories themselves, follow
   if you like, but never call it the name or send it anywhere as one.
 - Show a fact whose source is `rule` as "usually", never as a firm fact.
 - Show `reported_closed` as a warning, not hidden.
-- Show every farm stay, and every place with `entry` `private`, as private
-  property with a prompt to book with the owner first.
+- Show every place with `entry` `private`, farm stays included, as private
+  property with a prompt to book with the owner first. Never show a farm
+  stay as a free camp or a public place.
   ([Owners and private property](owners-and-kinds.md#owners-and-private-property))
 - Show `standing` `shown` places with a "not checked yet" label, and let
   people hide them. They have not been checked: the name or location may be
