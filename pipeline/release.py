@@ -253,6 +253,17 @@ def commons_ndjson(root: Path, released: set[str]) -> tuple[bytes, int]:
     return "".join(line for _, line in lines).encode("utf-8"), len(lines)
 
 
+def closed_by_rule(root: Path) -> list[dict]:
+    """The released places a name rule closes (pipeline.common.with_rule_status), in id order."""
+    places = load_places(root)
+    return [
+        closed
+        for place_id in sorted(places)
+        if places[place_id].get("standing") not in UNRELEASED_STANDINGS
+        and (closed := with_rule_status(places[place_id])) is not places[place_id]
+    ]
+
+
 def released_ids(root: Path) -> set[str]:
     places = load_places(root)
     return {
@@ -430,6 +441,8 @@ def main(argv: list[str] | None = None) -> int:
         generated = generated or git_generated
 
     manifest = build_release(args.root, args.out, data_version, generated, repository=args.repository)
+    for record in closed_by_rule(args.root):
+        print(f"closed by {record['fact_rules']['status']}: {record['id']} {record['name']}", file=sys.stderr)
     # ASCII escapes keep the log readable on consoles that are not UTF-8.
     print(json.dumps(manifest, indent=2))
     return 0

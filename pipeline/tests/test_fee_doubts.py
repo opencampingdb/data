@@ -40,16 +40,11 @@ def test_a_park_chain_website_counts_as_a_paid_park():
     assert fee_looks_wrong(stay("Lakeside", kind="campground", website="https://www.big4.com.au/lakeside"))
 
 
-def test_validation_refuses_a_free_community_report_on_a_paid_park(repo):
+def test_validation_leaves_it_to_the_sync_report(repo):
+    # An OSM rename can turn a valid record into one that looks wrong, so
+    # validation must not refuse it: that would stop the nightly sync.
     write(repo, stay("Lake Colac Caravan Park"))
-    errors = validate_repo(repo, now=NOW)
-    assert any("paid park" in e for e in errors), errors
-
-
-def test_validation_accepts_the_same_value_from_a_contributor(repo):
-    write(repo, stay("Lake Colac Caravan Park", source="contributed"))
     assert not any("paid park" in e for e in validate_repo(repo, now=NOW))
-
 
 def test_the_sync_report_lists_fees_that_look_wrong():
     record = stay("Lake Colac Caravan Park", source="contributed")

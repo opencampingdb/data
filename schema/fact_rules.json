@@ -12,6 +12,6 @@
     {"rule": "name:closed", "pattern": "\\b(closed|former|disused|abandoned)\\b", "not_kinds": []},
     {"rule": "name:no_camping", "pattern": "\\bno camping\\b(?!\\s+fees?\\b)|\\bprohibited\\b", "not_kinds": []},
     {"rule": "name:office", "pattern": "\\boffice\\s*\\)?\\s*$", "not_kinds": ["roofed_accommodation"]},
-    {"rule": "name:event_only", "pattern": "\\b(stallholders?'?|volunteers|organisers|performers)\\b", "not_kinds": []}
+    {"rule": "name:event_only", "pattern": "\\b(stallholders?'?|volunteers|organisers|performers)\\b|\\bvolunteer camping\\b|\\btemporary camping only\\b", "not_kinds": []}
   ]
 }
