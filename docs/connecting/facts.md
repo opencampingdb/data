@@ -116,6 +116,16 @@ Some points to keep in mind:
   "usually": for example "Usually no dogs (national park)", never as a firm
   fact. A rule value has no `fact_dates` entry, and is never passed to
   OpenStreetMap. A report that confirms or corrects it is welcome (see [sending feedback](feedback.md)).
+- A place to stay can also be closed by a rule. The name rules in
+  `status_rules` close one whose name says it can't be stayed at:
+  `name:closed` (closed, former, disused, abandoned), `name:no_camping` (no
+  camping, prohibited), `name:office` (a name ending in Office, except roofed
+  accommodation) and `name:event_only` (stallholders, volunteers, organisers,
+  performers, volunteer camping, temporary camping only). Such a place has
+  `status` `closed` with the source `rule` for `status`, and its rule under
+  `fact_rules.status`. Show it as "Closed, going by its name". A status from
+  any source wins, and once a mapper renames the place it is released open
+  again.
 - `address` is completed for every place in Australia from official data
   published by Geoscape Australia: the suburb and state of the suburb or
   locality the place lies in (Administrative Boundaries), and the postcode
