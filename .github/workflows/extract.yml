@@ -1,0 +1,140 @@
+name: Australia extract
+
+# Called by the workflows that read the OSM extract for Australia (sync-osm,
+# sync-overture, geometry). Downloads it with tools/download-extract and hands
+# it on as the artifact australia-extract: australia-latest.osm.pbf and
+# extract-source.txt, kept for one day. A caller downloads the artifact with
+# actions/download-artifact into the folder it would have downloaded to.
+#
+# Geofabrik refuses every connection from some GitHub runner addresses (in
+# December 2026, the runners on 3.41.0.0 and 3.42.0.0 addresses, about three
+# in eight), for as long as that runner lives, so curl's retries on the same
+# runner never help. Each try runs on a new runner: the first three ask
+# Geofabrik first and hand over within seconds when it refuses them. The
+# last also falls back to the OpenStreetMap France mirror. Only when all four
+# fail does the calling workflow stop. Geofabrik serves runners slowly (the
+# download takes 25 to 40 minutes), so each try gets 75 minutes.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+env:
+  USER_AGENT: OpenCampingDB-pipeline (+https://github.com/opencampingdb/data)
+
+jobs:
+  try1:
+    name: Download the extract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    outputs:
+      ok: ${{ steps.try.outputs.ok }}
+    steps:
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            .github/actions
+            tools
+
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
+      - name: Try this runner
+        id: try
+        timeout-minutes: 70
+        continue-on-error: true
+        uses: ./.github/actions/download-extract
+        with:
+          mirror: "false"
+
+  try2:
+    needs: [try1]
+    if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' }}
+    name: Download the extract, second runner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    outputs:
+      ok: ${{ steps.try.outputs.ok }}
+    steps:
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            .github/actions
+            tools
+
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
+      - name: Try this runner
+        id: try
+        timeout-minutes: 70
+        continue-on-error: true
+        uses: ./.github/actions/download-extract
+        with:
+          mirror: "false"
+
+  try3:
+    needs: [try1, try2]
+    if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' && needs.try2.outputs.ok != 'true' }}
+    name: Download the extract, third runner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    outputs:
+      ok: ${{ steps.try.outputs.ok }}
+    steps:
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            .github/actions
+            tools
+
+      # A failed or timed-out try must not fail the job: the called workflow
+      # counts as failed when any of its jobs fails, and the caller would then
+      # skip its work even after a later try got the extract. ok stays false,
+      # so the next try runs. The step limit ends before the job's own.
+      - name: Try this runner
+        id: try
+        timeout-minutes: 70
+        continue-on-error: true
+        uses: ./.github/actions/download-extract
+        with:
+          mirror: "false"
+
+  last:
+    needs: [try1, try2, try3]
+    if: ${{ !cancelled() && needs.try1.outputs.ok != 'true' && needs.try2.outputs.ok != 'true' && needs.try3.outputs.ok != 'true' }}
+    name: Download the extract, last runner or the mirror
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      # The run's own commit: main for the scheduled and dispatched callers.
+      - name: Check out the run's commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            .github/actions
+            tools
+            places
+
+      - name: Try this runner
+        id: try
+        uses: ./.github/actions/download-extract
+        with:
+          mirror: "true"

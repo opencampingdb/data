@@ -1,0 +1,58 @@
+name: Download the Australia extract
+description: >-
+  One try of extract.yml on this runner: asks Geofabrik whether it answers
+  this runner's address, downloads the extract with tools/download-extract
+  when it does, and uploads it as the artifact australia-extract. Sets the
+  output ok to true on success. With mirror false it stops at a refused
+  runner, so the next try can start on a new one.
+inputs:
+  mirror:
+    description: "true to fall back to the OpenStreetMap France mirror (needs places/ checked out)"
+    required: true
+outputs:
+  ok:
+    description: "true when the artifact was uploaded"
+    value: ${{ steps.done.outputs.ok == 'true' }}
+runs:
+  using: composite
+  steps:
+    - name: Download the Australia extract
+      id: download
+      shell: bash
+      env:
+        MIRROR: ${{ inputs.mirror }}
+      run: |
+        set -uo pipefail
+        echo "got=false" >> "$GITHUB_OUTPUT"
+        md5_url="${GEOFABRIK_URL:-https://download.geofabrik.de/australia-oceania/australia/australia-latest.osm.pbf}.md5"
+        if [ "$MIRROR" != true ] && ! curl -fsS -o /dev/null -m 15 -A "$USER_AGENT" "$md5_url"; then
+          # Only digits and dots, so a stray response can't become a workflow command.
+          ip="$(curl -sf -4 -m 10 https://api.ipify.org | head -c 40 | tr -cd '0-9.')"
+          echo "::warning::Geofabrik refuses this runner (${ip:-address unknown}), handing over to a new runner"
+          exit 0
+        fi
+        mkdir -p "$RUNNER_TEMP/extract"
+        if [ "$MIRROR" = true ]; then no_mirror=0; else no_mirror=1; fi
+        if NO_MIRROR="$no_mirror" tools/download-extract "$RUNNER_TEMP/extract"; then
+          echo "got=true" >> "$GITHUB_OUTPUT"
+        elif [ "$MIRROR" = true ]; then
+          exit 1
+        fi
+
+    - name: Upload the extract
+      if: steps.download.outputs.got == 'true'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: australia-extract
+        path: |
+          ${{ runner.temp }}/extract/australia-latest.osm.pbf
+          ${{ runner.temp }}/extract/extract-source.txt
+        if-no-files-found: error
+        retention-days: 1
+        compression-level: 0
+
+    - name: Mark the try done
+      id: done
+      if: steps.download.outputs.got == 'true'
+      shell: bash
+      run: echo "ok=true" >> "$GITHUB_OUTPUT"

@@ -2,9 +2,9 @@ name: OSM sync
 
 # Daily at 02:00 UTC (12:00 or 13:00 in Melbourne and Sydney), within an hour
 # of Geofabrik publishing the day's extract (about 01:20 UTC). Downloads the
-# Geofabrik extract for Australia (tools/download-extract, which falls back to
-# the OpenStreetMap France mirror when Geofabrik refuses the runner), merges
-# it into places/, rewrites the
+# Geofabrik extract for Australia (extract.yml, which tries again on a new
+# runner when Geofabrik refuses one, and falls back to the OpenStreetMap
+# France mirror last), merges it into places/, rewrites the
 # MapRoulette challenge files in maproulette/ and opens or updates one pull
 # request from the osm-sync branch. Auto-merge is turned on only when every
 # merge check in pipeline/sync_gate.py passes (no traveller's, contributor's
@@ -83,8 +83,13 @@ jobs:
           echo "run=$run" >> "$GITHUB_OUTPUT"
           echo "::notice::run=$run, $why"
 
-  sync:
+  extract:
     needs: due
+    if: needs.due.outputs.run == 'true'
+    uses: ./.github/workflows/extract.yml
+
+  sync:
+    needs: [due, extract]
     if: needs.due.outputs.run == 'true'
     name: Sync from OpenStreetMap
     runs-on: ubuntu-24.04
@@ -115,10 +120,12 @@ jobs:
         continue-on-error: true
         run: npm ci --ignore-scripts --prefix tools/oh-check
 
+      # Downloaded by extract.yml, on a second runner when Geofabrik refuses the first.
       - name: Download the Australia extract
-        run: |
-          set -euo pipefail
-          tools/download-extract "$RUNNER_TEMP"
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: australia-extract
+          path: ${{ runner.temp }}
 
       - name: Extract camping places
         run: |
