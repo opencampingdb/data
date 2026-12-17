@@ -492,13 +492,13 @@
       }
     },
     "fact_rules": {
-      "description": "Only in released records, never in places/: for each fact whose fact_sources entry is rule, the name of the rule in schema/fact_rules.json that set it, for example kind:public_toilet or national_park. Show a rule fact as what is usual for that kind of place (\"Usually no dogs (national park)\"), not as something anyone reported.",
+      "description": "Only in released records, never in places/: for each fact whose fact_sources entry is rule, the name of the rule in schema/fact_rules.json that set it, for example kind:public_toilet or national_park. Show a rule fact as what is usual for that kind of place (\"Usually no dogs (national park)\"), not as something anyone reported. Under status, the name rule in schema/fact_rules.json (status_rules) that released a place to stay as closed because its name says it is closed, not for camping, an office or for an event's workers only, for example name:closed: show it as \"Closed, going by its name\".",
       "type": "object",
       "additionalProperties": false,
       "minProperties": 1,
       "patternProperties": {
-        "^(toilets|drinking_water|showers|dump_station|pets)$": {
-          "enum": ["kind:public_toilet", "kind:drinking_water_point", "kind:public_shower", "kind:dump_point", "national_park"]
+        "^(toilets|drinking_water|showers|dump_station|pets|status)$": {
+          "enum": ["kind:public_toilet", "kind:drinking_water_point", "kind:public_shower", "kind:dump_point", "national_park", "name:closed", "name:no_camping", "name:office", "name:event_only"]
         }
       }
     },

@@ -199,6 +199,22 @@ def is_commercial_park(tags: dict) -> bool:
     return bool(COMMERCIAL_PARK.search(name) or COMMERCIAL_PARK_DOMAIN.search(_website_domain(tags)))
 
 
+def fee_looks_wrong(record: dict) -> bool:
+    """Whether a place to stay says free, from a source other than OSM, while its name
+    or website says it is a paid holiday, tourist or caravan park or a resort.
+
+    fee=no from OSM on such a park is already read as not known (osm_fee). A free
+    value from a traveller, a contributor or a community report is most likely
+    about a free camp nearby that was matched to the park, so a person checks it.
+    """
+    if record.get("group") != "overnight" or record.get("facts", {}).get("fee") is not False:
+        return False
+    if record.get("fact_sources", {}).get("fee") == "osm":
+        return False
+    tags = {"name": record.get("name") or "", "website": record.get("facts", {}).get("website", "")}
+    return is_commercial_park(tags)
+
+
 def osm_fee(tags: dict) -> bool | None:
     """The fee an object's tags state: parse_fee, except that fee=no on a camp or
     caravan site that is a commercial park is not known. A toilet block in a

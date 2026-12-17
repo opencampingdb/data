@@ -1602,7 +1602,25 @@ A value from OSM, feedback, a contributor, the owner or a community report
 always wins, including `false`. A rule fact has the source `rule` in
 `fact_sources`, the rule's name in `fact_rules` and no `fact_dates` entry.
 `pipeline.common.with_rule_facts` applies them to released records and to
-the place index only: files in `places/` never hold them (validation
+the place index only.
+
+The same file's `status_rules` close a place to stay whose name says it
+can't be stayed at:
+
+| Rule | Name says |
+|---|---|
+| `name:closed` | closed, former, disused, abandoned |
+| `name:no_camping` | no camping (not "no camping fees"), prohibited |
+| `name:office` | ends in Office (not roofed accommodation) |
+| `name:event_only` | stallholders, volunteers, organisers, performers, volunteer camping, temporary camping only |
+
+`pipeline.common.with_rule_status` applies them to released records only
+(the place index has no status), when no source has set the place's status.
+The record gets `status: "closed"`, the source `rule` for `status` and the
+rule's name under `fact_rules.status`. The release run lists each place it
+closes in its log. Renaming the place in OSM releases it open again.
+
+Files in `places/` never hold rule values (validation
 refuses one that does), so the OSM sync, merges and the MapRoulette
 challenges never see them, and nothing set by a rule reaches OSM.
 
