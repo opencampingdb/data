@@ -1,0 +1,63 @@
+{
+  "fact_sources": {
+    "entrances": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_beach": "osm",
+    "nearest_boat_ramp": "osm",
+    "nearest_major_road": "osm"
+  },
+  "facts": {
+    "entrances": [
+      {
+        "lat": -27.946091,
+        "lon": 153.408465,
+        "osm_node": 10230117930,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.945716,
+        "lon": 153.408341,
+        "osm_node": 11273350982,
+        "source": "road_join"
+      }
+    ],
+    "lga": {
+      "name": "Gold Coast City",
+      "osm_id": 11675459
+    },
+    "locality": {
+      "distance_m": 6300,
+      "name": "Gold Coast",
+      "osm_id": 145620822,
+      "type": "city"
+    },
+    "nearest_beach": {
+      "distance_m": 500
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 490
+    },
+    "nearest_major_road": {
+      "distance_m": 20,
+      "name": "Frank Street"
+    }
+  },
+  "group": "services",
+  "id": "ocdb_01MA0WCH1K7DEXB0HCW0DYBJZX",
+  "kind": "fuel",
+  "location": {
+    "lat": -27.945982,
+    "lon": 153.408189
+  },
+  "name": "BP",
+  "osm": {
+    "id": 1594986150,
+    "timestamp": "2026-12-16T15:41:21Z",
+    "type": "way",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-17T02:11:53Z"
+}
