@@ -137,7 +137,13 @@ def parse_brand(value: str) -> str | None:
 # A station or farm stay names itself so: "Mount Gipps Station", "Bonus Downs
 # Farmstay", "Olive Hill Farm". FARM_NOT_STAY holds the words that make such a
 # name something else on the map (a pump station, Farm Beach, a wind farm).
-FARM_STAY = re.compile(r"\b(farm\s?stay|farm|station)\b", re.IGNORECASE)
+FARM_STAY = re.compile(r"\b(farm\s?stay|farm|station\s?stay|station)\b", re.IGNORECASE)
+# A winery or vineyard that takes campers: "Rangemore Estate Winery", "Warrego
+# Wines". Not when the name or website says a holiday or caravan park
+# ("Perth Vineyards Holiday Park"). Homestead, glamping and bush camp are not
+# farm stay words: on the map they are as often a roadhouse, a council camp or a
+# beach glamping site, so those go on moderation/confirmed_kinds.json instead.
+WINE_STAY = re.compile(r"\b(winery|wines|vineyards?)\b", re.IGNORECASE)
 FARM_NOT_STAY = re.compile(
     r"\b(pump|pumping|repeater|railway|rail|service|fire|police|ranger|bus|power|weather|research|radio|"
     r"telegraph|petrol|fuel|roadhouse|whaling|checking|logging|payment|tavern|lookout|parking|rest area|"
@@ -147,9 +153,13 @@ FARM_NOT_STAY = re.compile(
 
 
 def is_farm_stay(tags: dict) -> bool:
-    """Whether a camp or caravan site is a station or farm stay, by its name."""
+    """Whether a camp or caravan site is a station, farm, winery or vineyard stay, by its name."""
     name = tags.get("name") or ""
-    return bool(FARM_STAY.search(name)) and not FARM_NOT_STAY.search(name)
+    if FARM_NOT_STAY.search(name):
+        return False
+    if FARM_STAY.search(name):
+        return True
+    return bool(WINE_STAY.search(name)) and not is_commercial_park(tags)
 
 
 # A holiday park, tourist park, caravan park or resort names itself so, or by

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opencampingdb.github.io/schema/confirmed_kinds.schema.json",
+  "title": "Open Camping DB confirmed kinds",
+  "description": "moderation/confirmed_kinds.json. Places to stay whose kind a person confirmed from the place's own website, most often a farm or station stay that OSM maps as an ordinary camp site. python -m pipeline.confirmed_kinds writes each kind onto its record with the source contributed, which the OSM sync keeps. An owner's kind wins.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "places"
+  ],
+  "properties": {
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "evidence",
+          "reviewer",
+          "added"
+        ],
+        "properties": {
+          "id": {
+            "description": "The place id.",
+            "type": "string",
+            "pattern": "^ocdb_[0-9A-HJKMNP-TV-Z]{26}$"
+          },
+          "kind": {
+            "description": "The kind the person confirmed: farm_stay, or another kind of place to stay when a name rule made it a farm stay wrongly.",
+            "type": "string"
+          },
+          "evidence": {
+            "description": "The page that shows it, on the place's own website.",
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "reviewer": {
+            "description": "Who checked it.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "added": {
+            "description": "Day it was checked, YYYY-MM-DD.",
+            "type": "string",
+            "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+          },
+          "note": {
+            "description": "What the page says, in a sentence.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        }
+      }
+    }
+  }
+}

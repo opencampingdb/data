@@ -98,10 +98,15 @@ through.
 `kind` is one of the 33 codes in `schema/kinds.json`: the 22 site types of
 the OTWD (Open Touring and Waypoint Database) vocabulary, version 1.0.0,
 under Apache-2.0, plus 11 Open Camping DB extensions. A `farm_stay` is a
-station or farm stay: an OSM camp or caravan site outside a park, forest,
-reserve or showground whose name says so ("Mount Gipps Station", "Bonus
-Downs Farmstay", "Olive Hill Farm", but not a pump station, Farm Beach or a
-wind farm; `kinds.is_farm_stay`), or private land listed by its owner. Each
+station, farm, winery or vineyard stay: an OSM camp or caravan site outside a
+park, forest, reserve or showground, or an Overture candidate, whose name
+says so ("Mount Gipps Station", "Bonus Downs Farmstay", "Glen Hope
+Stationstay", "Rangemore Estate Winery", but not a pump station, Farm Beach,
+a wind farm or a holiday park named for vineyards; `kinds.is_farm_stay`), a
+place a person confirmed from its own website (`moderation/confirmed_kinds.json`,
+`pipeline.confirmed_kinds`), or private land listed by its owner. Homestead,
+glamping and bush camp names are left to the confirmed list: on the map they
+are as often a roadhouse, a council camp or a beach glamping site. Each
 kind belongs to a group, and every record carries its `group`.
 
 | Code | Label | Group | Origin |

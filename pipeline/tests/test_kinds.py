@@ -65,6 +65,22 @@ CAMP = {"tourism": "camp_site"}
         ({**CAMP, "name": "Glen Erin Farm Stay"}, set(), "farm_stay"),
         ({**CAMP, "name": "Olive Hill Farm, Margaret River"}, set(), "farm_stay"),
         ({"tourism": "caravan_site", "name": "Fraser Range Station Caravan Park"}, set(), "farm_stay"),
+        # A station stay and a winery or vineyard stay by name.
+        ({**CAMP, "name": "Glen Hope Stationstay"}, set(), "farm_stay"),
+        ({**CAMP, "name": "Barnhill Beachside Station Stay"}, set(), "farm_stay"),
+        ({**CAMP, "name": "Rangemore Estate Winery"}, set(), "farm_stay"),
+        ({**CAMP, "name": "Warrego Wines", "fee": "yes"}, set(), "farm_stay"),
+        ({"tourism": "caravan_site", "name": "Hilltop Vineyard Camping"}, set(), "farm_stay"),
+        # A holiday park named for vineyards is still a holiday park.
+        ({"tourism": "caravan_site", "name": "Perth Vineyards Holiday Park (Big 4)"}, set(), "caravan_park"),
+        ({**CAMP, "name": "Vineyard Station Rest Area", "fee": "no"}, set(), "free_camp"),
+        # Homestead, glamping and bush camp names are too often something else
+        # (a roadhouse, a council camp, a beach glamping site): left to the confirmed list.
+        ({**CAMP, "name": "Boondooma Homestead", "fee": "yes"}, set(), "paid_campground"),
+        ({**CAMP, "name": "Mornington Peninsula Glamping"}, set(), "campground"),
+        ({**CAMP, "name": "Apex Park Bush Camp", "fee": "no"}, set(), "free_camp"),
+        # A winery camp in a park is a park camp.
+        ({**CAMP, "name": "Old Winery Campground"}, {"park"}, "national_park_campsite"),
         # Containment still comes first: a homestead camp in a park is a park camp.
         ({**CAMP, "name": "Bullita Station Campground"}, {"park"}, "national_park_campsite"),
         # Names that only look like a station or farm.

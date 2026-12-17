@@ -70,6 +70,7 @@ def test_release_files_and_manifest(repo, v1_osm, tmp_path):
         "blocked_contributors.schema.json",
         "commons.schema.json",
         "commons_do_not_match.schema.json",
+        "confirmed_kinds.schema.json",
         "distinct_places.schema.json",
         "locality.schema.json",
         "place.schema.json",

@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Iterable
 
 from .common import KIND_GROUP, OVERTURE, dump_record, load_places, place_path, write_text
+from .kinds import is_farm_stay
 from .overture_socials import page_key, social_page
 from .overture_rules import (
     DO_NOT_MATCH_FILE,
@@ -57,9 +58,20 @@ def tier_of(entry: dict, lists: KeptLists) -> str:
     return "strong" if strong else "weak"
 
 
+# Camping kinds a farm or station stay name turns into farm_stay, as it does for an OSM camp site.
+FARM_STAY_FROM = ("campground", "paid_campground", "free_camp", "caravan_park")
+
+
 def candidate_kind(row: dict, lists: KeptLists) -> str | None:
-    """The kind a candidate would publish as: its basic_category's, else its taxonomy primary's."""
-    return lists.candidate_kinds.get(row.get("basic_category")) or lists.candidate_kinds.get(row.get("taxonomy_primary"))
+    """The kind a candidate would publish as: its basic_category's, else its taxonomy primary's.
+
+    A camping place whose name says it is a station, farm, winery or vineyard
+    stay is a farm_stay (pipeline.kinds.is_farm_stay), as an OSM camp site is.
+    """
+    kind = lists.candidate_kinds.get(row.get("basic_category")) or lists.candidate_kinds.get(row.get("taxonomy_primary"))
+    if kind in FARM_STAY_FROM and is_farm_stay({"name": row.get("name") or ""}):
+        return "farm_stay"
+    return kind
 
 
 def candidate_entry(row: dict, kind: str, release: str, lists: KeptLists) -> dict:
