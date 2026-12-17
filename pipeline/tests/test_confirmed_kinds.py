@@ -113,3 +113,41 @@ def test_the_sync_report_lists_kinds_that_changed():
     section = report.split("## Kinds changed", 1)[1].split("\n## ", 1)[0]
     assert "Manbulloo Homestead" in section and "campground" in section and "farm_stay" in section
     assert "None." in render_report(SyncResult()).split("## Kinds changed", 1)[1].split("\n## ", 1)[0]
+
+
+def test_a_travellers_later_kind_wins_and_validation_still_passes(repo):
+    record = camp()
+    write(repo, record)
+    write_list(repo, entry(record["id"], added="2026-11-01"))
+    apply_confirmed(repo, now=NOW)
+    after = stored(repo, record["id"])
+    after.update(kind="caravan_park", updated=NOW)
+    after["fact_sources"]["kind"] = "feedback"
+    after["fact_dates"]["kind"] = "2026-12-10T00:00:00Z"
+    write(repo, after)
+    assert apply_confirmed(repo, now=NOW) == []
+    assert stored(repo, record["id"])["kind"] == "caravan_park"
+    assert validate_repo(repo, now=NOW) == []
+
+
+def test_a_check_dated_in_the_future_is_refused(repo):
+    record = camp()
+    write(repo, record)
+    write_list(repo, entry(record["id"], added="2027-01-01"))
+    assert any("future" in e for e in validate_repo(repo, now=NOW))
+
+
+def test_an_evidence_link_must_name_a_site(repo):
+    record = camp()
+    write(repo, record)
+    write_list(repo, entry(record["id"], evidence="https://"))
+    assert any("confirmed_kinds" in e for e in validate_repo(repo, now=NOW))
+
+
+def test_a_check_dated_a_day_ahead_of_utc_is_accepted(repo):
+    # 18 Dec in Australia while it is still 17 Dec in UTC.
+    record = camp()
+    write(repo, record)
+    write_list(repo, entry(record["id"], added="2026-12-18"))
+    apply_confirmed(repo, now="2026-12-17T21:00:00Z")
+    assert validate_repo(repo, now="2026-12-17T21:00:00Z") == []

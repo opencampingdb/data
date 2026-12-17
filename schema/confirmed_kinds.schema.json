@@ -34,7 +34,7 @@
           "evidence": {
             "description": "The page that shows it, on the place's own website.",
             "type": "string",
-            "pattern": "^https://"
+            "pattern": "^https://[^/\\s]+\\.[^/\\s]+(/\\S*)?$"
           },
           "reviewer": {
             "description": "Who checked it.",

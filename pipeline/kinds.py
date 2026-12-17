@@ -2,7 +2,7 @@
 
 The kinds are the OTWD site_types vocabulary plus the Open Camping DB
 extensions (schema/kinds.json). A camp or caravan site whose name says it is
-a station or farm stay is a farm_stay (is_farm_stay); owners list the rest. The rules follow the OTWD OSM mappings. Every
+a station, farm, winery or vineyard stay is a farm_stay (is_farm_stay); owners list the rest. The rules follow the OTWD OSM mappings. Every
 decision, and the order the rules are tried in, is listed in
 pipeline/README.md under "Kind".
 
@@ -147,7 +147,8 @@ WINE_STAY = re.compile(r"\b(winery|wines|vineyards?)\b", re.IGNORECASE)
 FARM_NOT_STAY = re.compile(
     r"\b(pump|pumping|repeater|railway|rail|service|fire|police|ranger|bus|power|weather|research|radio|"
     r"telegraph|petrol|fuel|roadhouse|whaling|checking|logging|payment|tavern|lookout|parking|rest area|"
-    r"wind farm|farm beach)\b",
+    r"wind farm|farm beach|central station|"
+    r"tracking station|(station|farm)\s+(creek|beach|track|road|rd|street|st|bay|point|gully|hill|lake|river|dam|bore|well|gap|spring|springs))\b",
     re.IGNORECASE,
 )
 

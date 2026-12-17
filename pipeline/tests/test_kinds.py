@@ -79,6 +79,12 @@ CAMP = {"tourism": "camp_site"}
         ({**CAMP, "name": "Boondooma Homestead", "fee": "yes"}, set(), "paid_campground"),
         ({**CAMP, "name": "Mornington Peninsula Glamping"}, set(), "campground"),
         ({**CAMP, "name": "Apex Park Bush Camp", "fee": "no"}, set(), "free_camp"),
+        # Station or farm as part of a creek, beach or road name.
+        ({**CAMP, "name": "Sheep Station Creek Campground"}, set(), "campground"),
+        ({**CAMP, "name": "Station Beach Camping Area", "fee": "no"}, set(), "free_camp"),
+        ({**CAMP, "name": "The Gorge Heifer Station Rd"}, set(), "campground"),
+        ({**CAMP, "name": "Central Station Campground"}, set(), "campground"),
+        ({**CAMP, "name": "Honeysuckle Creek Tracking Station"}, set(), "campground"),
         # A winery camp in a park is a park camp.
         ({**CAMP, "name": "Old Winery Campground"}, {"park"}, "national_park_campsite"),
         # Containment still comes first: a homestead camp in a park is a park camp.

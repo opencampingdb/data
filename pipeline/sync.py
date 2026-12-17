@@ -362,6 +362,7 @@ def sync(
             res.outcome, res.new, res.merged_id = "unclear", None, None
             continue
         keep, drop = res.record_id, res.merged_id
+        old_kind = places[res.record_id]["kind"]
         if res.merges and drop < keep:
             keep, drop = drop, keep  # the older id stays: it is the one most likely to carry what travellers sent
         if keep == res.record_id:
@@ -399,6 +400,8 @@ def sync(
             places[keep] = candidate
             write_text(place_path(root, keep), dump_record(candidate))
         res.merged_id = drop if res.merges else None
+        if candidate["kind"] != old_kind:
+            result.kind_changes.append({"record": candidate, "from": old_kind})
         result.moved.append({"id": res.record_id, "record": candidate, "from": {"type": res.old[0], "id": res.old[1]}, "how": res})
         if keep == res.record_id:
             handled.add(res.new)  # written above; a kept older record is refreshed by the loop below
@@ -638,7 +641,8 @@ def render_report(result: SyncResult, source: str | None = None) -> str:
 
     Lists are cut at REPORT_LIST_LIMIT rows, and shorter when the report
     would still be too long: first the possible duplicates, new and updated
-    lists, then the lists a person acts on (moved, gone and skipped).
+    lists, then the lists a person acts on (moved, gone, skipped and
+    kinds changed).
     """
     for keep in (REPORT_LIST_LIMIT, REPORT_LIST_LIMIT // 2, REPORT_LIST_LIMIT // 4, 0):
         limit = REPORT_LIST_LIMIT

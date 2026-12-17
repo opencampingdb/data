@@ -62,6 +62,12 @@ def test_a_camping_candidate_named_as_a_station_stay_is_a_farm_stay():
     assert found["kind"] == "farm_stay"
 
 
+def test_a_creek_named_for_a_station_is_not_a_farm_stay():
+    result = candidates([place()], [far(name="Station Creek campground")])
+    [found] = result.candidates["strong"] + result.candidates["weak"]
+    assert found["kind"] == "campground"
+
+
 def test_a_holiday_park_named_for_vineyards_stays_a_caravan_park():
     result = candidates([place()], [far(name="Vineyards Holiday Park", category="holiday_park")])
     [found] = result.candidates["strong"] + result.candidates["weak"]

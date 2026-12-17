@@ -8,7 +8,8 @@ own website lists it here, and
 
 writes each listed kind onto its record with the source contributed and the
 day it was checked. The OSM sync keeps a contributed kind. An owner's kind wins
-over the list, and a merged place drops out of it. Validation checks the list
+over the list, and so does a traveller's kind sent after the check until a
+person checks again. A merged place drops out of the list. Validation checks the list
 and that every entry has been written (pipeline.validate).
 """
 
@@ -24,6 +25,7 @@ from .common import KIND_GROUP, dump_record, load_places, place_path, write_text
 
 CONTRIBUTED = "contributed"
 OWNER = "owner"
+FEEDBACK = "feedback"
 
 
 def confirmed_path(root: Path) -> Path:
@@ -41,9 +43,12 @@ def load_confirmed(root: Path) -> list[dict]:
 def confirmed_record(record: dict, entry: dict, now: str) -> dict:
     """The record with the entry's kind as a contribution, or the record itself when nothing changes."""
     sources = record.get("fact_sources", {})
-    if record.get("status") == "merged" or sources.get("kind") == OWNER:
-        return record
     when = entry["added"] + "T00:00:00Z"
+    if record.get("status") == "merged" or sources.get("kind") == OWNER or KIND_GROUP.get(entry["kind"]) != "overnight":
+        return record
+    # A traveller who changed the kind after the check wins until a person checks again.
+    if sources.get("kind") == FEEDBACK and record.get("fact_dates", {}).get("kind", "") > when:
+        return record
     if (
         record["kind"] == entry["kind"]
         and sources.get("kind") == CONTRIBUTED
@@ -55,7 +60,8 @@ def confirmed_record(record: dict, entry: dict, now: str) -> dict:
     changed["group"] = KIND_GROUP[entry["kind"]]
     changed["fact_sources"] = {**sources, "kind": CONTRIBUTED}
     changed["fact_dates"] = {**record.get("fact_dates", {}), "kind": when}
-    changed["updated"] = max(now, record["updated"])
+    # A check dated in Australia can be a day ahead of UTC.
+    changed["updated"] = max(now, when, record["updated"])
     return changed
 
 

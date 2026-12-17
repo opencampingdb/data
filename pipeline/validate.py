@@ -53,9 +53,12 @@ exits 1. Checks:
   osm_id, each locality once
 - moderation/distinct_places.json matches its schema, each pair once with a
   before b, sorted, naming places that exist
+- moderation/confirmed_kinds.json matches its schema, sorted by id, each place
+  once, naming places to stay that exist with kinds of places to stay, dated
+  no later than today, and every entry written to its record
 - pets_months only goes with pets seasonal
 - values with the source owner need owner_verified true. A farm_stay its
-  owner lists (osm null, owner_verified) has entry private,
+  owner lists (osm null, kind or name from the owner) has entry private,
   booking_required true, and a booking_url or a phone. A description is checked like review text. reopens is a real date
   and only goes with status temporarily_closed
 - review text has no email addresses, phone numbers, links, social media
@@ -67,7 +70,7 @@ import gzip
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -298,10 +301,12 @@ def owner_errors(record: dict, where: str) -> list[str]:
     if owned and record.get("owner_verified") is not True:
         errors.append(f"{where}: {owned} have the source owner, so owner_verified must be true")
 
-    # A farm stay its owner lists (osm null, owner_verified) is private land
-    # booked before arriving. One from OSM, Overture or a contributor keeps
-    # whatever its source says about entry and booking.
-    if record["kind"] == "farm_stay" and record["osm"] is None and record.get("owner_verified") is True:
+    # A farm stay its owner lists (osm null, its kind or name from the owner)
+    # is private land booked before arriving. One from OSM, Overture or a
+    # contributor keeps whatever its source says about entry and booking, also
+    # after its owner claims it.
+    owner_listed = "owner" in (record["fact_sources"].get("kind"), record["fact_sources"].get("name"))
+    if record["kind"] == "farm_stay" and record["osm"] is None and owner_listed:
         if facts.get("entry") != "private":
             errors.append(f"{where}: a farm_stay must have the fact entry private")
         if facts.get("booking_required") is not True:
@@ -458,7 +463,7 @@ def check_distinct(root: Path, places: dict[str, dict]) -> list[str]:
     return errors
 
 
-def check_confirmed_kinds(root: Path, places: dict[str, dict]) -> list[str]:
+def check_confirmed_kinds(root: Path, places: dict[str, dict], now: str | None = None) -> list[str]:
     """Problems with moderation/confirmed_kinds.json. A missing file is fine."""
     path = confirmed_path(root)
     where = "moderation/confirmed_kinds.json"
@@ -485,6 +490,9 @@ def check_confirmed_kinds(root: Path, places: dict[str, dict]) -> list[str]:
             errors.append(f"{where}: {entry['id']} is not a place")
         if KIND_GROUP.get(entry["kind"]) != "overnight":
             errors.append(f"{where}: {entry['id']}: {entry['kind']} is not a kind of place to stay")
+        # Allow a day: a check dated in Australia can be a day ahead of UTC.
+        if now and entry["added"] > (date.fromisoformat(now[:10]) + timedelta(days=1)).isoformat():
+            errors.append(f"{where}: {entry['id']}: added {entry['added']} is in the future")
     if not errors:
         for place_id in unapplied(root, places):
             errors.append(f"{where}: {place_id} has not been written to its record: run python -m pipeline.confirmed_kinds to apply it")
@@ -688,7 +696,7 @@ def validate_repo(root: Path, now: str | None = None) -> list[str]:
     errors += check_blocked(root)
     errors += check_removed(root)
     errors += check_distinct(root, places)
-    errors += check_confirmed_kinds(root, places)
+    errors += check_confirmed_kinds(root, places, now)
     errors += check_do_not_match(root, places)
     errors += check_reviews(root, places)
     errors += check_no_fees(root)
