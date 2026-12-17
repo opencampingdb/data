@@ -362,9 +362,9 @@ def sync(
             res.outcome, res.new, res.merged_id = "unclear", None, None
             continue
         keep, drop = res.record_id, res.merged_id
-        old_kind = places[res.record_id]["kind"]
         if res.merges and drop < keep:
             keep, drop = drop, keep  # the older id stays: it is the one most likely to carry what travellers sent
+        old_kind = places[keep]["kind"]
         if keep == res.record_id:
             candidate = refreshed_record(relink(places[keep], res.new), place, now, taken)
         elif keep in moved_ids:
@@ -400,7 +400,7 @@ def sync(
             places[keep] = candidate
             write_text(place_path(root, keep), dump_record(candidate))
         res.merged_id = drop if res.merges else None
-        if candidate["kind"] != old_kind:
+        if keep == res.record_id and candidate["kind"] != old_kind:  # a kept older record is reported by the loop below
             result.kind_changes.append({"record": candidate, "from": old_kind})
         result.moved.append({"id": res.record_id, "record": candidate, "from": {"type": res.old[0], "id": res.old[1]}, "how": res})
         if keep == res.record_id:

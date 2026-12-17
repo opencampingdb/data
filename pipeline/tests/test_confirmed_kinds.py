@@ -130,13 +130,6 @@ def test_a_travellers_later_kind_wins_and_validation_still_passes(repo):
     assert validate_repo(repo, now=NOW) == []
 
 
-def test_a_check_dated_in_the_future_is_refused(repo):
-    record = camp()
-    write(repo, record)
-    write_list(repo, entry(record["id"], added="2027-01-01"))
-    assert any("future" in e for e in validate_repo(repo, now=NOW))
-
-
 def test_an_evidence_link_must_name_a_site(repo):
     record = camp()
     write(repo, record)
@@ -144,10 +137,17 @@ def test_an_evidence_link_must_name_a_site(repo):
     assert any("confirmed_kinds" in e for e in validate_repo(repo, now=NOW))
 
 
-def test_a_check_dated_a_day_ahead_of_utc_is_accepted(repo):
-    # 18 Dec in Australia while it is still 17 Dec in UTC.
+def test_a_check_dated_after_today_utc_is_refused_and_not_written(repo):
+    # 18 Dec in Australia while it is still 17 Dec in UTC: date it 17 Dec.
     record = camp()
     write(repo, record)
     write_list(repo, entry(record["id"], added="2026-12-18"))
-    apply_confirmed(repo, now="2026-12-17T21:00:00Z")
-    assert validate_repo(repo, now="2026-12-17T21:00:00Z") == []
+    assert apply_confirmed(repo, now="2026-12-17T21:00:00Z") == []
+    assert any("after today" in e for e in validate_repo(repo, now="2026-12-17T21:00:00Z"))
+
+
+def test_validation_checks_the_date_without_a_given_now(repo):
+    record = camp()
+    write(repo, record)
+    write_list(repo, entry(record["id"], added="2099-01-01"))
+    assert any("after today" in e for e in validate_repo(repo))

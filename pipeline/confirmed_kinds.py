@@ -60,8 +60,7 @@ def confirmed_record(record: dict, entry: dict, now: str) -> dict:
     changed["group"] = KIND_GROUP[entry["kind"]]
     changed["fact_sources"] = {**sources, "kind": CONTRIBUTED}
     changed["fact_dates"] = {**record.get("fact_dates", {}), "kind": when}
-    # A check dated in Australia can be a day ahead of UTC.
-    changed["updated"] = max(now, when, record["updated"])
+    changed["updated"] = max(now, record["updated"])
     return changed
 
 
@@ -71,6 +70,8 @@ def apply_confirmed(root: Path, now: str | None = None) -> list[dict]:
     places = load_places(root)
     changed = []
     for entry in load_confirmed(root):
+        if entry["added"] > now[:10]:
+            continue  # dated after today (UTC): validation refuses it
         record = places.get(entry["id"])
         if record is None:
             continue

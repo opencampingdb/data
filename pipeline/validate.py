@@ -70,7 +70,7 @@ import gzip
 import json
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -490,9 +490,9 @@ def check_confirmed_kinds(root: Path, places: dict[str, dict], now: str | None =
             errors.append(f"{where}: {entry['id']} is not a place")
         if KIND_GROUP.get(entry["kind"]) != "overnight":
             errors.append(f"{where}: {entry['id']}: {entry['kind']} is not a kind of place to stay")
-        # Allow a day: a check dated in Australia can be a day ahead of UTC.
-        if now and entry["added"] > (date.fromisoformat(now[:10]) + timedelta(days=1)).isoformat():
-            errors.append(f"{where}: {entry['id']}: added {entry['added']} is in the future")
+        # Dates are UTC days, so a written fact date is never later than the record's updated.
+        if now and entry["added"] > now[:10]:
+            errors.append(f"{where}: {entry['id']}: added {entry['added']} is after today (UTC)")
     if not errors:
         for place_id in unapplied(root, places):
             errors.append(f"{where}: {place_id} has not been written to its record: run python -m pipeline.confirmed_kinds to apply it")
@@ -696,7 +696,7 @@ def validate_repo(root: Path, now: str | None = None) -> list[str]:
     errors += check_blocked(root)
     errors += check_removed(root)
     errors += check_distinct(root, places)
-    errors += check_confirmed_kinds(root, places, now)
+    errors += check_confirmed_kinds(root, places, now or utc_now())
     errors += check_do_not_match(root, places)
     errors += check_reviews(root, places)
     errors += check_no_fees(root)
