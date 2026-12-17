@@ -73,6 +73,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 from .common import (
+    COMMUNITY_REPORT,
     EXTRA_SOURCE_KEYS,
     KIND_GROUP,
     OSM_ONLY_FACTS,
@@ -93,6 +94,7 @@ from .common import (
     rating_mean,
     utc_now,
 )
+from .kinds import fee_looks_wrong
 from .localities import LOCALITIES_FILE
 
 SCHEMA_DIR = Path(__file__).resolve().parent.parent / "schema"
@@ -211,6 +213,11 @@ def check_place_file(root: Path, path: Path, validator, now: str) -> tuple[dict 
             errors.append(f"{where}: pets_months is only for a place whose pets fact is seasonal")
         if not pets_months_ok(record["facts"]["pets_months"]):
             errors.append(f"{where}: pets_months must be two different months, such as May-Sep")
+    if record["fact_sources"].get("fee") == COMMUNITY_REPORT and fee_looks_wrong(record):
+        errors.append(
+            f"{where}: a community report says this paid park is free; such a report is most likely "
+            "about a free camp nearby, so leave the fee out unless the report names this park"
+        )
     ruled = sorted(k for k, source in record["fact_sources"].items() if source == RULE)
     if ruled or "fact_rules" in record:
         errors.append(

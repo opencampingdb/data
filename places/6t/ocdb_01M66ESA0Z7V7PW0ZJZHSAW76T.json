@@ -1,10 +1,17 @@
 {
+  "fact_dates": {
+    "charge": "2026-12-18T00:00:00Z",
+    "fee": "2026-12-18T00:00:00Z",
+    "kind": "2026-12-18T00:00:00Z"
+  },
   "fact_sources": {
     "caravans": "osm",
+    "charge": "contributed",
     "drinking_water": "osm",
     "dump_station": "osm",
     "entry": "osm",
-    "fee": "osm",
+    "fee": "contributed",
+    "kind": "contributed",
     "lga": "osm",
     "locality": "osm",
     "max_stay": "osm",
@@ -19,10 +26,11 @@
   },
   "facts": {
     "caravans": true,
+    "charge": "15.50 AUD/night",
     "drinking_water": false,
     "dump_station": true,
     "entry": "public",
-    "fee": false,
+    "fee": true,
     "lga": {
       "name": "Isaac Regional",
       "osm_id": 11676584
@@ -56,7 +64,7 @@
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA0Z7V7PW0ZJZHSAW76T",
-  "kind": "free_camp",
+  "kind": "paid_campground",
   "location": {
     "lat": -21.538267,
     "lon": 148.235662
@@ -70,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T00:00:00Z"
 }

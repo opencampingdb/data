@@ -6,5 +6,12 @@
     {"rule": "kind:public_shower", "kind": "public_shower", "fact": "showers", "value": true},
     {"rule": "kind:dump_point", "kind": "dump_point", "fact": "dump_station", "value": true},
     {"rule": "national_park", "kind": "national_park_campsite", "fact": "pets", "value": "no"}
+  ],
+  "status_description": "Names that say a place to stay can't be stayed at. The release sets status closed on a place in the overnight group whose name matches a rule's pattern (a regular expression, case ignored) and whose kind is not in the rule's not_kinds, when the place has no status source of its own: a status from OSM, feedback, a contributor, the owner or a moderator wins. The released record then has the source rule for status in fact_sources and the rule's name in fact_rules. Never stored in places/, so the place is released open again once a mapper changes its name. Rules are tried in this order.",
+  "status_rules": [
+    {"rule": "name:closed", "pattern": "\\b(closed|former|disused|abandoned)\\b", "not_kinds": []},
+    {"rule": "name:no_camping", "pattern": "\\bno camping\\b(?!\\s+fees?\\b)|\\bprohibited\\b", "not_kinds": []},
+    {"rule": "name:office", "pattern": "\\boffice\\s*\\)?\\s*$", "not_kinds": ["roofed_accommodation"]},
+    {"rule": "name:event_only", "pattern": "\\b(stallholders?'?|volunteers|organisers|performers)\\b", "not_kinds": []}
   ]
 }

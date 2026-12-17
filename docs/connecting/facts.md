@@ -110,7 +110,14 @@ Some points to keep in mind:
   `national_park` sets `pets: "no"` on a `national_park_campsite`, since
   most Australian national parks allow no dogs. A `reserve_campsite` has no
   such rule: regional parks, game reserves and river reserves often allow
-  dogs. Any value from OSM, a
+  dogs. The name rules in `status_rules` close a place to stay whose name
+  says it can't be stayed at: `name:closed` (closed, former, disused,
+  abandoned), `name:no_camping` (no camping, prohibited), `name:office` (a
+  name ending in Office, except roofed accommodation) and `name:event_only`
+  (stallholders, volunteers, organisers, performers). Such a place has
+  `status` `closed` with the source `rule`; show it as "Closed, going by its
+  name". A status from any source wins, and once a mapper renames the place it
+  is released open again. Any value from OSM, a
   traveller, a contributor or the owner wins over a rule, `false` included,
   so a single park that allows dogs says so. Present a rule fact as
   "usually": for example "Usually no dogs (national park)", never as a firm

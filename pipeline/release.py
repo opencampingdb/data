@@ -66,6 +66,7 @@ from .common import (
     sha256_of,
     with_osm_dates,
     with_rule_facts,
+    with_rule_status,
     write_text,
 )
 
@@ -103,6 +104,8 @@ from .common import (
 # fact_sources may be gnaf, and an address may hold only suburb, state and postcode.
 # Raised as a minor change by decision (opencampingdb/data#349).
 # 13.7: the fact entrances, where a place that is an area is entered from the road.
+# 13.8: a place to stay whose name says it can't be stayed at is released closed, with the
+# source rule for status and the rule's name under fact_rules.status (opencampingdb/data#379).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
 # existing field. Announce it in an issue first ("Format versions" in
@@ -110,7 +113,7 @@ from .common import (
 # field or file, records left out, a new kind)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
-FORMAT_MINOR = 7
+FORMAT_MINOR = 8
 # New places with these standings wait for a person or were taken down.
 UNRELEASED_STANDINGS = {"held", "hidden"}
 DEFAULT_REPOSITORY = "opencampingdb/data"
@@ -148,6 +151,7 @@ def places_ndjson(root: Path) -> tuple[bytes, int]:
     """Every place record except merged ones (tombstones) and held or hidden new places, one per line, sorted by id.
 
     Each record carries the facts its kind's rules set (pipeline.common.with_rule_facts),
+    the closed status a name rule sets on a place to stay (pipeline.common.with_rule_status),
     a date for each value from OSM (pipeline.common.with_osm_dates), its address
     completed from addresses/gnaf.ndjson (pipeline.addresses.with_address) and, for an
     unnamed place to stay, its label (pipeline.labels).
@@ -155,7 +159,7 @@ def places_ndjson(root: Path) -> tuple[bytes, int]:
     places = load_places(root)
     addresses = load_address_file(root)
     kept = [
-        with_osm_dates(with_rule_facts(with_address(places[place_id], addresses.get(place_id))))
+        with_osm_dates(with_rule_status(with_rule_facts(with_address(places[place_id], addresses.get(place_id)))))
         for place_id in sorted(places)
         if places[place_id].get("status") != "merged"
         and places[place_id].get("standing") not in UNRELEASED_STANDINGS

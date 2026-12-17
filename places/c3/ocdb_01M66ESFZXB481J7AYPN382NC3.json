@@ -1,7 +1,12 @@
 {
+  "fact_dates": {
+    "fee": "2026-12-18T00:00:00Z",
+    "kind": "2026-12-18T00:00:00Z"
+  },
   "fact_sources": {
     "caravans": "osm",
-    "fee": "osm",
+    "fee": "contributed",
+    "kind": "contributed",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -11,7 +16,7 @@
   },
   "facts": {
     "caravans": true,
-    "fee": false,
+    "fee": true,
     "lga": {
       "name": "Shire of Murray",
       "osm_id": 11690485
@@ -35,7 +40,7 @@
   },
   "group": "overnight",
   "id": "ocdb_01M66ESFZXB481J7AYPN382NC3",
-  "kind": "free_camp",
+  "kind": "state_forest_campsite",
   "location": {
     "lat": -32.70215,
     "lon": 116.028001
@@ -49,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T00:00:00Z"
 }

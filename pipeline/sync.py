@@ -88,6 +88,7 @@ from .custody import HISTORY_FILE, OsmHistory, Resolution, ref, relink, resolve
 from .merge import MergeError, merge
 from .duplicates import find_duplicates
 from .geometry import Geometry, load_geometry
+from .kinds import fee_looks_wrong
 from .validate import load_validator
 
 # Lists in the report are cut at this length. When four full lists would
@@ -132,6 +133,8 @@ class SyncResult:
     duplicates: list[dict] = field(default_factory=list)
     # Records the place schema refuses, each {"record": ..., "errors": [...]}.
     skipped: list[dict] = field(default_factory=list)
+    # Places to stay whose fee says free while the name says a paid park (pipeline.kinds.fee_looks_wrong).
+    fee_doubts: list[dict] = field(default_factory=list)
     unchanged: int = 0
     records_before: int = 0
     records_after: int = 0
@@ -468,7 +471,11 @@ def sync(
         history.save({ref(r.old) for r in result.custody if r.record_id not in moved_ids})
 
     result.records_after = result.records_before + len(result.new)
-    result.duplicates = find_duplicates(list(load_places(root).values()), load_distinct(root), geometry)
+    after = list(load_places(root).values())
+    result.duplicates = find_duplicates(after, load_distinct(root), geometry)
+    result.fee_doubts = sorted(
+        (r for r in after if r.get("status") != "merged" and fee_looks_wrong(r)), key=lambda r: r["id"]
+    )
     return result
 
 
@@ -507,6 +514,25 @@ def table(records: list[dict], limit: int = REPORT_LIST_LIMIT) -> list[str]:
         lines.append(
             f"| `{record['id']}` | {record['kind']} | {escape_cell(record['name'])} "
             f"| {osm_link(record.get('osm'))} |"
+        )
+    if len(records) > limit:
+        lines.append("")
+        lines.append(f"And {len(records) - limit} more, not listed here.")
+    return lines
+
+
+def fee_doubts_table(records: list[dict], limit: int = REPORT_LIST_LIMIT) -> list[str]:
+    """Places to stay that say free from a source other than OSM while their name says a paid park."""
+    lines = [
+        "A person checks each one against the park's own website and removes a free fee that is not this park's.",
+        "",
+        "| Record | Kind | Name | Fee source | OSM object |",
+        "|---|---|---|---|---|",
+    ]
+    for record in records[:limit]:
+        lines.append(
+            f"| `{record['id']}` | {record['kind']} | {escape_cell(record['name'])} "
+            f"| {record['fact_sources'].get('fee')} | {osm_link(record.get('osm'))} |"
         )
     if len(records) > limit:
         lines.append("")
@@ -701,6 +727,8 @@ def _render_report(result: SyncResult, source: str | None, limit: int, keep: int
         lines.append("None.")
     lines += ["", "## Skipped", ""]
     lines += skipped_table(result.skipped, keep) if result.skipped else ["None."]
+    lines += ["", "## Fees that look wrong", ""]
+    lines += fee_doubts_table(result.fee_doubts, keep) if result.fee_doubts else ["None."]
     lines += ["", "## Possible duplicates", ""]
     lines += duplicates_table(result.duplicates, limit) if result.duplicates else ["None."]
     lines += ["", "## New", ""]
