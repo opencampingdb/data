@@ -19,16 +19,17 @@ with the place's id.
   book. Either can also come from OSM (`booking_url` from `website:booking`,
   then `reservation:website`), with the source `osm`. An owner's value
   always wins: sync never replaces a value whose source is `owner`.
-- `farm_stay` is a station or farm stay: an OSM camp or caravan site whose
-  name says so, or private land its owner has listed. Open Camping DB never
-  adds private land that OSM does not map unless its owner lists it. A farm
-  stay an owner listed always has `osm: null`, `entry: "private"`,
-  `booking_required: true`, and a `booking_url` or a `phone`. Show every
-  farm stay as private property and tell people to book first, in these
-  words or close to them: "Private property. Book with the owner first." Do
-  not show a farm stay as a free camp or a public
-  place, and do not offer directions without the booking link or phone next
-  to them.
+- `farm_stay` is a station, farm, winery or vineyard stay: a camp or
+  caravan site whose name says so (from OSM or an Overture candidate), one a
+  person confirmed from the place's own website, or private land its owner
+  has listed. A farm stay an owner listed always has `osm: null`,
+  `entry: "private"`, `booking_required: true`, and a `booking_url` or a
+  `phone`. A farm stay from another source has whatever its source says, and
+  may have no booking link. Do not show a farm stay as a free camp or a
+  public place. Show one with `entry: "private"` as private property and tell
+  people to book first, in these words or close to them: "Private property.
+  Book with the owner first." Where it has a booking link or phone, show it
+  next to any directions.
 - Any place with `entry: "private"` is private property. Label it the same
   way.
 
@@ -54,7 +55,7 @@ versions, so show an unknown kind under its group rather than dropping it.
 | `reserve_campsite` | Reserve campsite (protected area, not a national park) | overnight |
 | `showground` | Showground | overnight |
 | `campground` | Campground (fee not known) | overnight |
-| `farm_stay` | Farm stay (private, book first) | overnight |
+| `farm_stay` | Farm stay | overnight |
 | `backpacker_hostel` | Backpacker hostel | overnight |
 | `roofed_accommodation` | Roofed accommodation (cabins, motels) | overnight |
 | `rest_area` | Rest area | utility |

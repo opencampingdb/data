@@ -56,6 +56,24 @@ def test_a_confident_camping_place_with_no_place_near_it_is_a_candidate():
     assert found[0]["kind"] == "campground"
 
 
+def test_a_camping_candidate_named_as_a_station_stay_is_a_farm_stay():
+    result = candidates([place()], [far(name="Glen Hope Stationstay")])
+    [found] = result.candidates["strong"] + result.candidates["weak"]
+    assert found["kind"] == "farm_stay"
+
+
+def test_a_creek_named_for_a_station_is_not_a_farm_stay():
+    result = candidates([place()], [far(name="Station Creek campground")])
+    [found] = result.candidates["strong"] + result.candidates["weak"]
+    assert found["kind"] == "campground"
+
+
+def test_a_holiday_park_named_for_vineyards_stays_a_caravan_park():
+    result = candidates([place()], [far(name="Vineyards Holiday Park", category="holiday_park")])
+    [found] = result.candidates["strong"] + result.candidates["weak"]
+    assert found["kind"] == "caravan_park"
+
+
 def all_gers(result):
     return [c["gers"] for tier in result.candidates.values() for c in tier]
 
