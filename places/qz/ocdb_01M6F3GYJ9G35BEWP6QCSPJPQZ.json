@@ -1,12 +1,19 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "protected_area": "osm"
+    "opening_hours": "osm",
+    "protected_area": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "55",
+      "street": "Jackson Road"
+    },
     "lga": {
       "name": "Redland City",
       "osm_id": 11677885
@@ -23,11 +30,13 @@
     "nearest_boat_ramp": {
       "distance_m": 900
     },
+    "opening_hours": "Fr 09:00-12:00",
     "protected_area": {
       "name": "Moreton Bay Marine Park (IUCN Cat IV Parts)",
       "osm_id": 7930278,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://redlandscoastmuseum.org.au/russell-island-museum/"
   },
   "group": "attraction",
   "id": "ocdb_01M6F3GYJ9G35BEWP6QCSPJPQZ",
@@ -36,14 +45,14 @@
     "lat": -27.658719,
     "lon": 153.374587
   },
-  "name": "Russell Island Museum",
+  "name": "Redlands Coast Museum - Russell Island",
   "osm": {
     "id": 55084999,
-    "timestamp": "2016-02-10T04:16:29Z",
+    "timestamp": "2026-12-16T09:12:43Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-17T02:11:53Z"
 }
