@@ -1,52 +1,77 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
     "facebook": "2026-11-15T00:00:00Z",
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
+    "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
-    "phone": "overture"
+    "nearest_waterway": "osm",
+    "phone": "overture",
+    "power": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "410",
-      "postcode": "3831",
-      "state": "VIC",
-      "street": "Neerim E Rd",
-      "suburb": "Neerim South"
+      "street": "Neerim East Road"
     },
+    "dump_station": false,
+    "entrances": [
+      {
+        "lat": -38.013121,
+        "lon": 145.989539,
+        "osm_node": 14498183959,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/685876544888532",
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
     },
     "locality": {
-      "distance_m": 3130,
+      "distance_m": 3160,
       "name": "Neerim South",
       "osm_id": 2036116424,
       "type": "town"
     },
-    "phone": "+61356281248"
+    "nearest_waterway": {
+      "distance_m": 150,
+      "name": "Shady Creek",
+      "osm_id": 1388195803
+    },
+    "phone": "+61356281248",
+    "power": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9VZA4KY2ZVDPA5FH537",
   "kind": "caravan_park",
   "location": {
-    "lat": -38.012944,
-    "lon": 145.990152
+    "lat": -38.01381,
+    "lon": 145.990557
   },
+  "merged_osm": [
+    {
+      "id": 1808392022,
+      "type": "node"
+    }
+  ],
   "name": "Neerim South Caravan Park",
   "osm": {
-    "id": 1808392022,
-    "timestamp": "2026-06-26T09:35:10Z",
-    "type": "node",
-    "version": 3
+    "id": 1595185256,
+    "timestamp": "2026-12-17T07:19:36Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

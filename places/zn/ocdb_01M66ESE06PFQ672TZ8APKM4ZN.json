@@ -2,7 +2,8 @@
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
-    "nearest_feature": "osm"
+    "nearest_feature": "osm",
+    "protected_area": "osm"
   },
   "facts": {
     "lga": {
@@ -10,34 +11,45 @@
       "osm_id": 3335695
     },
     "locality": {
-      "distance_m": 17020,
+      "distance_m": 17050,
       "name": "Woods Point",
       "osm_id": 1615434719,
       "type": "village"
     },
     "nearest_feature": {
-      "distance_m": 130,
+      "distance_m": 70,
       "name": "Aberfeldy",
       "osm_id": 1665596100,
       "osm_type": "node",
       "type": "hamlet"
+    },
+    "protected_area": {
+      "name": "Aberfeldy / Nambruc State Forest",
+      "osm_id": 20306079,
+      "osm_type": "relation"
     }
   },
   "group": "utility",
   "id": "ocdb_01M66ESE06PFQ672TZ8APKM4ZN",
   "kind": "public_toilet",
   "location": {
-    "lat": -37.696563,
-    "lon": 146.361205
+    "lat": -37.697013,
+    "lon": 146.361008
   },
+  "merged_osm": [
+    {
+      "id": 12669251347,
+      "type": "node"
+    }
+  ],
   "name": "Aberfeldy Community Hub",
   "osm": {
-    "id": 12669251347,
-    "timestamp": "2025-03-16T02:12:20Z",
-    "type": "node",
+    "id": 1595190658,
+    "timestamp": "2026-12-17T08:13:46Z",
+    "type": "way",
     "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }
