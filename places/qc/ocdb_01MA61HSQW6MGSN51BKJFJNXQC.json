@@ -1,0 +1,55 @@
+{
+  "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
+    "hot_water": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_waterway": "osm",
+    "operator": "osm",
+    "protected_area": "osm"
+  },
+  "facts": {
+    "entry": "customers",
+    "fee": false,
+    "hot_water": true,
+    "lga": {
+      "name": "Wingecarribee Shire Council",
+      "osm_id": 6304530
+    },
+    "locality": {
+      "distance_m": 1420,
+      "name": "Bundanoon",
+      "osm_id": 113237603,
+      "type": "town"
+    },
+    "nearest_waterway": {
+      "distance_m": 180,
+      "name": "Coal Creek",
+      "osm_id": 23797320
+    },
+    "operator": "NSW National Parks and Wildlife Service",
+    "protected_area": {
+      "name": "Morton National Park",
+      "osm_id": 1356411,
+      "osm_type": "relation"
+    }
+  },
+  "group": "utility",
+  "id": "ocdb_01MA61HSQW6MGSN51BKJFJNXQC",
+  "kind": "public_shower",
+  "location": {
+    "lat": -34.668802,
+    "lon": 150.296819
+  },
+  "name": null,
+  "osm": {
+    "id": 14501448016,
+    "timestamp": "2026-12-18T11:56:01Z",
+    "type": "node",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-19T02:18:45Z"
+}
