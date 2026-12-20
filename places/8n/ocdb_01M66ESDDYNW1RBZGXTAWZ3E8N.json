@@ -1,14 +1,20 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
+    "operator": "osm",
+    "pets": "osm",
     "water_type": "osm"
   },
   "facts": {
+    "entry": "public",
+    "fee": false,
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -20,14 +26,14 @@
       "type": "city"
     },
     "nearest_beach": {
-      "distance_m": 180,
+      "distance_m": 170,
       "name": "Burleigh Beach"
     },
     "nearest_boat_ramp": {
       "distance_m": 1190
     },
     "nearest_feature": {
-      "distance_m": 180,
+      "distance_m": 170,
       "name": "Burleigh Beach",
       "osm_id": 289984067,
       "osm_type": "way",
@@ -37,23 +43,25 @@
       "distance_m": 90,
       "name": "Gold Coast Highway"
     },
+    "operator": "City of Gold Coast",
+    "pets": "no",
     "water_type": "fountain"
   },
   "group": "utility",
   "id": "ocdb_01M66ESDDYNW1RBZGXTAWZ3E8N",
   "kind": "drinking_water_point",
   "location": {
-    "lat": -28.089425,
-    "lon": 153.451699
+    "lat": -28.089407,
+    "lon": 153.451694
   },
   "name": null,
   "osm": {
     "id": 11233609148,
-    "timestamp": "2023-10-02T12:21:24Z",
+    "timestamp": "2026-12-19T09:15:21Z",
     "type": "node",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-20T02:28:21Z"
 }
