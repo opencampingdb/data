@@ -1,7 +1,8 @@
 {
   "fact_sources": {
     "lga": "osm",
-    "locality": "osm"
+    "locality": "osm",
+    "nearest_feature": "osm"
   },
   "facts": {
     "lga": {
@@ -13,14 +14,21 @@
       "name": "Elmore",
       "osm_id": 145496386,
       "type": "town"
+    },
+    "nearest_feature": {
+      "distance_m": 230,
+      "name": "Elmore Jet Boat Track",
+      "osm_id": 1595691394,
+      "osm_type": "way",
+      "type": "water"
     }
   },
   "group": "utility",
   "id": "ocdb_01M66ESFHRGABDQFKBAPJYJ4E1",
   "kind": "public_toilet",
   "location": {
-    "lat": -36.492328,
-    "lon": 144.637929
+    "lat": -36.492285,
+    "lon": 144.637941
   },
   "name": null,
   "osm": {
@@ -31,5 +39,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-20T02:28:21Z"
 }
