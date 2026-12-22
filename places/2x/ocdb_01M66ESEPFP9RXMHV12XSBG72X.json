@@ -1,14 +1,17 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Inner West Council",
       "osm_id": 1251053
@@ -40,7 +43,8 @@
       "distance_m": 60,
       "name": "Hawthorne Canal",
       "osm_id": 168829670
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEPFP9RXMHV12XSBG72X",
@@ -52,11 +56,11 @@
   "name": null,
   "osm": {
     "id": 14301196667,
-    "timestamp": "2026-10-19T22:57:39Z",
+    "timestamp": "2026-12-21T07:32:48Z",
     "type": "node",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-22T02:26:07Z"
 }

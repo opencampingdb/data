@@ -1,11 +1,25 @@
 {
   "fact_sources": {
+    "cabins": "osm",
+    "caravans": "osm",
+    "drinking_water": "osm",
+    "dump_station": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "power": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
+    "cabins": false,
+    "caravans": true,
+    "drinking_water": true,
+    "dump_station": false,
+    "fee": false,
     "lga": {
       "name": "Bellingen Shire Council",
       "osm_id": 6165980
@@ -24,11 +38,15 @@
       "distance_m": 100,
       "name": "Burdett Park Creek",
       "osm_id": 104280047
-    }
+    },
+    "power": false,
+    "showers": false,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ES9Y2YDM0K9V6N7JEKZ1V",
-  "kind": "campground",
+  "kind": "free_camp",
   "location": {
     "lat": -30.472614,
     "lon": 152.934674
@@ -36,11 +54,11 @@
   "name": "Burdett Park",
   "osm": {
     "id": 1811163574,
-    "timestamp": "2015-06-05T05:32:21Z",
+    "timestamp": "2026-12-20T22:03:16Z",
     "type": "node",
-    "version": 2
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-22T02:26:07Z"
 }

@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "fee": false,
     "lga": {
       "name": "Bellingen Shire Council",
       "osm_id": 6165980
@@ -24,7 +27,8 @@
       "distance_m": 110,
       "name": "Burdett Park Creek",
       "osm_id": 104280047
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF3X3E6CCYJCYE8X0ZRS",
@@ -36,11 +40,11 @@
   "name": null,
   "osm": {
     "id": 351553038,
-    "timestamp": "2015-06-05T04:43:42Z",
+    "timestamp": "2026-12-20T22:03:18Z",
     "type": "way",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-22T02:26:07Z"
 }
