@@ -1,22 +1,26 @@
 {
-  "fact_dates": {
-    "address": "2026-12-01T00:00:00Z",
-    "name": "2026-12-01T00:00:00Z"
-  },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
-    "name": "overture",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "operator": "osm"
   },
   "facts": {
     "address": {
+      "housenumber": "28-72",
       "postcode": "3021",
       "state": "VIC",
-      "street": "Station Rd Cnr Neale Rd",
+      "street": "Neale Road",
       "suburb": "Albanvale"
     },
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_95",
+      "unleaded_98"
+    ],
     "lga": {
       "name": "City of Brimbank",
       "osm_id": 3327554
@@ -30,7 +34,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Neale Road"
-    }
+    },
+    "operator": "EG Australia"
   },
   "group": "services",
   "id": "ocdb_01M66JPMFXVBRWVP3231GR4TCX",
@@ -42,11 +47,11 @@
   "name": "EG Ampol Albanvale",
   "osm": {
     "id": 12273188568,
-    "timestamp": "2024-10-21T11:00:59Z",
+    "timestamp": "2026-12-21T14:10:11Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-22T02:26:07Z"
 }
