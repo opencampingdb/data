@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.074743,
+        "lon": 138.590175,
+        "osm_node": 338169333,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.074726,
+        "lon": 138.590106,
+        "osm_node": 13114299889,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Onkaparinga",
@@ -34,11 +49,11 @@
   "name": "OTR",
   "osm": {
     "id": 1046384325,
-    "timestamp": "2026-08-21T17:53:13Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

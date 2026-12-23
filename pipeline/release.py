@@ -66,6 +66,7 @@ from .common import (
     sha256_of,
     with_osm_dates,
     with_rule_facts,
+    with_rule_status,
     write_text,
 )
 
@@ -102,6 +103,9 @@ from .common import (
 # 13.6: every address is completed from G-NAF and the suburb boundaries (pipeline.addresses):
 # fact_sources may be gnaf, and an address may hold only suburb, state and postcode.
 # Raised as a minor change by decision (opencampingdb/data#349).
+# 13.7: the fact entrances, where a place that is an area is entered from the road.
+# 13.8: a place to stay whose name says it can't be stayed at is released closed, with the
+# source rule for status and the rule's name under fact_rules.status (opencampingdb/data#379).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
 # existing field. Announce it in an issue first ("Format versions" in
@@ -109,7 +113,7 @@ from .common import (
 # field or file, records left out, a new kind)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
-FORMAT_MINOR = 6
+FORMAT_MINOR = 8
 # New places with these standings wait for a person or were taken down.
 UNRELEASED_STANDINGS = {"held", "hidden"}
 DEFAULT_REPOSITORY = "opencampingdb/data"
@@ -147,6 +151,7 @@ def places_ndjson(root: Path) -> tuple[bytes, int]:
     """Every place record except merged ones (tombstones) and held or hidden new places, one per line, sorted by id.
 
     Each record carries the facts its kind's rules set (pipeline.common.with_rule_facts),
+    the closed status a name rule sets on a place to stay (pipeline.common.with_rule_status),
     a date for each value from OSM (pipeline.common.with_osm_dates), its address
     completed from addresses/gnaf.ndjson (pipeline.addresses.with_address) and, for an
     unnamed place to stay, its label (pipeline.labels).
@@ -154,7 +159,7 @@ def places_ndjson(root: Path) -> tuple[bytes, int]:
     places = load_places(root)
     addresses = load_address_file(root)
     kept = [
-        with_osm_dates(with_rule_facts(with_address(places[place_id], addresses.get(place_id))))
+        with_osm_dates(with_rule_status(with_rule_facts(with_address(places[place_id], addresses.get(place_id)))))
         for place_id in sorted(places)
         if places[place_id].get("status") != "merged"
         and places[place_id].get("standing") not in UNRELEASED_STANDINGS
@@ -171,7 +176,7 @@ def cell_of(location: dict) -> tuple[int, int]:
 
 # Facts the place index leaves out: only the extract sets them (OSM_ONLY_FACTS), so no
 # feedback is ever decided against them, and they would double the size of a city's map cell.
-INDEX_LEFT_OUT = ("locality", "lga", "protected_area", "nearest_waterway", "nearest_feature")
+INDEX_LEFT_OUT = ("locality", "lga", "protected_area", "nearest_waterway", "nearest_feature", "entrances")
 
 
 def index_part(values: dict) -> dict:
@@ -246,6 +251,17 @@ def commons_ndjson(root: Path, released: set[str]) -> tuple[bytes, int]:
                         lines.append((match["place"], dump_line({"place": match["place"], "files": files}) + "\n"))
     lines.sort()
     return "".join(line for _, line in lines).encode("utf-8"), len(lines)
+
+
+def closed_by_rule(root: Path) -> list[dict]:
+    """The released places a name rule closes (pipeline.common.with_rule_status), in id order."""
+    places = load_places(root)
+    return [
+        closed
+        for place_id in sorted(places)
+        if places[place_id].get("standing") not in UNRELEASED_STANDINGS
+        and (closed := with_rule_status(places[place_id])) is not places[place_id]
+    ]
 
 
 def released_ids(root: Path) -> set[str]:
@@ -425,6 +441,8 @@ def main(argv: list[str] | None = None) -> int:
         generated = generated or git_generated
 
     manifest = build_release(args.root, args.out, data_version, generated, repository=args.repository)
+    for record in closed_by_rule(args.root):
+        print(f"closed by {record['fact_rules']['status']}: {record['id']} {record['name']}", file=sys.stderr)
     # ASCII escapes keep the log readable on consoles that are not UTF-8.
     print(json.dumps(manifest, indent=2))
     return 0

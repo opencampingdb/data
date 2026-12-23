@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.42025,
+        "lon": 149.581504,
+        "osm_node": 537661272,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.420075,
+        "lon": 149.581751,
+        "osm_node": 2324424979,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -32,11 +47,11 @@
   "name": "EG Australia",
   "osm": {
     "id": 403281327,
-    "timestamp": "2023-04-25T00:53:25Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

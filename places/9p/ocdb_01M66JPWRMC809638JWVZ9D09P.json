@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Benfer Road",
       "suburb": "Victoria Point"
     },
+    "entrances": [
+      {
+        "lat": -27.596283,
+        "lon": 153.28655,
+        "osm_node": 231118758,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.595737,
+        "lon": 153.285495,
+        "osm_node": 1294126818,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.596363,
+        "lon": 153.286592,
+        "osm_node": 3339011742,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Redland City",
       "osm_id": 11677885
@@ -56,11 +77,11 @@
   "name": "Shell",
   "osm": {
     "id": 863193500,
-    "timestamp": "2022-12-08T03:30:50Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

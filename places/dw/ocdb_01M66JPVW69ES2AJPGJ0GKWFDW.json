@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "opening_hours": "osm",
@@ -12,6 +13,56 @@
     "address": {
       "street": "Dean Street"
     },
+    "entrances": [
+      {
+        "lat": -31.075602,
+        "lon": 150.925514,
+        "osm_node": 186347491,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.073892,
+        "lon": 150.923218,
+        "osm_node": 1127721903,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.074282,
+        "lon": 150.923149,
+        "osm_node": 1127721944,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.074492,
+        "lon": 150.923108,
+        "osm_node": 1127721945,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.075744,
+        "lon": 150.92646,
+        "osm_node": 1812026287,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.073076,
+        "lon": 150.923377,
+        "osm_node": 6067790244,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.075667,
+        "lon": 150.925949,
+        "osm_node": 6067831725,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.075495,
+        "lon": 150.924759,
+        "osm_node": 6067831814,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -47,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-14T02:30:50Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

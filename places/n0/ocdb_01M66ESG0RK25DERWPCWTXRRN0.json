@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "opening_hours": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -18.236077,
+        "lon": 142.463528,
+        "osm_node": 7172087889,
+        "source": "road_join"
+      },
+      {
+        "lat": -18.237001,
+        "lon": 142.464027,
+        "osm_node": 11040593590,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Croydon Shire",
       "osm_id": 11676976
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

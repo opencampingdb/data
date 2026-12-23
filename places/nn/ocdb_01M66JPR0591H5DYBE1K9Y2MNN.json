@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,32 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -36.358068,
+        "lon": 146.316811,
+        "osm_node": 2774521920,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.358937,
+        "lon": 146.316975,
+        "osm_node": 2904225406,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.358378,
+        "lon": 146.315993,
+        "osm_node": 7027526730,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.35897,
+        "lon": 146.316757,
+        "osm_node": 8808917895,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Rural City of Wangaratta",
@@ -44,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

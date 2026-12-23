@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "suburb": "Elizabeth"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -34.722201,
+        "lon": 138.669034,
+        "osm_node": 1767114420,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.722907,
+        "lon": 138.668903,
+        "osm_node": 1772034451,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.722594,
+        "lon": 138.668631,
+        "osm_node": 5317574222,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Playford",
       "osm_id": 9108093
@@ -47,11 +68,11 @@
   "name": "BP",
   "osm": {
     "id": 550544442,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

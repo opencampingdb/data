@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.216112,
+        "lon": 150.13033,
+        "osm_node": 40824953,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.216213,
+        "lon": 150.130484,
+        "osm_node": 7638829277,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Eurobodalla Shire Council",
       "osm_id": 6239661
@@ -53,11 +68,11 @@
   "name": "Narooma Fuel",
   "osm": {
     "id": 580839649,
-    "timestamp": "2023-12-17T11:15:04Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

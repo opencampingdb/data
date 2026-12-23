@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,43 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -34.92095,
+        "lon": 138.603986,
+        "osm_node": 11427756840,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.920299,
+        "lon": 138.603722,
+        "osm_node": 6342670028,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.920136,
+        "lon": 138.60377,
+        "osm_node": 6343050990,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.920129,
+        "lon": 138.603988,
+        "osm_node": 6343050991,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.91998,
+        "lon": 138.603784,
+        "osm_node": 13390046512,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Adelaide City Council",
@@ -58,5 +96,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

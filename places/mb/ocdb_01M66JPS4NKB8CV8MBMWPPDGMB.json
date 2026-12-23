@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.132949,
+        "lon": 150.917268,
+        "osm_node": 686134405,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.132851,
+        "lon": 150.916689,
+        "osm_node": 3058987244,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -33,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

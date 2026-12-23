@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.681147,
+        "lon": 150.561356,
+        "osm_node": 685964600,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.681316,
+        "lon": 150.561131,
+        "osm_node": 8539726132,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Blue Mountains City Council",
       "osm_id": 6299568
@@ -31,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

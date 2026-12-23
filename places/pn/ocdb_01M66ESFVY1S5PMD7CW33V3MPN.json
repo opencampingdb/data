@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.59349,
+        "lon": 117.924682,
+        "osm_node": 9796237270,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.592797,
+        "lon": 117.926704,
+        "osm_node": 9796237277,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Kellerberrin",
       "osm_id": 11689523
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

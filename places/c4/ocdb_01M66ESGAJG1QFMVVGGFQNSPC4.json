@@ -3,6 +3,7 @@
     "booking_required": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,15 @@
     "booking_required": true,
     "caravans": false,
     "drinking_water": true,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.415137,
+        "lon": 142.502312,
+        "osm_node": 13763542491,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Rural City of Ararat",
@@ -55,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

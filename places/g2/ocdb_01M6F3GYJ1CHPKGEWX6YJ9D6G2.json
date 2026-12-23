@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,29 @@
       "street": "Marine Parade",
       "suburb": "Cottesloe"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -31.989878,
+        "lon": 115.753018,
+        "osm_node": 59900245,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -31.989878,
+        "lon": 115.753106,
+        "osm_node": 10994086773,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -31.989996,
+        "lon": 115.752652,
+        "osm_node": 11145459618,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Town of Cottesloe",
       "osm_id": 11343559
@@ -65,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

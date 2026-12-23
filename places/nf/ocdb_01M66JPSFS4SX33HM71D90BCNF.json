@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.74126,
+        "lon": 115.764547,
+        "osm_node": 683793607,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Joondalup",
       "osm_id": 11689618
@@ -36,11 +45,11 @@
   "name": "Ampol",
   "osm": {
     "id": 264863056,
-    "timestamp": "2022-02-17T13:01:12Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

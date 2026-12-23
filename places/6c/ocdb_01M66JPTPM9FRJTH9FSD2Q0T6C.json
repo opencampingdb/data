@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,50 @@
       "street": "Crown Street",
       "suburb": "Wollongong"
     },
+    "entrances": [
+      {
+        "lat": -34.425066,
+        "lon": 150.884691,
+        "osm_node": 873859170,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.423967,
+        "lon": 150.883147,
+        "osm_node": 1389190947,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.424195,
+        "lon": 150.882718,
+        "osm_node": 1389190955,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.425507,
+        "lon": 150.882039,
+        "osm_node": 1389191044,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.4242,
+        "lon": 150.884729,
+        "osm_node": 6654143088,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.424035,
+        "lon": 150.883609,
+        "osm_node": 12035289983,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.424018,
+        "lon": 150.883495,
+        "osm_node": 12035289990,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -52,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

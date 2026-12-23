@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "42 King Georges Road",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "lat": -33.919322,
+        "lon": 151.066419,
+        "osm_node": 4040979260,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919673,
+        "lon": 151.066628,
+        "osm_node": 4040979606,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1712788122135499",
     "lga": {
       "name": "Canterbury-Bankstown Council",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

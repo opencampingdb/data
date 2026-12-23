@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,22 @@
       "street": "Gilbert Street",
       "suburb": "Latrobe"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -41.235917,
+        "lon": 146.414803,
+        "osm_node": 10206864269,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -41.235799,
+        "lon": 146.4149,
+        "osm_node": 10206864270,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/118015238299762",
     "lga": {
       "name": "Latrobe",
@@ -61,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

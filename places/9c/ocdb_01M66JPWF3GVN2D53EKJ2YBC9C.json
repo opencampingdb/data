@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "44-56",
       "street": "High Street"
     },
+    "entrances": [
+      {
+        "lat": -37.861846,
+        "lon": 145.06631,
+        "osm_node": 7432352032,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.861814,
+        "lon": 145.066019,
+        "osm_node": 7432352042,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/459614271135049",
     "fuels": [
       "diesel",
@@ -49,11 +64,11 @@
   "name": "BP",
   "osm": {
     "id": 794634071,
-    "timestamp": "2023-11-13T10:33:21Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

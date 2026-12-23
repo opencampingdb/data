@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "58",
       "street": "Hammond Street"
     },
+    "entrances": [
+      {
+        "lat": -29.109858,
+        "lon": 147.455495,
+        "osm_node": 2562398435,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.109934,
+        "lon": 147.456789,
+        "osm_node": 2562398438,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.110094,
+        "lon": 147.455367,
+        "osm_node": 2562398446,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Brewarrina Shire Council",
       "osm_id": 6076330
@@ -51,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

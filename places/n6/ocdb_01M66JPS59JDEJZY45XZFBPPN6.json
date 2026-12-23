@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "496",
       "street": "Pacific Highway"
     },
+    "entrances": [
+      {
+        "lat": -33.77147,
+        "lon": 151.161163,
+        "osm_node": 1924294978,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.771206,
+        "lon": 151.160974,
+        "osm_node": 6854681743,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Ku-ring-gai Council",
       "osm_id": 6228261
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

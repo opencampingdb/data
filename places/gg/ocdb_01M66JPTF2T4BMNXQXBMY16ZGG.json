@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "11",
       "street": "Napier Street"
     },
+    "entrances": [
+      {
+        "lat": -37.805826,
+        "lon": 144.905307,
+        "osm_node": 3363082659,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.805483,
+        "lon": 144.905134,
+        "osm_node": 3363082661,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.805391,
+        "lon": 144.904785,
+        "osm_node": 3363082677,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

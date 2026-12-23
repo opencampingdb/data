@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Cnr Argyle St",
       "suburb": "Hobart"
     },
+    "entrances": [
+      {
+        "lat": -42.880857,
+        "lon": 147.330451,
+        "osm_node": 12048637784,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.881114,
+        "lon": 147.329859,
+        "osm_node": 12048637785,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.880832,
+        "lon": 147.329461,
+        "osm_node": 12048637788,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/113870027405960",
     "lga": {
       "name": "City of Hobart",
@@ -76,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

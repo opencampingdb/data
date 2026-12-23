@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
       "street": "Williams Street",
       "suburb": "Inverloch"
     },
+    "entrances": [
+      {
+        "lat": -38.631761,
+        "lon": 145.729839,
+        "osm_node": 9133864724,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,11 +66,11 @@
   "name": "BP Inverloch",
   "osm": {
     "id": 472789646,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

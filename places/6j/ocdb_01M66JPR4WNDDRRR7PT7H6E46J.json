@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,26 @@
       "street": "Roderick Street",
       "suburb": "Ipswich"
     },
+    "entrances": [
+      {
+        "lat": -27.619112,
+        "lon": 152.762565,
+        "osm_node": 6273447376,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.619266,
+        "lon": 152.762523,
+        "osm_node": 6273447380,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.619366,
+        "lon": 152.763967,
+        "osm_node": 7883599382,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

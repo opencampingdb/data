@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.397585,
+        "lon": 116.880842,
+        "osm_node": 9821266422,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.398223,
+        "lon": 116.879634,
+        "osm_node": 9821266427,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Brookton",
       "osm_id": 11690525
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

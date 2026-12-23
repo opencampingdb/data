@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
     "wifi": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.827905,
+        "lon": 138.691948,
+        "osm_node": 1839688590,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -55,11 +64,11 @@
   "name": "Ampol",
   "osm": {
     "id": 498407441,
-    "timestamp": "2026-04-24T00:13:09Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

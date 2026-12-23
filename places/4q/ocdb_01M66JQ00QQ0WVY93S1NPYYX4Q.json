@@ -1,10 +1,31 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.682659,
+        "lon": 151.02823,
+        "osm_node": 12364233136,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.683033,
+        "lon": 151.028105,
+        "osm_node": 12364233145,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.683135,
+        "lon": 151.028071,
+        "osm_node": 12364233150,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

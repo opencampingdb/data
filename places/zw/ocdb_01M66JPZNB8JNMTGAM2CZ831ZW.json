@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,20 @@
       "street": "Marina Boulevard",
       "suburb": "Ocean Reef"
     },
+    "entrances": [
+      {
+        "lat": -31.764918,
+        "lon": 115.740945,
+        "osm_node": 13084373657,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.765078,
+        "lon": 115.74135,
+        "osm_node": 13084373665,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Joondalup",
       "osm_id": 11689618
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

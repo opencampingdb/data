@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,15 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -36.830002,
+        "lon": 139.853086,
+        "osm_node": 14263482495,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Kingston District Council",
       "osm_id": 6738739
@@ -44,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

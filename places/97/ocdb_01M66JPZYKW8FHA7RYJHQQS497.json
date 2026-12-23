@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.796101,
+        "lon": 153.110227,
+        "osm_node": 13038473184,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.795922,
+        "lon": 153.110816,
+        "osm_node": 13038473186,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

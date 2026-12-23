@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,26 @@
       "street": "Hope Street",
       "suburb": "Kilcoy"
     },
+    "entrances": [
+      {
+        "lat": -26.946775,
+        "lon": 152.565632,
+        "osm_node": 9333054751,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.946584,
+        "lon": 152.565611,
+        "osm_node": 11158310280,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.947066,
+        "lon": 152.56509,
+        "osm_node": 11158310287,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2134051576882125",
     "fuels": [
       "diesel",
@@ -63,11 +84,11 @@
   "name": "BP",
   "osm": {
     "id": 1203850623,
-    "timestamp": "2024-04-15T05:01:04Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "suburb": "Canterbury"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.914682,
+        "lon": 151.11305,
+        "osm_node": 11365213268,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.915019,
+        "lon": 151.112677,
+        "osm_node": 11365232472,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,11 +74,11 @@
   "name": "BP 2Go Canterbury",
   "osm": {
     "id": 591568189,
-    "timestamp": "2025-03-03T21:39:18Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

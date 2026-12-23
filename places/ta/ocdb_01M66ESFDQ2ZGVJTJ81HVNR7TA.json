@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -41.773525,
+        "lon": 146.709334,
+        "osm_node": 2542559560,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.773755,
+        "lon": 146.709674,
+        "osm_node": 2542559563,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Highlands",
       "osm_id": 10622305
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

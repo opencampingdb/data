@@ -3,6 +3,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -34.933445,
+        "lon": 138.659789,
+        "osm_node": 56931873,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.932991,
+        "lon": 138.65943,
+        "osm_node": 11199683035,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.933211,
+        "lon": 138.659762,
+        "osm_node": 11199683038,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,11 +80,11 @@
   "name": "OTR Hazelwood Park",
   "osm": {
     "id": 828303690,
-    "timestamp": "2026-07-21T22:16:02Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

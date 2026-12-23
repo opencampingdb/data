@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "suburb": "Derrimut",
       "unit": "A"
     },
+    "entrances": [
+      {
+        "lat": -37.803928,
+        "lon": 144.753771,
+        "osm_node": 1928863503,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.804336,
+        "lon": 144.751746,
+        "osm_node": 7980985763,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.805589,
+        "lon": 144.751596,
+        "osm_node": 7980985770,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

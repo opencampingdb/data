@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.845207,
+        "lon": 144.985119,
+        "osm_node": 3864519171,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.845682,
+        "lon": 144.985473,
+        "osm_node": 13931709242,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Stonnington",
       "osm_id": 2404995
@@ -41,11 +56,11 @@
   "name": "Ampol",
   "osm": {
     "id": 391818360,
-    "timestamp": "2024-08-07T17:27:29Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

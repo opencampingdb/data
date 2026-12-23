@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,26 @@
       "housenumber": "106-110",
       "street": "Salisbury Highway"
     },
+    "entrances": [
+      {
+        "lat": -34.764708,
+        "lon": 138.639465,
+        "osm_node": 1691626943,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.764344,
+        "lon": 138.6398,
+        "osm_node": 1691626946,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.764338,
+        "lon": 138.640195,
+        "osm_node": 1691629425,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -45,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

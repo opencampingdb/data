@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -26,6 +27,20 @@
       "suburb": "Etty Bay"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -17.557615,
+        "lon": 146.089817,
+        "osm_node": 315627034,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.557711,
+        "lon": 146.089828,
+        "osm_node": 13725100670,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/915005075205410",
     "lga": {
       "name": "Cassowary Coast Regional",
@@ -38,13 +53,13 @@
       "type": "town"
     },
     "nearest_beach": {
-      "distance_m": 100,
-      "name": "Stinger Net Area"
+      "distance_m": 50,
+      "name": "Etty Bay"
     },
     "nearest_feature": {
-      "distance_m": 100,
-      "name": "Stinger Net Area",
-      "osm_id": 615662934,
+      "distance_m": 50,
+      "name": "Etty Bay",
+      "osm_id": 1596174974,
       "osm_type": "way",
       "type": "beach"
     },
@@ -60,17 +75,17 @@
   "id": "ocdb_01M66ESG0322GQ7AGQTAAF018K",
   "kind": "campground",
   "location": {
-    "lat": -17.557498,
-    "lon": 146.089562
+    "lat": -17.557517,
+    "lon": 146.089551
   },
   "name": "Etty Bay Cabins and Caravan Park",
   "osm": {
     "id": 1169897450,
-    "timestamp": "2023-05-08T10:25:14Z",
+    "timestamp": "2026-12-21T13:37:09Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-22T02:26:07Z"
 }

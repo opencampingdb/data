@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.894945,
+        "lon": 115.421439,
+        "osm_node": 1802377753,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.89665,
+        "lon": 115.421296,
+        "osm_node": 1802377765,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Augusta Margaret River",
       "osm_id": 11688657
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

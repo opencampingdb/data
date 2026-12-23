@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.377396,
+        "lon": 153.295233,
+        "osm_node": 12119574638,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.377288,
+        "lon": 153.29472,
+        "osm_node": 12119574647,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Clarence Valley Council",
       "osm_id": 6143220
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

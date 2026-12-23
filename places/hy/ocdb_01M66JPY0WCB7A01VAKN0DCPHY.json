@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.886124,
+        "lon": 145.022535,
+        "osm_node": 10123488890,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.886236,
+        "lon": 145.022107,
+        "osm_node": 10123539690,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.886419,
+        "lon": 145.022072,
+        "osm_node": 10123539701,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Glen Eira",
       "osm_id": 3331087
@@ -46,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

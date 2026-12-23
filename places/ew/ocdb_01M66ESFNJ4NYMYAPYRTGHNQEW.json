@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "hot_water": "osm",
     "lga": "osm",
@@ -9,6 +10,22 @@
     "showers": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.257568,
+        "lon": 152.046511,
+        "osm_node": 8027467377,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.257409,
+        "lon": 152.046482,
+        "osm_node": 8027482561,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "hot_water": true,
     "lga": {
@@ -48,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

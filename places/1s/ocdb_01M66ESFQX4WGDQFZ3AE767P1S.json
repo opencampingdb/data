@@ -1,11 +1,28 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -28.356808,
+        "lon": 153.208424,
+        "osm_node": 8851704539,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -28.356782,
+        "lon": 153.208481,
+        "osm_node": 8851704540,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Tweed Shire Council",
       "osm_id": 6170302
@@ -39,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,38 @@
       "street": "Therry Road",
       "suburb": "Campbelltown"
     },
+    "entrances": [
+      {
+        "lat": -34.079146,
+        "lon": 150.804511,
+        "osm_node": 448114669,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.079242,
+        "lon": 150.804518,
+        "osm_node": 448114671,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.079087,
+        "lon": 150.804408,
+        "osm_node": 448114672,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.076076,
+        "lon": 150.804831,
+        "osm_node": 6119177934,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.079158,
+        "lon": 150.804515,
+        "osm_node": 12813986054,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Campbelltown City Council",
       "osm_id": 6290704
@@ -43,11 +76,11 @@
   "name": "Campbelltown Hospital",
   "osm": {
     "id": 175993587,
-    "timestamp": "2026-09-12T02:54:57Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 14
+    "version": 15
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,20 @@
       "street": "King Georges Road",
       "suburb": "South Hurstville"
     },
+    "entrances": [
+      {
+        "lat": -33.978732,
+        "lon": 151.105889,
+        "osm_node": 10815534980,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.978485,
+        "lon": 151.105673,
+        "osm_node": 10815534983,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Georges River Council",
       "osm_id": 6205809
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

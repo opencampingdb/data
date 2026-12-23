@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "street": "Hall Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -38.098688,
+        "lon": 145.173465,
+        "osm_node": 7360152541,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.099612,
+        "lon": 145.174029,
+        "osm_node": 8223504341,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -52,11 +67,11 @@
   "name": "United",
   "osm": {
     "id": 774925151,
-    "timestamp": "2026-10-28T13:00:54Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 10
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.078207,
+        "lon": 122.069558,
+        "osm_node": 9819140707,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.07805,
+        "lon": 122.070944,
+        "osm_node": 9819140711,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Dundas",
       "osm_id": 11690221
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

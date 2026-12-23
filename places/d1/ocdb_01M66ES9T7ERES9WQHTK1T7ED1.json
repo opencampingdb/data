@@ -3,7 +3,8 @@
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "nearest_waterway": "osm"
   },
   "facts": {
     "entry": "public",
@@ -20,6 +21,11 @@
     "nearest_major_road": {
       "distance_m": 10,
       "name": "Glen Iris Road"
+    },
+    "nearest_waterway": {
+      "distance_m": 80,
+      "name": "Back Creek",
+      "osm_id": 1594490639
     }
   },
   "group": "utility",
@@ -38,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-16T14:01:44Z"
 }

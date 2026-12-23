@@ -38,6 +38,8 @@ def base(repo):
     git(repo, "init", "-q")
     git(repo, "config", "user.email", "octocat@users.noreply.github.com")
     git(repo, "config", "user.name", "octocat")
+    # A machine whose global config signs commits would otherwise wait on its signer.
+    git(repo, "config", "commit.gpgsign", "false")
     for r in (rec(), rec(OTHER, osm={"type": "node", "id": 11})):
         path = place_path(repo, r["id"])
         path.parent.mkdir(parents=True, exist_ok=True)

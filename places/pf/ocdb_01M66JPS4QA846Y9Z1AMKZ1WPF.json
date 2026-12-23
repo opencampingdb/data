@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "street": "Murray Road",
       "suburb": "Preston"
     },
+    "entrances": [
+      {
+        "lat": -37.737727,
+        "lon": 145.001605,
+        "osm_node": 7507147039,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.737754,
+        "lon": 145.001869,
+        "osm_node": 7507147040,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darebin",
       "osm_id": 2404379
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

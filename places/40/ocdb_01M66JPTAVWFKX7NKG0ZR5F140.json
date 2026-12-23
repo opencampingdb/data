@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "64 Princes Highway",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -38.003068,
+        "lon": 145.248204,
+        "osm_node": 636964753,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.003157,
+        "lon": 145.248968,
+        "osm_node": 636965097,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.00287,
+        "lon": 145.249286,
+        "osm_node": 636965150,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/853915924795886",
     "lga": {
       "name": "City of Casey",
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

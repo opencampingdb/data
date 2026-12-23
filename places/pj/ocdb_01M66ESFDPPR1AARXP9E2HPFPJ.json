@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,15 @@
     },
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.70101,
+        "lon": 149.857978,
+        "osm_node": 6861501393,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Oberon Council",
@@ -70,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

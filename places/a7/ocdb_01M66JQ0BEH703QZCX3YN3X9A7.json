@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,32 @@
       "street": "Hugh St",
       "suburb": "Currajong"
     },
+    "entrances": [
+      {
+        "lat": -19.272821,
+        "lon": 146.781998,
+        "osm_node": 14295262750,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.273408,
+        "lon": 146.782076,
+        "osm_node": 14295262753,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.272982,
+        "lon": 146.782178,
+        "osm_node": 14295262756,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.273224,
+        "lon": 146.782204,
+        "osm_node": 14295262758,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Townsville City",
@@ -65,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -17.78219,
+        "lon": 146.101653,
+        "osm_node": 13808129003,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cassowary Coast Regional",
       "osm_id": 11676958
@@ -39,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

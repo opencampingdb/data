@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Hospital Road",
       "suburb": "Coober Pedy"
     },
+    "entrances": [
+      {
+        "lat": -29.004551,
+        "lon": 134.762744,
+        "osm_node": 6409208686,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.004454,
+        "lon": 134.76231,
+        "osm_node": 6409208858,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/181049495267426",
     "lga": {
       "name": "The District Council of Coober Pedy",
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

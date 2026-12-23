@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "Keilor Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.738136,
+        "lon": 144.893454,
+        "osm_node": 636238334,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.737943,
+        "lon": 144.893951,
+        "osm_node": 636238693,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.737875,
+        "lon": 144.893774,
+        "osm_node": 13998467366,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,11 +75,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 414517841,
-    "timestamp": "2026-10-09T06:09:54Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

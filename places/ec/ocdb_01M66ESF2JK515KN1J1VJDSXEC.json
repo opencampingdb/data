@@ -7,6 +7,7 @@
     "bbq": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "kitchen": "osm",
@@ -33,6 +34,26 @@
     "bbq": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.727863,
+        "lon": 135.882787,
+        "osm_node": 1163017465,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.727456,
+        "lon": 135.883007,
+        "osm_node": 1832581785,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.727944,
+        "lon": 135.882744,
+        "osm_node": 13685954169,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1403023289929085",
     "fee": true,
     "kitchen": true,
@@ -83,5 +104,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

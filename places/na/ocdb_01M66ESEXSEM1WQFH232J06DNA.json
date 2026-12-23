@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "laundry": "osm",
     "lga": "osm",
@@ -12,6 +13,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.445804,
+        "lon": 116.028109,
+        "osm_node": 286632946,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "laundry": true,
     "lga": {
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

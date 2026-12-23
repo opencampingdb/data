@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,32 @@
       "street": "Wells Road",
       "suburb": "Aspendale Gardens"
     },
+    "entrances": [
+      {
+        "lat": -38.027766,
+        "lon": 145.130716,
+        "osm_node": 292805837,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.028453,
+        "lon": 145.130388,
+        "osm_node": 616519138,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.028287,
+        "lon": 145.130614,
+        "osm_node": 616519214,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.027413,
+        "lon": 145.13034,
+        "osm_node": 2165144830,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,11 +81,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 302563171,
-    "timestamp": "2024-06-21T09:37:42Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -13,6 +14,14 @@
       "housenumber": "42",
       "street": "Queen Elizabeth Avenue"
     },
+    "entrances": [
+      {
+        "lat": -29.040957,
+        "lon": 167.960774,
+        "osm_node": 6385445291,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 1760,
       "name": "Burnt Pine",
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

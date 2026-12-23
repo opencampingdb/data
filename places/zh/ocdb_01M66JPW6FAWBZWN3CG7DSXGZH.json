@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -15,6 +16,20 @@
       "street": "Camden Valley Way",
       "suburb": "Narellan"
     },
+    "entrances": [
+      {
+        "lat": -34.040674,
+        "lon": 150.735315,
+        "osm_node": 6695973137,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.040788,
+        "lon": 150.734926,
+        "osm_node": 6695973145,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Camden Council",
       "osm_id": 6290069
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

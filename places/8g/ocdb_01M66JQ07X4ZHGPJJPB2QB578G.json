@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,20 @@
       "housenumber": "485-493",
       "street": "Burwood Highway"
     },
+    "entrances": [
+      {
+        "lat": -37.85619,
+        "lon": 145.181037,
+        "osm_node": 258471523,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.856253,
+        "lon": 145.181555,
+        "osm_node": 1394379286,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whitehorse",
       "osm_id": 2406273
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

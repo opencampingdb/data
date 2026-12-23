@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -19.340192,
+        "lon": 121.564814,
+        "osm_node": 2968379065,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.338762,
+        "lon": 121.566637,
+        "osm_node": 2968379068,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Broome",
       "osm_id": 11690277
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

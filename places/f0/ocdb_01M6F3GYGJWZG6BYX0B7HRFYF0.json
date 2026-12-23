@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,29 @@
     "address": {
       "street": "Treloar Crescent"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -35.280392,
+        "lon": 149.14939,
+        "osm_node": 11851727291,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.280561,
+        "lon": 149.149666,
+        "osm_node": 13651612326,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.281047,
+        "lon": 149.14855,
+        "osm_node": 13653540785,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "locality": {
       "distance_m": 2340,
@@ -49,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

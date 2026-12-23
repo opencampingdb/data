@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,32 @@
       "postcode": "2340",
       "street": "Jack Smyth Drive"
     },
+    "entrances": [
+      {
+        "lat": -31.133719,
+        "lon": 150.922396,
+        "osm_node": 686134553,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.133383,
+        "lon": 150.919747,
+        "osm_node": 686134566,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.133621,
+        "lon": 150.92248,
+        "osm_node": 2296803963,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.137095,
+        "lon": 150.918468,
+        "osm_node": 9731695730,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -43,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "fuels": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Lonsdale Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.271091,
+        "lon": 149.133184,
+        "osm_node": 9435397350,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.270817,
+        "lon": 149.133226,
+        "osm_node": 9435397353,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.27066,
+        "lon": 149.133517,
+        "osm_node": 9435397357,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "fuels": [
       "diesel",
@@ -63,11 +84,11 @@
   "name": "Ampol Braddon",
   "osm": {
     "id": 568621696,
-    "timestamp": "2023-08-14T21:33:20Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

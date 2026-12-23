@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.687888,
+        "lon": 153.607912,
+        "osm_node": 731566415,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.688032,
+        "lon": 153.60791,
+        "osm_node": 6946560221,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Byron Shire Council",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

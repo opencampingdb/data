@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "57",
       "street": "Empire Bay Drive"
     },
+    "entrances": [
+      {
+        "lat": -33.479645,
+        "lon": 151.386729,
+        "osm_node": 5699662335,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.477696,
+        "lon": 151.383033,
+        "osm_node": 5699735961,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

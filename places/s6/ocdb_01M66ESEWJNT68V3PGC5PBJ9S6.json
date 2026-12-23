@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,14 @@
       "housenumber": "554",
       "street": "Gan Gan Road"
     },
+    "entrances": [
+      {
+        "lat": -32.766025,
+        "lon": 152.11382,
+        "osm_node": 5104998467,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Port Stephens Council",
       "osm_id": 6185732
@@ -60,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

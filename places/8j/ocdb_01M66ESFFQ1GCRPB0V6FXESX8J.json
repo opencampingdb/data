@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "suburb": "Laura"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -33.18039,
+        "lon": 138.301407,
+        "osm_node": 7896247856,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.181748,
+        "lon": 138.301523,
+        "osm_node": 7896247858,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/101360975600861",
     "lga": {
       "name": "Northern Areas Council",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

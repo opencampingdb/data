@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "street": "Dunns Lane",
       "suburb": "Merimbula"
     },
+    "entrances": [
+      {
+        "lat": -36.897426,
+        "lon": 149.911951,
+        "osm_node": 10131311383,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.897485,
+        "lon": 149.912023,
+        "osm_node": 10131311385,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bega Valley Shire Council",
       "osm_id": 6239664
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

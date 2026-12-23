@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -20,6 +21,15 @@
       "street": "Neptune Street",
       "suburb": "Coogee"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.925481,
+        "lon": 151.259231,
+        "osm_node": 1116072368,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "lga": {
@@ -68,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

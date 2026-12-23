@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.838343,
+        "lon": 150.999956,
+        "osm_node": 3939115344,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.838423,
+        "lon": 150.999487,
+        "osm_node": 3939115347,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.838123,
+        "lon": 151.000061,
+        "osm_node": 3939120480,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cumberland City Council",
       "osm_id": 6210859
@@ -44,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

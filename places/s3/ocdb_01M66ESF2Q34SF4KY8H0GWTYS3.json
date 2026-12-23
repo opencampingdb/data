@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -31.904123,
+        "lon": 152.440473,
+        "osm_node": 562620251,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.903668,
+        "lon": 152.440215,
+        "osm_node": 562620253,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

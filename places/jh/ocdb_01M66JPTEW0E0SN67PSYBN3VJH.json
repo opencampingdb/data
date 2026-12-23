@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -22,6 +23,32 @@
       "suburb": "Ardeer"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.796465,
+        "lon": 144.789699,
+        "osm_node": 290659122,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.795838,
+        "lon": 144.790814,
+        "osm_node": 290665324,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.79608,
+        "lon": 144.789735,
+        "osm_node": 632937869,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.795926,
+        "lon": 144.790795,
+        "osm_node": 3040318759,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brimbank",
       "osm_id": 3327554
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

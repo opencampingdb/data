@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Fourth Street",
       "suburb": "Morgan"
     },
+    "entrances": [
+      {
+        "lat": -34.033671,
+        "lon": 139.668115,
+        "osm_node": 12730181656,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.03401,
+        "lon": 139.667608,
+        "osm_node": 12730181658,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,11 +74,11 @@
   "name": "Ampol Morgan Roadhouse",
   "osm": {
     "id": 1035236429,
-    "timestamp": "2025-04-05T02:30:30Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.29381,
+        "lon": 151.422907,
+        "osm_node": 5174574378,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -34,11 +43,11 @@
   "name": "Caltex",
   "osm": {
     "id": 712170925,
-    "timestamp": "2019-08-09T02:20:29Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

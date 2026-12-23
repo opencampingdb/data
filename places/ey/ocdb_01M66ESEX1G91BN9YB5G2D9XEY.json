@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.277039,
+        "lon": 144.617329,
+        "osm_node": 648045844,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.278479,
+        "lon": 144.616585,
+        "osm_node": 648046571,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Borough of Queenscliffe",
       "osm_id": 3290265
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

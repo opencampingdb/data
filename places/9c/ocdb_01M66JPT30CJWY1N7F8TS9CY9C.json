@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "housenumber": "33351",
       "street": "Newell Highway"
     },
+    "entrances": [
+      {
+        "lat": -28.608623,
+        "lon": 150.351744,
+        "osm_node": 133549299,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.609115,
+        "lon": 150.351166,
+        "osm_node": 1820206984,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/908834448977425",
     "fuels": [
       "diesel",
@@ -74,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

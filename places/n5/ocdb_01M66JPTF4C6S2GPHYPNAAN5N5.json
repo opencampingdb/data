@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "200-210",
       "street": "Western Port Highway"
     },
+    "entrances": [
+      {
+        "lat": -38.05557,
+        "lon": 145.243872,
+        "osm_node": 594074583,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.054572,
+        "lon": 145.244063,
+        "osm_node": 597433661,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

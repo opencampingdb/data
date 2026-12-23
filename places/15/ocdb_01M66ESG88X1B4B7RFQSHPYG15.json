@@ -4,6 +4,7 @@
     "cabins": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,15 @@
     "cabins": true,
     "caravans": false,
     "drinking_water": true,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.001716,
+        "lon": 142.448249,
+        "osm_node": 13030728205,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Northern Grampians",
@@ -59,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

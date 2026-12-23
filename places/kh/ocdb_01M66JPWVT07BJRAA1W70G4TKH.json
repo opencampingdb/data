@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.700707,
+        "lon": 151.299494,
+        "osm_node": 13063095241,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.700917,
+        "lon": 151.29934,
+        "osm_node": 13063095248,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Northern Beaches Council",
       "osm_id": 2978550
@@ -48,11 +63,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 887697420,
-    "timestamp": "2026-10-07T04:31:46Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

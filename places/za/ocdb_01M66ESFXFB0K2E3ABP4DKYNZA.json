@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.5959,
+        "lon": 120.347767,
+        "osm_node": 10077467771,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.59566,
+        "lon": 120.346392,
+        "osm_node": 10077467775,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Ravensthorpe",
       "osm_id": 11688994
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

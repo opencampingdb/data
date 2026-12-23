@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "2005",
       "street": "Moggill Road"
     },
+    "entrances": [
+      {
+        "lat": -27.507583,
+        "lon": 152.940196,
+        "osm_node": 5156745383,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.507746,
+        "lon": 152.940583,
+        "osm_node": 5156745386,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

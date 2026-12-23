@@ -3,6 +3,7 @@
     "address": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,32 @@
     },
     "bins": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -31.640786,
+        "lon": 117.490842,
+        "osm_node": 11690049051,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.639561,
+        "lon": 117.490521,
+        "osm_node": 11690049056,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.640653,
+        "lon": 117.491843,
+        "osm_node": 11690049060,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.63943,
+        "lon": 117.493322,
+        "osm_node": 11690049064,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

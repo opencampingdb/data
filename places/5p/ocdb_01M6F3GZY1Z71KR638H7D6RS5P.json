@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -14,6 +15,32 @@
       "street": "Lower King Street",
       "suburb": "Caboolture"
     },
+    "entrances": [
+      {
+        "lat": -27.085223,
+        "lon": 152.955412,
+        "osm_node": 9731700067,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.08528,
+        "lon": 152.955798,
+        "osm_node": 12803403797,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.085249,
+        "lon": 152.955596,
+        "osm_node": 12803403800,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.084589,
+        "lon": 152.955525,
+        "osm_node": 12803403808,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Moreton Bay",
       "osm_id": 11677711
@@ -57,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

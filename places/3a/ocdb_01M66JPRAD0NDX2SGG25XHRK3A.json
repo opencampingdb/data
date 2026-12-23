@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,22 @@
     "address": {
       "street": "Palmerston Road"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.703346,
+        "lon": 151.113428,
+        "osm_node": 13651041940,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.703235,
+        "lon": 151.11345,
+        "osm_node": 13651041942,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/120038051375528",
     "lga": {
       "name": "The Council of the Shire of Hornsby",
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

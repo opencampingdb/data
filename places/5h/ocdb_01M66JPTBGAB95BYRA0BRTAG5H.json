@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Warrigal Road",
       "suburb": "Cheltenham"
     },
+    "entrances": [
+      {
+        "lat": -37.967653,
+        "lon": 145.07452,
+        "osm_node": 623029988,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.967932,
+        "lon": 145.074175,
+        "osm_node": 3811095728,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.967748,
+        "lon": 145.074504,
+        "osm_node": 10833569437,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -71,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

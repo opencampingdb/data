@@ -3,6 +3,7 @@
     "facebook": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,56 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.921027,
+        "lon": 151.238508,
+        "osm_node": 1822130239,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.92105,
+        "lon": 151.23863,
+        "osm_node": 1822130569,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919217,
+        "lon": 151.237469,
+        "osm_node": 1836233181,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919481,
+        "lon": 151.237418,
+        "osm_node": 1839625073,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.919812,
+        "lon": 151.240612,
+        "osm_node": 1839625074,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.91852,
+        "lon": 151.240891,
+        "osm_node": 1839625076,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.916957,
+        "lon": 151.239285,
+        "osm_node": 1869430151,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.918129,
+        "lon": 151.236182,
+        "osm_node": 5581600477,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/291945317576602",
     "lga": {
       "name": "Randwick City Council",
@@ -54,11 +105,11 @@
   "name": "Randwick Hospitals Campus",
   "osm": {
     "id": 173134355,
-    "timestamp": "2026-10-31T09:18:38Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 16
+    "version": 17
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

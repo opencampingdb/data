@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,22 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.258129,
+        "lon": 152.044407,
+        "osm_node": 8027151414,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.258113,
+        "lon": 152.044513,
+        "osm_node": 8027153744,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "lga": {
       "name": "Toowoomba Regional",
@@ -44,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

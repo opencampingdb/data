@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,32 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.770584,
+        "lon": 144.905858,
+        "osm_node": 1105877054,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.770985,
+        "lon": 144.905593,
+        "osm_node": 1105877060,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.770637,
+        "lon": 144.90634,
+        "osm_node": 1105877067,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.771137,
+        "lon": 144.905737,
+        "osm_node": 1105877074,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Moonee Valley",
@@ -38,11 +65,11 @@
   "name": "Caltex",
   "osm": {
     "id": 454765902,
-    "timestamp": "2026-07-02T18:59:45Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

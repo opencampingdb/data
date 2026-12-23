@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Fox Street",
       "suburb": "Walgett"
     },
+    "entrances": [
+      {
+        "lat": -30.030063,
+        "lon": 148.115277,
+        "osm_node": 2565828805,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.030666,
+        "lon": 148.115176,
+        "osm_node": 2565828825,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1391706774224639",
     "lga": {
       "name": "Walgett Shire Council",
@@ -50,11 +65,11 @@
   "name": "Walgett Multi Purpose Service",
   "osm": {
     "id": 1005668821,
-    "timestamp": "2025-04-23T05:37:53Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

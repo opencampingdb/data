@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "80-96",
       "street": "Cowra Road"
     },
+    "entrances": [
+      {
+        "lat": -33.895038,
+        "lon": 148.16762,
+        "osm_node": 12070720218,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.895007,
+        "lon": 148.167821,
+        "osm_node": 12070720223,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Weddin Shire Council",
       "osm_id": 6257772
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

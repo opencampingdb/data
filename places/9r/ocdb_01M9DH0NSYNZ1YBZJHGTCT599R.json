@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,15 @@
       "housenumber": "327",
       "street": "Peel Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.09045,
+        "lon": 150.929399,
+        "osm_node": 14510903160,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Tamworth Regional Council",
       "osm_id": 6365595
@@ -35,7 +45,7 @@
   "id": "ocdb_01M9DH0NSYNZ1YBZJHGTCT599R",
   "kind": "food_and_drink",
   "location": {
-    "lat": -31.090568,
+    "lat": -31.090584,
     "lon": 150.929319
   },
   "merged_osm": [
@@ -47,11 +57,11 @@
   "name": "Tudor Hotel",
   "osm": {
     "id": 940991889,
-    "timestamp": "2026-12-09T03:12:39Z",
+    "timestamp": "2026-12-22T01:39:30Z",
     "type": "way",
-    "version": 10
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-10T02:24:19Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

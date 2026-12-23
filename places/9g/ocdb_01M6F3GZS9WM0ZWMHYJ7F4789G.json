@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,22 @@
       "housenumber": "1",
       "street": "Macquoid Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -35.352924,
+        "lon": 149.238423,
+        "osm_node": 12996566806,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.352746,
+        "lon": 149.238471,
+        "osm_node": 12996566808,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/162654110416549",
     "lga": {
       "name": "Queanbeyan-Palerang Regional Council",
@@ -38,8 +55,8 @@
       "type": "water"
     },
     "nearest_major_road": {
-      "distance_m": 350,
-      "name": "B52"
+      "distance_m": 140,
+      "name": "Monaro Street"
     },
     "nearest_waterway": {
       "distance_m": 100,
@@ -65,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-21T02:26:55Z"
 }

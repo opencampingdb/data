@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,20 @@
       "street": "Hume Hwy.",
       "suburb": "Casula"
     },
+    "entrances": [
+      {
+        "lat": -33.956045,
+        "lon": 150.893637,
+        "osm_node": 4376793661,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.956222,
+        "lon": 150.893049,
+        "osm_node": 4376793668,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool City Council",
       "osm_id": 6212442
@@ -43,11 +58,11 @@
   "name": "Ampol",
   "osm": {
     "id": 509108903,
-    "timestamp": "2022-04-14T05:46:07Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

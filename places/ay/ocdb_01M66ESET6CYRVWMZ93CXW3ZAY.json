@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "tents": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.578367,
+        "lon": 143.891172,
+        "osm_node": 1415060929,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.578597,
+        "lon": 143.892406,
+        "osm_node": 3035332377,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Ballarat",
       "osm_id": 3291925
@@ -35,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

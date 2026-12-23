@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,32 @@
       "street": "Cathundril Street",
       "suburb": "Narromine"
     },
+    "entrances": [
+      {
+        "lat": -32.242159,
+        "lon": 148.239547,
+        "osm_node": 1855609366,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.242117,
+        "lon": 148.239209,
+        "osm_node": 12035028617,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.242207,
+        "lon": 148.239933,
+        "osm_node": 12035028620,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.24266,
+        "lon": 148.23771,
+        "osm_node": 12035028646,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Narromine Shire Council",
       "osm_id": 6271676
@@ -46,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

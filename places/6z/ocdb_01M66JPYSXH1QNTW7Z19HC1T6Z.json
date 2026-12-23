@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "25",
       "street": "Bagot Road"
     },
+    "entrances": [
+      {
+        "lat": -12.427147,
+        "lon": 130.856147,
+        "osm_node": 9837465600,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.427333,
+        "lon": 130.856041,
+        "osm_node": 11544576367,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

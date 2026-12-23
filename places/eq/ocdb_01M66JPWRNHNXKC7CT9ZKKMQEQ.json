@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.528065,
+        "lon": 150.310496,
+        "osm_node": 339282320,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.528449,
+        "lon": 150.310422,
+        "osm_node": 8043132718,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.528644,
+        "lon": 150.310386,
+        "osm_node": 8043132728,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -41,11 +62,11 @@
   "name": "Ampol Goondiwindi Truckstop",
   "osm": {
     "id": 863408796,
-    "timestamp": "2026-03-23T06:32:57Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

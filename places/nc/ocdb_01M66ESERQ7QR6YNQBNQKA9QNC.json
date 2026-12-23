@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,20 @@
       "postcode": "3049",
       "street": "Ardlie Street"
     },
+    "entrances": [
+      {
+        "lat": -37.673161,
+        "lon": 144.887803,
+        "osm_node": 7295744360,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.672759,
+        "lon": 144.887242,
+        "osm_node": 7295744364,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hume",
       "osm_id": 3327634
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

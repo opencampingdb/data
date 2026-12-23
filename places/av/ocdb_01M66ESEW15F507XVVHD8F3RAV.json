@@ -3,6 +3,7 @@
     "address": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,14 @@
     },
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -15.785158,
+        "lon": 128.736518,
+        "osm_node": 3297329179,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Wyndham-East Kimberley",
@@ -68,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

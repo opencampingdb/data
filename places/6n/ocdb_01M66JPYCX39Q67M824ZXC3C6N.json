@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "41",
       "street": "Railway Street"
     },
+    "entrances": [
+      {
+        "lat": -27.303887,
+        "lon": 151.491367,
+        "osm_node": 10983533430,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.303631,
+        "lon": 151.491571,
+        "osm_node": 10983533436,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Toowoomba Regional",
       "osm_id": 11675821
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

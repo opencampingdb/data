@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.593473,
+        "lon": 144.908761,
+        "osm_node": 6275859184,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Hume",
       "osm_id": 3327634
@@ -30,11 +39,11 @@
   "name": "Caltex",
   "osm": {
     "id": 670156774,
-    "timestamp": "2025-06-28T13:04:00Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

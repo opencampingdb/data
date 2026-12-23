@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,38 @@
       "housenumber": "535",
       "street": "Robinson Road"
     },
+    "entrances": [
+      {
+        "lat": -16.057359,
+        "lon": 136.307848,
+        "osm_node": 7184028164,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.057629,
+        "lon": 136.306932,
+        "osm_node": 12479633538,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.057693,
+        "lon": 136.306964,
+        "osm_node": 12479633721,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.057165,
+        "lon": 136.306698,
+        "osm_node": 12479633821,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.056703,
+        "lon": 136.307604,
+        "osm_node": 12479634029,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

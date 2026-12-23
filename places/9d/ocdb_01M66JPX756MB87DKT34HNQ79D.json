@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.80257,
+        "lon": 138.605383,
+        "osm_node": 2588672830,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -34,11 +43,11 @@
   "name": "AM PM",
   "osm": {
     "id": 974839801,
-    "timestamp": "2021-08-19T22:22:28Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.858733,
+        "lon": 151.206322,
+        "osm_node": 8965829,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.858889,
+        "lon": 151.206852,
+        "osm_node": 1832328266,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Sydney",
       "osm_id": 1251066
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

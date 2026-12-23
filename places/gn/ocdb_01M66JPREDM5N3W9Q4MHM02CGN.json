@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "street": "Princes Highway",
       "suburb": "Bulli"
     },
+    "entrances": [
+      {
+        "lat": -34.336458,
+        "lon": 150.911852,
+        "osm_node": 636114459,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.336265,
+        "lon": 150.912115,
+        "osm_node": 1201377735,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -72,11 +87,11 @@
   "name": "Shell Petrol Station",
   "osm": {
     "id": 104114731,
-    "timestamp": "2024-09-09T10:33:33Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

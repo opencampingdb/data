@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -20.736424,
+        "lon": 143.14635,
+        "osm_node": 9869689346,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.737094,
+        "lon": 143.146562,
+        "osm_node": 9869689351,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Richmond Shire",
       "osm_id": 11676981
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

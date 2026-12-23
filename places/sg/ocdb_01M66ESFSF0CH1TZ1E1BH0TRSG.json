@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,15 @@
     "picnic_tables": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.367945,
+        "lon": 151.146527,
+        "osm_node": 9179981799,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Central Coast Council",
@@ -53,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

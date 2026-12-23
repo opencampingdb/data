@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -41.512514,
+        "lon": 146.828013,
+        "osm_node": 2774281572,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.511888,
+        "lon": 146.827372,
+        "osm_node": 2774281576,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Meander Valley",
       "osm_id": 10598717
@@ -32,11 +47,11 @@
   "name": "Caltas 24 hour site (unmanned)",
   "osm": {
     "id": 391471462,
-    "timestamp": "2020-02-25T22:48:35Z",
+    "timestamp": "2026-12-17T12:58:58Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

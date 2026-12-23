@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "45",
       "street": "Orange Avenue"
     },
+    "entrances": [
+      {
+        "lat": -34.186495,
+        "lon": 142.164366,
+        "osm_node": 14286702561,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.187183,
+        "lon": 142.164316,
+        "osm_node": 14286702570,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

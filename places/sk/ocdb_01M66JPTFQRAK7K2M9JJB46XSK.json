@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.628551,
+        "lon": 152.883469,
+        "osm_node": 251103691,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.627578,
+        "lon": 152.883263,
+        "osm_node": 4392995543,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.628207,
+        "lon": 152.884243,
+        "osm_node": 10165840755,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Ipswich City",
@@ -43,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

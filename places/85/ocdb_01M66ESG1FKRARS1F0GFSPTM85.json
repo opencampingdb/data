@@ -1,10 +1,27 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -38.139062,
+        "lon": 145.446316,
+        "osm_node": 11150230462,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -38.139039,
+        "lon": 145.446318,
+        "osm_node": 11150230482,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -33,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

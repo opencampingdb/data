@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -10,6 +11,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.213305,
+        "lon": 150.123593,
+        "osm_node": 7638852193,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.213164,
+        "lon": 150.123437,
+        "osm_node": 7638852196,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,11 +72,11 @@
   "name": "Shell",
   "osm": {
     "id": 580840382,
-    "timestamp": "2024-12-20T12:51:35Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

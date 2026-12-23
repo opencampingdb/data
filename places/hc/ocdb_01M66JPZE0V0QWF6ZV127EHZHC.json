@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "street": "Canterbury Road",
       "suburb": "Bayswater North"
     },
+    "entrances": [
+      {
+        "lat": -37.825846,
+        "lon": 145.288059,
+        "osm_node": 269688527,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.825679,
+        "lon": 145.288677,
+        "osm_node": 1456670348,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.825588,
+        "lon": 145.287689,
+        "osm_node": 2765983220,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.825147,
+        "lon": 145.287714,
+        "osm_node": 2765983221,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -60,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

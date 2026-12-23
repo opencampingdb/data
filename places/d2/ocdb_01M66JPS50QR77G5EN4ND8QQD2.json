@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,26 @@
       "street": "Pacific Hwy",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "lat": -33.811661,
+        "lon": 151.175372,
+        "osm_node": 3911692498,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.811601,
+        "lon": 151.17563,
+        "osm_node": 3911692506,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.811344,
+        "lon": 151.175814,
+        "osm_node": 3911692514,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/230175257570683",
     "lga": {
       "name": "Lane Cove Municipal Council",
@@ -60,11 +81,11 @@
   "name": "BP",
   "osm": {
     "id": 223101221,
-    "timestamp": "2026-09-20T11:48:08Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 19
+    "version": 20
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

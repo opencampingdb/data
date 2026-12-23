@@ -2,6 +2,7 @@
   "fact_sources": {
     "cabins": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -15,6 +16,14 @@
   "facts": {
     "cabins": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -31.190637,
+        "lon": 117.033172,
+        "osm_node": 10571846139,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

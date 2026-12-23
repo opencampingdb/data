@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Wallington Road",
       "suburb": "Ocean Grove"
     },
+    "entrances": [
+      {
+        "lat": -38.262436,
+        "lon": 144.511964,
+        "osm_node": 1706984830,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.262198,
+        "lon": 144.512291,
+        "osm_node": 9033736428,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/106893171866287",
     "lga": {
       "name": "City of Greater Geelong",
@@ -58,11 +73,11 @@
   "name": "Shell",
   "osm": {
     "id": 970892345,
-    "timestamp": "2026-06-20T11:56:01Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

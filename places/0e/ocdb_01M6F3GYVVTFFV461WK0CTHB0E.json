@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.075529,
+        "lon": 137.555063,
+        "osm_node": 2715140203,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Copper Coast Council",
       "osm_id": 9108139
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

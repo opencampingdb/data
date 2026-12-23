@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "laundry": "osm",
     "lga": "osm",
@@ -22,6 +23,26 @@
     },
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -30.889778,
+        "lon": 153.033685,
+        "osm_node": 1852870345,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.889786,
+        "lon": 153.033824,
+        "osm_node": 1852870346,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.889919,
+        "lon": 153.035575,
+        "osm_node": 12096534853,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "laundry": true,
     "lga": {
@@ -83,5 +104,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

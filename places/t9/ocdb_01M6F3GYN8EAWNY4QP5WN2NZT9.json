@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "street": "Central Avenue",
       "suburb": "Indooroopilly"
     },
+    "entrances": [
+      {
+        "lat": -27.502332,
+        "lon": 152.979671,
+        "osm_node": 60801690,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.502328,
+        "lon": 152.978449,
+        "osm_node": 7474812304,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/155759894448312",
     "lga": {
       "name": "City of Brisbane",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "street": "Beech Street",
       "suburb": "Dorrigo"
     },
+    "entrances": [
+      {
+        "lat": -30.341006,
+        "lon": 152.71429,
+        "osm_node": 6273396543,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.340762,
+        "lon": 152.7143,
+        "osm_node": 6273396544,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bellingen Shire Council",
       "osm_id": 6165980
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

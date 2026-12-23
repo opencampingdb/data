@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,32 @@
       "street": "Avalon Parade"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.636647,
+        "lon": 151.329891,
+        "osm_node": 161572421,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.636599,
+        "lon": 151.330423,
+        "osm_node": 12522503761,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.63671,
+        "lon": 151.33018,
+        "osm_node": 12522503762,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.636377,
+        "lon": 151.330521,
+        "osm_node": 12522503765,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -84,5 +111,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

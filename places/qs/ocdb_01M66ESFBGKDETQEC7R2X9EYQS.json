@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,14 @@
     "wifi": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -23.959149,
+        "lon": 151.154387,
+        "osm_node": 5695630910,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Gladstone Regional",
@@ -58,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

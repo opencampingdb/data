@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,14 @@
       "street": "Pacificana Drive",
       "suburb": "Sussex Inlet"
     },
+    "entrances": [
+      {
+        "lat": -35.175729,
+        "lon": 150.587204,
+        "osm_node": 3034233161,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shoalhaven City Council",
       "osm_id": 6311648
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -19,6 +20,26 @@
       "street": "Rookwood Road",
       "suburb": "Yagoona"
     },
+    "entrances": [
+      {
+        "lat": -33.89899,
+        "lon": 151.036851,
+        "osm_node": 6336662847,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.898419,
+        "lon": 151.037321,
+        "osm_node": 11585938718,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.89874,
+        "lon": 151.037262,
+        "osm_node": 11585938722,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Canterbury-Bankstown Council",
       "osm_id": 2162244
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "suburb": "Fairview Park"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.80356,
+        "lon": 138.717797,
+        "osm_node": 11391060676,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.803071,
+        "lon": 138.717411,
+        "osm_node": 11391060681,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.803316,
+        "lon": 138.717431,
+        "osm_node": 11391060684,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

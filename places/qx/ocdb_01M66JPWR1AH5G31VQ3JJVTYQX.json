@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Cambridge Drive",
       "suburb": "Alexandra Hills"
     },
+    "entrances": [
+      {
+        "lat": -27.522712,
+        "lon": 153.219947,
+        "osm_node": 8015027226,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.522669,
+        "lon": 153.219649,
+        "osm_node": 8015027229,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.523096,
+        "lon": 153.220281,
+        "osm_node": 8015027230,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -24.260603,
+        "lon": 144.440352,
+        "osm_node": 2204351232,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.260669,
+        "lon": 144.44086,
+        "osm_node": 12008704405,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Longreach Regional",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

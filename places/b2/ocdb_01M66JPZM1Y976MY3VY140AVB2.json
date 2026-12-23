@@ -8,6 +8,7 @@
     "address": "overture",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -27,6 +28,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -33.916539,
+        "lon": 151.17283,
+        "osm_node": 10907235225,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.91589,
+        "lon": 151.172981,
+        "osm_node": 10907235231,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.916387,
+        "lon": 151.173062,
+        "osm_node": 10907235232,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/938253119674134",
     "lga": {
       "name": "Inner West Council",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

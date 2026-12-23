@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,50 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.868329,
+        "lon": 151.206392,
+        "osm_node": 5865178389,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868343,
+        "lon": 151.206396,
+        "osm_node": 5865178397,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.86838,
+        "lon": 151.206388,
+        "osm_node": 5865178400,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868382,
+        "lon": 151.206407,
+        "osm_node": 5887261149,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868378,
+        "lon": 151.206413,
+        "osm_node": 5887261151,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.868352,
+        "lon": 151.20639,
+        "osm_node": 6062494843,
+        "source": "entrance"
+      }
+    ],
     "entry": "private",
     "lga": {
       "name": "City of Sydney",
@@ -46,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

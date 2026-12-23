@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,9 +8,30 @@
     "nearest_feature": "osm",
     "nearest_waterway": "osm",
     "picnic_tables": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.826968,
+        "lon": 143.58256,
+        "osm_node": 1436125790,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.828269,
+        "lon": 143.582722,
+        "osm_node": 1436125888,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.827106,
+        "lon": 143.582035,
+        "osm_node": 1436125903,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Colac Otway",
       "osm_id": 3291847
@@ -43,7 +65,8 @@
       "name": "Great Otway National Park",
       "osm_id": 9212144,
       "osm_type": "relation"
-    }
+    },
+    "website": "https://www.greatoceanroadauthority.vic.gov.au/Land-We-Manage/National-Parks/Great-Otway-National-Park/Drive-in-campgrounds/Blanket-Bay-Campground"
   },
   "group": "overnight",
   "id": "ocdb_01M66ESET8B9NTNFNQWQ98WH4Y",
@@ -55,11 +78,11 @@
   "name": "Blanket Bay Campsite",
   "osm": {
     "id": 130361193,
-    "timestamp": "2011-09-18T06:13:19Z",
+    "timestamp": "2026-12-14T06:45:25Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

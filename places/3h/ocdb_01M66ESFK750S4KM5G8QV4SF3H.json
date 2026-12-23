@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,14 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.035219,
+        "lon": 146.330695,
+        "osm_node": 110089696,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Shire of Baw Baw",
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -10,6 +10,7 @@
     "booking_required": "osm",
     "caravans": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -31,6 +32,20 @@
     "booking_required": true,
     "caravans": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -36.922286,
+        "lon": 142.383939,
+        "osm_node": 6194890934,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.9241,
+        "lon": 142.382361,
+        "osm_node": 8805687280,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1127119454045096",
     "fee": true,
     "lga": {
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

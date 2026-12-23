@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.836479,
+        "lon": 145.195955,
+        "osm_node": 1590297631,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whitehorse",
       "osm_id": 2406273
@@ -29,11 +38,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 145658213,
-    "timestamp": "2021-09-06T22:50:23Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

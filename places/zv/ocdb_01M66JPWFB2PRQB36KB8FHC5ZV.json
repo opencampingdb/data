@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.251327,
+        "lon": 149.137064,
+        "osm_node": 8639376218,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.250903,
+        "lon": 149.137716,
+        "osm_node": 8639376221,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.251111,
+        "lon": 149.137684,
+        "osm_node": 8639376240,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 1550,
       "name": "North Canberra",
@@ -31,11 +52,11 @@
   "name": "EG Australia",
   "osm": {
     "id": 798539954,
-    "timestamp": "2026-09-12T12:23:59Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

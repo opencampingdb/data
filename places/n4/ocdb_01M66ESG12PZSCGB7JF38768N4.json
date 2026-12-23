@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,38 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -36.437234,
+        "lon": 144.825523,
+        "osm_node": 9106640079,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.438855,
+        "lon": 144.829158,
+        "osm_node": 11085005831,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.43781,
+        "lon": 144.826792,
+        "osm_node": 11090628322,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.438577,
+        "lon": 144.828448,
+        "osm_node": 11090628334,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.43852,
+        "lon": 144.828303,
+        "osm_node": 11090628336,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Campaspe",
       "osm_id": 3347273
@@ -47,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

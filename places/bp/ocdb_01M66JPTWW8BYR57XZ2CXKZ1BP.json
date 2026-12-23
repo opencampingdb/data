@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "street": "Greenhill Road",
       "suburb": "Glenside"
     },
+    "entrances": [
+      {
+        "lat": -34.940174,
+        "lon": 138.633644,
+        "osm_node": 11214975886,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.93969,
+        "lon": 138.634015,
+        "osm_node": 11214975889,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.939682,
+        "lon": 138.634164,
+        "osm_node": 11214975891,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

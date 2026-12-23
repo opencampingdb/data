@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,32 @@
       "street": "Hyde Street",
       "suburb": "Yarraville"
     },
+    "entrances": [
+      {
+        "lat": -37.814313,
+        "lon": 144.896712,
+        "osm_node": 4747758133,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.813956,
+        "lon": 144.897228,
+        "osm_node": 4747758146,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.814337,
+        "lon": 144.896921,
+        "osm_node": 4747758147,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.814204,
+        "lon": 144.897185,
+        "osm_node": 4747758154,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,11 +82,11 @@
   "name": "Ampol",
   "osm": {
     "id": 481750647,
-    "timestamp": "2025-03-06T10:15:56Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

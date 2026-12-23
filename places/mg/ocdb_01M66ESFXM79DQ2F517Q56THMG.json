@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.815023,
+        "lon": 121.663195,
+        "osm_node": 10086539428,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.815584,
+        "lon": 121.662841,
+        "osm_node": 10086539435,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Coolgardie",
       "osm_id": 11690099
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

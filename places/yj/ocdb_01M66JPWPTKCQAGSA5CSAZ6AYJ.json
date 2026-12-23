@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -7,6 +8,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.810081,
+        "lon": 152.966609,
+        "osm_node": 9679594003,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -38,11 +47,11 @@
   "name": "BP Landsborough",
   "osm": {
     "id": 847841153,
-    "timestamp": "2026-08-16T18:26:14Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

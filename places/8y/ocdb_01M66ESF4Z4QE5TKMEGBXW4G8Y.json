@@ -13,6 +13,7 @@
     "caravans": "contributed",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "kitchen": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -40,6 +41,20 @@
     "caravans": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -36.887524,
+        "lon": 149.929193,
+        "osm_node": 5729687803,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.887845,
+        "lon": 149.92889,
+        "osm_node": 5729687817,
+        "source": "road_join"
+      }
+    ],
     "kitchen": true,
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -81,11 +96,11 @@
   "name": "NRMA Merimbula Beach Holiday Resort",
   "osm": {
     "id": 375032101,
-    "timestamp": "2025-04-20T05:33:16Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

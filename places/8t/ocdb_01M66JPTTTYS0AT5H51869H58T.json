@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.507507,
+        "lon": 152.93982,
+        "osm_node": 9288407913,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.507546,
+        "lon": 152.939259,
+        "osm_node": 12450603698,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

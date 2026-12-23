@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,32 @@
       "street": "Margaret Street"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -27.560462,
+        "lon": 151.949623,
+        "osm_node": 4689060534,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.560528,
+        "lon": 151.950111,
+        "osm_node": 4689060535,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.560112,
+        "lon": 151.949424,
+        "osm_node": 4689060541,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.560249,
+        "lon": 151.9494,
+        "osm_node": 4689060543,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -72,5 +99,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

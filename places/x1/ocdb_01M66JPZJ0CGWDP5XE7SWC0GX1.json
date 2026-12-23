@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -13,6 +14,32 @@
       "housenumber": "108",
       "street": "Highett Road"
     },
+    "entrances": [
+      {
+        "lat": -37.946814,
+        "lon": 145.022108,
+        "osm_node": 12909360296,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.946587,
+        "lon": 145.022153,
+        "osm_node": 12909360304,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.94644,
+        "lon": 145.022599,
+        "osm_node": 12909360309,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.946423,
+        "lon": 145.022454,
+        "osm_node": 12909360312,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Bayside",
       "osm_id": 3333042
@@ -45,11 +72,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1394531315,
-    "timestamp": "2026-09-07T06:20:56Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,26 @@
       "suburb": "Hamilton"
     },
     "email": "hamilton@ampolretail.com.au",
+    "entrances": [
+      {
+        "lat": -27.438238,
+        "lon": 153.067399,
+        "osm_node": 8058325330,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.438566,
+        "lon": 153.066996,
+        "osm_node": 10305029846,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.438515,
+        "lon": 153.0672,
+        "osm_node": 10305029849,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -80,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,14 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.705189,
+        "lon": 151.497956,
+        "osm_node": 8280377146,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -36,11 +45,11 @@
   "name": "Caltex",
   "osm": {
     "id": 817427568,
-    "timestamp": "2020-06-19T04:54:44Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

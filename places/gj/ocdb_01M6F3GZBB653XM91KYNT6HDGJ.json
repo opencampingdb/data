@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -9,6 +10,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.172883,
+        "lon": 142.190961,
+        "osm_node": 1276693181,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.172997,
+        "lon": 142.190943,
+        "osm_node": 9102777378,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

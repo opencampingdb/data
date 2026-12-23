@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "housenumber": "251-253",
       "street": "Goonoo Goonoo Road"
     },
+    "entrances": [
+      {
+        "lat": -31.112161,
+        "lon": 150.922944,
+        "osm_node": 11976850161,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.111984,
+        "lon": 150.923215,
+        "osm_node": 11976850163,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.111708,
+        "lon": 150.92321,
+        "osm_node": 11976850165,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

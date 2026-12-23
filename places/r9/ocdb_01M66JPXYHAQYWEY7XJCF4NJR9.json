@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Anzac Avenue",
       "suburb": "Redcliffe"
     },
+    "entrances": [
+      {
+        "lat": -27.229469,
+        "lon": 153.102554,
+        "osm_node": 9266805119,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.229222,
+        "lon": 153.101936,
+        "osm_node": 9266805125,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.22973,
+        "lon": 153.101829,
+        "osm_node": 9266805128,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

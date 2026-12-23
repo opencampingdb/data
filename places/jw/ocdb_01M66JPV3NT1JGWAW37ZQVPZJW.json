@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "suburb": "Melbourne"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.723497,
+        "lon": 144.850024,
+        "osm_node": 3510201553,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.724014,
+        "lon": 144.849831,
+        "osm_node": 3510201556,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1778254958864599",
     "lga": {
       "name": "City of Brimbank",
@@ -50,11 +65,11 @@
   "name": "BP",
   "osm": {
     "id": 501114070,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -27,6 +28,14 @@
       "suburb": "Yeppoon"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -23.144604,
+        "lon": 150.75756,
+        "osm_node": 13202089267,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/104933992902529",
     "lga": {
       "name": "Livingstone Shire",
@@ -48,7 +57,7 @@
     },
     "nearest_major_road": {
       "distance_m": 140,
-      "name": "Yeppoon-Emu Park Road (Scenic Highway)"
+      "name": "Scenic Highway"
     },
     "phone": "+61749391601",
     "power": true,
@@ -71,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-17T02:11:53Z"
 }

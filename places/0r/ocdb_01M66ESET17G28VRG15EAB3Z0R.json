@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "hot_water": "osm",
     "laundry": "osm",
@@ -27,6 +28,20 @@
       "street": "South West Terrace"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.038234,
+        "lon": 139.671529,
+        "osm_node": 249339799,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.038337,
+        "lon": 139.671731,
+        "osm_node": 318138082,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/179723008739327",
     "hot_water": true,
     "laundry": true,
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -34.068859,
+        "lon": 136.353475,
+        "osm_node": 9706673700,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.067988,
+        "lon": 136.354104,
+        "osm_node": 9706673703,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Tumby Bay",
       "osm_id": 9108371
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

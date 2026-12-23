@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Browns Dip Road",
       "suburb": "Enoggera"
     },
+    "entrances": [
+      {
+        "lat": -27.429687,
+        "lon": 152.989385,
+        "osm_node": 7416326716,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.429222,
+        "lon": 152.989062,
+        "osm_node": 7416326724,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -49,11 +64,11 @@
   "name": "EG Ampol Enoggera",
   "osm": {
     "id": 793121307,
-    "timestamp": "2026-07-26T12:35:36Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

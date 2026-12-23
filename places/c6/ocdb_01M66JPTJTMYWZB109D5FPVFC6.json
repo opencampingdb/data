@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Hoblers Bridge Road",
       "suburb": "Newstead"
     },
+    "entrances": [
+      {
+        "lat": -41.441816,
+        "lon": 147.161961,
+        "osm_node": 2148807964,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.44168,
+        "lon": 147.162271,
+        "osm_node": 2148807965,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.44133,
+        "lon": 147.162201,
+        "osm_node": 12702470906,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Launceston",
       "osm_id": 10581631
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -14,6 +15,26 @@
       "street": "Ararat - Halls Gap Road",
       "suburb": "Cathcart"
     },
+    "entrances": [
+      {
+        "lat": -37.292444,
+        "lon": 142.868595,
+        "osm_node": 11813198758,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.292554,
+        "lon": 142.868716,
+        "osm_node": 11813198762,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.293135,
+        "lon": 142.869353,
+        "osm_node": 11813198770,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Ararat",
       "osm_id": 3347614
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

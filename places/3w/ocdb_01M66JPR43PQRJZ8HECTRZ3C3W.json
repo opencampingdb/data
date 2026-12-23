@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,26 @@
       "street": "Charles Street",
       "suburb": "Launceston"
     },
+    "entrances": [
+      {
+        "lat": -41.446112,
+        "lon": 147.142805,
+        "osm_node": 6695244830,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.44621,
+        "lon": 147.142855,
+        "osm_node": 6695244833,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.447878,
+        "lon": 147.140374,
+        "osm_node": 13189677224,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Launceston",
       "osm_id": 10581631
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

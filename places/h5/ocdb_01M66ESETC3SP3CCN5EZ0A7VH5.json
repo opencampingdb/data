@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.446655,
+        "lon": 147.534453,
+        "osm_node": 500116929,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Temora Shire Council",
       "osm_id": 6252224
@@ -42,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

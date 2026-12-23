@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
       "street": "Ballarat Road"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -38.102463,
+        "lon": 144.315298,
+        "osm_node": 318039432,
+        "source": "road_join"
+      }
+    ],
     "laundry": true,
     "lga": {
       "name": "City of Greater Geelong",
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

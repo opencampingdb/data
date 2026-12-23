@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -11.103851,
+        "lon": 142.282752,
+        "osm_node": 8070967150,
+        "source": "road_join"
+      },
+      {
+        "lat": -11.103782,
+        "lon": 142.283306,
+        "osm_node": 8070967156,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Northern Peninsula Area Regional",
       "osm_id": 11677448
@@ -36,11 +51,11 @@
   "name": "Mobil",
   "osm": {
     "id": 865883049,
-    "timestamp": "2020-11-01T08:41:51Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

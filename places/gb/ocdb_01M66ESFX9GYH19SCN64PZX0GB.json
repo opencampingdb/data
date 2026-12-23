@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.091068,
+        "lon": 119.483092,
+        "osm_node": 10074099007,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.091088,
+        "lon": 119.482074,
+        "osm_node": 10074099010,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Lake Grace",
       "osm_id": 11688971
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

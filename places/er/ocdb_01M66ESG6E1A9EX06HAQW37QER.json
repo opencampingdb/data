@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,50 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.714194,
+        "lon": 144.729345,
+        "osm_node": 12545818070,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.714257,
+        "lon": 144.729299,
+        "osm_node": 12545818071,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.714197,
+        "lon": 144.729397,
+        "osm_node": 12545851830,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.714213,
+        "lon": 144.729339,
+        "osm_node": 12545851838,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.714221,
+        "lon": 144.729346,
+        "osm_node": 12545851839,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.714223,
+        "lon": 144.729377,
+        "osm_node": 12545851840,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Melton",
       "osm_id": 3327545
@@ -48,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

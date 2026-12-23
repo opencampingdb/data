@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "overture",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Vanderlin Drive"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -12.376537,
+        "lon": 130.885463,
+        "osm_node": 5405017768,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.376406,
+        "lon": 130.885044,
+        "osm_node": 5405017771,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,11 +74,11 @@
   "name": "United",
   "osm": {
     "id": 560465459,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

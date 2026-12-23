@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Central Coast Highway"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.434149,
+        "lon": 151.296584,
+        "osm_node": 8201748093,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.434553,
+        "lon": 151.296838,
+        "osm_node": 8201748094,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-13T02:32:19Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,14 +1,17 @@
 {
   "fact_sources": {
     "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
+    "operator": "osm",
     "protected_area": "osm",
     "toilet_type": "osm"
   },
   "facts": {
     "entry": "customers",
+    "fee": false,
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -20,10 +23,11 @@
       "type": "town"
     },
     "nearest_waterway": {
-      "distance_m": 180,
+      "distance_m": 170,
       "name": "Coal Creek",
       "osm_id": 23797320
     },
+    "operator": "NSW National Parks and Wildlife Service",
     "protected_area": {
       "name": "Morton National Park",
       "osm_id": 1356411,
@@ -35,17 +39,17 @@
   "id": "ocdb_01M66ES8Y9697PAPDY8X7FCAK2",
   "kind": "public_toilet",
   "location": {
-    "lat": -34.668788,
-    "lon": 150.296779
+    "lat": -34.668786,
+    "lon": 150.296768
   },
   "name": null,
   "osm": {
     "id": 265550030,
-    "timestamp": "2021-01-31T04:06:59Z",
+    "timestamp": "2026-12-18T11:57:14Z",
     "type": "node",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-19T02:18:45Z"
 }

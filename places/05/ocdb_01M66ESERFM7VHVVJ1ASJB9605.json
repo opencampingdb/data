@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -36.942824,
+        "lon": 143.934587,
+        "osm_node": 501586164,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.943624,
+        "lon": 143.931847,
+        "osm_node": 501586178,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mount Alexander",
       "osm_id": 3339104
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

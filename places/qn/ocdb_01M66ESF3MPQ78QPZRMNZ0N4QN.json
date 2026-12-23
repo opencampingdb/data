@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,20 @@
     "bbq": false,
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -35.135521,
+        "lon": 148.010299,
+        "osm_node": 3507908190,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.136531,
+        "lon": 148.009493,
+        "osm_node": 3507933618,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cootamundra-Gundagai Regional Council",
       "osm_id": 6247073
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

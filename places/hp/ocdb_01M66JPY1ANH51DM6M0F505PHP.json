@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Warringah Road",
       "suburb": "Beacon Hill"
     },
+    "entrances": [
+      {
+        "lat": -33.753861,
+        "lon": 151.259933,
+        "osm_node": 3929681754,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.754054,
+        "lon": 151.260235,
+        "osm_node": 6334896959,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_95"
     ],
@@ -58,11 +73,11 @@
   "name": "Ampol Foodary Beacon Hill",
   "osm": {
     "id": 1110122180,
-    "timestamp": "2025-10-31T02:47:27Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

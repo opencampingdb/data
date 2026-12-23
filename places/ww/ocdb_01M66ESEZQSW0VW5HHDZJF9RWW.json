@@ -1,11 +1,28 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -16.481287,
+        "lon": 145.461256,
+        "osm_node": 13093811217,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -16.481307,
+        "lon": 145.461238,
+        "osm_node": 13093811218,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Douglas Shire",
       "osm_id": 11677495
@@ -39,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

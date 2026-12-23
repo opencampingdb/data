@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Morayfield Road",
       "suburb": "Caboolture South"
     },
+    "entrances": [
+      {
+        "lat": -27.098444,
+        "lon": 152.94897,
+        "osm_node": 7684413887,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.098068,
+        "lon": 152.949034,
+        "osm_node": 7684413894,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

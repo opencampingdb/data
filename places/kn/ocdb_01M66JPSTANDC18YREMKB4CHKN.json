@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "1152-1154",
       "street": "Centre Road"
     },
+    "entrances": [
+      {
+        "lat": -37.926533,
+        "lon": 145.100662,
+        "osm_node": 3270416973,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.926329,
+        "lon": 145.101072,
+        "osm_node": 3270416977,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -41,11 +56,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 320512135,
-    "timestamp": "2026-12-07T03:10:16Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

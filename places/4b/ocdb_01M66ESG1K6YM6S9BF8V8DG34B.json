@@ -8,6 +8,7 @@
     "address": "osm",
     "cabins": "osm",
     "dump_station": "contributed",
+    "entrances": "osm",
     "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
@@ -24,6 +25,26 @@
     },
     "cabins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -16.112409,
+        "lon": 128.73975,
+        "osm_node": 5033710011,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.113452,
+        "lon": 128.739506,
+        "osm_node": 9981308413,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.114472,
+        "lon": 128.739214,
+        "osm_node": 9981311822,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/284919494855664",
     "fuel": true,
     "lga": {
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

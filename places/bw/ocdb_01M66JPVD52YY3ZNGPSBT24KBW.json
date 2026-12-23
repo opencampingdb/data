@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "386",
       "street": "Pennant Hills Road"
     },
+    "entrances": [
+      {
+        "lat": -33.739473,
+        "lon": 151.068265,
+        "osm_node": 3308363140,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.739517,
+        "lon": 151.067714,
+        "osm_node": 3308363150,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -53,11 +68,11 @@
   "name": "Shell",
   "osm": {
     "id": 550544203,
-    "timestamp": "2026-10-10T12:31:23Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

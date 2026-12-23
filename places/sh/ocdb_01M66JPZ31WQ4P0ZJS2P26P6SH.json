@@ -5,7 +5,8 @@
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "nearest_waterway": "osm"
   },
   "facts": {
     "address": {
@@ -37,23 +38,28 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Racecourse Road"
+    },
+    "nearest_waterway": {
+      "distance_m": 200,
+      "name": "Pakenham Creek",
+      "osm_id": 1019958280
     }
   },
   "group": "services",
   "id": "ocdb_01M66JPZ31WQ4P0ZJS2P26P6SH",
   "kind": "fuel",
   "location": {
-    "lat": -38.079923,
-    "lon": 145.493371
+    "lat": -38.079921,
+    "lon": 145.493381
   },
   "name": "Liberty",
   "osm": {
     "id": 1300269508,
-    "timestamp": "2024-07-09T15:25:10Z",
+    "timestamp": "2026-12-16T13:10:26Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-17T02:11:53Z"
 }

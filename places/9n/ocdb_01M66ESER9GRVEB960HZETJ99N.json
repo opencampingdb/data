@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -11,6 +12,14 @@
   },
   "facts": {
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -26.976599,
+        "lon": 152.171702,
+        "osm_node": 601726311,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Somerset Regional",
       "osm_id": 11677661
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

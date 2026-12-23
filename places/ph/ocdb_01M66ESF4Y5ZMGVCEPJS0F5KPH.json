@@ -6,18 +6,23 @@
   "fact_sources": {
     "address": "overture",
     "bbq": "osm",
+    "booking_required": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
     "operator": "osm",
     "phone": "overture",
+    "picnic_tables": "osm",
     "protected_area": "osm",
     "showers": "osm",
     "tents": "osm",
     "toilets": "osm",
-    "website": "osm"
+    "website": "osm",
+    "wifi": "osm"
   },
   "facts": {
     "address": {
@@ -28,8 +33,18 @@
       "suburb": "Bundanoon"
     },
     "bbq": true,
+    "booking_required": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -34.668525,
+        "lon": 150.296939,
+        "osm_node": 256369532,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
+    "hot_water": true,
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -45,8 +60,9 @@
       "name": "Coal Creek",
       "osm_id": 23797320
     },
-    "operator": "NSW Parks and Wildlife Service",
+    "operator": "NSW National Parks and Wildlife Service",
     "phone": "+611300072757",
+    "picnic_tables": true,
     "protected_area": {
       "name": "Morton National Park",
       "osm_id": 1356411,
@@ -55,23 +71,24 @@
     "showers": true,
     "tents": true,
     "toilets": true,
-    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/Gambells-Rest-campground"
+    "website": "https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/Gambells-Rest-campground",
+    "wifi": false
   },
   "group": "overnight",
   "id": "ocdb_01M66ESF4Y5ZMGVCEPJS0F5KPH",
   "kind": "national_park_campsite",
   "location": {
-    "lat": -34.668485,
-    "lon": 150.296331
+    "lat": -34.668516,
+    "lon": 150.296376
   },
   "name": "Gambells Rest Campground",
   "osm": {
     "id": 374544893,
-    "timestamp": "2025-07-31T00:16:34Z",
+    "timestamp": "2026-12-18T11:57:54Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-19T02:18:45Z"
 }

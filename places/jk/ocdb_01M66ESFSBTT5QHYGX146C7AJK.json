@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.264548,
+        "lon": 118.658973,
+        "osm_node": 4526284747,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.265866,
+        "lon": 118.658964,
+        "osm_node": 4526284750,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Meekatharra",
       "osm_id": 11690204
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

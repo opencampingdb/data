@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.201536,
+        "lon": 117.865912,
+        "osm_node": 7551406405,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.199251,
+        "lon": 117.867902,
+        "osm_node": 7551406420,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Dumbleyung",
       "osm_id": 11688916
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

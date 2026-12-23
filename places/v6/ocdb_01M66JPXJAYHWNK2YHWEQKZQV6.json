@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,14 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -29.781104,
+        "lon": 150.711881,
+        "osm_node": 9838801783,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gwydir Shire Council",
       "osm_id": 6260771
@@ -46,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

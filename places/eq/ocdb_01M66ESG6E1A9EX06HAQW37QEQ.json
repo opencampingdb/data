@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -14,6 +15,20 @@
   "facts": {
     "bbq": false,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -31.73967,
+        "lon": 150.794002,
+        "osm_node": 313315780,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.738173,
+        "lon": 150.791947,
+        "osm_node": 313316066,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool Plains Shire Council",
       "osm_id": 6364998
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

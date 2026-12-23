@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "playground": "osm",
@@ -7,6 +8,14 @@
     "tents": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.38806,
+        "lon": 149.892298,
+        "osm_node": 500178634,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bathurst Regional Council",
       "osm_id": 6330866
@@ -37,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

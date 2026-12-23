@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "Stenhouse Drive",
       "suburb": "Cameron Park"
     },
+    "entrances": [
+      {
+        "lat": -32.896656,
+        "lon": 151.596665,
+        "osm_node": 13644510211,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.896763,
+        "lon": 151.596788,
+        "osm_node": 13644510223,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

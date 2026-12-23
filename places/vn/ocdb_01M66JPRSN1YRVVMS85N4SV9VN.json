@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.074073,
+        "lon": 144.357948,
+        "osm_node": 1974846903,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.074097,
+        "lon": 144.358149,
+        "osm_node": 1974846920,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -36,11 +51,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 186743045,
-    "timestamp": "2020-02-13T20:21:29Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

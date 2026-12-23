@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.277974,
+        "lon": 150.897716,
+        "osm_node": 7391329155,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.278155,
+        "lon": 150.897886,
+        "osm_node": 7391329159,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Muswellbrook Shire Council",
       "osm_id": 6343182
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

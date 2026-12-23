@@ -7,6 +7,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -23,6 +24,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.78781,
+        "lon": 145.119259,
+        "osm_node": 663126259,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.7881,
+        "lon": 145.120008,
+        "osm_node": 663126263,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.788102,
+        "lon": 145.119493,
+        "osm_node": 663126264,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1171335573010261",
     "fuels": [
       "diesel",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

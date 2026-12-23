@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,20 @@
     "address": {
       "street": "Smith Street"
     },
+    "entrances": [
+      {
+        "lat": -12.459049,
+        "lon": 130.837553,
+        "osm_node": 3762524852,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.459234,
+        "lon": 130.837744,
+        "osm_node": 3762524853,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darwin",
       "osm_id": 5515884
@@ -42,11 +57,11 @@
   "name": "Puma Fuel",
   "osm": {
     "id": 372701926,
-    "timestamp": "2025-03-06T09:36:16Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

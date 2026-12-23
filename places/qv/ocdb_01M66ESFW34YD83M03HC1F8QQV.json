@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -32.294567,
+        "lon": 115.865785,
+        "osm_node": 9813749270,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.294437,
+        "lon": 115.860533,
+        "osm_node": 9815971729,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Rockingham",
       "osm_id": 11689408
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

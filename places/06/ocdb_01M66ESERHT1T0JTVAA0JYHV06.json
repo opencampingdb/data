@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.681253,
+        "lon": 150.853366,
+        "osm_node": 670133122,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/487824764643858",
     "lga": {
       "name": "The Council of the Municipality of Kiama",
@@ -63,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

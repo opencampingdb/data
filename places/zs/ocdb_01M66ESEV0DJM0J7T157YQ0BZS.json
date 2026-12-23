@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.250214,
+        "lon": 149.913244,
+        "osm_node": 1779261751,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.250253,
+        "lon": 149.913738,
+        "osm_node": 1779261757,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.25076,
+        "lon": 149.912972,
+        "osm_node": 1779261924,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bega Valley Shire Council",
       "osm_id": 6239664
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

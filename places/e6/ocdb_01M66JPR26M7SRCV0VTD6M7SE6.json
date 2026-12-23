@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "1469",
       "street": "Wynnum Road"
     },
+    "entrances": [
+      {
+        "lat": -27.474589,
+        "lon": 153.120893,
+        "osm_node": 734791569,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.474596,
+        "lon": 153.121477,
+        "osm_node": 7237518347,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.474802,
+        "lon": 153.120674,
+        "osm_node": 14276033210,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "30",
       "street": "Camooweal Street"
     },
+    "entrances": [
+      {
+        "lat": -20.730272,
+        "lon": 139.492711,
+        "osm_node": 299172315,
+        "source": "road_join"
+      },
+      {
+        "lat": -20.731645,
+        "lon": 139.493801,
+        "osm_node": 1126022363,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/166790756690874",
     "lga": {
       "name": "Mount Isa City",
@@ -46,11 +61,11 @@
   "name": "Mount Isa Base Hospital",
   "osm": {
     "id": 265523681,
-    "timestamp": "2026-08-10T03:42:36Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 11
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

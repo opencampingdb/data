@@ -8,6 +8,7 @@
     "cabins": "osm",
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -31,6 +32,26 @@
     "cabins": true,
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -31.481928,
+        "lon": 152.92154,
+        "osm_node": 17023611,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.480943,
+        "lon": 152.920227,
+        "osm_node": 17028359,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.480277,
+        "lon": 152.919698,
+        "osm_node": 13757777124,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/258817547503474",
     "lga": {
       "name": "Port Macquarie-Hastings Council",
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

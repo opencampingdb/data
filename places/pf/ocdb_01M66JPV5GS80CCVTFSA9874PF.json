@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.957439,
+        "lon": 150.883242,
+        "osm_node": 3342911232,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool City Council",
       "osm_id": 6212442
@@ -32,11 +41,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 509108892,
-    "timestamp": "2024-02-06T23:33:46Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "street": "Rochedale Road",
       "suburb": "Rochedale"
     },
+    "entrances": [
+      {
+        "lat": -27.595352,
+        "lon": 153.121331,
+        "osm_node": 14276066896,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.59571,
+        "lon": 153.121936,
+        "osm_node": 14276082202,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.59541,
+        "lon": 153.121739,
+        "osm_node": 14276082204,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.596035,
+        "lon": 153.12188,
+        "osm_node": 14276082209,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

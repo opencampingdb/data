@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,7 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "fee": false,
     "lga": {
       "name": "Gold Coast City",
@@ -38,7 +40,7 @@
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 70,
+      "distance_m": 60,
       "name": "Gold Coast Highway"
     },
     "nearest_waterway": {
@@ -53,17 +55,23 @@
   "id": "ocdb_01M66ESA97YZ9NESEZDDW03XP3",
   "kind": "public_toilet",
   "location": {
-    "lat": -28.098614,
-    "lon": 153.458279
+    "lat": -28.098634,
+    "lon": 153.458297
   },
+  "merged_osm": [
+    {
+      "id": 2156957165,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 2156957165,
-    "timestamp": "2026-09-15T05:27:14Z",
-    "type": "node",
-    "version": 3
+    "id": 386608605,
+    "timestamp": "2026-12-14T04:36:09Z",
+    "type": "way",
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

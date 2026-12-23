@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,32 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -21.929046,
+        "lon": 114.126649,
+        "osm_node": 2502576246,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.929836,
+        "lon": 114.126964,
+        "osm_node": 2502576252,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.929066,
+        "lon": 114.126593,
+        "osm_node": 10823865853,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.929856,
+        "lon": 114.126907,
+        "osm_node": 10823865864,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/638600029627730",
     "lga": {
       "name": "Shire of Exmouth",
@@ -56,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

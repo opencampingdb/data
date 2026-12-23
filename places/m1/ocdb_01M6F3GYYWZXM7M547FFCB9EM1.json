@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "7",
       "street": "Pathfinder Drive"
     },
+    "entrances": [
+      {
+        "lat": -26.798775,
+        "lon": 153.108661,
+        "osm_node": 11920572049,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.798317,
+        "lon": 153.109423,
+        "osm_node": 11920582980,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/131781546870209",
     "lga": {
       "name": "Sunshine Coast Regional",
@@ -60,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

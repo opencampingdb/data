@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "East-West Arterial Road",
       "suburb": "Hendra"
     },
+    "entrances": [
+      {
+        "lat": -27.410594,
+        "lon": 153.071685,
+        "osm_node": 5315751862,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.41064,
+        "lon": 153.071995,
+        "osm_node": 5315752177,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

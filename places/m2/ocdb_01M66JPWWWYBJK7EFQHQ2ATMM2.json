@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,20 @@
       "street": "Gartside Street"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.405654,
+        "lon": 149.101855,
+        "osm_node": 6229353280,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.405379,
+        "lon": 149.101094,
+        "osm_node": 7083572289,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -50,11 +65,11 @@
   "name": "7-Eleven Erindale",
   "osm": {
     "id": 895351787,
-    "timestamp": "2021-01-21T21:29:00Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

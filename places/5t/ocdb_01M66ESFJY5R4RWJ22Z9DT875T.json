@@ -4,6 +4,7 @@
     "caravans": "osm",
     "charge": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -21,6 +22,26 @@
     "caravans": true,
     "charge": "Donation",
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -32.731277,
+        "lon": 137.149579,
+        "osm_node": 9669713429,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.731136,
+        "lon": 137.150075,
+        "osm_node": 9669713434,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.732248,
+        "lon": 137.15072,
+        "osm_node": 9669713439,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "hot_water": true,
@@ -60,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

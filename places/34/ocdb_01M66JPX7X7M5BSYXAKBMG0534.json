@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "osm",
     "fuels": "osm",
     "lga": "osm",
@@ -8,6 +9,26 @@
     "phone": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.67663,
+        "lon": 150.866783,
+        "osm_node": 9055852460,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.676443,
+        "lon": 150.867138,
+        "osm_node": 9055852464,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.676297,
+        "lon": 150.866313,
+        "osm_node": 9055852503,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/RiverstonePetroleum/",
     "fuels": [
       "diesel",
@@ -47,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

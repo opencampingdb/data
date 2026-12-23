@@ -1,16 +1,33 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "opening_hours": "osm",
-    "operator": "osm"
+    "operator": "osm",
+    "toilets": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.740229,
+        "lon": 151.20934,
+        "osm_node": 11585564069,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.740311,
+        "lon": 151.20914,
+        "osm_node": 11585564072,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_95"
     ],
@@ -31,7 +48,9 @@
       "distance_m": 3900
     },
     "opening_hours": "Mo-Fr 06:30-23:00; Sa,Su 07:00-22:00",
-    "operator": "EG Fuelco"
+    "operator": "EG Fuelco",
+    "toilets": true,
+    "wheelchair": true
   },
   "group": "services",
   "id": "ocdb_01M66JPYV0M4BP1NAB2F6VTSZW",
@@ -43,11 +62,11 @@
   "name": "Metro Petroleum",
   "osm": {
     "id": 1246184385,
-    "timestamp": "2026-12-02T23:52:08Z",
+    "timestamp": "2026-12-14T03:29:22Z",
     "type": "way",
-    "version": 8
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-04T02:16:14Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

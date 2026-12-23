@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,44 @@
       "street": "Duncan Street",
       "suburb": "Birchip"
     },
+    "entrances": [
+      {
+        "lat": -35.980128,
+        "lon": 142.916541,
+        "osm_node": 9755002986,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.979955,
+        "lon": 142.915317,
+        "osm_node": 9755003015,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.980207,
+        "lon": 142.915271,
+        "osm_node": 9755028026,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.980225,
+        "lon": 142.916525,
+        "osm_node": 9755028027,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.980448,
+        "lon": 142.916487,
+        "osm_node": 9755028036,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.98002,
+        "lon": 142.91656,
+        "osm_node": 9755028060,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Buloke",
       "osm_id": 3345547
@@ -49,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

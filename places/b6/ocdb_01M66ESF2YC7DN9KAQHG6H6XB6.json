@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -24,6 +25,14 @@
       "street": "Port Welshpool Road"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -38.699746,
+        "lon": 146.451437,
+        "osm_node": 7996409046,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/193139590729622",
     "fee": true,
     "lga": {
@@ -71,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

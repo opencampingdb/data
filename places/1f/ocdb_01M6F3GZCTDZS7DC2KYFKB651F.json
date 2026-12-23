@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.189298,
+        "lon": 151.501672,
+        "osm_node": 7156385656,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/338949479507835",
     "lga": {
       "name": "Dungog Shire Council",
@@ -47,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

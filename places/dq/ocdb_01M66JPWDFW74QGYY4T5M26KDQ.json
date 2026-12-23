@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "Illabo Road",
       "suburb": "Junee"
     },
+    "entrances": [
+      {
+        "lat": -34.856913,
+        "lon": 147.585788,
+        "osm_node": 3940904444,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.857468,
+        "lon": 147.585671,
+        "osm_node": 3940904453,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Junee Shire Council",
       "osm_id": 6252194
@@ -47,11 +62,11 @@
   "name": "Shell",
   "osm": {
     "id": 781973862,
-    "timestamp": "2025-05-05T10:02:28Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "South Gippsland Hwy",
       "suburb": "Hampton Park"
     },
+    "entrances": [
+      {
+        "lat": -38.041975,
+        "lon": 145.252994,
+        "osm_node": 637001072,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.041697,
+        "lon": 145.25306,
+        "osm_node": 637001328,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

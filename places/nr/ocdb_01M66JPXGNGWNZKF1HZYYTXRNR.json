@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
       "housenumber": "7",
       "street": "Keighran Street"
     },
+    "entrances": [
+      {
+        "lat": -35.515534,
+        "lon": 147.031803,
+        "osm_node": 5430906172,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.515449,
+        "lon": 147.031123,
+        "osm_node": 5788595097,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Greater Hume Shire Council",
       "osm_id": 3487850
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

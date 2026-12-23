@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "307",
       "street": "Diamond Creek Road"
     },
+    "entrances": [
+      {
+        "lat": -37.678728,
+        "lon": 145.123994,
+        "osm_node": 3762371608,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.67901,
+        "lon": 145.123694,
+        "osm_node": 3762371716,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

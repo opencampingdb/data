@@ -5,6 +5,7 @@
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,14 @@
     "wifi": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.042239,
+        "lon": 137.580097,
+        "osm_node": 2686028969,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/245801799086313",
     "lga": {
       "name": "The Corporation of the City of Whyalla",
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

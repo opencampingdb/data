@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "street": "Pacific Highway"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.409406,
+        "lon": 151.350363,
+        "osm_node": 1834476944,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.40916,
+        "lon": 151.349992,
+        "osm_node": 6137199968,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.409604,
+        "lon": 151.350325,
+        "osm_node": 10012636932,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -58,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-04T02:16:14Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,0 +1,50 @@
+{
+  "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
+    "hot_water": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_beach": "osm",
+    "nearest_boat_ramp": "osm"
+  },
+  "facts": {
+    "entry": "customers",
+    "fee": false,
+    "hot_water": true,
+    "lga": {
+      "name": "Alpine Shire",
+      "osm_id": 3361217
+    },
+    "locality": {
+      "distance_m": 5410,
+      "name": "Mount Beauty",
+      "osm_id": 2385074315,
+      "type": "town"
+    },
+    "nearest_beach": {
+      "distance_m": 3470,
+      "name": "Pebble Beach"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 4900
+    }
+  },
+  "group": "utility",
+  "id": "ocdb_01MAGAXM0RG2NRSWF1BHZQZ3DM",
+  "kind": "public_shower",
+  "location": {
+    "lat": -36.69496,
+    "lon": 147.156673
+  },
+  "name": null,
+  "osm": {
+    "id": 14510886022,
+    "timestamp": "2026-12-22T00:34:32Z",
+    "type": "node",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-23T02:15:23Z"
+}

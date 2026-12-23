@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Preston Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.454975,
+        "lon": 153.166734,
+        "osm_node": 8174670713,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.454542,
+        "lon": 153.166836,
+        "osm_node": 10141993709,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.454284,
+        "lon": 153.166393,
+        "osm_node": 12442603397,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -70,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

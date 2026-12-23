@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,32 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -28.208584,
+        "lon": 152.039053,
+        "osm_node": 1288853712,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.208368,
+        "lon": 152.039706,
+        "osm_node": 9564967980,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.208523,
+        "lon": 152.039063,
+        "osm_node": 9564968073,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.208428,
+        "lon": 152.039724,
+        "osm_node": 10116150039,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -48,11 +75,11 @@
   "name": "United",
   "osm": {
     "id": 712460127,
-    "timestamp": "2022-03-09T03:36:03Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

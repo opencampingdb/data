@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -23,6 +24,26 @@
       "suburb": "Preston"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.744319,
+        "lon": 144.993774,
+        "osm_node": 3345289743,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.744593,
+        "lon": 144.994468,
+        "osm_node": 3345289744,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.744365,
+        "lon": 144.994279,
+        "osm_node": 3345289745,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darebin",
       "osm_id": 2404379
@@ -58,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,38 @@
       "street": "Gray Street",
       "suburb": "Kogarah"
     },
+    "entrances": [
+      {
+        "lat": -33.966252,
+        "lon": 151.135793,
+        "osm_node": 32275070,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.96552,
+        "lon": 151.134023,
+        "osm_node": 32275082,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.967863,
+        "lon": 151.134279,
+        "osm_node": 35637090,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.967948,
+        "lon": 151.133092,
+        "osm_node": 1173862023,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.968183,
+        "lon": 151.134132,
+        "osm_node": 2786688411,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Georges River Council",
       "osm_id": 6205809
@@ -60,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

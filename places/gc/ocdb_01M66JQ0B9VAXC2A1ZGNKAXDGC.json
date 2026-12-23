@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "housenumber": "205-209",
       "street": "West Coast Highway"
     },
+    "entrances": [
+      {
+        "lat": -31.893112,
+        "lon": 115.757514,
+        "osm_node": 13141500843,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.892653,
+        "lon": 115.757519,
+        "osm_node": 13141500850,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -74,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

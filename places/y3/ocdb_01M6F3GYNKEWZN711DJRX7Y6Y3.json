@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.648099,
+        "lon": 145.059616,
+        "osm_node": 668643781,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.648041,
+        "lon": 145.059623,
+        "osm_node": 10870648783,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whittlesea",
       "osm_id": 3327768
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

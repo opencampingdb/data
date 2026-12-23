@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -12,6 +13,15 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.130461,
+        "lon": 145.26923,
+        "osm_node": 13901208989,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "hot_water": true,
@@ -57,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

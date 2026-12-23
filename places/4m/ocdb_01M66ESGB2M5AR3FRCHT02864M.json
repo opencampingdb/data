@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.633412,
+        "lon": 138.260226,
+        "osm_node": 318130322,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1045142375544698",
     "lga": {
       "name": "The District Council of Yankalilla",
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

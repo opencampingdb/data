@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "email": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -11,6 +12,22 @@
   },
   "facts": {
     "email": "pr@cdscc.nasa.gov",
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -35.402438,
+        "lon": 148.983251,
+        "osm_node": 5146030310,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -35.402259,
+        "lon": 148.983218,
+        "osm_node": 5146030309,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "locality": {
       "distance_m": 8810,
@@ -43,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

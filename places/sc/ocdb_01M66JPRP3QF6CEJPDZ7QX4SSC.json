@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
@@ -9,6 +10,26 @@
       "housenumber": "82",
       "street": "Kalgoorlie Crescent"
     },
+    "entrances": [
+      {
+        "lat": -35.361571,
+        "lon": 149.055892,
+        "osm_node": 8630732559,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.361726,
+        "lon": 149.056517,
+        "osm_node": 8630732561,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.361718,
+        "lon": 149.05615,
+        "osm_node": 8630732565,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 2140,
       "name": "Weston Creek",
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

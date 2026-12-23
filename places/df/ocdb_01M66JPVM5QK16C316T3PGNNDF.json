@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Whitehall Street",
       "suburb": "Yarraville"
     },
+    "entrances": [
+      {
+        "lat": -37.81809,
+        "lon": 144.899084,
+        "osm_node": 8198012939,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.817519,
+        "lon": 144.898357,
+        "osm_node": 8198012944,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.817574,
+        "lon": 144.898821,
+        "osm_node": 8198012947,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10"
@@ -63,11 +84,11 @@
   "name": "Shell",
   "osm": {
     "id": 585310281,
-    "timestamp": "2024-09-07T17:04:46Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

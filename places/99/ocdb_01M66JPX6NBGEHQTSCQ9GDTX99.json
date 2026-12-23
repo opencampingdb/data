@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,32 @@
       "housenumber": "55",
       "street": "Commercial Road"
     },
+    "entrances": [
+      {
+        "lat": -34.761271,
+        "lon": 138.649231,
+        "osm_node": 8982081032,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.761288,
+        "lon": 138.650174,
+        "osm_node": 8982081058,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.761361,
+        "lon": 138.650109,
+        "osm_node": 8982081059,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.761658,
+        "lon": 138.649447,
+        "osm_node": 10042359684,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,11 +83,11 @@
   "name": "OTR",
   "osm": {
     "id": 971247116,
-    "timestamp": "2026-08-21T18:44:16Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

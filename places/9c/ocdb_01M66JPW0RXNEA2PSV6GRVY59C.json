@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,26 @@
       "street": "Grampians Road",
       "suburb": "Halls Gap"
     },
+    "entrances": [
+      {
+        "lat": -37.140116,
+        "lon": 142.519049,
+        "osm_node": 3318448597,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.140115,
+        "lon": 142.519124,
+        "osm_node": 6326647393,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.140314,
+        "lon": 142.51912,
+        "osm_node": 9518834590,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,11 +74,11 @@
   "name": "Ampol Halls Gap",
   "osm": {
     "id": 675575577,
-    "timestamp": "2024-12-29T00:32:23Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

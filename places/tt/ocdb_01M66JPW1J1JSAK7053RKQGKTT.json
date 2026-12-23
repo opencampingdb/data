@@ -6,9 +6,11 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
     "website": "osm"
@@ -21,6 +23,14 @@
       "street": "Clyde Road",
       "suburb": "Berwick"
     },
+    "entrances": [
+      {
+        "lat": -38.058286,
+        "lon": 145.33851,
+        "osm_node": 1279230565,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/180142119353472",
     "lga": {
       "name": "City of Casey",
@@ -31,6 +41,9 @@
       "name": "Cannons Creek",
       "osm_id": 2608684125,
       "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 2720
     },
     "nearest_major_road": {
       "distance_m": 30,
@@ -49,11 +62,11 @@
   "name": "BP",
   "osm": {
     "id": 679960819,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

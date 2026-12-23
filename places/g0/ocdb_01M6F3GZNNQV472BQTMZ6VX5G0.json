@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -31.694841,
+        "lon": 143.813041,
+        "osm_node": 9758403913,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.694881,
+        "lon": 143.815613,
+        "osm_node": 9758413817,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Darling Shire Council",
       "osm_id": 5885448
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

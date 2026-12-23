@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -29.447512,
+        "lon": 151.602021,
+        "osm_node": 2569501771,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.447705,
+        "lon": 151.602478,
+        "osm_node": 2569501775,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Glen Innes Severn Council",
       "osm_id": 6163165
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

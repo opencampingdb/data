@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.734512,
+        "lon": 144.780964,
+        "osm_node": 9668285760,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.734804,
+        "lon": 144.780845,
+        "osm_node": 9668285768,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brimbank",
       "osm_id": 3327554
@@ -32,11 +47,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1052067531,
-    "timestamp": "2026-08-07T07:37:55Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

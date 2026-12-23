@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -25,6 +26,32 @@
       "suburb": "Virginia"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -27.3705,
+        "lon": 153.061289,
+        "osm_node": 6132187528,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.369397,
+        "lon": 153.061458,
+        "osm_node": 6275715261,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.370059,
+        "lon": 153.062007,
+        "osm_node": 6275715266,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.369709,
+        "lon": 153.061976,
+        "osm_node": 6275716879,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/280625878643368",
     "fuels": [
       "diesel",
@@ -70,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,20 @@
       "housenumber": "63-67",
       "street": "McKenzie Street"
     },
+    "entrances": [
+      {
+        "lat": -38.602137,
+        "lon": 145.593021,
+        "osm_node": 10594049279,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.602573,
+        "lon": 145.592693,
+        "osm_node": 13394190546,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -27,7 +42,7 @@
       "name": "Baxters Beach"
     },
     "nearest_major_road": {
-      "distance_m": 30,
+      "distance_m": 40,
       "name": "Korumburra Road"
     },
     "toilets": true
@@ -36,7 +51,7 @@
   "id": "ocdb_01M66JPZSZQD2JYKNXFEW1H6T8",
   "kind": "fuel",
   "location": {
-    "lat": -38.602263,
+    "lat": -38.602262,
     "lon": 145.592581
   },
   "name": "Mobil",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-22T02:26:07Z"
 }

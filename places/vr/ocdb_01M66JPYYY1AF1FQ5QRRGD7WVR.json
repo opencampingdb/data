@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,15 @@
       "housenumber": "3",
       "street": "Mackey Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.114638,
+        "lon": 144.355612,
+        "osm_node": 4935347823,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Greater Geelong",
       "osm_id": 2646730
@@ -55,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

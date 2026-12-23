@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,29 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -34.749407,
+        "lon": 149.723018,
+        "osm_node": 5837122725,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.749099,
+        "lon": 149.723301,
+        "osm_node": 5837122726,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.749712,
+        "lon": 149.723197,
+        "osm_node": 5837122727,
+        "source": "entrance"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -39,11 +63,11 @@
   "name": "Caltex",
   "osm": {
     "id": 617491751,
-    "timestamp": "2020-02-02T02:58:47Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm"
@@ -10,6 +11,14 @@
       "postcode": "4891",
       "street": "Col Kitching Drive"
     },
+    "entrances": [
+      {
+        "lat": -17.454682,
+        "lon": 140.835796,
+        "osm_node": 2388421645,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Carpentaria Shire",
       "osm_id": 11677417
@@ -40,5 +49,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

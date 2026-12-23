@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "charge": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -29,6 +30,14 @@
       "suburb": "Diehard"
     },
     "charge": "6 AUD",
+    "entrances": [
+      {
+        "lat": -29.687257,
+        "lon": 152.098955,
+        "osm_node": 289310977,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "fee": true,
     "lga": {
@@ -82,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

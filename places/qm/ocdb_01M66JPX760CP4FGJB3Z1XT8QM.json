@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "suburb": "Parafield Gardens"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.787853,
+        "lon": 138.618133,
+        "osm_node": 1850053402,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.788257,
+        "lon": 138.618201,
+        "osm_node": 9021387757,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -50,11 +65,11 @@
   "name": "Caltex Parafield Gardens",
   "osm": {
     "id": 974843582,
-    "timestamp": "2026-10-09T02:17:24Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

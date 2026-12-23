@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,32 @@
       "suburb": "Bracken Ridge"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.331648,
+        "lon": 153.041907,
+        "osm_node": 9269069648,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.331571,
+        "lon": 153.042154,
+        "osm_node": 9269069649,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.331194,
+        "lon": 153.041621,
+        "osm_node": 9269069651,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.331396,
+        "lon": 153.041566,
+        "osm_node": 10602956078,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/949383071907038",
     "lga": {
       "name": "City of Brisbane",
@@ -64,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

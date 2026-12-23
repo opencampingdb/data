@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.826183,
+        "lon": 117.485403,
+        "osm_node": 10296837290,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.826494,
+        "lon": 117.486356,
+        "osm_node": 10296837295,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Koorda",
       "osm_id": 11689805
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

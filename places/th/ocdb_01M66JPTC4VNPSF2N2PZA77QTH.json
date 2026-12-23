@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,29 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.836461,
+        "lon": 151.26082,
+        "osm_node": 12763453986,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.836288,
+        "lon": 151.260739,
+        "osm_node": 12763453988,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.836143,
+        "lon": 151.260657,
+        "osm_node": 12763453992,
+        "source": "entrance"
+      }
+    ],
     "entry": "private",
     "lga": {
       "name": "Mosman Municipal Council",
@@ -55,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

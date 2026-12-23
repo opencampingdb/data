@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -41.509267,
+        "lon": 146.828368,
+        "osm_node": 7127360213,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.509348,
+        "lon": 146.829135,
+        "osm_node": 7127360218,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.509152,
+        "lon": 146.828307,
+        "osm_node": 7127360221,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91"
@@ -35,11 +56,11 @@
   "name": "Shell 24 hour (unmanned)",
   "osm": {
     "id": 762760716,
-    "timestamp": "2020-02-25T22:47:49Z",
+    "timestamp": "2026-12-17T12:58:58Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

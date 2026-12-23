@@ -3,6 +3,7 @@
     "address": "osm",
     "cabins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -22,6 +23,32 @@
     },
     "cabins": true,
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.379127,
+        "lon": 152.892574,
+        "osm_node": 205092941,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.372848,
+        "lon": 152.897273,
+        "osm_node": 534969207,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.374906,
+        "lon": 152.890158,
+        "osm_node": 4448742797,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.37589,
+        "lon": 152.890368,
+        "osm_node": 7231552168,
+        "source": "road_join"
+      }
+    ],
     "entry": "private",
     "fee": true,
     "lga": {
@@ -71,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

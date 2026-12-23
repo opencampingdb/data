@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,26 @@
       "street": "Eaglehawk Road",
       "suburb": "Long Gully"
     },
+    "entrances": [
+      {
+        "lat": -36.74406,
+        "lon": 144.257952,
+        "osm_node": 14172723784,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.744428,
+        "lon": 144.258304,
+        "osm_node": 14172723787,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.744198,
+        "lon": 144.25831,
+        "osm_node": 14172723789,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/2040138062894603",
     "fuels": [
       "diesel",
@@ -60,11 +81,11 @@
   "name": "BP",
   "osm": {
     "id": 1156849289,
-    "timestamp": "2026-09-11T07:32:57Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

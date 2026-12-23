@@ -4,6 +4,7 @@
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -19,6 +20,14 @@
     "wifi": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.165946,
+        "lon": 139.771126,
+        "osm_node": 1658967701,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/465500040553",
     "fee": true,
     "lga": {
@@ -72,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

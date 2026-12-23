@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "street": "Porter Street",
       "suburb": "Templestowe"
     },
+    "entrances": [
+      {
+        "lat": -37.751994,
+        "lon": 145.134962,
+        "osm_node": 60652301,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.751769,
+        "lon": 145.134997,
+        "osm_node": 537508670,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.752474,
+        "lon": 145.134261,
+        "osm_node": 9880689677,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

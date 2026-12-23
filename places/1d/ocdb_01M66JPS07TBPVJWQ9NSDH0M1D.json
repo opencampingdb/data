@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,32 @@
       "housenumber": "512-514",
       "street": "Middleborough Road"
     },
+    "entrances": [
+      {
+        "lat": -37.808532,
+        "lon": 145.140661,
+        "osm_node": 10774647062,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.808956,
+        "lon": 145.140581,
+        "osm_node": 10774647068,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.809137,
+        "lon": 145.140765,
+        "osm_node": 10774647069,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.809193,
+        "lon": 145.14121,
+        "osm_node": 10774647078,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

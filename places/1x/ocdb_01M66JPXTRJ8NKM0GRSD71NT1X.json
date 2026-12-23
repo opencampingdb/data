@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "suburb": "Coonabarabran"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -31.276785,
+        "lon": 149.278622,
+        "osm_node": 133766712,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.27721,
+        "lon": 149.278805,
+        "osm_node": 9871470109,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.277525,
+        "lon": 149.278396,
+        "osm_node": 9871470129,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Warrumbungle Shire Council",
       "osm_id": 6268496
@@ -47,11 +68,11 @@
   "name": "Shell",
   "osm": {
     "id": 1076465872,
-    "timestamp": "2026-10-31T09:51:26Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

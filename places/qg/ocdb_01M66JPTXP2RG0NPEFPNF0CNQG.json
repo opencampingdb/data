@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "High St",
       "suburb": "Shepparton"
     },
+    "entrances": [
+      {
+        "lat": -36.382593,
+        "lon": 145.410197,
+        "osm_node": 638779794,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.382544,
+        "lon": 145.409831,
+        "osm_node": 638780042,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -62,11 +77,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 477620562,
-    "timestamp": "2026-05-17T01:18:29Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,9 +1,30 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.406573,
+        "lon": 131.799736,
+        "osm_node": 2363018147,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.406958,
+        "lon": 131.800477,
+        "osm_node": 2363018200,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.407203,
+        "lon": 131.800756,
+        "osm_node": 2363018241,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Macdonnell Region",
       "osm_id": 11716646
@@ -31,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

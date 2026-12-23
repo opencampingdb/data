@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,20 @@
     "bbq": true,
     "bins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -42.135467,
+        "lon": 146.229769,
+        "osm_node": 5385022786,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.136021,
+        "lon": 146.229561,
+        "osm_node": 5385022792,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Highlands",
       "osm_id": 10622305
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

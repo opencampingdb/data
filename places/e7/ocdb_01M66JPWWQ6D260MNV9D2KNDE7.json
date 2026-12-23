@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuel": "osm",
     "lga": "osm",
@@ -20,6 +21,20 @@
       "housenumber": "111-125",
       "street": "Numurkah Road"
     },
+    "entrances": [
+      {
+        "lat": -36.35785,
+        "lon": 145.402229,
+        "osm_node": 9098521241,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.358498,
+        "lon": 145.402231,
+        "osm_node": 9098521261,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1500309190261762",
     "fuel": true,
     "lga": {
@@ -63,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

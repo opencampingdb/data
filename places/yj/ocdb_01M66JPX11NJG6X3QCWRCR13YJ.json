@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -40.989719,
+        "lon": 145.723079,
+        "osm_node": 3148788349,
+        "source": "road_join"
+      },
+      {
+        "lat": -40.989741,
+        "lon": 145.723371,
+        "osm_node": 3148788350,
+        "source": "road_join"
+      },
+      {
+        "lat": -40.989957,
+        "lon": 145.72281,
+        "osm_node": 3148788371,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Waratah-Wynyard",
       "osm_id": 10593034
@@ -41,11 +62,11 @@
   "name": "United",
   "osm": {
     "id": 931732603,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T12:58:58Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

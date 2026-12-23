@@ -98,10 +98,15 @@ through.
 `kind` is one of the 33 codes in `schema/kinds.json`: the 22 site types of
 the OTWD (Open Touring and Waypoint Database) vocabulary, version 1.0.0,
 under Apache-2.0, plus 11 Open Camping DB extensions. A `farm_stay` is a
-station or farm stay: an OSM camp or caravan site outside a park, forest,
-reserve or showground whose name says so ("Mount Gipps Station", "Bonus
-Downs Farmstay", "Olive Hill Farm", but not a pump station, Farm Beach or a
-wind farm; `kinds.is_farm_stay`), or private land listed by its owner. Each
+station, farm, winery or vineyard stay: an OSM camp or caravan site outside a
+park, forest, reserve or showground, or an Overture candidate, whose name
+says so ("Mount Gipps Station", "Bonus Downs Farmstay", "Glen Hope
+Stationstay", "Rangemore Estate Winery", but not a pump station, Farm Beach,
+a wind farm or a holiday park named for vineyards; `kinds.is_farm_stay`), a
+place a person confirmed from its own website (`moderation/confirmed_kinds.json`,
+`pipeline.confirmed_kinds`), or private land listed by its owner. Homestead,
+glamping and bush camp names are left to the confirmed list: on the map they
+are as often a roadhouse, a council camp or a beach glamping site. Each
 kind belongs to a group, and every record carries its `group`.
 
 | Code | Label | Group | Origin |
@@ -349,6 +354,23 @@ collected in the same read (`pipeline/water.py`, `pipeline/nearby.py` and
   same read as the places, and the sidecar's road lines are written from
   them. Ties go to the road read first. It is separate from `near_road`, a
   traveller's report that road noise carries.
+- `entrances`: where a place that is an area (a closed way or a
+  multipolygon) is entered from the road (`pipeline/entrances.py`), as a
+  list of `{"lat", "lon", "source", "osm_node"}`. A node tagged
+  `entrance=*` within 5 m of the outline's outer edge (not a hole's edge,
+  such as a building) is listed with `source`
+  `entrance` and the tag's value as `entrance`. When the outline has no
+  such node, every node within 30 m of the outline where an access way
+  meets a public road is listed with `source` `road_join`. An access way
+  is a `highway=service`, `track`, `unclassified`, `residential`,
+  `living_street` or `road` way with at least 5 m of its line inside the
+  outline. A public road is a `highway=motorway` to `tertiary` way (and
+  their `_link` roads), or `unclassified`, `residential`, `living_street`
+  or `road`, whose `access` is not `private`, `no`, `customers`,
+  `destination` or `permit`, and that is not an access way of the same
+  place. Entries are sorted with `entrance=main` first, then by node id,
+  at most 8. The read takes two more passes over the file once the places
+  are known. A place drawn as a node has no outline and gets none.
 - `pub`, `fuel` and `car_wash: true` when an `amenity=pub`, `amenity=fuel`
   or `amenity=car_wash` lies inside the place's area (a closed way or a
   multipolygon) or on its edge. A node counts at its position, a closed way
@@ -1301,8 +1323,8 @@ tile, so the sea around it gets the same margin.
 `.github/workflows/geometry.yml` runs every Monday at 04:00 UTC and by
 hand. It:
 
-1. downloads the Australia extract with `tools/download-extract`, as the
-   nightly sync does, and OSM's water polygons from
+1. downloads the Australia extract with `tools/download-extract` through
+   `.github/workflows/extract.yml`, as the nightly sync does, and OSM's water polygons from
    <https://osmdata.openstreetmap.de/download/water-polygons-split-4326.zip>,
    unpacked to `water_polygons.shp`. The shapefile carries no date, so the
    download's `Last-Modified` header is kept for the manifest;
@@ -1406,7 +1428,7 @@ was, so the first run with them in place puts every tile the bucket lacks.
   `overture`. No file holds a `rule` source, `fact_rules` or `label`: only
   the release sets those;
 - that the nearby facts `nearest_beach`, `nearest_boat_ramp`,
-  `nearest_major_road`, `locality`, `lga`, `protected_area`,
+  `nearest_major_road`, `entrances`, `locality`, `lga`, `protected_area`,
   `nearest_waterway` and `nearest_feature` have the source `osm`;
 - that `localities/localities.ndjson`, when present, matches its schema, in
   canonical form and sorted by `osm_id`, each town once;
@@ -1580,7 +1602,25 @@ A value from OSM, feedback, a contributor, the owner or a community report
 always wins, including `false`. A rule fact has the source `rule` in
 `fact_sources`, the rule's name in `fact_rules` and no `fact_dates` entry.
 `pipeline.common.with_rule_facts` applies them to released records and to
-the place index only: files in `places/` never hold them (validation
+the place index only.
+
+The same file's `status_rules` close a place to stay whose name says it
+can't be stayed at:
+
+| Rule | Name says |
+|---|---|
+| `name:closed` | closed, former, disused, abandoned |
+| `name:no_camping` | no camping (not "no camping fees"), prohibited |
+| `name:office` | ends in Office (not roofed accommodation) |
+| `name:event_only` | stallholders, volunteers, organisers, performers, volunteer camping, temporary camping only |
+
+`pipeline.common.with_rule_status` applies them to released records only
+(the place index has no status), when no source has set the place's status.
+The record gets `status: "closed"`, the source `rule` for `status` and the
+rule's name under `fact_rules.status`. The release run lists each place it
+closes in its log. Renaming the place in OSM releases it open again.
+
+Files in `places/` never hold rule values (validation
 refuses one that does), so the OSM sync, merges and the MapRoulette
 challenges never see them, and nothing set by a rule reaches OSM.
 

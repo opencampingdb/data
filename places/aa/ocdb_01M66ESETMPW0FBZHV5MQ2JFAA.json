@@ -3,6 +3,7 @@
     "facebook": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "laundry": "osm",
     "lga": "osm",
@@ -16,6 +17,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.563424,
+        "lon": 143.885908,
+        "osm_node": 1629467580,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.562991,
+        "lon": 143.884154,
+        "osm_node": 3044287785,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/387049648015796",
     "laundry": true,
     "lga": {
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "suburb": "Tuggeranong"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.419344,
+        "lon": 149.066701,
+        "osm_node": 7074319269,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.41885,
+        "lon": 149.066917,
+        "osm_node": 7074319273,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.418644,
+        "lon": 149.066759,
+        "osm_node": 7074319282,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -58,11 +79,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 256660192,
-    "timestamp": "2026-10-10T10:36:04Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

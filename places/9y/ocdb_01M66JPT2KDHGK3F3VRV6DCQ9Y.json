@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Palm Ave",
       "suburb": "Leeton"
     },
+    "entrances": [
+      {
+        "lat": -34.545741,
+        "lon": 146.409413,
+        "osm_node": 248146112,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.545554,
+        "lon": 146.407736,
+        "osm_node": 12045029124,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.544753,
+        "lon": 146.409843,
+        "osm_node": 12045029130,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/165629706785704",
     "lga": {
       "name": "Leeton Shire Council",
@@ -55,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

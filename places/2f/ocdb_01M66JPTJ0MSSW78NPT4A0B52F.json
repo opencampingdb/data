@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Bowen Street",
       "suburb": "Goondiwindi"
     },
+    "entrances": [
+      {
+        "lat": -28.547653,
+        "lon": 150.303159,
+        "osm_node": 1762820716,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.547438,
+        "lon": 150.301657,
+        "osm_node": 4450277445,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/165132346853107",
     "lga": {
       "name": "Goondiwindi Regional",
@@ -65,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

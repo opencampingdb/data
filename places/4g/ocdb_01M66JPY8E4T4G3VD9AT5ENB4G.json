@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "94-96",
       "street": "Sheppard Street"
     },
+    "entrances": [
+      {
+        "lat": -35.393307,
+        "lon": 149.163773,
+        "osm_node": 10754833498,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.392572,
+        "lon": 149.161965,
+        "osm_node": 10754833500,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.392773,
+        "lon": 149.162177,
+        "osm_node": 10754833505,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_95",
@@ -41,11 +62,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 1156486305,
-    "timestamp": "2026-10-10T10:27:41Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

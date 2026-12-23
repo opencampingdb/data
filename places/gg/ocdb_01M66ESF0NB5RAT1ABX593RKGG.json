@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "fuel": "osm",
     "lga": "osm",
@@ -10,6 +11,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.169956,
+        "lon": 134.691484,
+        "osm_node": 2714819604,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.170182,
+        "lon": 134.692196,
+        "osm_node": 2714819605,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "fuel": true,
     "lga": {
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

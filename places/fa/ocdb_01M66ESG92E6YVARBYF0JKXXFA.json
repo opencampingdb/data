@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,14 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -31.445753,
+        "lon": 152.925812,
+        "osm_node": 5312662885,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/108829227294943",
     "lga": {
       "name": "Port Macquarie-Hastings Council",
@@ -73,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

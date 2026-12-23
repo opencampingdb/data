@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "hot_water": "osm",
@@ -13,6 +14,43 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -34.055895,
+        "lon": 150.70732,
+        "osm_node": 13996800653,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.055855,
+        "lon": 150.707225,
+        "osm_node": 13996800654,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.055828,
+        "lon": 150.707194,
+        "osm_node": 13996800665,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.05578,
+        "lon": 150.707335,
+        "osm_node": 13999280466,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -34.055792,
+        "lon": 150.707349,
+        "osm_node": 13999280467,
+        "source": "entrance"
+      }
+    ],
     "entry": "customers",
     "fee": false,
     "hot_water": true,
@@ -52,5 +90,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

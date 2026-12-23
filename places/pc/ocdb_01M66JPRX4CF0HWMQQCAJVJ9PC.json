@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Godfrey Street",
       "suburb": "Boort"
     },
+    "entrances": [
+      {
+        "lat": -36.116238,
+        "lon": 143.728602,
+        "osm_node": 11470906670,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.116596,
+        "lon": 143.728914,
+        "osm_node": 11470906673,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.115925,
+        "lon": 143.728656,
+        "osm_node": 14394482482,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -77,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-21T02:08:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

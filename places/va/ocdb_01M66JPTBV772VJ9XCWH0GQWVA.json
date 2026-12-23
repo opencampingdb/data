@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "housenumber": "211",
       "street": "Racecourse Road"
     },
+    "entrances": [
+      {
+        "lat": -38.238622,
+        "lon": 145.064929,
+        "osm_node": 368392423,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.238355,
+        "lon": 145.066218,
+        "osm_node": 1230170576,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.238781,
+        "lon": 145.065482,
+        "osm_node": 1230170593,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/176160183218707",
     "lga": {
       "name": "Shire of Mornington Peninsula",
@@ -55,11 +76,11 @@
   "name": "United",
   "osm": {
     "id": 391740073,
-    "timestamp": "2026-05-21T00:15:11Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

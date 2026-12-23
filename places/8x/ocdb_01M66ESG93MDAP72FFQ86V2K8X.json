@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -35.602598,
+        "lon": 143.797879,
+        "osm_node": 135618764,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.601181,
+        "lon": 143.795675,
+        "osm_node": 2343249794,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Gannawarra",
       "osm_id": 3363585
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

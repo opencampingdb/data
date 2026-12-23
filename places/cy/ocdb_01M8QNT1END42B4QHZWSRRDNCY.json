@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -18,6 +19,20 @@
   "facts": {
     "bbq": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -35.868164,
+        "lon": 143.803447,
+        "osm_node": 13517528247,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.868111,
+        "lon": 143.804021,
+        "osm_node": 14428950456,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

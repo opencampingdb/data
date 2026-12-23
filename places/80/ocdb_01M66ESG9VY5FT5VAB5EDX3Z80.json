@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -31.643585,
+        "lon": 117.328903,
+        "osm_node": 13519498538,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.643404,
+        "lon": 117.330913,
+        "osm_node": 13519498542,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cunderdin",
       "osm_id": 11689533
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

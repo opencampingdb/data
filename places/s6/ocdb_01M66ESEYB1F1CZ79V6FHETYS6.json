@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
     "bbq": false,
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -36.333305,
+        "lon": 146.375166,
+        "osm_node": 674730555,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.335459,
+        "lon": 146.376806,
+        "osm_node": 3728486135,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Wangaratta",
       "osm_id": 3351439
@@ -46,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

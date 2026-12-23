@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "Yarrandale Road",
       "suburb": "Dubbo"
     },
+    "entrances": [
+      {
+        "lat": -32.216083,
+        "lon": 148.633164,
+        "osm_node": 14436357541,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.215681,
+        "lon": 148.633244,
+        "osm_node": 14436357544,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

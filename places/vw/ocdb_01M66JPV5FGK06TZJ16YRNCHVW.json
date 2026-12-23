@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,32 @@
       "street": "Prospect Highway",
       "suburb": "Seven Hills"
     },
+    "entrances": [
+      {
+        "lat": -33.768834,
+        "lon": 150.943017,
+        "osm_node": 3836581578,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.768916,
+        "lon": 150.942375,
+        "osm_node": 11389382229,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.768981,
+        "lon": 150.943078,
+        "osm_node": 11389382234,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.768754,
+        "lon": 150.942541,
+        "osm_node": 11389382236,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Blacktown City Council",
       "osm_id": 6217858
@@ -44,11 +71,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 509108666,
-    "timestamp": "2025-03-03T21:39:05Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

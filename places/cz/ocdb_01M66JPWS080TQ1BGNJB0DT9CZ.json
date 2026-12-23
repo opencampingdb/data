@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -17.458561,
+        "lon": 140.833395,
+        "osm_node": 8062062304,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.458245,
+        "lon": 140.833582,
+        "osm_node": 8062062315,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Carpentaria Shire",
       "osm_id": 11677417
@@ -35,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

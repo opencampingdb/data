@@ -1,14 +1,48 @@
 {
   "fact_sources": {
+    "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "299",
+      "street": "Charman Road"
+    },
+    "entrances": [
+      {
+        "lat": -37.965344,
+        "lon": 145.055261,
+        "osm_node": 632192095,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.964969,
+        "lon": 145.055778,
+        "osm_node": 2302316310,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.965206,
+        "lon": 145.055733,
+        "osm_node": 2302316311,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.965365,
+        "lon": 145.055435,
+        "osm_node": 2302316312,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -30,7 +64,9 @@
       "distance_m": 30,
       "name": "Charman Road"
     },
-    "opening_hours": "Mo-Sa 05:00-24:00; Su 06:00-24:00",
+    "opening_hours": "Mo-Sa 05:00-23:00; Su 06:00-23:00",
+    "phone": "+61 3 9583 8285",
+    "website": "https://locations.ampol.com.au/en/ampol-foodary-cheltenham",
     "wheelchair": true
   },
   "group": "services",
@@ -40,14 +76,14 @@
     "lat": -37.965084,
     "lon": 145.055437
   },
-  "name": "Ampol",
+  "name": "Ampol Foodary",
   "osm": {
     "id": 446972463,
-    "timestamp": "2025-11-18T05:29:40Z",
+    "timestamp": "2026-12-20T05:27:46Z",
     "type": "way",
-    "version": 9
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-21T02:26:55Z"
 }

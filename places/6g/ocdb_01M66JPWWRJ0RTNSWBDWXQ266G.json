@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,20 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.233928,
+        "lon": 145.908453,
+        "osm_node": 8317039163,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.234458,
+        "lon": 145.908641,
+        "osm_node": 8317039171,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Murrindindi",
       "osm_id": 3332647
@@ -43,11 +58,11 @@
   "name": "Caltex",
   "osm": {
     "id": 894757437,
-    "timestamp": "2021-01-13T00:03:05Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

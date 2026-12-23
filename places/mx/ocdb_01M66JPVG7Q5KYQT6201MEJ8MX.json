@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,14 @@
       "housenumber": "254A",
       "street": "Richardson Road"
     },
+    "entrances": [
+      {
+        "lat": -34.068762,
+        "lon": 150.72992,
+        "osm_node": 5583230083,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -47,11 +56,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 562380767,
-    "timestamp": "2026-10-07T04:40:32Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

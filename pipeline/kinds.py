@@ -2,7 +2,7 @@
 
 The kinds are the OTWD site_types vocabulary plus the Open Camping DB
 extensions (schema/kinds.json). A camp or caravan site whose name says it is
-a station or farm stay is a farm_stay (is_farm_stay); owners list the rest. The rules follow the OTWD OSM mappings. Every
+a station, farm, winery or vineyard stay is a farm_stay (is_farm_stay); owners list the rest. The rules follow the OTWD OSM mappings. Every
 decision, and the order the rules are tried in, is listed in
 pipeline/README.md under "Kind".
 
@@ -137,19 +137,30 @@ def parse_brand(value: str) -> str | None:
 # A station or farm stay names itself so: "Mount Gipps Station", "Bonus Downs
 # Farmstay", "Olive Hill Farm". FARM_NOT_STAY holds the words that make such a
 # name something else on the map (a pump station, Farm Beach, a wind farm).
-FARM_STAY = re.compile(r"\b(farm\s?stay|farm|station)\b", re.IGNORECASE)
+FARM_STAY = re.compile(r"\b(farm\s?stay|farm|station\s?stay|station)\b", re.IGNORECASE)
+# A winery or vineyard that takes campers: "Rangemore Estate Winery", "Warrego
+# Wines". Not when the name or website says a holiday or caravan park
+# ("Perth Vineyards Holiday Park"). Homestead, glamping and bush camp are not
+# farm stay words: on the map they are as often a roadhouse, a council camp or a
+# beach glamping site, so those go on moderation/confirmed_kinds.json instead.
+WINE_STAY = re.compile(r"\b(winery|wines|vineyards?)\b", re.IGNORECASE)
 FARM_NOT_STAY = re.compile(
     r"\b(pump|pumping|repeater|railway|rail|service|fire|police|ranger|bus|power|weather|research|radio|"
     r"telegraph|petrol|fuel|roadhouse|whaling|checking|logging|payment|tavern|lookout|parking|rest area|"
-    r"wind farm|farm beach)\b",
+    r"wind farm|farm beach|central station|"
+    r"tracking station|(station|farm)\s+(creek|beach|track|road|rd|street|st|bay|point|gully|hill|lake|river|dam|bore|well|gap|spring|springs))\b",
     re.IGNORECASE,
 )
 
 
 def is_farm_stay(tags: dict) -> bool:
-    """Whether a camp or caravan site is a station or farm stay, by its name."""
+    """Whether a camp or caravan site is a station, farm, winery or vineyard stay, by its name."""
     name = tags.get("name") or ""
-    return bool(FARM_STAY.search(name)) and not FARM_NOT_STAY.search(name)
+    if FARM_NOT_STAY.search(name):
+        return False
+    if FARM_STAY.search(name):
+        return True
+    return bool(WINE_STAY.search(name)) and not is_commercial_park(tags)
 
 
 # A holiday park, tourist park, caravan park or resort names itself so, or by
@@ -186,6 +197,22 @@ def is_commercial_park(tags: dict) -> bool:
     if parse_brand(tags.get("brand", "")) in PARK_CHAIN_BRANDS:
         return True
     return bool(COMMERCIAL_PARK.search(name) or COMMERCIAL_PARK_DOMAIN.search(_website_domain(tags)))
+
+
+def fee_looks_wrong(record: dict) -> bool:
+    """Whether a place to stay says free, from a source other than OSM, while its name
+    or website says it is a paid holiday, tourist or caravan park or a resort.
+
+    fee=no from OSM on such a park is already read as not known (osm_fee). A free
+    value from a traveller, a contributor or a community report is most likely
+    about a free camp nearby that was matched to the park, so a person checks it.
+    """
+    if record.get("group") != "overnight" or record.get("facts", {}).get("fee") is not False:
+        return False
+    if record.get("fact_sources", {}).get("fee") == "osm":
+        return False
+    tags = {"name": record.get("name") or "", "website": record.get("facts", {}).get("website", "")}
+    return is_commercial_park(tags)
 
 
 def osm_fee(tags: dict) -> bool | None:

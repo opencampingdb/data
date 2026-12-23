@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,29 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -34.560767,
+        "lon": 150.790188,
+        "osm_node": 6734312352,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.560598,
+        "lon": 150.790433,
+        "osm_node": 6734312354,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -34.56028,
+        "lon": 150.790268,
+        "osm_node": 10783734201,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shellharbour City Council",
       "osm_id": 6304532
@@ -42,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

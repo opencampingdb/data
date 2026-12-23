@@ -1,11 +1,38 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.920824,
+        "lon": 151.039512,
+        "osm_node": 13203818939,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.921232,
+        "lon": 151.038814,
+        "osm_node": 13203818947,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.921107,
+        "lon": 151.039399,
+        "osm_node": 13203818948,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.921274,
+        "lon": 151.039104,
+        "osm_node": 13203818950,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Canterbury-Bankstown Council",
       "osm_id": 2162244
@@ -41,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

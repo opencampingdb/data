@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -19,6 +20,20 @@
       "street": "Cranbourne Rd",
       "suburb": "Langwarrin"
     },
+    "entrances": [
+      {
+        "lat": -38.140295,
+        "lon": 145.214337,
+        "osm_node": 1598678614,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.140135,
+        "lon": 145.214711,
+        "osm_node": 1598678619,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -46,11 +61,11 @@
   "name": "United",
   "osm": {
     "id": 389493325,
-    "timestamp": "2021-11-08T08:55:18Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

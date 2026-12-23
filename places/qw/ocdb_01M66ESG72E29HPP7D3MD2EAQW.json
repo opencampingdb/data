@@ -7,6 +7,7 @@
     "access": "contributed",
     "caravans": "osm",
     "dump_station": "contributed",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,14 @@
     "access": "2wd",
     "caravans": false,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -35.059194,
+        "lon": 117.646066,
+        "osm_node": 2197087304,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Albany",
@@ -62,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T02:18:36Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

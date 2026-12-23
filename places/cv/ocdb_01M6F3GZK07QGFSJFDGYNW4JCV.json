@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -14.242066,
+        "lon": 129.525746,
+        "osm_node": 12031941234,
+        "source": "road_join"
+      },
+      {
+        "lat": -14.24216,
+        "lon": 129.525248,
+        "osm_node": 12031941243,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "West Daly Region",
       "osm_id": 11716591
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

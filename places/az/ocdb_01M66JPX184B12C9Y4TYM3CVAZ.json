@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,15 @@
       "street": "Bridge Street",
       "suburb": "Richmond"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -42.736236,
+        "lon": 147.435171,
+        "osm_node": 8642394440,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Clarence",
       "osm_id": 10625764
@@ -46,5 +56,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

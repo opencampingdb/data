@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Stewart Street",
       "suburb": "Bathurst"
     },
+    "entrances": [
+      {
+        "lat": -33.420748,
+        "lon": 149.564855,
+        "osm_node": 12592885503,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.420936,
+        "lon": 149.565758,
+        "osm_node": 12592885509,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/162125953214",
     "lga": {
       "name": "Bathurst Regional Council",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -35.535866,
+        "lon": 150.386791,
+        "osm_node": 610851204,
+        "source": "road_join"
+      }
+    ],
     "laundry": true,
     "lga": {
       "name": "Shoalhaven City Council",
@@ -564,5 +573,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

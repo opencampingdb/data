@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Rokeby Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -31.950771,
+        "lon": 115.82398,
+        "osm_node": 10732171957,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.950459,
+        "lon": 115.824221,
+        "osm_node": 10992198593,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,26 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -28.257364,
+        "lon": 153.525369,
+        "osm_node": 5081432650,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.257556,
+        "lon": 153.525223,
+        "osm_node": 5081432653,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.257824,
+        "lon": 153.52802,
+        "osm_node": 5081432671,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Tweed Shire Council",
@@ -45,11 +66,11 @@
   "name": "Ampol",
   "osm": {
     "id": 599481899,
-    "timestamp": "2023-04-03T05:05:24Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

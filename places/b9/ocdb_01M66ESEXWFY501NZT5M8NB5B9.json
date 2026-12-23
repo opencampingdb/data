@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.822962,
+        "lon": 147.870263,
+        "osm_node": 1299149145,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1849299732002797",
     "lga": {
       "name": "Shire of East Gippsland",
@@ -59,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

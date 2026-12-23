@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,20 @@
       "housenumber": "208-212",
       "street": "Pacific Highway"
     },
+    "entrances": [
+      {
+        "lat": -30.286836,
+        "lon": 153.124247,
+        "osm_node": 5305961061,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.286402,
+        "lon": 153.124613,
+        "osm_node": 5305961064,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/157268841333631",
     "fuels": [
       "diesel",
@@ -49,7 +64,7 @@
     },
     "nearest_major_road": {
       "distance_m": 50,
-      "name": "Pacific Highway"
+      "name": "Solitary Islands Way"
     },
     "nearest_waterway": {
       "distance_m": 50,
@@ -70,11 +85,11 @@
   "name": "Shell",
   "osm": {
     "id": 549280612,
-    "timestamp": "2026-10-15T08:54:15Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Main North Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.792082,
+        "lon": 138.647786,
+        "osm_node": 1043525194,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.791138,
+        "lon": 138.647639,
+        "osm_node": 1764201496,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -50,11 +65,11 @@
   "name": "Caltex",
   "osm": {
     "id": 194716050,
-    "timestamp": "2026-10-17T09:14:43Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

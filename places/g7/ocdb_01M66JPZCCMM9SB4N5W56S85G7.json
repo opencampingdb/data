@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,26 @@
       "housenumber": "66",
       "street": "Townsville Road"
     },
+    "entrances": [
+      {
+        "lat": -18.653348,
+        "lon": 146.154848,
+        "osm_node": 2119124022,
+        "source": "road_join"
+      },
+      {
+        "lat": -18.65383,
+        "lon": 146.154317,
+        "osm_node": 12567366730,
+        "source": "road_join"
+      },
+      {
+        "lat": -18.653317,
+        "lon": 146.154538,
+        "osm_node": 12567366731,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

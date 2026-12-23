@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -23.135188,
+        "lon": 150.368427,
+        "osm_node": 3116424640,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.134851,
+        "lon": 150.36932,
+        "osm_node": 11970146243,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Livingstone Shire",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

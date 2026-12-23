@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.104557,
+        "lon": 147.036006,
+        "osm_node": 294058454,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.103822,
+        "lon": 147.036147,
+        "osm_node": 2987141062,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.10349,
+        "lon": 147.036209,
+        "osm_node": 3758372706,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Albury City Council",
       "osm_id": 3487773
@@ -48,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

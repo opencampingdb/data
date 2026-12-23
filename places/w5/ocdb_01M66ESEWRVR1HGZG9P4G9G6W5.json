@@ -2,6 +2,7 @@
   "fact_sources": {
     "drinking_water": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,26 @@
   "facts": {
     "drinking_water": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -29.646076,
+        "lon": 138.061532,
+        "osm_node": 2883458232,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.646543,
+        "lon": 138.062447,
+        "osm_node": 2883458256,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.646778,
+        "lon": 138.062741,
+        "osm_node": 2883458274,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Pastoral Unincorporated Area",
@@ -46,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

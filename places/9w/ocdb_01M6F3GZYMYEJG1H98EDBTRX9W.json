@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,20 @@
       "street": "Flinders St",
       "suburb": "Monto"
     },
+    "entrances": [
+      {
+        "lat": -24.864702,
+        "lon": 151.118304,
+        "osm_node": 12333450586,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.86496,
+        "lon": 151.11801,
+        "osm_node": 12333450588,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "North Burnett Regional",
       "osm_id": 11676093
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

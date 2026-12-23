@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,22 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -31.537465,
+        "lon": 152.68751,
+        "osm_node": 3438516148,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -31.537343,
+        "lon": 152.686539,
+        "osm_node": 3438516149,
+        "source": "entrance"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Port Macquarie-Hastings Council",
@@ -45,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

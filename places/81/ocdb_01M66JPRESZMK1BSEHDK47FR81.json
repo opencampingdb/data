@@ -1,11 +1,21 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -41.52614,
+        "lon": 146.849533,
+        "osm_node": 2172797083,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Meander Valley",
       "osm_id": 10598717
@@ -38,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

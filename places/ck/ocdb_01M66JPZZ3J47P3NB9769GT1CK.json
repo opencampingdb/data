@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -21,6 +22,20 @@
       "street": "Tongarra Road",
       "suburb": "Albion Park"
     },
+    "entrances": [
+      {
+        "lat": -34.571139,
+        "lon": 150.770141,
+        "osm_node": 13715426102,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.571118,
+        "lon": 150.770396,
+        "osm_node": 13715426107,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shellharbour City Council",
       "osm_id": 6304532
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

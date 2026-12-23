@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,29 @@
       "street": "St Kilda Road",
       "suburb": "Southbank"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.822156,
+        "lon": 144.96806,
+        "osm_node": 579410721,
+        "source": "entrance"
+      },
+      {
+        "entrance": "service",
+        "lat": -37.822404,
+        "lon": 144.96787,
+        "osm_node": 9497277305,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.822017,
+        "lon": 144.968636,
+        "osm_node": 13622320929,
+        "source": "entrance"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "City of Melbourne",
@@ -65,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

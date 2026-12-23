@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "suburb": "Grange"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.426329,
+        "lon": 153.017292,
+        "osm_node": 13022302208,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.426288,
+        "lon": 153.016983,
+        "osm_node": 13022302212,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.426308,
+        "lon": 153.017128,
+        "osm_node": 13022302216,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

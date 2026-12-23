@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,32 @@
       "street": "Smith Street",
       "suburb": "Southport"
     },
+    "entrances": [
+      {
+        "lat": -27.962042,
+        "lon": 153.395747,
+        "osm_node": 10566663264,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.962454,
+        "lon": 153.395008,
+        "osm_node": 10566663270,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.962018,
+        "lon": 153.39557,
+        "osm_node": 10566663273,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.962293,
+        "lon": 153.395039,
+        "osm_node": 10566663274,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -62,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

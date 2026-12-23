@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,32 @@
       "housenumber": "284",
       "street": "Frankston-Flinders Road"
     },
+    "entrances": [
+      {
+        "lat": -38.183122,
+        "lon": 145.140244,
+        "osm_node": 3562476359,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.183353,
+        "lon": 145.141159,
+        "osm_node": 3562476371,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.183021,
+        "lon": 145.140761,
+        "osm_node": 3562476372,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.183667,
+        "lon": 145.140381,
+        "osm_node": 3562476385,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/271632523211307",
     "lga": {
       "name": "City of Frankston",
@@ -55,11 +82,11 @@
   "name": "United",
   "osm": {
     "id": 51050809,
-    "timestamp": "2026-07-15T01:53:51Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

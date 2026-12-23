@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,26 @@
       "street": "Waterworks Road",
       "suburb": "The Gap"
     },
+    "entrances": [
+      {
+        "lat": -27.442833,
+        "lon": 152.94401,
+        "osm_node": 427767460,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.443178,
+        "lon": 152.943474,
+        "osm_node": 427767504,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.443143,
+        "lon": 152.94375,
+        "osm_node": 12777421192,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

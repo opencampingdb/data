@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.728094,
+        "lon": 152.284214,
+        "osm_node": 3636092665,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.728805,
+        "lon": 152.284674,
+        "osm_node": 3636092679,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Bundaberg Region",
@@ -37,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

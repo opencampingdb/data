@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "cabins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "kitchen": "osm",
@@ -14,6 +15,14 @@
   },
   "facts": {
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -30.451988,
+        "lon": 117.87053,
+        "osm_node": 10247843782,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "kitchen": true,
@@ -52,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

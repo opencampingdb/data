@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -12,6 +13,20 @@
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -18.203027,
+        "lon": 142.245865,
+        "osm_node": 4639004828,
+        "source": "road_join"
+      },
+      {
+        "lat": -18.20201,
+        "lon": 142.245177,
+        "osm_node": 4639004834,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "fee": true,
     "lga": {
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

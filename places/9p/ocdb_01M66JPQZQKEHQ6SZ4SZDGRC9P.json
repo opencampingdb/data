@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,22 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.847295,
+        "lon": 151.212274,
+        "osm_node": 14475524860,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.85886,
+        "lon": 151.206077,
+        "osm_node": 5289309999,
+        "source": "entrance"
+      }
+    ],
     "locality": {
       "distance_m": 1880,
       "name": "Sydney",
@@ -49,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

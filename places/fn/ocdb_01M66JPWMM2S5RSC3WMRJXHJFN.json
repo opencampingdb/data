@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.676542,
+        "lon": 151.30874,
+        "osm_node": 11821278346,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.676831,
+        "lon": 151.308683,
+        "osm_node": 11821278348,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -49,11 +64,11 @@
   "name": "BP Mona Vale",
   "osm": {
     "id": 835486104,
-    "timestamp": "2024-04-16T07:44:35Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

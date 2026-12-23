@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -24.870087,
+        "lon": 152.35011,
+        "osm_node": 3834791583,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bundaberg Region",
       "osm_id": 5656285
@@ -34,11 +43,11 @@
   "name": "Mobil",
   "osm": {
     "id": 343939651,
-    "timestamp": "2023-08-15T17:15:59Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

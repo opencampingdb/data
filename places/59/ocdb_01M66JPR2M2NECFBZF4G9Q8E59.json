@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,15 @@
       "street": "Butterfield Street",
       "suburb": "Herston"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.448917,
+        "lon": 153.025166,
+        "osm_node": 14454671625,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -66,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

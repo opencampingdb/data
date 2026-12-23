@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,32 @@
       "street": "Grant Street",
       "suburb": "Bacchus Marsh"
     },
+    "entrances": [
+      {
+        "lat": -37.677228,
+        "lon": 144.432814,
+        "osm_node": 5396917710,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.677917,
+        "lon": 144.434888,
+        "osm_node": 5396917716,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.677404,
+        "lon": 144.434427,
+        "osm_node": 5397089314,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.677365,
+        "lon": 144.434058,
+        "osm_node": 5397089317,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moorabool",
       "osm_id": 3291957
@@ -49,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

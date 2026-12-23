@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "street": "Thompson Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.069542,
+        "lon": 145.140869,
+        "osm_node": 1598702148,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.06936,
+        "lon": 145.141342,
+        "osm_node": 2212805398,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kingston",
       "osm_id": 3333046
@@ -60,11 +75,11 @@
   "name": "United",
   "osm": {
     "id": 405043509,
-    "timestamp": "2026-07-06T10:34:30Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

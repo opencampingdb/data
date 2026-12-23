@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -25.879469,
+        "lon": 139.055286,
+        "osm_node": 1985567311,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Diamantina Shire",
       "osm_id": 11676755
@@ -39,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-29T02:07:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

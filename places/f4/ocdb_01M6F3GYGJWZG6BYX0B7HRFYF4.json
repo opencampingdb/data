@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "29",
       "street": "Moore Road"
     },
+    "entrances": [
+      {
+        "lat": -33.780521,
+        "lon": 151.28725,
+        "osm_node": 5332154299,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.78047,
+        "lon": 151.288033,
+        "osm_node": 5332154310,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/129351600409509",
     "lga": {
       "name": "Northern Beaches Council",
@@ -67,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

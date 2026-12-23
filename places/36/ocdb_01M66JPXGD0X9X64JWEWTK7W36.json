@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -11,6 +12,32 @@
       "housenumber": "22-34",
       "street": "North Street"
     },
+    "entrances": [
+      {
+        "lat": -31.347531,
+        "lon": 150.651748,
+        "osm_node": 9561748211,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.347677,
+        "lon": 150.652466,
+        "osm_node": 9561748216,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.347775,
+        "lon": 150.653234,
+        "osm_node": 9561748223,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.347597,
+        "lon": 150.652278,
+        "osm_node": 9561748224,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool Plains Shire Council",
       "osm_id": 6364998
@@ -40,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

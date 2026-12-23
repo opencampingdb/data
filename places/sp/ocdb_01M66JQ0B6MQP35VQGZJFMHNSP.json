@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "housenumber": "63",
       "street": "Byrnes Street"
     },
+    "entrances": [
+      {
+        "lat": -16.98999,
+        "lon": 145.421939,
+        "osm_node": 14291941285,
+        "source": "road_join"
+      },
+      {
+        "lat": -16.990309,
+        "lon": 145.421992,
+        "osm_node": 14291941293,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -31.552267,
+        "lon": 115.639947,
+        "osm_node": 7715116599,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.551854,
+        "lon": 115.639915,
+        "osm_node": 7715116604,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Wanneroo",
       "osm_id": 11689642
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-27T02:13:56Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

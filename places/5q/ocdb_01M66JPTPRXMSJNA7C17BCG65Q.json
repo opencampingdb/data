@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "fuels": "osm",
     "lga": "osm",
@@ -23,6 +24,44 @@
       "street": "North Terrace"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -36.307917,
+        "lon": 140.772136,
+        "osm_node": 13611007833,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.308155,
+        "lon": 140.772363,
+        "osm_node": 13611007836,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.307752,
+        "lon": 140.773115,
+        "osm_node": 13611007839,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.308022,
+        "lon": 140.773074,
+        "osm_node": 13611007841,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.307394,
+        "lon": 140.772593,
+        "osm_node": 13611007844,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.307402,
+        "lon": 140.772215,
+        "osm_node": 13611007847,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/bordertowncaltex/",
     "fuels": [
       "unleaded_91",
@@ -70,5 +109,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

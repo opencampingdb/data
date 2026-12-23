@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
@@ -16,6 +17,20 @@
       "street": "King Street",
       "suburb": "Charleville"
     },
+    "entrances": [
+      {
+        "lat": -26.409031,
+        "lon": 146.238981,
+        "osm_node": 1429430631,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.414937,
+        "lon": 146.238702,
+        "osm_node": 1429738578,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Murweh Shire",
       "osm_id": 11674879
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

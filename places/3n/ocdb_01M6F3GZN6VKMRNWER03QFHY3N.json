@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -33.381998,
+        "lon": 135.649588,
+        "osm_node": 9691527095,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.38087,
+        "lon": 135.649662,
+        "osm_node": 9691527099,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "District Council of Elliston",
       "osm_id": 7125331
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

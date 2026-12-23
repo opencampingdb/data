@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.085405,
+        "lon": 145.49143,
+        "osm_node": 13525425526,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -36,11 +45,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 549878742,
-    "timestamp": "2020-06-24T00:38:37Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-22T02:26:07Z"
 }

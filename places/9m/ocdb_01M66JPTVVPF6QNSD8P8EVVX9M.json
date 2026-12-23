@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "412-416",
       "street": "Maitland Road"
     },
+    "entrances": [
+      {
+        "lat": -32.892815,
+        "lon": 151.730435,
+        "osm_node": 448212087,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.892661,
+        "lon": 151.729715,
+        "osm_node": 448212103,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -52,11 +67,11 @@
   "name": "7-Eleven Mayfield",
   "osm": {
     "id": 466646235,
-    "timestamp": "2026-03-09T00:09:52Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

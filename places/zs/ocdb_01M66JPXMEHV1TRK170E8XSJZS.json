@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Monbulk Road",
       "suburb": "Silvan"
     },
+    "entrances": [
+      {
+        "lat": -37.825561,
+        "lon": 145.421466,
+        "osm_node": 9602013024,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.825751,
+        "lon": 145.421586,
+        "osm_node": 9602013030,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -3,6 +3,7 @@
     "address": "osm",
     "air": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
     },
     "air": true,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -27.984149,
+        "lon": 152.545999,
+        "osm_node": 5431766739,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.983576,
+        "lon": 152.546546,
+        "osm_node": 7338921327,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,11 +68,11 @@
   "name": "Shell Aratula Truckstop",
   "osm": {
     "id": 571302767,
-    "timestamp": "2024-02-29T07:23:44Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

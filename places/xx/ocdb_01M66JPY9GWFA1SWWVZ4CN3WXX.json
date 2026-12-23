@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
       "street": "High Street",
       "suburb": "Rushworth"
     },
+    "entrances": [
+      {
+        "lat": -36.588136,
+        "lon": 145.016883,
+        "osm_node": 13619978050,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.588029,
+        "lon": 145.016478,
+        "osm_node": 13619978053,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel"
     ],
@@ -42,11 +57,11 @@
   "name": "Metro Petroleum",
   "osm": {
     "id": 1161306892,
-    "timestamp": "2026-05-29T03:48:25Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

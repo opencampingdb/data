@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.767889,
+        "lon": 150.75661,
+        "osm_node": 9731690835,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.767952,
+        "lon": 150.756873,
+        "osm_node": 9731690840,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Penrith City Council",
       "osm_id": 6282698
@@ -32,11 +47,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1059155170,
-    "timestamp": "2025-10-25T21:02:10Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

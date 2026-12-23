@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "1284",
       "street": "Heatherton Road"
     },
+    "entrances": [
+      {
+        "lat": -37.966724,
+        "lon": 145.187818,
+        "osm_node": 3406573982,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.967053,
+        "lon": 145.187133,
+        "osm_node": 3406573986,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Dandenong",
       "osm_id": 3333235
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.910548,
+        "lon": 151.705144,
+        "osm_node": 7222259152,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.910894,
+        "lon": 151.705053,
+        "osm_node": 7222259155,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -34,11 +49,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 370803273,
-    "timestamp": "2020-02-18T10:15:51Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

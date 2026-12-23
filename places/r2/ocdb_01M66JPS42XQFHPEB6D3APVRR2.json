@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -12,6 +13,38 @@
       "street": "Boundary Road",
       "suburb": "Orbost"
     },
+    "entrances": [
+      {
+        "lat": -37.702312,
+        "lon": 148.466398,
+        "osm_node": 2485870032,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.701389,
+        "lon": 148.464819,
+        "osm_node": 2485870072,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.701916,
+        "lon": 148.464508,
+        "osm_node": 2485870105,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.702653,
+        "lon": 148.465405,
+        "osm_node": 2485870115,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.702598,
+        "lon": 148.465042,
+        "osm_node": 2485870116,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of East Gippsland",
       "osm_id": 3359756
@@ -47,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,32 @@
       "street": "Pacific Highway",
       "suburb": "Watanobbi"
     },
+    "entrances": [
+      {
+        "lat": -33.27469,
+        "lon": 151.429435,
+        "osm_node": 9402954710,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.274496,
+        "lon": 151.428872,
+        "osm_node": 9402954716,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.274197,
+        "lon": 151.428933,
+        "osm_node": 9402970120,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.274213,
+        "lon": 151.429662,
+        "osm_node": 9402970124,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -47,11 +74,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 702225121,
-    "timestamp": "2024-06-12T14:01:12Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

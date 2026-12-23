@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.680113,
+        "lon": 151.225275,
+        "osm_node": 13736222251,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.680037,
+        "lon": 151.224819,
+        "osm_node": 13736222256,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.679934,
+        "lon": 151.225154,
+        "osm_node": 13736222259,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Northern Beaches Council",
@@ -37,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

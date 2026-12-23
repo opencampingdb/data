@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,26 @@
       "street": "Docker St",
       "suburb": "Wagga Wagga"
     },
+    "entrances": [
+      {
+        "lat": -35.115068,
+        "lon": 147.356938,
+        "osm_node": 10075670129,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.115277,
+        "lon": 147.356866,
+        "osm_node": 10075670135,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.115626,
+        "lon": 147.357014,
+        "osm_node": 10075670141,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/575202645916585",
     "lga": {
       "name": "Wagga Wagga City Council",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

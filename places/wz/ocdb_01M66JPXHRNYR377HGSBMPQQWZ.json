@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "suburb": "Tarneit"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.848028,
+        "lon": 144.688169,
+        "osm_node": 1903338924,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.848033,
+        "lon": 144.687304,
+        "osm_node": 1945504900,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.847543,
+        "lon": 144.688273,
+        "osm_node": 3338868776,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -52,11 +73,11 @@
   "name": "Caltex Tarneit",
   "osm": {
     "id": 1026009187,
-    "timestamp": "2022-01-30T06:34:21Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

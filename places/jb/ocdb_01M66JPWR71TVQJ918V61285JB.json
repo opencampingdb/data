@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "housenumber": "96",
       "street": "Finucane Road"
     },
+    "entrances": [
+      {
+        "lat": -27.521437,
+        "lon": 153.211939,
+        "osm_node": 8017499645,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.521487,
+        "lon": 153.212294,
+        "osm_node": 8017499648,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.521065,
+        "lon": 153.211542,
+        "osm_node": 8017499651,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,11 +80,11 @@
   "name": "Shell",
   "osm": {
     "id": 860239051,
-    "timestamp": "2026-10-16T08:19:52Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

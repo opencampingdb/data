@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Valley View"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.835436,
+        "lon": 138.652998,
+        "osm_node": 3732350994,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.835418,
+        "lon": 138.653371,
+        "osm_node": 3732350997,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Salisbury",
       "osm_id": 9108068
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

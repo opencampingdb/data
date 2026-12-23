@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "street": "Anzac Parade"
     },
     "air": false,
+    "entrances": [
+      {
+        "lat": -33.910441,
+        "lon": 151.22312,
+        "osm_node": 392288797,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.910009,
+        "lon": 151.222948,
+        "osm_node": 392288985,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.910238,
+        "lon": 151.223148,
+        "osm_node": 392289020,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Randwick City Council",
       "osm_id": 6201664
@@ -49,11 +70,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 34205739,
-    "timestamp": "2026-10-31T09:30:23Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 17
+    "version": 18
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

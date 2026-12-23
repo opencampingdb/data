@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -25,6 +26,20 @@
       "suburb": "Warrumbungle"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -31.279901,
+        "lon": 148.977085,
+        "osm_node": 313140217,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.279716,
+        "lon": 148.977511,
+        "osm_node": 1000611121,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Coonamble Shire Council",
       "osm_id": 7145506
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

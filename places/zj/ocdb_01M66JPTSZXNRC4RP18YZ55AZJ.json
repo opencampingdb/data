@@ -6,6 +6,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -21,6 +22,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -35.249172,
+        "lon": 149.137958,
+        "osm_node": 864633881,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.248877,
+        "lon": 149.137736,
+        "osm_node": 864633886,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.248845,
+        "lon": 149.13745,
+        "osm_node": 14279883270,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -54,11 +75,11 @@
   "name": "Shell",
   "osm": {
     "id": 457106644,
-    "timestamp": "2026-10-13T10:29:37Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

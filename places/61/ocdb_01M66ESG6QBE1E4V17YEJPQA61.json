@@ -3,6 +3,7 @@
     "bins": "osm",
     "booking_required": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "motorhomes": "osm",
@@ -14,6 +15,14 @@
     "bins": true,
     "booking_required": false,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -26.084571,
+        "lon": 152.23794,
+        "osm_node": 12593954183,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gympie Regional",
       "osm_id": 11675079
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

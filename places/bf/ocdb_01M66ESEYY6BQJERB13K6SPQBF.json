@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm",
@@ -11,6 +12,14 @@
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -37.462331,
+        "lon": 143.905443,
+        "osm_node": 1017558342,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -51,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T02:16:20Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

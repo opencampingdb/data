@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,20 @@
       "street": "Beaury Street",
       "suburb": "Urbenville"
     },
+    "entrances": [
+      {
+        "lat": -28.471875,
+        "lon": 152.542303,
+        "osm_node": 7194481367,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.472129,
+        "lon": 152.542993,
+        "osm_node": 7194481384,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tenterfield Shire Council",
       "osm_id": 6163155
@@ -50,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

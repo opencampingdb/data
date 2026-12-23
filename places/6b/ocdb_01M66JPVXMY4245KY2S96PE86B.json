@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Main Road East",
       "suburb": "St Albans"
     },
+    "entrances": [
+      {
+        "lat": -37.746697,
+        "lon": 144.820521,
+        "osm_node": 14337678794,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.746724,
+        "lon": 144.820755,
+        "osm_node": 14337678799,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -59,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

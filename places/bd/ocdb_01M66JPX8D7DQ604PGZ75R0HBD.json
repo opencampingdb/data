@@ -9,6 +9,7 @@
     "address": "overture",
     "air": "osm",
     "dump_station": "contributed",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -26,6 +27,20 @@
     },
     "air": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -34.453159,
+        "lon": 138.353929,
+        "osm_node": 9076559687,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.452641,
+        "lon": 138.353,
+        "osm_node": 9076559691,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Adelaide Plains Council",
       "osm_id": 9108122
@@ -54,11 +69,11 @@
   "name": "Mobil Dublin",
   "osm": {
     "id": 981229904,
-    "timestamp": "2026-05-15T10:14:18Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.078676,
+        "lon": 145.248898,
+        "osm_node": 4696630882,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.078252,
+        "lon": 145.248442,
+        "osm_node": 4696630883,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -32,11 +47,11 @@
   "name": "EG Australia",
   "osm": {
     "id": 475989776,
-    "timestamp": "2023-05-19T05:46:51Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

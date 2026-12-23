@@ -1,5 +1,7 @@
 {
   "fact_sources": {
+    "air": "osm",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +9,21 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "air": true,
+    "entrances": [
+      {
+        "lat": -33.730916,
+        "lon": 151.157461,
+        "osm_node": 2294596350,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.731085,
+        "lon": 151.157208,
+        "osm_node": 2294596353,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Ku-ring-gai Council",
@@ -36,11 +53,11 @@
   "name": null,
   "osm": {
     "id": 434708309,
-    "timestamp": "2026-10-11T06:24:40Z",
+    "timestamp": "2026-12-18T06:11:37Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-19T02:18:45Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "phone": "osm"
@@ -11,6 +12,26 @@
       "street": "Swanbrook Road",
       "suburb": "Inverell"
     },
+    "entrances": [
+      {
+        "lat": -29.771433,
+        "lon": 151.132082,
+        "osm_node": 1837354790,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.76932,
+        "lon": 151.131178,
+        "osm_node": 3780380664,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.769064,
+        "lon": 151.129229,
+        "osm_node": 5709680070,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Inverell Shire Council",
       "osm_id": 6195194
@@ -39,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

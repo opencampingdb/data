@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "overture",
     "drinking_water": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,14 @@
       "suburb": "Cue"
     },
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -27.422059,
+        "lon": 117.899572,
+        "osm_node": 354536104,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/256276257805796",
     "lga": {
       "name": "Shire of Cue",
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

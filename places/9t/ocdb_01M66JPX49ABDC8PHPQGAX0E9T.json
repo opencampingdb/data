@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -22,6 +23,26 @@
       "street": "Commercial Street",
       "suburb": "Merbein"
     },
+    "entrances": [
+      {
+        "lat": -34.16731,
+        "lon": 142.058567,
+        "osm_node": 9501539767,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.167897,
+        "lon": 142.058861,
+        "osm_node": 9501539769,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.167684,
+        "lon": 142.058566,
+        "osm_node": 9501539776,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/108753961901876",
     "fuels": [
       "diesel",
@@ -59,11 +80,11 @@
   "name": "Shell",
   "osm": {
     "id": 956980293,
-    "timestamp": "2026-02-11T04:43:22Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

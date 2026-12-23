@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,26 @@
       "suburb": "Triabunna"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -42.508308,
+        "lon": 147.910732,
+        "osm_node": 8666227615,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.50823,
+        "lon": 147.911331,
+        "osm_node": 8666251226,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.508275,
+        "lon": 147.910976,
+        "osm_node": 8666251235,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Glamorgan-Spring Bay",
@@ -71,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

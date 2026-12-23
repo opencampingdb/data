@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -15,6 +16,15 @@
       "street": "Cradle Mountain Road",
       "suburb": "Cradle Mountain"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -41.583375,
+        "lon": 145.936897,
+        "osm_node": 8563449663,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Kentish",
       "osm_id": 10597614
@@ -54,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

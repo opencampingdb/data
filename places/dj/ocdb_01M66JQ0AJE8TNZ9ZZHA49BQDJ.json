@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,26 @@
       "housenumber": "2",
       "street": "Leycester Street"
     },
+    "entrances": [
+      {
+        "lat": -28.804449,
+        "lon": 153.284209,
+        "osm_node": 14276080298,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.804783,
+        "lon": 153.284641,
+        "osm_node": 14276134702,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.804646,
+        "lon": 153.284244,
+        "osm_node": 14276134705,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_98"
@@ -52,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

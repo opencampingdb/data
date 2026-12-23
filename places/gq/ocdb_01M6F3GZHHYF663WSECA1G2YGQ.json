@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -23.54636,
+        "lon": 147.737308,
+        "osm_node": 9944076286,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.545848,
+        "lon": 147.736954,
+        "osm_node": 9944076293,
+        "source": "road_join"
+      },
+      {
+        "lat": -23.54539,
+        "lon": 147.735869,
+        "osm_node": 9944076299,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Central Highlands Regional",
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

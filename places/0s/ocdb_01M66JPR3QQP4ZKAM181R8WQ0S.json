@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,56 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.36379,
+        "lon": 145.407004,
+        "osm_node": 212725870,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.363992,
+        "lon": 145.402297,
+        "osm_node": 427864783,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.362476,
+        "lon": 145.404183,
+        "osm_node": 638752579,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.362495,
+        "lon": 145.405503,
+        "osm_node": 1472110249,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.364335,
+        "lon": 145.407004,
+        "osm_node": 3500223969,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.364603,
+        "lon": 145.407005,
+        "osm_node": 3500227673,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.362475,
+        "lon": 145.403303,
+        "osm_node": 3500227674,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.363149,
+        "lon": 145.407003,
+        "osm_node": 3500227680,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Shepparton",
       "osm_id": 3365116
@@ -47,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -125,7 +125,7 @@ def test_a_released_record_with_rules_matches_the_schema(repo, tmp_path):
 def test_the_manifest_is_format_13(repo, tmp_path):
     out = tmp_path / "dist"
     manifest = build_release(repo, out, data_version=VERSION, generated=GENERATED)
-    assert (manifest["format_version"], manifest["format_minor"]) == (13, 6)
+    assert (manifest["format_version"], manifest["format_minor"]) == (13, 8)
 
 
 def test_a_rule_fact_in_a_repository_file_is_refused(repo):
@@ -151,7 +151,8 @@ def test_the_rules_file_lists_every_rule():
 def test_the_schema_names_the_same_rules_as_the_rules_file():
     schema = json.loads((SCHEMA_DIR / "place.schema.json").read_text(encoding="utf-8"))
     rules = json.loads((SCHEMA_DIR / "fact_rules.json").read_text(encoding="utf-8"))["rules"]
+    status_rules = json.loads((SCHEMA_DIR / "fact_rules.json").read_text(encoding="utf-8"))["status_rules"]
     [(pattern, allowed)] = schema["properties"]["fact_rules"]["patternProperties"].items()
-    assert sorted(allowed["enum"]) == sorted(r["rule"] for r in rules)
-    assert set(pattern.strip("^$()").split("|")) == {r["fact"] for r in rules}
+    assert sorted(allowed["enum"]) == sorted([r["rule"] for r in rules] + [r["rule"] for r in status_rules])
+    assert set(pattern.strip("^$()").split("|")) == {r["fact"] for r in rules} | {"status"}
 

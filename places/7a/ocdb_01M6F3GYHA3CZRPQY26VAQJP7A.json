@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,43 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -27.597861,
+        "lon": 152.759352,
+        "osm_node": 9174791076,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.599081,
+        "lon": 152.75941,
+        "osm_node": 9174540993,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.598763,
+        "lon": 152.759507,
+        "osm_node": 9174540998,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -27.597942,
+        "lon": 152.758969,
+        "osm_node": 9174791074,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.59765,
+        "lon": 152.75899,
+        "osm_node": 9240747148,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -43,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

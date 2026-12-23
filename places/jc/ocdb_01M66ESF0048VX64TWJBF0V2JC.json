@@ -5,6 +5,7 @@
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.942306,
+        "lon": 149.906205,
+        "osm_node": 125608466,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/173578129347208",
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -65,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-03T08:48:37Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

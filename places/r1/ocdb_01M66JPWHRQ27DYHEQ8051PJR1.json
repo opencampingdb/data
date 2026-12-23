@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -9,6 +10,20 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.907732,
+        "lon": 145.357287,
+        "osm_node": 1185811582,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.907638,
+        "lon": 145.357566,
+        "osm_node": 1185811617,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Yarra Ranges",
       "osm_id": 3333996
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

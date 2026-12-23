@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.188635,
+        "lon": 140.002713,
+        "osm_node": 5423859639,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.189609,
+        "lon": 140.002695,
+        "osm_node": 5423859646,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Loxton Waikerie",
       "osm_id": 6704840
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

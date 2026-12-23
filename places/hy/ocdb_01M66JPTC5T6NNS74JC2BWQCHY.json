@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,20 @@
       "housenumber": "10",
       "street": "Amayla Crescent"
     },
+    "entrances": [
+      {
+        "lat": -38.104581,
+        "lon": 145.168285,
+        "osm_node": 2987133661,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.105125,
+        "lon": 145.167805,
+        "osm_node": 2987133686,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

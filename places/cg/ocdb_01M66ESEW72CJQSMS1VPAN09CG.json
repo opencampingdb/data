@@ -8,6 +8,7 @@
   "fact_sources": {
     "address": "contributed",
     "caravans": "contributed",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -25,6 +26,14 @@
       "suburb": "Queenscliff"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -38.269984,
+        "lon": 144.622814,
+        "osm_node": 329983129,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Borough of Queenscliffe",
       "osm_id": 3290265
@@ -65,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Gympie Road",
       "suburb": "Aspley"
     },
+    "entrances": [
+      {
+        "lat": -27.36004,
+        "lon": 153.016763,
+        "osm_node": 3645819324,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.359633,
+        "lon": 153.016744,
+        "osm_node": 3645819329,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10"
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

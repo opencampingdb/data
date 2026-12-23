@@ -1,12 +1,20 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "opening_hours": "osm",
+    "phone": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "218",
+      "street": "Ison Road"
+    },
     "lga": {
       "name": "City of Wyndham",
       "osm_id": 2432416
@@ -28,7 +36,10 @@
       "distance_m": 160,
       "name": "Lollypop Creek",
       "osm_id": 501090570
-    }
+    },
+    "opening_hours": "24/7",
+    "phone": "+61 484 014 634",
+    "website": "https://www.7eleven.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPZ1MR7E145CWP3EBWRZ1",
@@ -40,11 +51,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1293770226,
-    "timestamp": "2024-06-20T01:02:20Z",
+    "timestamp": "2026-12-14T09:44:43Z",
     "type": "way",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

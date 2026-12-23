@@ -4,12 +4,21 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
     "phone": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.918543,
+        "lon": 120.697541,
+        "osm_node": 2570903863,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/124054557705128",
     "lga": {
       "name": "Shire of Leonora",
@@ -39,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

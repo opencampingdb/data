@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,26 @@
       "street": "Barker Street",
       "suburb": "Randwick"
     },
+    "entrances": [
+      {
+        "lat": -33.919627,
+        "lon": 151.238975,
+        "osm_node": 1839625072,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.916957,
+        "lon": 151.239285,
+        "osm_node": 1869430151,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.916963,
+        "lon": 151.239866,
+        "osm_node": 6517484661,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/102033465269340",
     "lga": {
       "name": "Randwick City Council",
@@ -65,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

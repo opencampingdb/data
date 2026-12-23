@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm"
@@ -10,6 +11,44 @@
       "housenumber": "120",
       "street": "Mackay Street"
     },
+    "entrances": [
+      {
+        "lat": -34.634275,
+        "lon": 148.013011,
+        "osm_node": 619768216,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.636021,
+        "lon": 148.012123,
+        "osm_node": 2527507256,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.634748,
+        "lon": 148.014184,
+        "osm_node": 12060413678,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.635915,
+        "lon": 148.011963,
+        "osm_node": 12702279694,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.634429,
+        "lon": 148.013627,
+        "osm_node": 12709643386,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.635073,
+        "lon": 148.014674,
+        "osm_node": 13875127931,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cootamundra-Gundagai Regional Council",
       "osm_id": 6247073
@@ -38,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

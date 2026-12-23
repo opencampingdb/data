@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,26 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -33.426087,
+        "lon": 150.104332,
+        "osm_node": 1033156202,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.425471,
+        "lon": 150.104319,
+        "osm_node": 1033156208,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.425426,
+        "lon": 150.103841,
+        "osm_node": 1033156213,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Lithgow City Council",
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

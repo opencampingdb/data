@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,26 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.978338,
+        "lon": 145.108592,
+        "osm_node": 3916064549,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.978012,
+        "lon": 145.107486,
+        "osm_node": 5008570330,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.978409,
+        "lon": 145.108576,
+        "osm_node": 6926882444,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "lga": {
       "name": "City of Kingston",
@@ -46,11 +67,11 @@
   "name": "Costco Gasoline",
   "osm": {
     "id": 512176224,
-    "timestamp": "2026-08-07T14:38:47Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

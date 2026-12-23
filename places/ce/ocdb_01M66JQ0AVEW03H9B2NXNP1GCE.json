@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Moorabool Street"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.161229,
+        "lon": 144.354282,
+        "osm_node": 634063731,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.160801,
+        "lon": 144.354484,
+        "osm_node": 634063749,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -74,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.77225,
+        "lon": 151.297639,
+        "osm_node": 417289748,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.774533,
+        "lon": 151.301695,
+        "osm_node": 828149478,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.772645,
+        "lon": 151.300481,
+        "osm_node": 831995917,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cessnock City Council",
       "osm_id": 6191219
@@ -46,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -12,6 +13,14 @@
       "housenumber": "242",
       "street": "Stockyard Road"
     },
+    "entrances": [
+      {
+        "lat": -29.032122,
+        "lon": 167.982899,
+        "osm_node": 288989601,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 3550,
       "name": "Burnt Pine",
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

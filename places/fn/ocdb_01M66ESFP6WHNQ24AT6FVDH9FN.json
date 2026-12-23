@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,22 @@
     "wheelchair": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.272476,
+        "lon": 152.055461,
+        "osm_node": 8223177577,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.27245,
+        "lon": 152.055527,
+        "osm_node": 8223192177,
+        "source": "entrance"
+      }
+    ],
     "hot_water": true,
     "lga": {
       "name": "Toowoomba Regional",
@@ -48,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

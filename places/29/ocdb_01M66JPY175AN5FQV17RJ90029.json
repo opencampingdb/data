@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,26 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.063808,
+        "lon": 150.817125,
+        "osm_node": 10148604269,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.063958,
+        "lon": 150.816714,
+        "osm_node": 10148604271,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.063786,
+        "lon": 150.816868,
+        "osm_node": 10148604292,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Campbelltown City Council",
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

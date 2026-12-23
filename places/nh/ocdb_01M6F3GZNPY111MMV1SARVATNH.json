@@ -1,11 +1,26 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -31.543432,
+        "lon": 145.27989,
+        "osm_node": 4887412648,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.543336,
+        "lon": 145.281293,
+        "osm_node": 4887412649,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cobar Shire Council",
       "osm_id": 6083910
@@ -31,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

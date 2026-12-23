@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "street": "Griffiths Street",
       "suburb": "Port Fairy"
     },
+    "entrances": [
+      {
+        "lat": -38.376957,
+        "lon": 142.241944,
+        "osm_node": 597549832,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.379034,
+        "lon": 142.242118,
+        "osm_node": 2713421330,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moyne",
       "osm_id": 3347615
@@ -70,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

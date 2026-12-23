@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,26 @@
       "street": "David Low Way",
       "suburb": "Coolum Beach"
     },
+    "entrances": [
+      {
+        "lat": -26.528013,
+        "lon": 153.090181,
+        "osm_node": 1970829358,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.527494,
+        "lon": 153.09053,
+        "osm_node": 4326351219,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.527823,
+        "lon": 153.090605,
+        "osm_node": 5601681924,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -53,11 +74,11 @@
   "name": "United Coolum",
   "osm": {
     "id": 910352820,
-    "timestamp": "2026-03-14T05:55:56Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

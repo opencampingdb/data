@@ -3,6 +3,7 @@
     "bbq": "osm",
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -14,6 +15,20 @@
     "bbq": true,
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -36.498132,
+        "lon": 144.617761,
+        "osm_node": 2716328511,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.498136,
+        "lon": 144.616382,
+        "osm_node": 8829005908,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Campaspe",
       "osm_id": 3347273
@@ -25,7 +40,7 @@
       "type": "town"
     },
     "nearest_major_road": {
-      "distance_m": 10,
+      "distance_m": 20,
       "name": "Midland Highway"
     },
     "opening_hours": "24/7",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-20T02:28:21Z"
 }

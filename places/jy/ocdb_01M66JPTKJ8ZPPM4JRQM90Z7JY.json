@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
       "suburb": "South Grafton"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -29.70654,
+        "lon": 152.941979,
+        "osm_node": 13136473476,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.706313,
+        "lon": 152.942639,
+        "osm_node": 13136473495,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/398574136993002",
     "fuels": [
       "diesel",
@@ -70,11 +85,11 @@
   "name": "BP",
   "osm": {
     "id": 432969830,
-    "timestamp": "2025-08-06T09:05:12Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

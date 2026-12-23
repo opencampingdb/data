@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Hinkler Street",
       "suburb": "Tullamore"
     },
+    "entrances": [
+      {
+        "lat": -32.635475,
+        "lon": 147.568865,
+        "osm_node": 4545650099,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.635409,
+        "lon": 147.568156,
+        "osm_node": 12495379391,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/155633794513402",
     "lga": {
       "name": "Parkes Shire Council",
@@ -51,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

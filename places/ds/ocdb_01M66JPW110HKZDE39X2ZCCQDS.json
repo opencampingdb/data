@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -20,6 +21,26 @@
       "street": "Ventnor Road"
     },
     "email": "nfo@penguins.org.au",
+    "entrances": [
+      {
+        "lat": -38.505888,
+        "lon": 145.147212,
+        "osm_node": 282326355,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.505255,
+        "lon": 145.147922,
+        "osm_node": 3959239671,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.507603,
+        "lon": 145.146101,
+        "osm_node": 9467406983,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bass Coast Shire",
       "osm_id": 3335921
@@ -68,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

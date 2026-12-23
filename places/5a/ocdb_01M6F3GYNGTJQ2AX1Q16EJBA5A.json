@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "housenumber": "145-157",
       "street": "Marong Road"
     },
+    "entrances": [
+      {
+        "lat": -36.759526,
+        "lon": 144.248206,
+        "osm_node": 1852541587,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.759575,
+        "lon": 144.247622,
+        "osm_node": 13377659725,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/132271910672901",
     "lga": {
       "name": "City of Greater Bendigo",
@@ -52,5 +67,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

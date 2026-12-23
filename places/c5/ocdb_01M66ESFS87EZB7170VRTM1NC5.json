@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -18.733015,
+        "lon": 125.951145,
+        "osm_node": 5786760491,
+        "source": "road_join"
+      },
+      {
+        "lat": -18.731699,
+        "lon": 125.949656,
+        "osm_node": 5786760494,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Derby-West Kimberley",
       "osm_id": 11690291
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

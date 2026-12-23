@@ -2,6 +2,7 @@
   "fact_sources": {
     "booking_required": "osm",
     "caravans": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,20 @@
   "facts": {
     "booking_required": false,
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -24.662069,
+        "lon": 115.175804,
+        "osm_node": 2533271458,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.662038,
+        "lon": 115.175858,
+        "osm_node": 4701412548,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Carnarvon",
@@ -49,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,14 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.260986,
+        "lon": 152.946896,
+        "osm_node": 332513873,
+        "source": "road_join"
+      }
+    ],
     "entry": "private",
     "lga": {
       "name": "City of Moreton Bay",
@@ -53,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -29.789945,
+        "lon": 151.308002,
+        "osm_node": 13729153946,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.789323,
+        "lon": 151.309195,
+        "osm_node": 13729153950,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Inverell Shire Council",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

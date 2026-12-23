@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -11,6 +12,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.62216,
+        "lon": 153.042385,
+        "osm_node": 6174350815,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,11 +70,11 @@
   "name": "United Bli Bli",
   "osm": {
     "id": 659465594,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

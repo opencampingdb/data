@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,26 @@
       "postcode": "3516",
       "street": "Park Street"
     },
+    "entrances": [
+      {
+        "lat": -36.605064,
+        "lon": 143.938162,
+        "osm_node": 564343944,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.609087,
+        "lon": 143.935103,
+        "osm_node": 564343961,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.609081,
+        "lon": 143.93457,
+        "osm_node": 14351492458,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Loddon",
       "osm_id": 3344106
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

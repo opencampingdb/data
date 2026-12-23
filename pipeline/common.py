@@ -6,6 +6,7 @@ release and validate all agree on one canonical form.
 
 import hashlib
 import json
+import re
 from datetime import datetime, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
@@ -106,6 +107,7 @@ FACT_KEYS = (
     "nearest_beach",
     "nearest_boat_ramp",
     "nearest_major_road",
+    "entrances",
     "locality",
     "lga",
     "protected_area",
@@ -119,6 +121,7 @@ OSM_ONLY_FACTS = (
     "nearest_beach",
     "nearest_boat_ramp",
     "nearest_major_road",
+    "entrances",
     "locality",
     "lga",
     "protected_area",
@@ -175,6 +178,40 @@ def with_rule_facts(record: dict) -> dict:
         released["fact_sources"][rule["fact"]] = RULE
         released["fact_rules"][rule["fact"]] = rule["rule"]
     return released
+
+# The name rules that close a place to stay, in file order (schema/fact_rules.json).
+STATUS_RULES = tuple(
+    {**rule, "regex": re.compile(rule["pattern"], re.IGNORECASE)}
+    for rule in json.loads((SCHEMA_DIR / "fact_rules.json").read_text(encoding="utf-8"))["status_rules"]
+)
+STATUS_RULE_NAMES = tuple(rule["rule"] for rule in STATUS_RULES)
+
+
+def with_rule_status(record: dict) -> dict:
+    """The record as released: a place to stay whose name says it can't be stayed at is closed by rule.
+
+    Applies only to a place in the overnight group that is open and has no status
+    source of its own, so a status from any source wins. Returns a new record with
+    status closed, the source rule for status and the rule's name in fact_rules,
+    or the record itself when no rule applies. The record passed in is not changed.
+    """
+    name = record.get("name")
+    if (
+        not name
+        or record.get("group") != "overnight"
+        or record.get("status") != "open"
+        or "status" in record.get("fact_sources", {})
+    ):
+        return record
+    for rule in STATUS_RULES:
+        if record.get("kind") not in rule["not_kinds"] and rule["regex"].search(name):
+            released = dict(record)
+            released["status"] = "closed"
+            released["fact_sources"] = {**record.get("fact_sources", {}), "status": RULE}
+            released["fact_rules"] = {**record.get("fact_rules", {}), "status": rule["rule"]}
+            return released
+    return record
+
 
 def with_osm_dates(record: dict) -> dict:
     """The record as released: each fact_sources entry that is osm dated with osm.timestamp.

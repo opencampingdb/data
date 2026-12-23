@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -21,6 +22,14 @@
       "street": "Racecourse Road",
       "suburb": "Pakenham"
     },
+    "entrances": [
+      {
+        "lat": -38.072904,
+        "lon": 145.494353,
+        "osm_node": 476083528,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -32,7 +41,7 @@
       "type": "village"
     },
     "nearest_boat_ramp": {
-      "distance_m": 3550
+      "distance_m": 3560
     },
     "nearest_major_road": {
       "distance_m": 90,
@@ -45,8 +54,8 @@
   "id": "ocdb_01M66ESEQY2MNZXD8VSA0PBZCZ",
   "kind": "caravan_park",
   "location": {
-    "lat": -38.072202,
-    "lon": 145.493206
+    "lat": -38.072195,
+    "lon": 145.493222
   },
   "name": "Pakenham Caravan Park",
   "osm": {
@@ -57,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-17T02:11:53Z"
 }

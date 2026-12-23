@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -24,6 +25,20 @@
       "street": "130 Mulgoa Road",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "lat": -33.769572,
+        "lon": 150.676022,
+        "osm_node": 1834167346,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.769353,
+        "lon": 150.676365,
+        "osm_node": 2472085451,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/178696766181824",
     "fuels": [
       "diesel",
@@ -64,11 +79,11 @@
   "name": "BP",
   "osm": {
     "id": 459096017,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -11,12 +11,14 @@
     "cabins": "osm",
     "caravans": "contributed",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
+    "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "phone": "osm",
     "playground": "osm",
@@ -38,6 +40,20 @@
     "cabins": true,
     "caravans": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -38.741763,
+        "lon": 143.675319,
+        "osm_node": 4327926598,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.739906,
+        "lon": 143.677153,
+        "osm_node": 4327926652,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/239961139349923",
     "laundry": true,
     "lga": {
@@ -51,10 +67,18 @@
       "type": "town"
     },
     "nearest_beach": {
-      "distance_m": 130
+      "distance_m": 130,
+      "name": "Apollo Bay Beach"
     },
     "nearest_boat_ramp": {
       "distance_m": 2130
+    },
+    "nearest_feature": {
+      "distance_m": 130,
+      "name": "Apollo Bay Beach",
+      "osm_id": 239141482,
+      "osm_type": "way",
+      "type": "beach"
     },
     "nearest_major_road": {
       "distance_m": 110,
@@ -83,5 +107,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-16T14:01:44Z"
 }

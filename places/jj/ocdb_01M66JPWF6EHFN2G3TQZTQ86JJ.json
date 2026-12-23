@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "unit": "20-22"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.777993,
+        "lon": 151.194921,
+        "osm_node": 26408956,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.777814,
+        "lon": 151.194253,
+        "osm_node": 6207857183,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -73,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

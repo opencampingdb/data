@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "laundry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -28,6 +29,14 @@
       "suburb": "Tewantin"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -26.379857,
+        "lon": 153.036812,
+        "osm_node": 921169827,
+        "source": "road_join"
+      }
+    ],
     "laundry": true,
     "lga": {
       "name": "Noosa Shire",
@@ -72,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

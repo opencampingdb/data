@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.712126,
+        "lon": 150.957406,
+        "osm_node": 1851490135,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.712028,
+        "lon": 150.957055,
+        "osm_node": 13770386171,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Hills Shire Council",
       "osm_id": 6219220
@@ -32,11 +47,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 760530925,
-    "timestamp": "2026-04-29T16:07:39Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

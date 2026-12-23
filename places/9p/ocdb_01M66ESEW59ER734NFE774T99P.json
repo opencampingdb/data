@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "bbq": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "kitchen": "osm",
     "laundry": "osm",
@@ -30,6 +31,20 @@
       "suburb": "HACKNEY"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -34.909536,
+        "lon": 138.614919,
+        "osm_node": 4551565941,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.909876,
+        "lon": 138.614357,
+        "osm_node": 4551565954,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "kitchen": true,
     "laundry": true,
@@ -82,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

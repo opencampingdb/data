@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,26 @@
       "housenumber": "609",
       "street": "Argyle Street"
     },
+    "entrances": [
+      {
+        "lat": -34.554505,
+        "lon": 150.36077,
+        "osm_node": 11415688726,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.554408,
+        "lon": 150.361259,
+        "osm_node": 11415688729,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.554089,
+        "lon": 150.360516,
+        "osm_node": 14267057752,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -54,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

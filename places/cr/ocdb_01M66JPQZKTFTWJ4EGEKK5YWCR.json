@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,26 @@
       "housenumber": "149",
       "street": "Main North Road"
     },
+    "entrances": [
+      {
+        "lat": -34.741524,
+        "lon": 138.675639,
+        "osm_node": 1771521951,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.742326,
+        "lon": 138.676097,
+        "osm_node": 1772035007,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.741904,
+        "lon": 138.676067,
+        "osm_node": 7309315478,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
   },
   "facts": {
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -35.682066,
+        "lon": 142.664372,
+        "osm_node": 11081065956,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.68197,
+        "lon": 142.66455,
+        "osm_node": 11081065962,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Yarriambiack",
@@ -58,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

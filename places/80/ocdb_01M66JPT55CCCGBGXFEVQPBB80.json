@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Crofton Street",
       "suburb": "Bundaberg West"
     },
+    "entrances": [
+      {
+        "lat": -24.870229,
+        "lon": 152.342927,
+        "osm_node": 534182059,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.870516,
+        "lon": 152.341873,
+        "osm_node": 11161404665,
+        "source": "road_join"
+      },
+      {
+        "lat": -24.871753,
+        "lon": 152.341867,
+        "osm_node": 11161404668,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/433763010071613",
     "lga": {
       "name": "Bundaberg Region",
@@ -57,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

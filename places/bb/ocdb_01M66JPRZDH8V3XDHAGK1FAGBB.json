@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -12,6 +13,22 @@
       "housenumber": "212",
       "street": "Mossman Gorge Road"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -16.474393,
+        "lon": 145.348446,
+        "osm_node": 2106525502,
+        "source": "entrance"
+      },
+      {
+        "entrance": "shop",
+        "lat": -16.474459,
+        "lon": 145.348191,
+        "osm_node": 2106525507,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Douglas Shire",
       "osm_id": 11677495
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

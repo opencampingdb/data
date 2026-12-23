@@ -40,6 +40,7 @@
     "dump_station": "feedback",
     "email": "feedback",
     "ensuite_sites": "feedback",
+    "entrances": "osm",
     "entry": "feedback",
     "facebook": "feedback",
     "fee": "feedback",
@@ -78,6 +79,20 @@
     "dump_station": true,
     "email": "info@mgcp.com.au",
     "ensuite_sites": true,
+    "entrances": [
+      {
+        "lat": -12.400894,
+        "lon": 130.906678,
+        "osm_node": 5474880184,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.401075,
+        "lon": 130.906571,
+        "osm_node": 7962054528,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "facebook": "https://www.facebook.com/people/Marrara-Gardens-Caravan-Park/61559695011990/",
     "fee": true,
@@ -126,5 +141,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:15:25Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

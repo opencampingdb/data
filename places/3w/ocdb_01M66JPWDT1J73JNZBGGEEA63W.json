@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.831717,
+        "lon": 140.79164,
+        "osm_node": 14374796261,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.832057,
+        "lon": 140.791936,
+        "osm_node": 14374796264,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.831973,
+        "lon": 140.79167,
+        "osm_node": 14374796265,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Mount Gambier",
       "osm_id": 3395909
@@ -32,11 +53,11 @@
   "name": "BP",
   "osm": {
     "id": 784781016,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

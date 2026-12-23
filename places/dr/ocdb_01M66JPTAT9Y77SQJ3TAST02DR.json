@@ -1,11 +1,38 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.913164,
+        "lon": 144.698958,
+        "osm_node": 2803438023,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.914036,
+        "lon": 144.697946,
+        "osm_node": 2803438025,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.914114,
+        "lon": 144.699324,
+        "osm_node": 2803438038,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.913769,
+        "lon": 144.699619,
+        "osm_node": 2803438059,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Greater Bendigo",
       "osm_id": 3343791
@@ -42,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

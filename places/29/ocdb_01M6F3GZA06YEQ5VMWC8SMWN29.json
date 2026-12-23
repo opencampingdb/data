@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
       "street": "Chapman Terrace"
     },
     "email": "stay@seaview.net.au",
+    "entrances": [
+      {
+        "lat": -35.657686,
+        "lon": 137.638423,
+        "osm_node": 1874536246,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.657838,
+        "lon": 137.638132,
+        "osm_node": 6110038830,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Kangaroo Island Council",
       "osm_id": 6671370
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

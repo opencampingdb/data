@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -25,6 +26,20 @@
       "street": "Flinders Ave",
       "suburb": "Brisbane"
     },
+    "entrances": [
+      {
+        "lat": -27.495577,
+        "lon": 153.402929,
+        "osm_node": 781278741,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.495496,
+        "lon": 153.402067,
+        "osm_node": 1680508556,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1028427570536288",
     "fee": true,
     "lga": {
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

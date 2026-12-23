@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "phone": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -17.227973,
+        "lon": 145.478337,
+        "osm_node": 2057215416,
+        "source": "road_join"
+      },
+      {
+        "lat": -17.228314,
+        "lon": 145.478315,
+        "osm_node": 2057215420,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tablelands Regional",
       "osm_id": 11677293
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

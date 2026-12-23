@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -42.242492,
+        "lon": 147.404284,
+        "osm_node": 325580888,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.242498,
+        "lon": 147.404212,
+        "osm_node": 11562655238,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Southern Midlands",
       "osm_id": 10624828
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

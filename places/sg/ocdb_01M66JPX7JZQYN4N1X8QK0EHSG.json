@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -8,6 +9,14 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.857795,
+        "lon": 138.654819,
+        "osm_node": 1924110606,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Port Adelaide Enfield",
       "osm_id": 9108064
@@ -34,11 +43,11 @@
   "name": "Shell Windsor Gardens",
   "osm": {
     "id": 975991949,
-    "timestamp": "2026-10-26T01:02:13Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

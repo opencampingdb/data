@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.877604,
+        "lon": 153.374403,
+        "osm_node": 147403945,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.877292,
+        "lon": 153.374915,
+        "osm_node": 3604256182,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -45,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

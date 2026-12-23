@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "suburb": "West Gosford"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -33.426988,
+        "lon": 151.329684,
+        "osm_node": 14429118068,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.427275,
+        "lon": 151.33025,
+        "osm_node": 14429118073,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -57,11 +72,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 688898765,
-    "timestamp": "2026-11-29T07:57:27Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

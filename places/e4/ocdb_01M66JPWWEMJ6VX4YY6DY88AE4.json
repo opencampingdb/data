@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Hogan Rd",
       "suburb": "Tatura"
     },
+    "entrances": [
+      {
+        "lat": -36.440102,
+        "lon": 145.230874,
+        "osm_node": 8296421541,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.440103,
+        "lon": 145.230304,
+        "osm_node": 8296421544,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,11 +71,11 @@
   "name": "Ampol",
   "osm": {
     "id": 892640894,
-    "timestamp": "2021-08-25T21:13:44Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

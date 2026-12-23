@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -20,6 +21,38 @@
       "housenumber": "731",
       "street": "Princes Highway"
     },
+    "entrances": [
+      {
+        "lat": -37.821652,
+        "lon": 144.835312,
+        "osm_node": 7516932889,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.821072,
+        "lon": 144.835415,
+        "osm_node": 7516932893,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.820988,
+        "lon": 144.834714,
+        "osm_node": 7516932896,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.820756,
+        "lon": 144.835084,
+        "osm_node": 12249483969,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.820906,
+        "lon": 144.834893,
+        "osm_node": 12249483973,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1806908282685938",
     "fuels": [
       "diesel",
@@ -59,11 +92,11 @@
   "name": "BP",
   "osm": {
     "id": 94325102,
-    "timestamp": "2025-03-01T06:40:51Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

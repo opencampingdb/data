@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,14 @@
     "showers": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -25.284176,
+        "lon": 152.855704,
+        "osm_node": 1660504681,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Fraser Coast Regional",
@@ -43,5 +52,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Guthridge Parade",
       "suburb": "Sale"
     },
+    "entrances": [
+      {
+        "lat": -38.108042,
+        "lon": 147.081865,
+        "osm_node": 3110936420,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.108007,
+        "lon": 147.081872,
+        "osm_node": 3110936536,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/118735051860435",
     "lga": {
       "name": "Shire of Wellington",
@@ -55,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

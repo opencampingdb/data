@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "name": "overture",
@@ -20,6 +21,26 @@
       "housenumber": "149",
       "street": "Wyee Road"
     },
+    "entrances": [
+      {
+        "lat": -33.176287,
+        "lon": 151.487338,
+        "osm_node": 30280087,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.175967,
+        "lon": 151.487289,
+        "osm_node": 9997730302,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.175675,
+        "lon": 151.487698,
+        "osm_node": 9997730304,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Lake Macquarie",
       "osm_id": 6191221
@@ -61,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.295959,
+        "lon": 148.213348,
+        "osm_node": 8598900603,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.295635,
+        "lon": 148.212589,
+        "osm_node": 8598900610,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.295579,
+        "lon": 148.21286,
+        "osm_node": 8598900615,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Snowy Valleys Council",
       "osm_id": 6239423
@@ -34,11 +55,11 @@
   "name": "Caltex",
   "osm": {
     "id": 450744936,
-    "timestamp": "2021-04-06T11:25:20Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

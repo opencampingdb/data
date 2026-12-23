@@ -2,6 +2,7 @@
   "fact_sources": {
     "brand": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,14 @@
   "facts": {
     "brand": "big4",
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -31.587132,
+        "lon": 152.837569,
+        "osm_node": 17078628,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Port Macquarie-Hastings Council",
@@ -65,11 +74,11 @@
   "name": "Ingenia Holidays Bonny Hills",
   "osm": {
     "id": 388177800,
-    "timestamp": "2025-09-12T10:19:03Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

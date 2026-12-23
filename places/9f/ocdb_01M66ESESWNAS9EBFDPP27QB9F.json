@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -36.438112,
+        "lon": 142.016851,
+        "osm_node": 1277215678,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.440031,
+        "lon": 142.017825,
+        "osm_node": 1277215850,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Hindmarsh",
       "osm_id": 3345532
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "719-721",
       "street": "Fifteenth Street"
     },
+    "entrances": [
+      {
+        "lat": -34.214456,
+        "lon": 142.145705,
+        "osm_node": 911546635,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.214792,
+        "lon": 142.146103,
+        "osm_node": 911546636,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Rural City of Mildura",
       "osm_id": 3345519
@@ -56,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

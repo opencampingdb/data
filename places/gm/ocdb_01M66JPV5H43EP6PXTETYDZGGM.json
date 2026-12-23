@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "street": "Sherbourne Road",
       "suburb": "Eltham"
     },
+    "entrances": [
+      {
+        "lat": -37.716441,
+        "lon": 145.13701,
+        "osm_node": 3649905675,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.716032,
+        "lon": 145.136588,
+        "osm_node": 11088482367,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,11 +68,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 509344064,
-    "timestamp": "2026-09-12T02:54:06Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 10
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "61-81",
       "street": "Pioneer Street"
     },
+    "entrances": [
+      {
+        "lat": -35.522084,
+        "lon": 148.147599,
+        "osm_node": 8749030241,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.52283,
+        "lon": 148.147767,
+        "osm_node": 8749030422,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Snowy Valleys Council",
       "osm_id": 6239423
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

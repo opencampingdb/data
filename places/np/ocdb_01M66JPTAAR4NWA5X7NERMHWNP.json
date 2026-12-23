@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "street": "Harvest Road",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.623114,
+        "lon": 145.029834,
+        "osm_node": 4454454804,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.623207,
+        "lon": 145.030545,
+        "osm_node": 5644866073,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/833508893503911",
     "lga": {
       "name": "City of Whittlesea",
@@ -49,11 +64,11 @@
   "name": "BP",
   "osm": {
     "id": 387758879,
-    "timestamp": "2026-05-05T06:37:23Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

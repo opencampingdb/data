@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -9,6 +10,26 @@
     "address": {
       "street": "Edgars Road"
     },
+    "entrances": [
+      {
+        "lat": -37.690798,
+        "lon": 145.002077,
+        "osm_node": 12736480795,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.690625,
+        "lon": 145.001487,
+        "osm_node": 12736480798,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.690295,
+        "lon": 145.002153,
+        "osm_node": 12736537902,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whittlesea",
       "osm_id": 3327768
@@ -40,5 +61,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

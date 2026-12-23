@@ -6,8 +6,10 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
     "website": "overture"
@@ -20,6 +22,14 @@
       "street": "Cranbourne Road",
       "suburb": "Narre Warren South"
     },
+    "entrances": [
+      {
+        "lat": -38.069078,
+        "lon": 145.299007,
+        "osm_node": 4511523667,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -29,6 +39,9 @@
       "name": "Cannons Creek",
       "osm_id": 2608684125,
       "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 4050
     },
     "nearest_major_road": {
       "distance_m": 40,
@@ -53,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

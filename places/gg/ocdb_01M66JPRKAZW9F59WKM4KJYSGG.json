@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,20 @@
       "postcode": "6003",
       "street": "Fitzgerald Street"
     },
+    "entrances": [
+      {
+        "lat": -31.945737,
+        "lon": 115.852569,
+        "osm_node": 13042375488,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.945815,
+        "lon": 115.852187,
+        "osm_node": 13042375493,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -77,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

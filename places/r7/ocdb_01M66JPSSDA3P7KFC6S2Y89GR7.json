@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -17,6 +18,32 @@
       "street": "Hope Street",
       "suburb": "Cooktown"
     },
+    "entrances": [
+      {
+        "lat": -15.478148,
+        "lon": 145.249034,
+        "osm_node": 13233718087,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.478539,
+        "lon": 145.24926,
+        "osm_node": 14266184502,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.478643,
+        "lon": 145.249692,
+        "osm_node": 14266184509,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.477833,
+        "lon": 145.249123,
+        "osm_node": 14266184526,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cook Shire",
       "osm_id": 11677441
@@ -55,5 +82,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

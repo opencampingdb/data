@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.616761,
+        "lon": 152.969449,
+        "osm_node": 7378930585,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.616614,
+        "lon": 152.96911,
+        "osm_node": 9009219521,
+        "source": "road_join"
+      },
+      {
+        "lat": -26.616858,
+        "lon": 152.969429,
+        "osm_node": 9317234135,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Sunshine Coast Regional",
@@ -32,11 +53,11 @@
   "name": "7-Eleven Nambour",
   "osm": {
     "id": 789165262,
-    "timestamp": "2024-10-10T03:52:57Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

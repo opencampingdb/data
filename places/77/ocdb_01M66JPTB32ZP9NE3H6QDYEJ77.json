@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "suburb": "Ulverstone"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -41.158441,
+        "lon": 146.184215,
+        "osm_node": 3934806795,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.158549,
+        "lon": 146.183656,
+        "osm_node": 3934806810,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,11 +83,11 @@
   "name": "EG Australia",
   "osm": {
     "id": 390325102,
-    "timestamp": "2026-10-11T06:05:34Z",
+    "timestamp": "2026-12-17T12:58:58Z",
     "type": "way",
-    "version": 10
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

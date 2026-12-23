@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "housenumber": "42-48",
       "street": "Chatswood Road"
     },
+    "entrances": [
+      {
+        "lat": -27.633846,
+        "lon": 153.139261,
+        "osm_node": 14288157061,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.633926,
+        "lon": 153.1398,
+        "osm_node": 14288157069,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_95",
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,26 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.306766,
+        "lon": 153.101313,
+        "osm_node": 4881105672,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.306211,
+        "lon": 153.101499,
+        "osm_node": 4881105680,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.305859,
+        "lon": 153.101292,
+        "osm_node": 4881105681,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Coffs Harbour City Council",
       "osm_id": 6165983
@@ -26,7 +47,7 @@
     },
     "nearest_major_road": {
       "distance_m": 40,
-      "name": "Pacific Highway"
+      "name": "Solitary Islands Way"
     }
   },
   "group": "services",
@@ -45,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

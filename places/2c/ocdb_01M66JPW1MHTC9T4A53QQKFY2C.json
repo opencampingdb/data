@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -24,6 +25,26 @@
       "suburb": "Berry"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -34.775458,
+        "lon": 150.69631,
+        "osm_node": 7747628191,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.77542,
+        "lon": 150.696025,
+        "osm_node": 7747628194,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.775835,
+        "lon": 150.696495,
+        "osm_node": 7747628195,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/105142058053309",
     "fuels": [
       "diesel",
@@ -67,11 +88,11 @@
   "name": "Shell Berry",
   "osm": {
     "id": 680047917,
-    "timestamp": "2025-03-29T00:22:51Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "caravans": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,20 @@
   },
   "facts": {
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -43.142174,
+        "lon": 147.966962,
+        "osm_node": 2706313924,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.142697,
+        "lon": 147.966299,
+        "osm_node": 2706313948,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tasman",
       "osm_id": 10625162
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

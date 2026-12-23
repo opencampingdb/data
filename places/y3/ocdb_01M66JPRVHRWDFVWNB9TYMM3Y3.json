@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -12,6 +13,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -43.146715,
+        "lon": 147.843691,
+        "osm_node": 1120646807,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.145429,
+        "lon": 147.844196,
+        "osm_node": 1812188045,
+        "source": "road_join"
+      },
+      {
+        "lat": -43.152009,
+        "lon": 147.845583,
+        "osm_node": 1812188422,
+        "source": "road_join"
+      }
+    ],
     "entry": "customers",
     "lga": {
       "name": "Tasman",
@@ -68,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.224583,
+        "lon": 115.238153,
+        "osm_node": 11149957552,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.224677,
+        "lon": 115.237716,
+        "osm_node": 11149957557,
+        "source": "road_join"
+      }
+    ],
     "fee": false,
     "lga": {
       "name": "Shire of Dandaragan",
@@ -38,5 +53,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

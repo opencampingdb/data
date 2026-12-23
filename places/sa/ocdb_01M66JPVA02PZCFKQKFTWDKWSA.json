@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.537643,
+        "lon": 138.215959,
+        "osm_node": 2713538340,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.537611,
+        "lon": 138.216723,
+        "osm_node": 14410899631,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Port Pirie Regional Council",
       "osm_id": 9108160
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-25T02:08:07Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "suburb": "Charlton"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.523833,
+        "lon": 151.8507,
+        "osm_node": 4892134293,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.520879,
+        "lon": 151.850507,
+        "osm_node": 5258708566,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.520996,
+        "lon": 151.850789,
+        "osm_node": 5258708600,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -62,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

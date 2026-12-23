@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "street": "Parramatta Road",
       "suburb": "Concord"
     },
+    "entrances": [
+      {
+        "lat": -33.86805,
+        "lon": 151.099191,
+        "osm_node": 1778566712,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.868134,
+        "lon": 151.099504,
+        "osm_node": 8006451095,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.867848,
+        "lon": 151.099008,
+        "osm_node": 8006451096,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Canada Bay Council",
       "osm_id": 6217271
@@ -48,11 +69,11 @@
   "name": "Ampol",
   "osm": {
     "id": 508846001,
-    "timestamp": "2025-03-03T21:39:39Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

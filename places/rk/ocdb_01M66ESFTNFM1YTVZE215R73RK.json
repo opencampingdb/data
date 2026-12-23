@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.512953,
+        "lon": 115.573734,
+        "osm_node": 1842549582,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.514108,
+        "lon": 115.573349,
+        "osm_node": 1842549593,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Capel",
       "osm_id": 11688794
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

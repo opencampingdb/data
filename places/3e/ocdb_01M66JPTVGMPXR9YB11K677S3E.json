@@ -2,6 +2,7 @@
   "fact_sources": {
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -14,6 +15,20 @@
   "facts": {
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -33.766424,
+        "lon": 150.679909,
+        "osm_node": 8957187036,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.766642,
+        "lon": 150.679222,
+        "osm_node": 8957187039,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,11 +68,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 464848342,
-    "timestamp": "2025-12-29T09:13:51Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

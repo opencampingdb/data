@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,26 @@
       "street": "Invermay Road",
       "suburb": "Invermay"
     },
+    "entrances": [
+      {
+        "lat": -41.425114,
+        "lon": 147.136479,
+        "osm_node": 1040936085,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.425601,
+        "lon": 147.136976,
+        "osm_node": 2106897403,
+        "source": "road_join"
+      },
+      {
+        "lat": -41.425159,
+        "lon": 147.136815,
+        "osm_node": 2106897404,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Launceston",
       "osm_id": 10581631
@@ -62,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

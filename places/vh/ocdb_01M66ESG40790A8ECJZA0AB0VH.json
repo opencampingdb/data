@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -8,6 +9,22 @@
     "toilet_type": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.850034,
+        "lon": 145.372491,
+        "osm_node": 11868320900,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.850044,
+        "lon": 145.372469,
+        "osm_node": 11868320902,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Shire of Yarra Ranges",
       "osm_id": 3333996
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

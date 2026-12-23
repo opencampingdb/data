@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "street": "Old Cleveland Road",
       "suburb": "Chandler"
     },
+    "entrances": [
+      {
+        "lat": -27.514639,
+        "lon": 153.180621,
+        "osm_node": 7259163050,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.515054,
+        "lon": 153.181108,
+        "osm_node": 7259163053,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "e10",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

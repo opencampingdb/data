@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,20 @@
       "street": "Princes Hwy",
       "suburb": "Sydney"
     },
+    "entrances": [
+      {
+        "lat": -34.077111,
+        "lon": 151.010917,
+        "osm_node": 12605963263,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.076905,
+        "lon": 151.010992,
+        "osm_node": 12605963269,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/109196422494668",
     "lga": {
       "name": "Sutherland Shire Council",
@@ -40,7 +55,7 @@
       "distance_m": 3420
     },
     "nearest_boat_ramp": {
-      "distance_m": 4710
+      "distance_m": 4690
     },
     "nearest_feature": {
       "distance_m": 150,
@@ -72,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-20T02:28:21Z"
 }

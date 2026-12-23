@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,22 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.843313,
+        "lon": 151.243312,
+        "osm_node": 12784776671,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.84333,
+        "lon": 151.243415,
+        "osm_node": 12784776672,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Mosman Municipal Council",
       "osm_id": 6276645
@@ -58,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

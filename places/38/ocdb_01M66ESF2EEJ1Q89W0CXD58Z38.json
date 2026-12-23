@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,14 @@
       "street": "Garrards Lane",
       "suburb": "Myrniong"
     },
+    "entrances": [
+      {
+        "lat": -37.629574,
+        "lon": 144.320168,
+        "osm_node": 3189416395,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Moorabool",
       "osm_id": 3291957
@@ -61,5 +70,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

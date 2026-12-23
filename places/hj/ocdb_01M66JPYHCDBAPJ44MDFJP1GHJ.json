@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Sherbourne Road",
       "suburb": "Montmorency"
     },
+    "entrances": [
+      {
+        "lat": -37.715359,
+        "lon": 145.135437,
+        "osm_node": 9333214546,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.715637,
+        "lon": 145.135928,
+        "osm_node": 9333214551,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,11 +76,11 @@
   "name": "Ampol Montmorency",
   "osm": {
     "id": 1194656649,
-    "timestamp": "2026-09-12T02:54:06Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

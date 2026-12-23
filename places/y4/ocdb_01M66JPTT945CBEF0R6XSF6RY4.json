@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -22,6 +23,20 @@
       "street": "Wolseley Street",
       "suburb": "Jamisontown"
     },
+    "entrances": [
+      {
+        "lat": -33.770557,
+        "lon": 150.674049,
+        "osm_node": 1962368728,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.770372,
+        "lon": 150.674359,
+        "osm_node": 1962368745,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Penrith City Council",
       "osm_id": 6282698
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

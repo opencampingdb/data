@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,14 @@
       "housenumber": "2605",
       "street": "Healesville - Koo Wee Rup Road"
     },
+    "entrances": [
+      {
+        "lat": -37.865381,
+        "lon": 145.531509,
+        "osm_node": 4450264203,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Yarra Ranges",
       "osm_id": 3333996
@@ -49,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

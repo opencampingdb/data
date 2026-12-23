@@ -1,10 +1,31 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.941126,
+        "lon": 150.912084,
+        "osm_node": 11235010789,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.940851,
+        "lon": 150.912198,
+        "osm_node": 11235010793,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.940614,
+        "lon": 150.912014,
+        "osm_node": 11235010796,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool City Council",
       "osm_id": 6212442
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

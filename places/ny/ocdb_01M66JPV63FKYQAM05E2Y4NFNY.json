@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -15,6 +16,26 @@
       "housenumber": "211",
       "street": "The Entrance Road"
     },
+    "entrances": [
+      {
+        "lat": -33.435775,
+        "lon": 151.385213,
+        "osm_node": 6276295668,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.43571,
+        "lon": 151.384787,
+        "osm_node": 14493973024,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.435589,
+        "lon": 151.385431,
+        "osm_node": 14493973030,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Central Coast Council",
       "osm_id": 6195207
@@ -54,17 +75,17 @@
   "id": "ocdb_01M66JPV63FKYQAM05E2Y4NFNY",
   "kind": "fuel",
   "location": {
-    "lat": -33.435482,
-    "lon": 151.385067
+    "lat": -33.435489,
+    "lon": 151.385072
   },
-  "name": "Reddy Express",
+  "name": "Shell",
   "osm": {
     "id": 514449251,
-    "timestamp": "2025-04-26T09:29:37Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

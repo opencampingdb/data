@@ -4,6 +4,7 @@
     "bbq": "osm",
     "bins": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -28,6 +29,20 @@
     "bbq": true,
     "bins": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -38.452276,
+        "lon": 145.216888,
+        "osm_node": 2262301734,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.452276,
+        "lon": 145.216977,
+        "osm_node": 8501907120,
+        "source": "road_join"
+      }
+    ],
     "hot_water": true,
     "lga": {
       "name": "Bass Coast Shire",
@@ -77,5 +92,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

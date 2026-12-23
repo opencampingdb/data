@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "osm",
     "bbq": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -30,6 +31,26 @@
       "suburb": "Hazeldean"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -27.018921,
+        "lon": 152.558033,
+        "osm_node": 2587675927,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.018426,
+        "lon": 152.560645,
+        "osm_node": 6267220638,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.018974,
+        "lon": 152.558005,
+        "osm_node": 9018533076,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/105208016177552",
     "fee": true,
     "lga": {
@@ -76,5 +97,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

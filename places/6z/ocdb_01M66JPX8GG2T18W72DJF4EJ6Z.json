@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "email": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,22 @@
       "street": "Manning Road"
     },
     "email": "info@cooperparkgarage.com.au",
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.88632,
+        "lon": 151.246557,
+        "osm_node": 13181563245,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.886287,
+        "lon": 151.246562,
+        "osm_node": 13181563247,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/187095108498750",
     "lga": {
       "name": "Woollahra Municipal Council",
@@ -63,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-06T02:07:49Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

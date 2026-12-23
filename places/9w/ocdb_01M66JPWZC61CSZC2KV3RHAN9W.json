@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,26 @@
       "housenumber": "20-24",
       "street": "Lower King Street"
     },
+    "entrances": [
+      {
+        "lat": -27.085131,
+        "lon": 152.957145,
+        "osm_node": 8522868930,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.084873,
+        "lon": 152.957483,
+        "osm_node": 8522868931,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.084903,
+        "lon": 152.957875,
+        "osm_node": 8522868937,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,5 +89,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

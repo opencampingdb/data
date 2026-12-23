@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -26,6 +27,20 @@
       "suburb": "Southport"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.965243,
+        "lon": 153.403678,
+        "osm_node": 10258412751,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.965301,
+        "lon": 153.404074,
+        "osm_node": 10258412754,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/190377858449288",
     "fuels": [
       "diesel",
@@ -79,11 +94,11 @@
   "name": "BP",
   "osm": {
     "id": 425863558,
-    "timestamp": "2025-03-05T09:35:17Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

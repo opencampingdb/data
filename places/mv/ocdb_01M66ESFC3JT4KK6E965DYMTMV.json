@@ -1,12 +1,11 @@
 {
   "fact_dates": {
     "address": "2026-12-01T00:00:00Z",
-    "fee": "2026-04-01T00:00:00Z",
     "phone": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
     "address": "overture",
-    "fee": "community_report",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,7 +22,20 @@
       "street": "Murray River Caravan Park",
       "suburb": "Boundary Bend"
     },
-    "fee": false,
+    "entrances": [
+      {
+        "lat": -34.715089,
+        "lon": 143.148289,
+        "osm_node": 5209454222,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.715038,
+        "lon": 143.147105,
+        "osm_node": 9796111445,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Rural City of Swan Hill",
@@ -67,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T00:00:00Z"
 }

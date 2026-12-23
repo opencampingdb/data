@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -14,6 +15,20 @@
       "street": "Main South Road",
       "suburb": "Morphett Vale"
     },
+    "entrances": [
+      {
+        "lat": -35.124493,
+        "lon": 138.523371,
+        "osm_node": 12658028269,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.124172,
+        "lon": 138.523351,
+        "osm_node": 12658028272,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Onkaparinga",
       "osm_id": 7262204
@@ -48,11 +63,11 @@
   "name": "BP",
   "osm": {
     "id": 552512498,
-    "timestamp": "2025-03-13T07:26:13Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

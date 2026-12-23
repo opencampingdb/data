@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
   "facts": {
     "bins": true,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -34.806215,
+        "lon": 148.473729,
+        "osm_node": 4299544774,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.806558,
+        "lon": 148.47183,
+        "osm_node": 4299544779,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Hilltops Council",
       "osm_id": 6256597
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

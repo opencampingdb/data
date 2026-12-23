@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
       "street": "Lascelles Street",
       "suburb": "Braidwood"
     },
+    "entrances": [
+      {
+        "lat": -35.446394,
+        "lon": 149.801789,
+        "osm_node": 3680289801,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.446454,
+        "lon": 149.802196,
+        "osm_node": 3680289802,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,5 +68,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

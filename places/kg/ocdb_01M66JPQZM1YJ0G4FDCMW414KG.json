@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,32 @@
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.132675,
+        "lon": 147.36406,
+        "osm_node": 262742840,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.131529,
+        "lon": 147.364312,
+        "osm_node": 370284459,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.128414,
+        "lon": 147.364989,
+        "osm_node": 1944264058,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.128301,
+        "lon": 147.36502,
+        "osm_node": 8916677133,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wagga Wagga City Council",
       "osm_id": 6247060
@@ -50,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

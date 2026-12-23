@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -20,6 +21,26 @@
       "street": "George Street",
       "suburb": "Singleton"
     },
+    "entrances": [
+      {
+        "lat": -32.563029,
+        "lon": 151.175914,
+        "osm_node": 7393539194,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.562758,
+        "lon": 151.175729,
+        "osm_node": 7393539199,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.563165,
+        "lon": 151.175569,
+        "osm_node": 7393539200,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Singleton Council",
       "osm_id": 6191883
@@ -53,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

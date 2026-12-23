@@ -5,8 +5,10 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "operator": "osm",
     "website": "overture"
@@ -19,6 +21,50 @@
       "street": "Kangan Drive",
       "suburb": "Berwick"
     },
+    "entrances": [
+      {
+        "lat": -38.044441,
+        "lon": 145.345689,
+        "osm_node": 778912110,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.045395,
+        "lon": 145.345594,
+        "osm_node": 778912343,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.046644,
+        "lon": 145.346527,
+        "osm_node": 778913128,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.047066,
+        "lon": 145.347319,
+        "osm_node": 778913524,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.046612,
+        "lon": 145.346471,
+        "osm_node": 10722900668,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.047089,
+        "lon": 145.347366,
+        "osm_node": 10722900729,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.04376,
+        "lon": 145.345716,
+        "osm_node": 13955228792,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -28,6 +74,9 @@
       "name": "Tremont",
       "osm_id": 2603797837,
       "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 4160
     },
     "nearest_major_road": {
       "distance_m": 150,
@@ -52,5 +101,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

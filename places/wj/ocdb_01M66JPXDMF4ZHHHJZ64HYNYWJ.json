@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,32 @@
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -27.297254,
+        "lon": 152.975163,
+        "osm_node": 271639631,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.296901,
+        "lon": 152.974739,
+        "osm_node": 9268952030,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.29713,
+        "lon": 152.974912,
+        "osm_node": 9268952037,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.297131,
+        "lon": 152.975424,
+        "osm_node": 9268952042,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Moreton Bay",
       "osm_id": 11677711
@@ -46,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

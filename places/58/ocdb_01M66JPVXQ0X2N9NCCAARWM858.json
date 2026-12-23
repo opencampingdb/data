@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "state": "VIC",
       "street": "Kororoit Creek Road"
     },
+    "entrances": [
+      {
+        "lat": -37.848555,
+        "lon": 144.821442,
+        "osm_node": 1712176776,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.84816,
+        "lon": 144.822913,
+        "osm_node": 6616222541,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,11 +82,11 @@
   "name": "United",
   "osm": {
     "id": 655961555,
-    "timestamp": "2025-01-23T01:22:35Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

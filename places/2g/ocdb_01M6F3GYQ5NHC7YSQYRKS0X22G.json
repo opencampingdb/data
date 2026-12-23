@@ -5,9 +5,11 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
@@ -20,6 +22,29 @@
       "housenumber": "1",
       "street": "Old Princes Highway"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -38.044261,
+        "lon": 145.367164,
+        "osm_node": 13408526631,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -38.044192,
+        "lon": 145.367104,
+        "osm_node": 13408526622,
+        "source": "entrance"
+      },
+      {
+        "entrance": "secondary",
+        "lat": -38.044111,
+        "lon": 145.367235,
+        "osm_node": 13408526633,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/8600589274",
     "lga": {
       "name": "Shire of Cardinia",
@@ -30,6 +55,9 @@
       "name": "Tremont",
       "osm_id": 2603797837,
       "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 4770
     },
     "nearest_feature": {
       "distance_m": 140,
@@ -67,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

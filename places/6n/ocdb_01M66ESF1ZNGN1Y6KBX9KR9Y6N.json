@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "drinking_water": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -11,6 +12,20 @@
   },
   "facts": {
     "drinking_water": true,
+    "entrances": [
+      {
+        "lat": -34.352113,
+        "lon": 150.633795,
+        "osm_node": 700846195,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.352269,
+        "lon": 150.635636,
+        "osm_node": 700846201,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Wingecarribee Shire Council",
       "osm_id": 6304530
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -2,6 +2,7 @@
   "fact_sources": {
     "bbq": "osm",
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,14 @@
   "facts": {
     "bbq": true,
     "bins": true,
+    "entrances": [
+      {
+        "lat": -29.154634,
+        "lon": 152.001371,
+        "osm_node": 91267716,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Tenterfield Shire Council",
       "osm_id": 6163155
@@ -48,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,26 @@
       "housenumber": "842-844",
       "street": "David Street"
     },
+    "entrances": [
+      {
+        "lat": -36.063823,
+        "lon": 146.925029,
+        "osm_node": 330188741,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.063581,
+        "lon": 146.92518,
+        "osm_node": 12545523713,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.063682,
+        "lon": 146.925269,
+        "osm_node": 12545523714,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Albury City Council",
       "osm_id": 3487773
@@ -45,5 +66,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Forestville"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.76034,
+        "lon": 151.214401,
+        "osm_node": 29380479,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.760185,
+        "lon": 151.213909,
+        "osm_node": 29380480,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/980419578812013",
     "fuels": [
       "diesel",
@@ -76,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-11T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

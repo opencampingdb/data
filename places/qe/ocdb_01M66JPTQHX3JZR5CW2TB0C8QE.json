@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.381551,
+        "lon": 148.009876,
+        "osm_node": 325279129,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.381368,
+        "lon": 148.010655,
+        "osm_node": 14296134427,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Forbes Shire Council",
       "osm_id": 6413174
@@ -36,11 +51,11 @@
   "name": "BP Forbes",
   "osm": {
     "id": 448258381,
-    "timestamp": "2026-10-18T05:46:57Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

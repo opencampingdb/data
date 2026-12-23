@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -20,6 +21,26 @@
       "street": "Springvale Drive"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -35.244326,
+        "lon": 149.043764,
+        "osm_node": 5026224381,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.244452,
+        "lon": 149.044091,
+        "osm_node": 6947614928,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.243951,
+        "lon": 149.044366,
+        "osm_node": 6947614929,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +87,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

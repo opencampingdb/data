@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "housenumber": "152-158",
       "street": "Princes Highway"
     },
+    "entrances": [
+      {
+        "lat": -34.496139,
+        "lon": 150.79271,
+        "osm_node": 1841740663,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.496386,
+        "lon": 150.792537,
+        "osm_node": 7797481559,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -52,11 +67,11 @@
   "name": "Shell",
   "osm": {
     "id": 776883778,
-    "timestamp": "2026-10-14T10:57:48Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

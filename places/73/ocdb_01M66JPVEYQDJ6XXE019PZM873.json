@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.001692,
+        "lon": 115.801542,
+        "osm_node": 33178886,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.000338,
+        "lon": 115.805065,
+        "osm_node": 8463404024,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Nedlands",
       "osm_id": 11343563
@@ -54,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

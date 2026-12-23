@@ -2,6 +2,7 @@
   "fact_sources": {
     "brand": "osm",
     "cabins": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
   "facts": {
     "brand": "big4",
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -36.724636,
+        "lon": 149.978905,
+        "osm_node": 4869424546,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.72399,
+        "lon": 149.977257,
+        "osm_node": 4869424567,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Bega Valley Shire Council",
@@ -57,11 +72,11 @@
   "name": "BIG4 Holiday Parks",
   "osm": {
     "id": 131912815,
-    "timestamp": "2025-04-23T07:09:08Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

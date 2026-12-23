@@ -8,6 +8,7 @@
     "camper_trailers": "contributed",
     "caravans": "contributed",
     "dump_station": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -25,6 +26,14 @@
     "camper_trailers": true,
     "caravans": true,
     "dump_station": false,
+    "entrances": [
+      {
+        "lat": -37.379474,
+        "lon": 145.760899,
+        "osm_node": 98301325,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of Murrindindi",
@@ -70,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

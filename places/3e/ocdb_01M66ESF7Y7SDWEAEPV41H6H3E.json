@@ -2,6 +2,7 @@
   "fact_sources": {
     "bins": "osm",
     "drinking_water": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,20 @@
   "facts": {
     "bins": false,
     "drinking_water": false,
+    "entrances": [
+      {
+        "lat": -34.807331,
+        "lon": 149.535662,
+        "osm_node": 3232295868,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.807453,
+        "lon": 149.537717,
+        "osm_node": 3232295889,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Goulburn Mulwaree Council",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

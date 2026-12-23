@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -16,6 +17,32 @@
       "housenumber": "155",
       "street": "Epsom Road"
     },
+    "entrances": [
+      {
+        "lat": -37.78192,
+        "lon": 144.916415,
+        "osm_node": 1106905847,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.782096,
+        "lon": 144.916273,
+        "osm_node": 1106905849,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.781947,
+        "lon": 144.91667,
+        "osm_node": 1106905856,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.782245,
+        "lon": 144.916414,
+        "osm_node": 1106905861,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Moonee Valley",
       "osm_id": 3329056
@@ -46,11 +73,11 @@
   "name": "BP",
   "osm": {
     "id": 298138825,
-    "timestamp": "2026-06-16T23:24:45Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

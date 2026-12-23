@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,26 @@
       "street": "North Terrace"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -36.308178,
+        "lon": 140.772593,
+        "osm_node": 13611015764,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.308149,
+        "lon": 140.772304,
+        "osm_node": 13611015766,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.30839,
+        "lon": 140.772063,
+        "osm_node": 13611015768,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,11 +76,11 @@
   "name": "Shell Bordertown Roadhouse",
   "osm": {
     "id": 445891829,
-    "timestamp": "2026-03-02T06:30:40Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

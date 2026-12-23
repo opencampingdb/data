@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -26,6 +27,22 @@
       "street": "Flinders Street",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.819012,
+        "lon": 144.960315,
+        "osm_node": 136525667,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.819266,
+        "lon": 144.960474,
+        "osm_node": 6167247301,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/297093110429",
     "fee": true,
     "lga": {
@@ -76,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

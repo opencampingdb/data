@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.781069,
+        "lon": 144.773292,
+        "osm_node": 7279412659,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.781631,
+        "lon": 144.773246,
+        "osm_node": 7279412662,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Brimbank",
       "osm_id": 3327554
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

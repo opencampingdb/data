@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,20 @@
       "housenumber": "19",
       "street": "Pryce Road"
     },
+    "entrances": [
+      {
+        "lat": -37.954443,
+        "lon": 147.672286,
+        "osm_node": 5829278019,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.953136,
+        "lon": 147.671988,
+        "osm_node": 5831892690,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "Shire of East Gippsland",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

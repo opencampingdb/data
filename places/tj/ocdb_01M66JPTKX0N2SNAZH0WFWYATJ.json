@@ -1,22 +1,47 @@
 {
-  "fact_dates": {
-    "website": "2026-11-15T00:00:00Z"
-  },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
+    "opening_hours": "osm",
     "phone": "osm",
-    "website": "overture"
+    "website": "osm"
   },
   "facts": {
     "address": {
       "housenumber": "38",
       "street": "Frankston-Flinders Road"
     },
+    "entrances": [
+      {
+        "lat": -38.154985,
+        "lon": 145.133766,
+        "osm_node": 330379258,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.155168,
+        "lon": 145.133918,
+        "osm_node": 3266057838,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.155315,
+        "lon": 145.133471,
+        "osm_node": 3266057840,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.155373,
+        "lon": 145.133682,
+        "osm_node": 3266057854,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Frankston",
       "osm_id": 3333252
@@ -38,8 +63,9 @@
       "distance_m": 40,
       "name": "Frankston-Flinders Road"
     },
+    "opening_hours": "24/7",
     "phone": "+61 3 9769 6533",
-    "website": "https://find.shell.com/au/fuel/10126870-shell-otr-frankston-flinders-road/en_AU"
+    "website": "https://www.otr.com.au/location/otr-frankston-flinders-road/"
   },
   "group": "services",
   "id": "ocdb_01M66JPTKX0N2SNAZH0WFWYATJ",
@@ -51,11 +77,11 @@
   "name": "Shell",
   "osm": {
     "id": 435405539,
-    "timestamp": "2024-12-14T06:23:06Z",
+    "timestamp": "2026-12-18T20:06:59Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-19T02:18:45Z"
 }

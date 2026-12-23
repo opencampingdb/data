@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "booking_required": "osm",
+    "entrances": "osm",
     "facebook": "osm",
     "instagram": "osm",
     "lga": "osm",
@@ -16,6 +17,22 @@
       "street": "Fitzroy Street"
     },
     "booking_required": true,
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -31.089497,
+        "lon": 150.933812,
+        "osm_node": 14180573113,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -31.089525,
+        "lon": 150.933838,
+        "osm_node": 14180573131,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/driscollonfitzroy",
     "instagram": "https://www.instagram.com/driscollonfitzroy",
     "lga": {
@@ -51,11 +68,11 @@
   "name": "The Driscoll",
   "osm": {
     "id": 975329168,
-    "timestamp": "2026-09-19T03:13:38Z",
+    "timestamp": "2026-12-14T06:01:49Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T23:40:27Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

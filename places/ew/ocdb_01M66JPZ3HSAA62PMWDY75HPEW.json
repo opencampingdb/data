@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "operator": "osm",
@@ -11,6 +12,20 @@
       "housenumber": "33",
       "street": "Woodiwiss Avenue"
     },
+    "entrances": [
+      {
+        "lat": -31.50773,
+        "lon": 145.826114,
+        "osm_node": 12060461425,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.507378,
+        "lon": 145.826164,
+        "osm_node": 12060461428,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cobar Shire Council",
       "osm_id": 6083910
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,9 +1,24 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -21.463934,
+        "lon": 118.724902,
+        "osm_node": 303687783,
+        "source": "road_join"
+      },
+      {
+        "lat": -21.462422,
+        "lon": 118.725097,
+        "osm_node": 1840485218,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Town of Port Hedland",
       "osm_id": 11690043
@@ -29,5 +44,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

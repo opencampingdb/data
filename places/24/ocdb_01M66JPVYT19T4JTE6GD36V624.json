@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,14 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.65221,
+        "lon": 152.920421,
+        "osm_node": 6224904390,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Ipswich City",
       "osm_id": 11675604
@@ -36,11 +45,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 665051349,
-    "timestamp": "2022-06-06T09:29:37Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

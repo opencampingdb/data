@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,22 @@
       "street": "Summer Street",
       "suburb": "Orange"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.282512,
+        "lon": 149.097428,
+        "osm_node": 13432432125,
+        "source": "entrance"
+      },
+      {
+        "entrance": "main",
+        "lat": -33.282706,
+        "lon": 149.097606,
+        "osm_node": 13432432126,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Orange City Council",
       "osm_id": 6427044
@@ -52,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -25.532115,
+        "lon": 152.68829,
+        "osm_node": 11554130507,
+        "source": "road_join"
+      },
+      {
+        "lat": -25.532556,
+        "lon": 152.688548,
+        "osm_node": 11554130511,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Fraser Coast Regional",
       "osm_id": 11676269
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

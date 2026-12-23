@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -18,6 +19,20 @@
       "street": "Flushcombe Road",
       "suburb": "Prospect"
     },
+    "entrances": [
+      {
+        "lat": -33.796558,
+        "lon": 150.904407,
+        "osm_node": 5129552107,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.796126,
+        "lon": 150.904486,
+        "osm_node": 5129552111,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Blacktown City Council",
       "osm_id": 6217858
@@ -47,11 +62,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 527671626,
-    "timestamp": "2026-10-07T04:47:46Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

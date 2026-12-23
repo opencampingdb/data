@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -37.819116,
+        "lon": 147.650946,
+        "osm_node": 3929699861,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.818825,
+        "lon": 147.649913,
+        "osm_node": 3929699863,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.818851,
+        "lon": 147.650538,
+        "osm_node": 3929699868,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of East Gippsland",
       "osm_id": 3359756
@@ -44,11 +65,11 @@
   "name": "United",
   "osm": {
     "id": 389810439,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "street": "Kosciuszko Road",
       "suburb": "Jindabyne"
     },
+    "entrances": [
+      {
+        "lat": -36.415206,
+        "lon": 148.617454,
+        "osm_node": 1484606481,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.415116,
+        "lon": 148.618004,
+        "osm_node": 1484606484,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1730375387084984",
     "lga": {
       "name": "Snowy Monaro Regional Council",
@@ -66,11 +81,11 @@
   "name": "BP",
   "osm": {
     "id": 450306388,
-    "timestamp": "2026-09-12T02:54:44Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

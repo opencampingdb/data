@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,14 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -26.652281,
+        "lon": 153.088161,
+        "osm_node": 11778194482,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sunshine Coast Regional",
       "osm_id": 11675192
@@ -36,14 +45,14 @@
     "lat": -26.652405,
     "lon": 153.088387
   },
-  "name": "Reddy Express Maroochydore",
+  "name": "Shell",
   "osm": {
     "id": 675628551,
-    "timestamp": "2025-02-13T06:38:14Z",
+    "timestamp": "2026-12-17T05:02:34Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

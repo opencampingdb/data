@@ -3,6 +3,7 @@
     "address": "osm",
     "caravans": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,14 @@
     },
     "caravans": false,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -26.185808,
+        "lon": 152.6524,
+        "osm_node": 11919212885,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Gympie Regional",
       "osm_id": 11675079
@@ -54,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

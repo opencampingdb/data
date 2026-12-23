@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
       "housenumber": "47",
       "street": "Morgans Street"
     },
+    "entrances": [
+      {
+        "lat": -33.581799,
+        "lon": 120.045092,
+        "osm_node": 13922074659,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -51,11 +60,11 @@
   "name": "BP Ravensthorpe",
   "osm": {
     "id": 1527745440,
-    "timestamp": "2026-11-13T03:31:40Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

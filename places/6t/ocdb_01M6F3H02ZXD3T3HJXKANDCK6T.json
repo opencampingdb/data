@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,15 @@
       "housenumber": "4",
       "street": "Charles Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -25.279726,
+        "lon": 152.838167,
+        "osm_node": 13879989904,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Fraser Coast Regional",
       "osm_id": 11676269
@@ -64,5 +74,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

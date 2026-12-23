@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "cabins": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
   },
   "facts": {
     "cabins": true,
+    "entrances": [
+      {
+        "lat": -32.589231,
+        "lon": 149.583974,
+        "osm_node": 5647262705,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/115543034916286",
     "lga": {
       "name": "Mid-Western Regional Council",
@@ -55,5 +64,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -105,6 +105,25 @@ def test_farm_stay_from_osm_needs_no_booking_facts(repo):
     assert not any("farm_stay" in e for e in errors_for(repo, record))
 
 
+def test_farm_stay_from_overture_needs_no_booking_facts(repo):
+    # Its kind comes from its name (pipeline.kinds.is_farm_stay), not from an
+    # owner, so it keeps whatever Overture says about entry and booking.
+    record = farm_stay(facts={"website": "https://example.org"}, owner_verified=None)
+    del record["owner_verified"], record["description"]
+    record["fact_sources"] = {"website": "overture", "name": "overture", "location": "overture"}
+    record["fact_dates"] = {key: T1 for key in record["fact_sources"]}
+    assert not any("farm_stay" in e for e in errors_for(repo, record))
+
+
+def test_an_owner_claiming_a_farm_stay_from_overture_needs_no_booking_facts(repo):
+    # The owner claimed it; they didn't list it, so its booking facts stay as they were.
+    record = farm_stay(facts={"website": "https://example.org"})
+    del record["description"]
+    record["fact_sources"] = {"website": "overture", "name": "overture", "location": "overture"}
+    record["fact_dates"] = {key: T1 for key in record["fact_sources"]}
+    assert not any("farm_stay" in e for e in errors_for(repo, record))
+
+
 def test_booking_url_must_be_https(repo):
     record = farm_stay()
     record["facts"]["booking_url"] = "http://example.org/book"

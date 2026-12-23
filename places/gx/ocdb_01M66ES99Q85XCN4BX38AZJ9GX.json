@@ -36,6 +36,7 @@
     "drinking_water": "osm",
     "drive_through": "feedback",
     "dump_station": "feedback",
+    "entrances": "osm",
     "entry": "feedback",
     "facebook": "overture",
     "fee": "osm",
@@ -74,6 +75,32 @@
     "drinking_water": true,
     "drive_through": true,
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -37.141108,
+        "lon": 142.518879,
+        "osm_node": 417307462,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.141543,
+        "lon": 142.518932,
+        "osm_node": 2269351644,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.138739,
+        "lon": 142.517504,
+        "osm_node": 4022537836,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.138549,
+        "lon": 142.517533,
+        "osm_node": 8805688049,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "facebook": "https://www.facebook.com/203961329644404",
     "fee": true,
@@ -131,5 +158,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

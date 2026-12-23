@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -24,6 +25,20 @@
       "suburb": "Ballarat"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.585202,
+        "lon": 143.867533,
+        "osm_node": 13112178675,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.584678,
+        "lon": 143.867724,
+        "osm_node": 13112178688,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/107881257466131",
     "lga": {
       "name": "City of Ballarat",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,16 @@
 {
   "fact_sources": {
+    "cabins": "osm",
+    "caravans": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "tents": "osm"
   },
   "facts": {
+    "cabins": false,
+    "caravans": false,
     "lga": {
       "name": "Mid-Coast Council",
       "osm_id": 6249291
@@ -22,7 +27,8 @@
     "nearest_major_road": {
       "distance_m": 50,
       "name": "Pacific Highway"
-    }
+    },
+    "tents": false
   },
   "group": "overnight",
   "id": "ocdb_01M66ESA21N0AM0PPNEY0FTBK2",
@@ -34,11 +40,11 @@
   "name": "Mountain Park Picnic Area",
   "osm": {
     "id": 1811187432,
-    "timestamp": "2012-07-03T12:06:15Z",
+    "timestamp": "2026-12-21T23:00:22Z",
     "type": "node",
-    "version": 1
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

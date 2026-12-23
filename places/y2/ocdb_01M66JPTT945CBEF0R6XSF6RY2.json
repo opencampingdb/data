@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
     "operator": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.775564,
+        "lon": 151.051422,
+        "osm_node": 4613484126,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.775989,
+        "lon": 151.051459,
+        "osm_node": 4613484135,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "City of Parramatta Council",
@@ -38,11 +53,11 @@
   "name": "Ampol",
   "osm": {
     "id": 459023433,
-    "timestamp": "2025-09-01T05:01:24Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-23T02:07:14Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

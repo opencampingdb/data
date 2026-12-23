@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,32 @@
       "street": "Crawford St",
       "suburb": "Queanbeyan"
     },
+    "entrances": [
+      {
+        "lat": -35.351361,
+        "lon": 149.2335,
+        "osm_node": 14270287205,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.351855,
+        "lon": 149.233283,
+        "osm_node": 14270287210,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.351455,
+        "lon": 149.233314,
+        "osm_node": 14270287212,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.351728,
+        "lon": 149.233191,
+        "osm_node": 14270287213,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Queanbeyan-Palerang Regional Council",
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

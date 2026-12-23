@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
@@ -7,6 +8,20 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.081927,
+        "lon": 151.774096,
+        "osm_node": 3937607364,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.082311,
+        "lon": 151.774069,
+        "osm_node": 3937607381,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Armidale Regional Council",
       "osm_id": 6165969
@@ -47,5 +62,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

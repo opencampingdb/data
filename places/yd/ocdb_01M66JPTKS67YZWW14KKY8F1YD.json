@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "suburb": "St Ives"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.731097,
+        "lon": 151.156985,
+        "osm_node": 2294596335,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.730809,
+        "lon": 151.15742,
+        "osm_node": 2294596338,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/101112582037791",
     "lga": {
       "name": "Ku-ring-gai Council",
@@ -53,11 +68,11 @@
   "name": "Ampol Foodary",
   "osm": {
     "id": 434708310,
-    "timestamp": "2026-03-29T02:07:12Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

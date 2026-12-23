@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,15 @@
       "street": "Endeavour Road",
       "suburb": "Hillarys"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -31.79665,
+        "lon": 115.745407,
+        "osm_node": 6119343793,
+        "source": "entrance"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -61,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

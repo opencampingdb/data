@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -24,6 +25,22 @@
       "housenumber": "2",
       "street": "Murray Street"
     },
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.869866,
+        "lon": 151.198674,
+        "osm_node": 14019243997,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.869655,
+        "lon": 151.199007,
+        "osm_node": 1839943312,
+        "source": "entrance"
+      }
+    ],
     "facebook": "https://www.facebook.com/17795893563",
     "fee": false,
     "lga": {
@@ -76,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

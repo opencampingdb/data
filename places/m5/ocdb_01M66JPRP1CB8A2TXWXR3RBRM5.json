@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.888396,
+        "lon": 151.116158,
+        "osm_node": 11728378377,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.88828,
+        "lon": 151.115909,
+        "osm_node": 11728378380,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Inner West Council",
       "osm_id": 1251053
@@ -40,11 +55,11 @@
   "name": "Ampol",
   "osm": {
     "id": 168522122,
-    "timestamp": "2026-04-29T11:07:39Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,32 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.646405,
+        "lon": 115.34551,
+        "osm_node": 7005570808,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.647445,
+        "lon": 115.345728,
+        "osm_node": 12709129620,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.6467,
+        "lon": 115.345998,
+        "osm_node": 12709129624,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.646863,
+        "lon": 115.346045,
+        "osm_node": 12709129626,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Busselton",
       "osm_id": 11688682
@@ -45,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

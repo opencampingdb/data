@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -7,6 +8,26 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.782111,
+        "lon": 150.823771,
+        "osm_node": 3313491036,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.781972,
+        "lon": 150.825455,
+        "osm_node": 9555446582,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.781979,
+        "lon": 150.823803,
+        "osm_node": 9555446583,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "e10"
     ],
@@ -36,11 +57,11 @@
   "name": "BP Minchinbury",
   "osm": {
     "id": 865566928,
-    "timestamp": "2024-04-07T21:39:32Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

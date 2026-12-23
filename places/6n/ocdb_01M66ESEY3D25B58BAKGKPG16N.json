@@ -7,6 +7,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "fee": "osm",
     "lga": "osm",
@@ -25,6 +26,26 @@
       "street": "Murray Valley Hwy",
       "suburb": "Mystic Park"
     },
+    "entrances": [
+      {
+        "lat": -35.551979,
+        "lon": 143.771047,
+        "osm_node": 2343249783,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.551743,
+        "lon": 143.770611,
+        "osm_node": 13282897836,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.551749,
+        "lon": 143.769392,
+        "osm_node": 13282897837,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/194345694382978",
     "fee": true,
     "lga": {
@@ -70,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -7,6 +8,20 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.780144,
+        "lon": 150.920485,
+        "osm_node": 3254680929,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.78001,
+        "lon": 150.920843,
+        "osm_node": 3937097276,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Blacktown City Council",
       "osm_id": 6217858
@@ -38,11 +53,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 509108388,
-    "timestamp": "2024-02-19T03:56:37Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

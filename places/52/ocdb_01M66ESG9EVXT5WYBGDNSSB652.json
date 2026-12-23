@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fee": "community_report",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Cardinia Street",
       "unit": "Gate 5"
     },
+    "entrances": [
+      {
+        "lat": -38.04047,
+        "lon": 145.365436,
+        "osm_node": 3090062209,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.039845,
+        "lon": 145.365673,
+        "osm_node": 13388539221,
+        "source": "road_join"
+      }
+    ],
     "fee": true,
     "lga": {
       "name": "City of Casey",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

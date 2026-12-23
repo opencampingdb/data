@@ -3,6 +3,7 @@
     "address": "osm",
     "air": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -14,6 +15,26 @@
     },
     "air": true,
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.816861,
+        "lon": 145.114178,
+        "osm_node": 9408724895,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.816918,
+        "lon": 145.114577,
+        "osm_node": 9408724896,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.81733,
+        "lon": 145.114891,
+        "osm_node": 10687361915,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Whitehorse",
       "osm_id": 2406273
@@ -39,11 +60,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 770919785,
-    "timestamp": "2026-08-28T05:06:29Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

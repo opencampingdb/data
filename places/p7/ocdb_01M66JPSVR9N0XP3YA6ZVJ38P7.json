@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -18,6 +19,20 @@
       "street": "Maitland Road",
       "suburb": "Islington"
     },
+    "entrances": [
+      {
+        "lat": -32.910358,
+        "lon": 151.745938,
+        "osm_node": 11778043265,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.910146,
+        "lon": 151.745966,
+        "osm_node": 11778043271,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Newcastle",
       "osm_id": 6189831
@@ -62,11 +77,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 328091166,
-    "timestamp": "2024-04-09T23:08:11Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

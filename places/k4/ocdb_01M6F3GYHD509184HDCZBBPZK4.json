@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -17,6 +18,22 @@
       "street": "Burwood Highway",
       "suburb": "Ferntree Gully"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -37.889435,
+        "lon": 145.297095,
+        "osm_node": 1136882989,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -37.889051,
+        "lon": 145.297124,
+        "osm_node": 1136883031,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Knox",
       "osm_id": 3333971
@@ -56,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,11 +1,32 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.09342,
+        "lon": 145.255412,
+        "osm_node": 3062669654,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.093193,
+        "lon": 145.255489,
+        "osm_node": 3062669655,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.092768,
+        "lon": 145.255627,
+        "osm_node": 3283761516,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -32,11 +53,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 405045589,
-    "timestamp": "2021-12-02T23:52:36Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

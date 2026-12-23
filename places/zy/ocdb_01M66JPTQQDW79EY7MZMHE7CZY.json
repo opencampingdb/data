@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Riversdale Road",
       "suburb": "Camberwell"
     },
+    "entrances": [
+      {
+        "lat": -37.831632,
+        "lon": 145.059077,
+        "osm_node": 3374157958,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.83159,
+        "lon": 145.058704,
+        "osm_node": 3374157976,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -56,11 +71,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 448570959,
-    "timestamp": "2026-11-04T01:55:08Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 9
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

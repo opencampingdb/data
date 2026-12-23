@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "suburb": "Sunshine North"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.772785,
+        "lon": 144.828943,
+        "osm_node": 4812962736,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.773477,
+        "lon": 144.8294,
+        "osm_node": 4812962742,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -52,11 +67,11 @@
   "name": "United Sunshine North",
   "osm": {
     "id": 489007421,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

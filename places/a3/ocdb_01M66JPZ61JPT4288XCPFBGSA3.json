@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,26 @@
       "street": "Edgar Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.922615,
+        "lon": 151.01286,
+        "osm_node": 12183349396,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.922185,
+        "lon": 151.012713,
+        "osm_node": 12183349398,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.922397,
+        "lon": 151.012906,
+        "osm_node": 12183349400,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -67,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

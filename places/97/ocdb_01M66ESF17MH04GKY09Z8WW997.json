@@ -1,10 +1,19 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_waterway": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.469201,
+        "lon": 139.001511,
+        "osm_node": 1143303954,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Barossa Council",
       "osm_id": 9105938
@@ -37,5 +46,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

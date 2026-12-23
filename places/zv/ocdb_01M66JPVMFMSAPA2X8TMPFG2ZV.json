@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Holmes St",
       "suburb": "Melbourne"
     },
+    "entrances": [
+      {
+        "lat": -37.758572,
+        "lon": 144.974547,
+        "osm_node": 9101318080,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.758827,
+        "lon": 144.974828,
+        "osm_node": 9101318084,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.758766,
+        "lon": 144.974835,
+        "osm_node": 10872919246,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/196591460709003",
     "lga": {
       "name": "City of Merri-bek",
@@ -48,11 +69,11 @@
   "name": "Metro Petroleum",
   "osm": {
     "id": 586735193,
-    "timestamp": "2025-08-31T01:05:32Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

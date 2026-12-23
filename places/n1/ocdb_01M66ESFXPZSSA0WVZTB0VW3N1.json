@@ -1,10 +1,31 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -30.942843,
+        "lon": 121.555749,
+        "osm_node": 10086574084,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.943728,
+        "lon": 121.556205,
+        "osm_node": 10086574087,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.942638,
+        "lon": 121.555643,
+        "osm_node": 10241307140,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Kalgoorlie-Boulder",
       "osm_id": 11690214
@@ -36,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

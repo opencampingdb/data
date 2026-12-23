@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,15 @@
       "street": "Shekleton Road",
       "suburb": "Wynyard"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -40.976978,
+        "lon": 145.697433,
+        "osm_node": 13397193643,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Waratah-Wynyard",
       "osm_id": 10593034
@@ -55,5 +65,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

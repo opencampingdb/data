@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,32 @@
       "street": "Old Cleveland Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.497112,
+        "lon": 153.054938,
+        "osm_node": 4622811363,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.496776,
+        "lon": 153.055024,
+        "osm_node": 4622811365,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.496694,
+        "lon": 153.055875,
+        "osm_node": 4622811367,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.496606,
+        "lon": 153.055451,
+        "osm_node": 4622811369,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -68,5 +95,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

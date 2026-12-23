@@ -1,12 +1,33 @@
 {
   "fact_sources": {
     "bbq": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -15.573176,
+        "lon": 133.215385,
+        "osm_node": 2584023729,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.573292,
+        "lon": 133.215029,
+        "osm_node": 2584023731,
+        "source": "road_join"
+      },
+      {
+        "lat": -15.574483,
+        "lon": 133.215114,
+        "osm_node": 2584023761,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Roper Gulf Region",
       "osm_id": 11716437
@@ -39,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -7,6 +8,56 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -38.105377,
+        "lon": 144.359071,
+        "osm_node": 10120263896,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.105068,
+        "lon": 144.359337,
+        "osm_node": 10120263900,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.107042,
+        "lon": 144.357848,
+        "osm_node": 10296151771,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.106864,
+        "lon": 144.357961,
+        "osm_node": 10296151772,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.106814,
+        "lon": 144.357996,
+        "osm_node": 10296151773,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.10644,
+        "lon": 144.358281,
+        "osm_node": 10296151774,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.10811,
+        "lon": 144.365057,
+        "osm_node": 11399274650,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.108067,
+        "lon": 144.365055,
+        "osm_node": 11399274664,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 4740,
       "name": "Geelong",
@@ -47,5 +98,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

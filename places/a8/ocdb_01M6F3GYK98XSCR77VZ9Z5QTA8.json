@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,14 @@
     "website": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.84113,
+        "lon": 151.170489,
+        "osm_node": 13094929408,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Municipality of Hunters Hill",
       "osm_id": 6273237
@@ -51,5 +60,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

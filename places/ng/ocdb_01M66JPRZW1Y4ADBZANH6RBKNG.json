@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,26 @@
       "street": "Naas Street",
       "suburb": "Tenterfield"
     },
+    "entrances": [
+      {
+        "lat": -29.044982,
+        "lon": 152.012786,
+        "osm_node": 2131773318,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.044647,
+        "lon": 152.013993,
+        "osm_node": 6520335098,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.044584,
+        "lon": 152.013597,
+        "osm_node": 6520335105,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/142531535794188",
     "lga": {
       "name": "Tenterfield Shire Council",
@@ -50,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

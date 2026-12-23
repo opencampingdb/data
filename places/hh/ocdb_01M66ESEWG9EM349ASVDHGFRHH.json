@@ -5,6 +5,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.746736,
+        "lon": 152.169525,
+        "osm_node": 25954634,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/170493149636588",
     "lga": {
       "name": "Port Stephens Council",
@@ -64,5 +73,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

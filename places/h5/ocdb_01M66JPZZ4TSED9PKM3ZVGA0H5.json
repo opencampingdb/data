@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -23,6 +24,26 @@
       "street": "Ingham Road",
       "suburb": "WEST END"
     },
+    "entrances": [
+      {
+        "lat": -19.267915,
+        "lon": 146.805703,
+        "osm_node": 13713291645,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.268792,
+        "lon": 146.805615,
+        "osm_node": 13713291648,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.268141,
+        "lon": 146.805334,
+        "osm_node": 13713291651,
+        "source": "road_join"
+      }
+    ],
     "fuel": true,
     "lga": {
       "name": "Townsville City",
@@ -63,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

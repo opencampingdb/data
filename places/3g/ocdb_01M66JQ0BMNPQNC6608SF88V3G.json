@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -8,6 +9,20 @@
     "opening_hours": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.039514,
+        "lon": 151.120562,
+        "osm_node": 11240683588,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.039636,
+        "lon": 151.120124,
+        "osm_node": 11240683590,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Sutherland Shire Council",
       "osm_id": 6206752
@@ -40,11 +55,11 @@
   "name": "7-Eleven",
   "osm": {
     "id": 1570011384,
-    "timestamp": "2026-10-21T17:02:06Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

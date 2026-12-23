@@ -6,6 +6,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -23,6 +24,20 @@
       "street": "Point Nepean Road",
       "suburb": "Tootgarook"
     },
+    "entrances": [
+      {
+        "lat": -38.36709,
+        "lon": 144.862345,
+        "osm_node": 4438417345,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.36721,
+        "lon": 144.861828,
+        "osm_node": 4438417352,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -69,5 +84,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

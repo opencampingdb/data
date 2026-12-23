@@ -18,7 +18,7 @@ exits 1. Checks:
   appear only in released records (pipeline.release), never in places/,
   and so does label (pipeline.labels)
 - the nearby facts nearest_beach, nearest_boat_ramp, nearest_major_road,
-  locality, lga, protected_area, nearest_waterway and nearest_feature have
+  entrances, locality, lga, protected_area, nearest_waterway and nearest_feature have
   the source osm: no fact report sets them
 - fact_dates has a date for exactly the fact_sources entries whose source is
   not osm, none of them later than updated
@@ -53,10 +53,13 @@ exits 1. Checks:
   osm_id, each locality once
 - moderation/distinct_places.json matches its schema, each pair once with a
   before b, sorted, naming places that exist
+- moderation/confirmed_kinds.json matches its schema, sorted by id, each place
+  once, naming places to stay that exist with kinds of places to stay, dated
+  no later than today, and every entry written to its record
 - pets_months only goes with pets seasonal
-- values with the source owner need owner_verified true. A farm_stay has
-  osm null, entry private, booking_required true, and a booking_url or a
-  phone. A description is checked like review text. reopens is a real date
+- values with the source owner need owner_verified true. A farm_stay its
+  owner lists (osm null, kind or name from the owner) has entry private,
+  booking_required true, and a booking_url or a phone. A description is checked like review text. reopens is a real date
   and only goes with status temporarily_closed
 - review text has no email addresses, phone numbers, links, social media
   handles or obvious personal names ("my name is", sign-offs like "Cheers, Sam")
@@ -93,6 +96,7 @@ from .common import (
     rating_mean,
     utc_now,
 )
+from .confirmed_kinds import confirmed_path, unapplied
 from .localities import LOCALITIES_FILE
 
 SCHEMA_DIR = Path(__file__).resolve().parent.parent / "schema"
@@ -103,6 +107,7 @@ MODERATION_FILES = (
     "heavy-vehicle-candidates.csv",  # pipeline.vehicle_access
     "automatic-merges.csv",  # pipeline.merge --auto
     "commons-do-not-match.json",  # read by pipeline.commons
+    "confirmed_kinds.json",  # pipeline.confirmed_kinds
 )
 
 # ISO dates (2026-10-30 or 2026-10, with an optional time after a T). They are
@@ -296,9 +301,12 @@ def owner_errors(record: dict, where: str) -> list[str]:
     if owned and record.get("owner_verified") is not True:
         errors.append(f"{where}: {owned} have the source owner, so owner_verified must be true")
 
-    # A farm stay its owner lists (osm null) is private land booked before
-    # arriving. One from OSM keeps whatever OSM says about entry and booking.
-    if record["kind"] == "farm_stay" and record["osm"] is None:
+    # A farm stay its owner lists (osm null, its kind or name from the owner)
+    # is private land booked before arriving. One from OSM, Overture or a
+    # contributor keeps whatever its source says about entry and booking, also
+    # after its owner claims it.
+    owner_listed = "owner" in (record["fact_sources"].get("kind"), record["fact_sources"].get("name"))
+    if record["kind"] == "farm_stay" and record["osm"] is None and owner_listed:
         if facts.get("entry") != "private":
             errors.append(f"{where}: a farm_stay must have the fact entry private")
         if facts.get("booking_required") is not True:
@@ -452,6 +460,42 @@ def check_distinct(root: Path, places: dict[str, dict]) -> list[str]:
         for place_id in (a, b):
             if place_id not in places:
                 errors.append(f"{where}: {place_id} is not a place")
+    return errors
+
+
+def check_confirmed_kinds(root: Path, places: dict[str, dict], now: str | None = None) -> list[str]:
+    """Problems with moderation/confirmed_kinds.json. A missing file is fine."""
+    path = confirmed_path(root)
+    where = "moderation/confirmed_kinds.json"
+    if not path.exists():
+        return []
+    try:
+        text = path.read_bytes().decode("utf-8")
+        confirmed = json.loads(text)
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        return [f"{where}: not valid UTF-8 JSON: {exc}"]
+    schema = schema_errors(load_validator("confirmed_kinds.schema.json"), confirmed, where)
+    if schema:
+        return schema
+    errors = []
+    if text != dump_record(confirmed):
+        errors.append(f"{where}: not in canonical form (sorted keys, 2-space indent, one trailing newline)")
+    ids = [entry["id"] for entry in confirmed["places"]]
+    if ids != sorted(ids):
+        errors.append(f"{where}: places must be sorted by id")
+    if len(ids) != len(set(ids)):
+        errors.append(f"{where}: a place is listed twice")
+    for entry in confirmed["places"]:
+        if entry["id"] not in places:
+            errors.append(f"{where}: {entry['id']} is not a place")
+        if KIND_GROUP.get(entry["kind"]) != "overnight":
+            errors.append(f"{where}: {entry['id']}: {entry['kind']} is not a kind of place to stay")
+        # Dates are UTC days, so a written fact date is never later than the record's updated.
+        if now and entry["added"] > now[:10]:
+            errors.append(f"{where}: {entry['id']}: added {entry['added']} is after today (UTC)")
+    if not errors:
+        for place_id in unapplied(root, places):
+            errors.append(f"{where}: {place_id} has not been written to its record: run python -m pipeline.confirmed_kinds to apply it")
     return errors
 
 
@@ -652,6 +696,7 @@ def validate_repo(root: Path, now: str | None = None) -> list[str]:
     errors += check_blocked(root)
     errors += check_removed(root)
     errors += check_distinct(root, places)
+    errors += check_confirmed_kinds(root, places, now or utc_now())
     errors += check_do_not_match(root, places)
     errors += check_reviews(root, places)
     errors += check_no_fees(root)

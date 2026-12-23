@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Abbotsford Road"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -27.439754,
+        "lon": 153.03988,
+        "osm_node": 3791076467,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.43936,
+        "lon": 153.040313,
+        "osm_node": 3791076471,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -79,11 +94,11 @@
   "name": "EG Ampol Bowen Hills",
   "osm": {
     "id": 375761042,
-    "timestamp": "2026-10-21T02:24:39Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

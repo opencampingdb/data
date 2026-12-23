@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "housenumber": "778",
       "street": "Port Road"
     },
+    "entrances": [
+      {
+        "lat": -34.884591,
+        "lon": 138.540483,
+        "osm_node": 13052177732,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.88443,
+        "lon": 138.540241,
+        "osm_node": 13052177739,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -66,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

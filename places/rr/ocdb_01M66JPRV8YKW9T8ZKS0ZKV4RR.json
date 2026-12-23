@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,38 @@
       "street": "Glen Osmond Road",
       "suburb": "Glen Osmond"
     },
+    "entrances": [
+      {
+        "lat": -34.962788,
+        "lon": 138.644178,
+        "osm_node": 1778032047,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.962514,
+        "lon": 138.64416,
+        "osm_node": 2002182816,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.962418,
+        "lon": 138.643889,
+        "osm_node": 4867839742,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.962745,
+        "lon": 138.643531,
+        "osm_node": 11538559778,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.962938,
+        "lon": 138.643713,
+        "osm_node": 12629724434,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -58,5 +91,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

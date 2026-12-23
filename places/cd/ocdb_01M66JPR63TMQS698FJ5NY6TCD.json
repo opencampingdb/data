@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,26 @@
       "street": "Dohles Rocks Road",
       "suburb": "Murrumba Downs"
     },
+    "entrances": [
+      {
+        "lat": -27.272884,
+        "lon": 153.015425,
+        "osm_node": 534141690,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.273234,
+        "lon": 153.015814,
+        "osm_node": 534141693,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.272994,
+        "lon": 153.014687,
+        "osm_node": 3019918948,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -64,5 +85,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

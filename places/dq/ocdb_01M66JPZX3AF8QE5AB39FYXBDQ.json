@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -13,6 +14,44 @@
       "housenumber": "200",
       "street": "Ogilvie Avenue"
     },
+    "entrances": [
+      {
+        "lat": -36.140118,
+        "lon": 144.752644,
+        "osm_node": 652066329,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.140456,
+        "lon": 144.752832,
+        "osm_node": 13597012748,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.140456,
+        "lon": 144.753196,
+        "osm_node": 13597012751,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.140282,
+        "lon": 144.753387,
+        "osm_node": 13597012752,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.140312,
+        "lon": 144.752694,
+        "osm_node": 13597012755,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.140104,
+        "lon": 144.753364,
+        "osm_node": 13597012756,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "unleaded_91",
       "unleaded_98"
@@ -54,5 +93,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

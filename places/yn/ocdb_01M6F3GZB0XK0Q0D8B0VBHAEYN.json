@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,14 @@
       "housenumber": "94",
       "street": "New Cascade Road"
     },
+    "entrances": [
+      {
+        "lat": -29.02966,
+        "lon": 167.961093,
+        "osm_node": 6385446471,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 1410,
       "name": "Burnt Pine",
@@ -41,5 +50,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

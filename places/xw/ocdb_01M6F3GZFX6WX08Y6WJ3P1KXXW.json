@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -12,6 +13,14 @@
       "housenumber": "747",
       "street": "Glenelg River Road"
     },
+    "entrances": [
+      {
+        "lat": -37.899276,
+        "lon": 140.791429,
+        "osm_node": 165247412,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The District Council of Grant",
       "osm_id": 3395908
@@ -45,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Holmes Street"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.758818,
+        "lon": 144.974757,
+        "osm_node": 9101318086,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.759158,
+        "lon": 144.974446,
+        "osm_node": 9101318088,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

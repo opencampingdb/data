@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
@@ -11,6 +12,14 @@
       "housenumber": "11",
       "street": "Gold Creek Road"
     },
+    "entrances": [
+      {
+        "lat": -35.192202,
+        "lon": 149.086076,
+        "osm_node": 3697666198,
+        "source": "road_join"
+      }
+    ],
     "locality": {
       "distance_m": 2970,
       "name": "Hall",
@@ -45,5 +54,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

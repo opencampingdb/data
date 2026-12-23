@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -8,6 +9,32 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -30.053809,
+        "lon": 145.950172,
+        "osm_node": 4832495774,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.054713,
+        "lon": 145.948813,
+        "osm_node": 4832495776,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.054306,
+        "lon": 145.949723,
+        "osm_node": 9771013005,
+        "source": "road_join"
+      },
+      {
+        "lat": -30.054779,
+        "lon": 145.949295,
+        "osm_node": 9805246340,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Bourke Shire Council",
       "osm_id": 5892186
@@ -42,5 +69,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

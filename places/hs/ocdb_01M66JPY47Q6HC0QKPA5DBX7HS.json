@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
@@ -13,6 +14,32 @@
       "street": "Wangee Road",
       "suburb": "Lakemba"
     },
+    "entrances": [
+      {
+        "lat": -33.911786,
+        "lon": 151.073062,
+        "osm_node": 10289397180,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.911216,
+        "lon": 151.073311,
+        "osm_node": 10289397234,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.911633,
+        "lon": 151.07297,
+        "osm_node": 10289397237,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.911388,
+        "lon": 151.073063,
+        "osm_node": 10289397240,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Canterbury-Bankstown Council",
       "osm_id": 2162244
@@ -44,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

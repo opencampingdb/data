@@ -6,6 +6,7 @@
   "fact_sources": {
     "address": "osm",
     "dump_station": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Morgan Road"
     },
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -12.508113,
+        "lon": 131.018258,
+        "osm_node": 10056803923,
+        "source": "road_join"
+      },
+      {
+        "lat": -12.508509,
+        "lon": 131.018261,
+        "osm_node": 10056803933,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/162485557099967",
     "lga": {
       "name": "Litchfield Municipality",
@@ -57,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

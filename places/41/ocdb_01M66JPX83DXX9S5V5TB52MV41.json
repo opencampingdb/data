@@ -5,6 +5,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "Mitcham Road",
       "suburb": "Mitcham"
     },
+    "entrances": [
+      {
+        "lat": -37.803806,
+        "lon": 145.189106,
+        "osm_node": 9499912982,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.803602,
+        "lon": 145.188853,
+        "osm_node": 12111645873,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1988269597905969",
     "lga": {
       "name": "City of Whitehorse",
@@ -48,11 +63,11 @@
   "name": "United",
   "osm": {
     "id": 979895991,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

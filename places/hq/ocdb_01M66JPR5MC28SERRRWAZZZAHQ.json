@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "entry": "osm",
     "fee": "osm",
     "lga": "osm",
@@ -7,9 +8,34 @@
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "operator": "osm",
+    "pets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -33.800125,
+        "lon": 151.275591,
+        "osm_node": 11089169410,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.800282,
+        "lon": 151.275638,
+        "osm_node": 11089169413,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -33.800322,
+        "lon": 151.27565,
+        "osm_node": 14488428224,
+        "source": "entrance"
+      }
+    ],
     "entry": "public",
     "fee": false,
     "lga": {
@@ -27,7 +53,7 @@
       "name": "Fairlight Beach"
     },
     "nearest_boat_ramp": {
-      "distance_m": 420
+      "distance_m": 480
     },
     "nearest_feature": {
       "distance_m": 10,
@@ -39,23 +65,25 @@
     "nearest_major_road": {
       "distance_m": 110,
       "name": "The Crescent"
-    }
+    },
+    "operator": "Northern Beaches Council",
+    "pets": "no"
   },
   "group": "attraction",
   "id": "ocdb_01M66JPR5MC28SERRRWAZZZAHQ",
   "kind": "swimming_spot",
   "location": {
-    "lat": -33.800228,
-    "lon": 151.275484
+    "lat": -33.800225,
+    "lon": 151.275489
   },
-  "name": "Fairlight Beach Pool",
+  "name": "Fairlight Rockpool",
   "osm": {
     "id": 40936212,
-    "timestamp": "2023-08-04T13:41:01Z",
+    "timestamp": "2026-12-14T07:00:30Z",
     "type": "way",
-    "version": 8
+    "version": 10
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

@@ -6,8 +6,10 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
+    "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
     "website": "overture"
@@ -20,6 +22,26 @@
       "street": "Pound Road",
       "suburb": "Clyde North"
     },
+    "entrances": [
+      {
+        "lat": -38.07611,
+        "lon": 145.335273,
+        "osm_node": 5575989203,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.076351,
+        "lon": 145.33523,
+        "osm_node": 6206894863,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.077136,
+        "lon": 145.33507,
+        "osm_node": 6207063257,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -29,6 +51,9 @@
       "name": "Cannons Creek",
       "osm_id": 2608684125,
       "type": "village"
+    },
+    "nearest_boat_ramp": {
+      "distance_m": 830
     },
     "nearest_major_road": {
       "distance_m": 50,
@@ -53,5 +78,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-23T02:15:23Z"
 }

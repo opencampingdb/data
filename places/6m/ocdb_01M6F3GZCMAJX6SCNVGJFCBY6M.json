@@ -9,6 +9,7 @@
   "fact_sources": {
     "address": "overture",
     "bbq": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -28,6 +29,20 @@
       "suburb": "Euroa"
     },
     "bbq": true,
+    "entrances": [
+      {
+        "lat": -36.758975,
+        "lon": 145.564753,
+        "osm_node": 7110921004,
+        "source": "road_join"
+      },
+      {
+        "lat": -36.758803,
+        "lon": 145.56512,
+        "osm_node": 7110921006,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/495427247144976",
     "lga": {
       "name": "Shire of Strathbogie",
@@ -68,5 +83,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

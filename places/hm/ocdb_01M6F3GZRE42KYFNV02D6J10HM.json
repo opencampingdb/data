@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -8,6 +9,20 @@
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -33.315723,
+        "lon": 117.741427,
+        "osm_node": 6068483630,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.315725,
+        "lon": 117.74016,
+        "osm_node": 10591130219,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Shire of Dumbleyung",
@@ -40,5 +55,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

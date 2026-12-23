@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -19,6 +20,20 @@
       "housenumber": "68",
       "street": "High Street"
     },
+    "entrances": [
+      {
+        "lat": -38.168985,
+        "lon": 144.347661,
+        "osm_node": 10221296900,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.1696,
+        "lon": 144.348532,
+        "osm_node": 10221296903,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/101919914520604",
     "lga": {
       "name": "City of Greater Geelong",
@@ -61,5 +76,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

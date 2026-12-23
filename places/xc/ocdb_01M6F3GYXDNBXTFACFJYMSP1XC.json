@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -20,6 +21,20 @@
       "street": "River Street",
       "suburb": "Maclean"
     },
+    "entrances": [
+      {
+        "lat": -29.449896,
+        "lon": 153.200365,
+        "osm_node": 3501011314,
+        "source": "road_join"
+      },
+      {
+        "lat": -29.449975,
+        "lon": 153.200282,
+        "osm_node": 3501011317,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/461595237306471",
     "lga": {
       "name": "Clarence Valley Council",
@@ -52,8 +67,8 @@
   "id": "ocdb_01M6F3GYXDNBXTFACFJYMSP1XC",
   "kind": "roofed_accommodation",
   "location": {
-    "lat": -29.450047,
-    "lon": 153.200805
+    "lat": -29.45004,
+    "lon": 153.200802
   },
   "name": "Waterview Motel",
   "osm": {
@@ -64,5 +79,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-19T02:18:45Z"
 }

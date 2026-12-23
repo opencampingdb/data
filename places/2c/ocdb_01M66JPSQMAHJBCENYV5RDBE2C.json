@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -19,6 +20,14 @@
       "suburb": "Hornsby"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.702006,
+        "lon": 151.099478,
+        "osm_node": 14488437496,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "The Council of the Shire of Hornsby",
       "osm_id": 6218957
@@ -30,7 +39,7 @@
       "type": "town"
     },
     "nearest_boat_ramp": {
-      "distance_m": 690
+      "distance_m": 680
     },
     "nearest_major_road": {
       "distance_m": 20,
@@ -45,17 +54,17 @@
   "id": "ocdb_01M66JPSQMAHJBCENYV5RDBE2C",
   "kind": "fuel",
   "location": {
-    "lat": -33.702145,
-    "lon": 151.099611
+    "lat": -33.702146,
+    "lon": 151.099621
   },
   "name": "BP Hornsby",
   "osm": {
     "id": 309406260,
-    "timestamp": "2025-09-16T00:01:00Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 15
+    "version": 16
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

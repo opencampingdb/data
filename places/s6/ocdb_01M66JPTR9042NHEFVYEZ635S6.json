@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,20 @@
       "street": "Princes Highway"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.566523,
+        "lon": 149.151227,
+        "osm_node": 7825070094,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.566656,
+        "lon": 149.151338,
+        "osm_node": 10172195798,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -60,11 +75,11 @@
   "name": "United",
   "osm": {
     "id": 450909647,
-    "timestamp": "2026-11-16T21:16:27Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 10
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-17T02:12:31Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

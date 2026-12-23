@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -15,6 +16,20 @@
       "housenumber": "2-4",
       "street": "Old Sturt Highway"
     },
+    "entrances": [
+      {
+        "lat": -34.283233,
+        "lon": 140.596733,
+        "osm_node": 99558578,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.283504,
+        "lon": 140.595776,
+        "osm_node": 920065513,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -53,11 +68,11 @@
   "name": "United",
   "osm": {
     "id": 884204870,
-    "timestamp": "2023-11-19T00:40:23Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

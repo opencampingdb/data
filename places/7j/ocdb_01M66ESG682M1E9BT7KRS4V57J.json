@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.602069,
+        "lon": 143.812129,
+        "osm_node": 13283026505,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.600853,
+        "lon": 143.809943,
+        "osm_node": 13283026510,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Gannawarra",
       "osm_id": 3363585
@@ -43,5 +58,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

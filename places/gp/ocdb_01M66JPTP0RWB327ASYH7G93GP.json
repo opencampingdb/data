@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +10,26 @@
   },
   "facts": {
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -33.929001,
+        "lon": 150.955308,
+        "osm_node": 10607522214,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.929016,
+        "lon": 150.95484,
+        "osm_node": 10607522218,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.929249,
+        "lon": 150.955644,
+        "osm_node": 10607522221,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Liverpool City Council",
       "osm_id": 6212442
@@ -41,11 +62,11 @@
   "name": "Ampol",
   "osm": {
     "id": 441100720,
-    "timestamp": "2023-02-05T05:42:07Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 7
+    "version": 8
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

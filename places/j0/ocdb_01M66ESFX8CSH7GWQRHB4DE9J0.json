@@ -1,11 +1,26 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "protected_area": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -32.766246,
+        "lon": 118.027571,
+        "osm_node": 5848351806,
+        "source": "road_join"
+      },
+      {
+        "lat": -32.765753,
+        "lon": 118.029115,
+        "osm_node": 5848351811,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Kulin",
       "osm_id": 11688974
@@ -42,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

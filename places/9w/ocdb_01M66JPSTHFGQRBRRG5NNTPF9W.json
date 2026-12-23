@@ -4,6 +4,7 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -11,6 +12,20 @@
     "website": "overture"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -42.697967,
+        "lon": 147.25293,
+        "osm_node": 3276729383,
+        "source": "road_join"
+      },
+      {
+        "lat": -42.698291,
+        "lon": 147.252625,
+        "osm_node": 3276729436,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Brighton",
       "osm_id": 10625238
@@ -38,11 +53,11 @@
   "name": "Ampol",
   "osm": {
     "id": 320966939,
-    "timestamp": "2022-02-21T02:27:54Z",
+    "timestamp": "2026-12-17T12:58:58Z",
     "type": "way",
-    "version": 3
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

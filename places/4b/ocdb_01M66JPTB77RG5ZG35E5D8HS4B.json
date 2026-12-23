@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -18,6 +19,32 @@
       "housenumber": "678",
       "street": "The Horsley Drive"
     },
+    "entrances": [
+      {
+        "lat": -33.853513,
+        "lon": 150.940263,
+        "osm_node": 77816531,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.853857,
+        "lon": 150.940273,
+        "osm_node": 3938227184,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.853457,
+        "lon": 150.939933,
+        "osm_node": 3938227192,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.854047,
+        "lon": 150.940032,
+        "osm_node": 3938227201,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "e10",
@@ -61,5 +88,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

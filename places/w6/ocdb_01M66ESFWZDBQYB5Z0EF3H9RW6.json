@@ -4,6 +4,7 @@
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,6 +17,14 @@
     "toilets": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -35.678746,
+        "lon": 136.97152,
+        "osm_node": 7227609594,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/208910842804907",
     "lga": {
       "name": "Kangaroo Island Council",
@@ -66,5 +75,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

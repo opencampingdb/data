@@ -1,12 +1,45 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "bins": true,
+    "entrances": [
+      {
+        "lat": -19.320309,
+        "lon": 134.849319,
+        "osm_node": 1568991914,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.320368,
+        "lon": 134.848828,
+        "osm_node": 1568991928,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.32018,
+        "lon": 134.850417,
+        "osm_node": 1672111391,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.320225,
+        "lon": 134.849957,
+        "osm_node": 1672111393,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.320106,
+        "lon": 134.851038,
+        "osm_node": 7260875527,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Barkly Region",
       "osm_id": 8878329
@@ -38,5 +71,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

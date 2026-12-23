@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -34.399391,
+        "lon": 119.052015,
+        "osm_node": 9370062035,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.399753,
+        "lon": 119.05145,
+        "osm_node": 9370062038,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Jerramungup",
       "osm_id": 11688990
@@ -36,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

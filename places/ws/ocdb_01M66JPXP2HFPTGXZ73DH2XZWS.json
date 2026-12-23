@@ -1,10 +1,25 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "lat": -33.641509,
+        "lon": 134.889231,
+        "osm_node": 9685173715,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.642251,
+        "lon": 134.889406,
+        "osm_node": 9685181222,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "District Council of Elliston",
       "osm_id": 7125331
@@ -30,11 +45,11 @@
   "name": "Caltex",
   "osm": {
     "id": 1053903025,
-    "timestamp": "2022-04-22T10:21:50Z",
+    "timestamp": "2026-12-17T13:06:40Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

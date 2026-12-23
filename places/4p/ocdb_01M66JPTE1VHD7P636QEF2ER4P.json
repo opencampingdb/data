@@ -4,6 +4,7 @@
   },
   "fact_sources": {
     "address": "overture",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -15,6 +16,20 @@
       "postcode": "3977",
       "street": "High Street"
     },
+    "entrances": [
+      {
+        "lat": -38.105897,
+        "lon": 145.281977,
+        "osm_node": 3411983625,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.106211,
+        "lon": 145.282159,
+        "osm_node": 3411983626,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Casey",
       "osm_id": 3333276
@@ -41,11 +56,11 @@
   "name": "United",
   "osm": {
     "id": 400331769,
-    "timestamp": "2024-03-12T09:34:16Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

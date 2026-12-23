@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,38 @@
       "suburb": "Reservoir"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -37.711635,
+        "lon": 145.00844,
+        "osm_node": 11089005309,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.71189,
+        "lon": 145.008398,
+        "osm_node": 11089005310,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.712023,
+        "lon": 145.007967,
+        "osm_node": 11089005313,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.71145,
+        "lon": 145.008471,
+        "osm_node": 11089005317,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.711145,
+        "lon": 145.008521,
+        "osm_node": 11089005329,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "City of Darebin",
       "osm_id": 2404379
@@ -48,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

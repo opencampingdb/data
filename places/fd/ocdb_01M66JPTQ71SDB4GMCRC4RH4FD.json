@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "car_wash": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -21,6 +22,14 @@
       "street": "Golf Links Road"
     },
     "car_wash": true,
+    "entrances": [
+      {
+        "lat": -38.164739,
+        "lon": 145.138149,
+        "osm_node": 605081562,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/138880062847665",
     "lga": {
       "name": "City of Frankston",
@@ -63,5 +72,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-15T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

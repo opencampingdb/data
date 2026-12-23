@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "air": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -23,6 +24,32 @@
       "suburb": "Merrylands"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -33.8341,
+        "lon": 150.977818,
+        "osm_node": 13082863947,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.834293,
+        "lon": 150.977078,
+        "osm_node": 13082863951,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.834156,
+        "lon": 150.977112,
+        "osm_node": 13082863952,
+        "source": "road_join"
+      },
+      {
+        "lat": -33.834012,
+        "lon": 150.977453,
+        "osm_node": 13082863957,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Cumberland City Council",
       "osm_id": 6210859
@@ -59,5 +86,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

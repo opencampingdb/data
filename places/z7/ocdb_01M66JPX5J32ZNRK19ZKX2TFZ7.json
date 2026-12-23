@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_boat_ramp": "osm",
@@ -14,6 +15,32 @@
       "housenumber": "1996",
       "street": "Frankston-Flinders Road"
     },
+    "entrances": [
+      {
+        "lat": -38.299909,
+        "lon": 145.183112,
+        "osm_node": 1675264662,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.299915,
+        "lon": 145.182717,
+        "osm_node": 8926311433,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.29908,
+        "lon": 145.183573,
+        "osm_node": 8926311440,
+        "source": "road_join"
+      },
+      {
+        "lat": -38.299425,
+        "lon": 145.183565,
+        "osm_node": 8926311441,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mornington Peninsula",
       "osm_id": 3333281
@@ -45,11 +72,11 @@
   "name": "United",
   "osm": {
     "id": 964921523,
-    "timestamp": "2026-11-27T00:16:12Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 4
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-28T02:13:26Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

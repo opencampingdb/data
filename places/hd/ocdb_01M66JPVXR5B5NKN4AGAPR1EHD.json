@@ -5,6 +5,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "fuels": "osm",
     "lga": "osm",
@@ -25,6 +26,26 @@
       "suburb": "West Melbourne"
     },
     "air": true,
+    "entrances": [
+      {
+        "lat": -37.803132,
+        "lon": 144.929697,
+        "osm_node": 130042868,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.803177,
+        "lon": 144.929992,
+        "osm_node": 7637480477,
+        "source": "road_join"
+      },
+      {
+        "lat": -37.80284,
+        "lon": 144.929536,
+        "osm_node": 8934468924,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/181841808506841",
     "fuels": [
       "diesel",
@@ -70,11 +91,11 @@
   "name": "United Kensington",
   "osm": {
     "id": 655961557,
-    "timestamp": "2026-03-04T00:43:36Z",
+    "timestamp": "2026-12-17T13:07:20Z",
     "type": "way",
-    "version": 6
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

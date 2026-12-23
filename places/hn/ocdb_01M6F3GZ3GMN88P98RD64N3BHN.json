@@ -1,12 +1,19 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "phone": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "70",
+      "street": "Old Geelong Road"
+    },
     "lga": {
       "name": "City of Wyndham",
       "osm_id": 2432416
@@ -26,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 80,
       "name": "Old Geelong Road"
-    }
+    },
+    "opening_hours": "Mo-Sa 09:00-03:30; Su 09:00-03:00",
+    "phone": "+61 3 9974 6900"
   },
   "group": "services",
   "id": "ocdb_01M6F3GZ3GMN88P98RD64N3BHN",
@@ -38,11 +47,11 @@
   "name": "The Tigers Clubhouse",
   "osm": {
     "id": 486239169,
-    "timestamp": "2026-10-24T22:28:35Z",
+    "timestamp": "2026-12-14T09:54:06Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T04:08:41Z"
 }

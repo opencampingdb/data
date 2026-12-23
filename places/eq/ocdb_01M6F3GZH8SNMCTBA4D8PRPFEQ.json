@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "bins": "osm",
+    "entrances": "osm",
     "entry": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -9,6 +10,20 @@
   },
   "facts": {
     "bins": false,
+    "entrances": [
+      {
+        "lat": -19.877077,
+        "lon": 146.631012,
+        "osm_node": 13969380149,
+        "source": "road_join"
+      },
+      {
+        "lat": -19.875449,
+        "lon": 146.63154,
+        "osm_node": 13969380153,
+        "source": "road_join"
+      }
+    ],
     "entry": "public",
     "lga": {
       "name": "Charters Towers Regional",
@@ -48,5 +63,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T02:07:44Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

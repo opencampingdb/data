@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
@@ -17,6 +18,20 @@
       "street": "Telemon Street",
       "suburb": "Beaudesert"
     },
+    "entrances": [
+      {
+        "lat": -27.98874,
+        "lon": 152.995219,
+        "osm_node": 4527525669,
+        "source": "road_join"
+      },
+      {
+        "lat": -27.989047,
+        "lon": 152.994868,
+        "osm_node": 5406454541,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -55,11 +70,11 @@
   "name": "Ampol Beaudesert South",
   "osm": {
     "id": 543668153,
-    "timestamp": "2026-03-12T10:33:08Z",
+    "timestamp": "2026-12-17T13:08:50Z",
     "type": "way",
-    "version": 8
+    "version": 9
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

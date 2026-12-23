@@ -7,6 +7,7 @@
   "fact_sources": {
     "address": "overture",
     "caravans": "osm",
+    "entrances": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -22,6 +23,20 @@
       "street": "Yanchep Beach Rd"
     },
     "caravans": true,
+    "entrances": [
+      {
+        "lat": -31.544348,
+        "lon": 115.688327,
+        "osm_node": 53762737,
+        "source": "road_join"
+      },
+      {
+        "lat": -31.545454,
+        "lon": 115.688434,
+        "osm_node": 53762802,
+        "source": "road_join"
+      }
+    ],
     "facebook": "https://www.facebook.com/1670922016548377",
     "lga": {
       "name": "City of Wanneroo",
@@ -62,5 +77,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

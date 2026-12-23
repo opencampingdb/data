@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "fuels": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -13,6 +14,20 @@
       "housenumber": "18",
       "street": "Gundaroo Drive"
     },
+    "entrances": [
+      {
+        "lat": -35.18411,
+        "lon": 149.126304,
+        "osm_node": 14266585749,
+        "source": "road_join"
+      },
+      {
+        "lat": -35.183596,
+        "lon": 149.126177,
+        "osm_node": 14266585750,
+        "source": "road_join"
+      }
+    ],
     "fuels": [
       "diesel",
       "unleaded_91",
@@ -42,11 +57,11 @@
   "name": "EG Ampol",
   "osm": {
     "id": 503659229,
-    "timestamp": "2026-10-12T04:25:17Z",
+    "timestamp": "2026-12-17T13:09:21Z",
     "type": "way",
-    "version": 5
+    "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-18T02:21:28Z"
 }

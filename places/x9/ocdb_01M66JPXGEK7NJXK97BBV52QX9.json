@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
@@ -16,6 +17,14 @@
       "street": "Guyra Road",
       "suburb": "Tingha"
     },
+    "entrances": [
+      {
+        "lat": -29.950391,
+        "lon": 151.208166,
+        "osm_node": 2577731639,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Inverell Shire Council",
       "osm_id": 6195194
@@ -50,5 +59,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

@@ -1,12 +1,27 @@
 {
   "fact_sources": {
     "dump_station": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "max_stay": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "dump_station": true,
+    "entrances": [
+      {
+        "lat": -28.589786,
+        "lon": 117.781203,
+        "osm_node": 1230178435,
+        "source": "road_join"
+      },
+      {
+        "lat": -28.591684,
+        "lon": 117.781243,
+        "osm_node": 11016080525,
+        "source": "road_join"
+      }
+    ],
     "lga": {
       "name": "Shire of Mount Magnet",
       "osm_id": 11690060
@@ -33,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-09T13:47:54Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

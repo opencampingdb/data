@@ -1,6 +1,7 @@
 {
   "fact_sources": {
     "address": "osm",
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,6 +17,22 @@
       "housenumber": "115",
       "street": "William Street"
     },
+    "entrances": [
+      {
+        "entrance": "yes",
+        "lat": -27.47316,
+        "lon": 153.02416,
+        "osm_node": 378503131,
+        "source": "entrance"
+      },
+      {
+        "entrance": "yes",
+        "lat": -27.473222,
+        "lon": 153.024292,
+        "osm_node": 12251644254,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "City of Brisbane",
       "osm_id": 11677792
@@ -63,5 +80,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-15T09:32:17Z"
 }

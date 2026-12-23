@@ -88,6 +88,7 @@ from .custody import HISTORY_FILE, OsmHistory, Resolution, ref, relink, resolve
 from .merge import MergeError, merge
 from .duplicates import find_duplicates
 from .geometry import Geometry, load_geometry
+from .kinds import fee_looks_wrong
 from .validate import load_validator
 
 # Lists in the report are cut at this length. When four full lists would
@@ -132,6 +133,10 @@ class SyncResult:
     duplicates: list[dict] = field(default_factory=list)
     # Records the place schema refuses, each {"record": ..., "errors": [...]}.
     skipped: list[dict] = field(default_factory=list)
+    # Records whose kind OSM changed, each {"record": ..., "from": the kind before}. A person reads them before merging.
+    kind_changes: list[dict] = field(default_factory=list)
+    # Places to stay whose fee says free while the name says a paid park (pipeline.kinds.fee_looks_wrong).
+    fee_doubts: list[dict] = field(default_factory=list)
     unchanged: int = 0
     records_before: int = 0
     records_after: int = 0
@@ -362,6 +367,7 @@ def sync(
         keep, drop = res.record_id, res.merged_id
         if res.merges and drop < keep:
             keep, drop = drop, keep  # the older id stays: it is the one most likely to carry what travellers sent
+        old_kind = places[keep]["kind"]
         if keep == res.record_id:
             candidate = refreshed_record(relink(places[keep], res.new), place, now, taken)
         elif keep in moved_ids:
@@ -397,6 +403,8 @@ def sync(
             places[keep] = candidate
             write_text(place_path(root, keep), dump_record(candidate))
         res.merged_id = drop if res.merges else None
+        if keep == res.record_id and candidate["kind"] != old_kind:  # a kept older record is reported by the loop below
+            result.kind_changes.append({"record": candidate, "from": old_kind})
         result.moved.append({"id": res.record_id, "record": candidate, "from": {"type": res.old[0], "id": res.old[1]}, "how": res})
         if keep == res.record_id:
             handled.add(res.new)  # written above; a kept older record is refreshed by the loop below
@@ -434,6 +442,8 @@ def sync(
         if errors:
             result.skipped.append({"record": record, "errors": errors})
             continue
+        if existing is not None and record["kind"] != existing["kind"]:
+            result.kind_changes.append({"record": record, "from": existing["kind"]})
         if existing is not None and reopens:
             result.reopened.append(record)
         else:
@@ -468,7 +478,11 @@ def sync(
         history.save({ref(r.old) for r in result.custody if r.record_id not in moved_ids})
 
     result.records_after = result.records_before + len(result.new)
-    result.duplicates = find_duplicates(list(load_places(root).values()), load_distinct(root), geometry)
+    after = list(load_places(root).values())
+    result.duplicates = find_duplicates(after, load_distinct(root), geometry)
+    result.fee_doubts = sorted(
+        (r for r in after if r.get("status") != "merged" and fee_looks_wrong(r)), key=lambda r: r["id"]
+    )
     return result
 
 
@@ -507,6 +521,40 @@ def table(records: list[dict], limit: int = REPORT_LIST_LIMIT) -> list[str]:
         lines.append(
             f"| `{record['id']}` | {record['kind']} | {escape_cell(record['name'])} "
             f"| {osm_link(record.get('osm'))} |"
+        )
+    if len(records) > limit:
+        lines.append("")
+        lines.append(f"And {len(records) - limit} more, not listed here.")
+    return lines
+
+
+def kind_changes_table(changes: list[dict], limit: int = REPORT_LIST_LIMIT) -> list[str]:
+    """Records whose kind this sync changed, with the kind before and after."""
+    lines = ["| Record | Name | Was | Now | OSM object |", "|---|---|---|---|---|"]
+    for change in changes[:limit]:
+        record = change["record"]
+        lines.append(
+            f"| `{record['id']}` | {escape_cell(record['name'])} | {change['from']} | {record['kind']} "
+            f"| {osm_link(record.get('osm'))} |"
+        )
+    if len(changes) > limit:
+        lines.append("")
+        lines.append(f"And {len(changes) - limit} more, not listed here.")
+    return lines
+
+
+def fee_doubts_table(records: list[dict], limit: int = REPORT_LIST_LIMIT) -> list[str]:
+    """Places to stay that say free from a source other than OSM while their name says a paid park."""
+    lines = [
+        "A person checks each one against the park's own website and removes a free fee that is not this park's.",
+        "",
+        "| Record | Kind | Name | Fee source | OSM object |",
+        "|---|---|---|---|---|",
+    ]
+    for record in records[:limit]:
+        lines.append(
+            f"| `{record['id']}` | {record['kind']} | {escape_cell(record['name'])} "
+            f"| {record['fact_sources'].get('fee')} | {osm_link(record.get('osm'))} |"
         )
     if len(records) > limit:
         lines.append("")
@@ -619,7 +667,8 @@ def render_report(result: SyncResult, source: str | None = None) -> str:
 
     Lists are cut at REPORT_LIST_LIMIT rows, and shorter when the report
     would still be too long: first the possible duplicates, new and updated
-    lists, then the lists a person acts on (moved, gone and skipped).
+    lists, then the lists a person acts on (moved, gone, skipped and
+    kinds changed).
     """
     for keep in (REPORT_LIST_LIMIT, REPORT_LIST_LIMIT // 2, REPORT_LIST_LIMIT // 4, 0):
         limit = REPORT_LIST_LIMIT
@@ -701,6 +750,10 @@ def _render_report(result: SyncResult, source: str | None, limit: int, keep: int
         lines.append("None.")
     lines += ["", "## Skipped", ""]
     lines += skipped_table(result.skipped, keep) if result.skipped else ["None."]
+    lines += ["", "## Kinds changed", ""]
+    lines += kind_changes_table(result.kind_changes, keep) if result.kind_changes else ["None."]
+    lines += ["", "## Fees that look wrong", ""]
+    lines += fee_doubts_table(result.fee_doubts, keep) if result.fee_doubts else ["None."]
     lines += ["", "## Possible duplicates", ""]
     lines += duplicates_table(result.duplicates, limit) if result.duplicates else ["None."]
     lines += ["", "## New", ""]
