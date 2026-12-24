@@ -1,33 +1,24 @@
 {
   "fact_sources": {
     "air": "osm",
-    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm"
   },
   "facts": {
     "air": true,
-    "entrances": [
-      {
-        "lat": -27.473856,
-        "lon": 151.940565,
-        "osm_node": 9268984227,
-        "source": "road_join"
-      }
-    ],
     "lga": {
       "name": "Toowoomba Regional",
       "osm_id": 11675821
     },
     "locality": {
-      "distance_m": 2590,
+      "distance_m": 2570,
       "name": "Highfields",
       "osm_id": 21505818,
       "type": "town"
     },
     "nearest_major_road": {
-      "distance_m": 80,
+      "distance_m": 90,
       "name": "New England Highway"
     }
   },
@@ -35,17 +26,23 @@
   "id": "ocdb_01M66JPY5BQKZDTSTN0RZR9KE2",
   "kind": "fuel",
   "location": {
-    "lat": -27.474419,
-    "lon": 151.940395
+    "lat": -27.474237,
+    "lon": 151.940409
   },
+  "merged_osm": [
+    {
+      "id": 1131042006,
+      "type": "way"
+    }
+  ],
   "name": "Mobil",
   "osm": {
-    "id": 1131042006,
-    "timestamp": "2025-12-26T08:01:44Z",
-    "type": "way",
-    "version": 2
+    "id": 14510818536,
+    "timestamp": "2026-12-21T23:54:09Z",
+    "type": "node",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T09:32:17Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

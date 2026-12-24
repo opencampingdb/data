@@ -1,11 +1,10 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
     "facebook": "2026-11-15T00:00:00Z",
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -15,11 +14,8 @@
   },
   "facts": {
     "address": {
-      "housenumber": "56",
-      "postcode": "4487",
-      "state": "QLD",
-      "street": "Victoria St",
-      "suburb": "St George"
+      "housenumber": "56-58",
+      "street": "Victoria Street"
     },
     "facebook": "https://www.facebook.com/633831783421564",
     "lga": {
@@ -27,16 +23,16 @@
       "osm_id": 11674851
     },
     "locality": {
-      "distance_m": 660,
+      "distance_m": 650,
       "name": "St George",
       "osm_id": 1964419687,
       "type": "town"
     },
     "nearest_boat_ramp": {
-      "distance_m": 340
+      "distance_m": 390
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 70,
       "name": "Victoria Street"
     },
     "phone": "+61746253120"
@@ -45,17 +41,23 @@
   "id": "ocdb_01M66ESA0KQXVHEWQHY8XAM1P1",
   "kind": "caravan_park",
   "location": {
-    "lat": -28.03375,
-    "lon": 148.586651
+    "lat": -28.034167,
+    "lon": 148.586755
   },
+  "merged_osm": [
+    {
+      "id": 1811180114,
+      "type": "node"
+    }
+  ],
   "name": "Kamarooka Tourist Park",
   "osm": {
-    "id": 1811180114,
-    "timestamp": "2012-11-19T10:47:07Z",
-    "type": "node",
-    "version": 2
+    "id": 1596770053,
+    "timestamp": "2026-12-22T23:53:54Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-24T02:25:45Z"
 }
