@@ -1,11 +1,15 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
-    "nearest_boat_ramp": "osm"
+    "nearest_boat_ramp": "osm",
+    "opening_hours": "osm",
+    "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "City of West Torrens",
       "osm_id": 9106092
@@ -21,7 +25,9 @@
     },
     "nearest_boat_ramp": {
       "distance_m": 140
-    }
+    },
+    "opening_hours": "0800-1800",
+    "toilet_type": "flush"
   },
   "group": "utility",
   "id": "ocdb_01M66ESEC5A9J8W5QQH2P90YX3",
@@ -33,11 +39,11 @@
   "name": null,
   "osm": {
     "id": 13533337804,
-    "timestamp": "2026-02-08T02:05:01Z",
+    "timestamp": "2026-12-23T08:49:08Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

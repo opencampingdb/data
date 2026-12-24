@@ -1,11 +1,10 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
     "facebook": "2026-11-15T00:00:00Z",
     "phone": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
     "facebook": "overture",
     "lga": "osm",
     "locality": "osm",
@@ -16,11 +15,8 @@
   },
   "facts": {
     "address": {
-      "housenumber": "221",
-      "postcode": "4487",
-      "state": "QLD",
-      "street": "Victoria St",
-      "suburb": "St George"
+      "housenumber": "221-229",
+      "street": "Victoria Street"
     },
     "facebook": "https://www.facebook.com/419610444569519",
     "lga": {
@@ -28,7 +24,7 @@
       "osm_id": 11674851
     },
     "locality": {
-      "distance_m": 1320,
+      "distance_m": 1330,
       "name": "St George",
       "osm_id": 1964419687,
       "type": "town"
@@ -37,14 +33,14 @@
       "distance_m": 2220
     },
     "nearest_feature": {
-      "distance_m": 200,
+      "distance_m": 140,
       "name": "Balonne River",
       "osm_id": 35024623,
       "osm_type": "way",
       "type": "water"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 80,
       "name": "Victoria Street"
     },
     "phone": "+61429596993"
@@ -53,17 +49,23 @@
   "id": "ocdb_01M66ESA3KAJ1MMTYXH3NDWTPV",
   "kind": "campground",
   "location": {
-    "lat": -28.04417,
-    "lon": 148.57028
+    "lat": -28.043777,
+    "lon": 148.569882
   },
+  "merged_osm": [
+    {
+      "id": 1811196369,
+      "type": "node"
+    }
+  ],
   "name": "River Gum Tourist Park",
   "osm": {
-    "id": 1811196369,
-    "timestamp": "2023-09-13T06:13:21Z",
-    "type": "node",
-    "version": 2
+    "id": 1596770044,
+    "timestamp": "2026-12-22T23:53:54Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

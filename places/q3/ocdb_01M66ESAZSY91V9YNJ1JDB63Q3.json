@@ -4,6 +4,7 @@
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
+    "nearest_waterway": "osm",
     "protected_area": "osm",
     "water_type": "osm"
   },
@@ -22,11 +23,16 @@
       "distance_m": 20
     },
     "nearest_feature": {
-      "distance_m": 190,
+      "distance_m": 150,
+      "name": "Darlington Probation Station",
+      "osm_id": 4293045751,
+      "osm_type": "node",
+      "type": "hamlet"
+    },
+    "nearest_waterway": {
+      "distance_m": 200,
       "name": "Bernacchis Creek",
-      "osm_id": 688553845,
-      "osm_type": "way",
-      "type": "water"
+      "osm_id": 369091907
     },
     "protected_area": {
       "name": "Maria Island National Park",
@@ -51,5 +57,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

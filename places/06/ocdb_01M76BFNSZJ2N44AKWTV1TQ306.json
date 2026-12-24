@@ -2,15 +2,20 @@
   "fact_sources": {
     "entry": "osm",
     "fee": "osm",
+    "hot_water": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "operator": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
     "fee": false,
+    "hot_water": false,
     "locality": {
       "distance_m": 2170,
       "name": "Tweed Heads",
@@ -32,25 +37,27 @@
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 40,
-      "name": "Marine Parade"
-    }
+      "distance_m": 40
+    },
+    "opening_hours": "24/7",
+    "operator": "City of Gold Coast",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M76BFNSZJ2N44AKWTV1TQ306",
   "kind": "public_shower",
   "location": {
-    "lat": -28.167004,
-    "lon": 153.532435
+    "lat": -28.167046,
+    "lon": 153.532409
   },
   "name": null,
   "osm": {
     "id": 14364742108,
-    "timestamp": "2026-11-10T12:44:51Z",
+    "timestamp": "2026-12-23T06:29:10Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

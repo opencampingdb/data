@@ -1,14 +1,17 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Kings Park",
       "osm_id": 16694855
@@ -40,7 +43,8 @@
       "name": "Kings Park",
       "osm_id": 12949347,
       "osm_type": "relation"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESEYG8SEP325B8JA57CHM",
@@ -52,11 +56,11 @@
   "name": "Jarrah Toilets",
   "osm": {
     "id": 230539663,
-    "timestamp": "2022-11-24T04:10:27Z",
+    "timestamp": "2026-12-23T01:15:15Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

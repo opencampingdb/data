@@ -1,11 +1,20 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "toilets": "osm"
+    "opening_hours": "osm",
+    "operator": "osm",
+    "phone": "osm",
+    "toilets": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "12",
+      "street": "Anstey Road"
+    },
     "lga": {
       "name": "City of Armadale",
       "osm_id": 11689426
@@ -20,7 +29,11 @@
       "distance_m": 10,
       "name": "Anstey Road"
     },
-    "toilets": true
+    "opening_hours": "Mo-Su 05:00-22:00",
+    "operator": "Atlas",
+    "phone": "(08) 6377 7644",
+    "toilets": true,
+    "website": "http://atlasfuel.com.au"
   },
   "group": "services",
   "id": "ocdb_01M66JPPXBR6ARRA8T07AC2MFK",
@@ -29,14 +42,14 @@
     "lat": -32.147462,
     "lon": 115.937175
   },
-  "name": "Atlas Fuel",
+  "name": "Atlas Fuel Forrestdale",
   "osm": {
     "id": 13773245757,
-    "timestamp": "2026-10-09T16:53:20Z",
+    "timestamp": "2026-12-23T09:44:51Z",
     "type": "node",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

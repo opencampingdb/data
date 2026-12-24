@@ -3,7 +3,8 @@
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_waterway": "osm"
+    "nearest_waterway": "osm",
+    "protected_area": "osm"
   },
   "facts": {
     "lga": {
@@ -27,11 +28,16 @@
       "distance_m": 70,
       "name": "Broken River",
       "osm_id": 23502012
+    },
+    "protected_area": {
+      "name": "Eungella National Park",
+      "osm_id": 8411769,
+      "osm_type": "relation"
     }
   },
   "group": "overnight",
   "id": "ocdb_01M66ES922TV9DBCH4HAA2ASP5",
-  "kind": "campground",
+  "kind": "national_park_campsite",
   "location": {
     "lat": -21.169817,
     "lon": 148.499351
@@ -45,5 +51,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }

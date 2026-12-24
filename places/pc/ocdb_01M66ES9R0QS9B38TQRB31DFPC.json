@@ -1,54 +1,66 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "operator": "osm",
     "protected_area": "osm",
+    "toilet_type": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Shire of Baw Baw",
       "osm_id": 3335695
     },
     "locality": {
-      "distance_m": 200,
+      "distance_m": 210,
       "name": "Noojee",
       "osm_id": 5704950553,
       "type": "village"
     },
     "nearest_major_road": {
-      "distance_m": 20,
+      "distance_m": 30,
       "name": "Loch Valley Road"
     },
     "nearest_waterway": {
-      "distance_m": 40,
+      "distance_m": 30,
       "name": "Latrobe River",
       "osm_id": 1378844923
     },
+    "operator": "Baw Baw Shire council",
     "protected_area": {
       "name": "LaTrobe and Loch Rivers, Noojee Streamside Reserve",
       "osm_id": 9266771,
       "osm_type": "relation"
     },
+    "toilet_type": "flush",
     "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES9R0QS9B38TQRB31DFPC",
   "kind": "public_toilet",
   "location": {
-    "lat": -37.891877,
-    "lon": 145.999256
+    "lat": -37.89183,
+    "lon": 145.999259
   },
+  "merged_osm": [
+    {
+      "id": 1591748954,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 1591748954,
-    "timestamp": "2019-12-06T08:02:11Z",
-    "type": "node",
+    "id": 209913622,
+    "timestamp": "2026-12-22T07:02:01Z",
+    "type": "way",
     "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-24T02:25:45Z"
 }
