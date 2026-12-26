@@ -6,7 +6,8 @@ explains why, and what else the licences ask.
 ## The attribution line
 
 Every screen that shows this data, including a map, a list or a place page,
-must show:
+must show this line. A phone app may show
+[a short line](#a-short-line-in-phone-apps) where space is tight.
 
 ```
 © OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
@@ -25,11 +26,45 @@ addresses as text beside the line.
 
 | Where the data appears | Where to show the line |
 |---|---|
-| A map | In a corner of the map, on top of it, while the map is on screen |
-| A list or search results | At the foot of the list, or in a header that stays on screen |
+| A map | In a corner of the map, on top of it, while the map is on screen. A phone app may use the short line, which may fold as described below |
+| A list or search results | At the foot of the list, or in a header that stays on screen. A phone app may use the short line, in a bar or header that stays on screen |
 | A place page | At the foot of the page, or under the place's details |
 | A share card, screenshot or export | On the image or in the file itself |
 | An app's About or licences screen | As well as the above, never instead of it |
+
+## A short line in phone apps
+
+Where space is tight in an app on a phone or tablet, such as a map corner or
+a bar fixed below a list, you may show this instead of the full line:
+
+```
+© OpenStreetMap contributors, Open Camping DB
+```
+
+All of these must hold:
+
+- People see the short line without tapping, scrolling or looking for it.
+- Tapping it opens a credits screen in the app, directly. The app's About or
+  licences screen can be that screen.
+- The credits screen shows the full attribution line and its two links, and
+  says the data is under the Open Database License (ODbL) 1.0, linked to
+  `https://opendatacommons.org/licenses/odbl/1-0/`.
+- The credits screen also shows [NOTICE](../../NOTICE), or links to it at
+  `https://github.com/opencampingdb/data/blob/main/NOTICE`. NOTICE holds the
+  licences, the changes made and the disclaimers for G-NAF and the suburb
+  boundaries, which the full line does not. An app that works offline should
+  include the text.
+
+A map people can move may fold the short line into an (i) button once it has
+been shown for five seconds each time the map opens, if the button stays on
+the map and opens the same credits screen. The line on a list does not fold.
+
+A place page has room, and shows the address, so it shows the full line. So
+do websites, and anything that can't be tapped, such as a share card, a
+screenshot or a printed page.
+
+The [licence page](licence.md#why-a-phone-app-may-show-a-short-line) explains
+how this project reads the licences here.
 
 ## Licences in the app
 

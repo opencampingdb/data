@@ -203,8 +203,9 @@ this line where people see it without looking for it, linked to
 ```
 
 The manifest's `attribution` field holds it. [Attribution](docs/connecting/attribution.md)
-says where to put it on each kind of screen, and the
-[licence page](docs/connecting/licence.md) says what else the licences ask.
+says where to put it on each kind of screen and when a phone app may show a
+shorter line, and the [licence page](docs/connecting/licence.md) says what
+else the licences ask.
 
 ## 5. Stay current and work offline
 
