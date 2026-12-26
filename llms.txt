@@ -28,7 +28,7 @@ Start from the release manifest at https://github.com/opencampingdb/data/release
 
 The `.schema.json` files of the latest release are served at the URL their `$id` names.
 
-- [Connecting-app place schema](https://opencampingdb.github.io/schema/place.connecting.schema.json): checks a line of places.ndjson.gz and allows fields and kinds your app does not know yet. Use this one to check a release
+- [Connecting-app place schema](https://opencampingdb.github.io/schema/place.connecting.schema.json): checks a line of places.ndjson.gz and allows fields, kinds and fact sources your app does not know yet. Use this one to check a release
 - [Place](https://opencampingdb.github.io/schema/place.schema.json): the strict contract for a place record, which rejects unknown fields
 - [Review](https://opencampingdb.github.io/schema/review.schema.json): a line of reviews.ndjson.gz
 - [Commons photos](https://opencampingdb.github.io/schema/commons.schema.json): a line of commons.ndjson.gz

@@ -694,13 +694,29 @@ def test_connecting_schema_accepts_unknown_fields_the_strict_one_refuses(synced)
     assert list(strict_validator().iter_errors(rec))
 
 
+def test_connecting_schema_accepts_values_a_minor_format_may_add(synced):
+    _, rec = first_place(synced)
+    rec["facts"].update(power=True, vehicle_access="buses_only")
+    rec["fact_sources"].update(power="a_new_source", vehicle_access="osm")
+    assert not list(connecting_validator().iter_errors(rec))
+    assert list(strict_validator().iter_errors(rec))
+
+    made = connecting.connecting_schema()["properties"]
+    strict = connecting.load_schema(connecting.STRICT_PLACE_SCHEMA)["properties"]
+    sources = next(iter(strict["fact_sources"]["patternProperties"].values()))["enum"]
+    assert made["fact_sources"]["additionalProperties"]["x-ocdb-known-sources"] == sources
+    known = strict["facts"]["properties"]["vehicle_access"]["enum"]
+    assert made["facts"]["properties"]["vehicle_access"]["x-ocdb-known-values"] == known
+
+
 def test_connecting_schema_still_checks_the_fields_it_knows(synced):
     _, rec = first_place(synced)
     for change in (
         lambda r: r["location"].update(lat="north"),
         lambda r: r.pop("id"),
         lambda r: r["facts"].update(power="yes"),
-        lambda r: r["fact_sources"].update(new_fact="a rumour"),
+        lambda r: r["fact_sources"].update(new_fact=""),
+        lambda r: r["fact_sources"].update(power=1),
         lambda r: r.update(group="somewhere"),
         lambda r: r.update(kind=""),
     ):
