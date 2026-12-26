@@ -17,9 +17,12 @@ strict one, so the two never drift:
 - every object allows unknown properties. An object whose keys are all matched
   by one pattern (fact_sources, fact_dates, fact_rules) gives unknown keys the
   same value schema as known ones.
-- kind is any string, as new kinds may be added in a minor change, and so is
-  each fact_rules value, since a new kind may bring a rule named after it. The
-  known values stay listed in x-ocdb-known-kinds and x-ocdb-known-rules.
+- a value that may gain new ones in a minor change is any string: kind, each
+  fact_rules value (a new kind may bring a rule named after it), each
+  fact_sources value (a new source came with formats 13.3 and 13.6) and the fact
+  vehicle_access. The known values stay listed in x-ocdb-known-kinds,
+  x-ocdb-known-rules, x-ocdb-known-sources and x-ocdb-known-values. A closed
+  list would make the generated types refuse a whole record over one new value.
 
 The Swift (Codable) and Kotlin (kotlinx.serialization) types in TYPE_FILES are
 generated from the Connecting-app schema by tools/types/generate.mjs, which runs
@@ -86,8 +89,9 @@ def connecting_schema(strict: dict | None = None) -> dict:
     schema["description"] = (
         "One line of places.ndjson.gz in a release. Made from " + strict["$id"]
         + " by pipeline.connecting: every object here also allows properties it does not list, "
-        "and kind is any string, so a record from a later minor format version still validates. "
-        "Ignore fields and kinds your app does not know."
+        "and kind, each fact_sources value and vehicle_access are any string, so a record from a "
+        "later minor format version still validates. Ignore fields and kinds your app does not know, "
+        "and treat a source it does not know as not from OSM."
     )
     kind = schema["properties"]["kind"]
     schema["properties"]["kind"] = {
@@ -98,13 +102,19 @@ def connecting_schema(strict: dict | None = None) -> dict:
         "x-ocdb-known-kinds": kind["enum"],
     }
     # A rule for a new kind is named kind:<that kind>, so a rule name is any string too.
-    rules = schema["properties"]["fact_rules"]
-    known_rules = rules["additionalProperties"]["enum"]
-    rules["additionalProperties"] = {"type": "string", "minLength": 1, "x-ocdb-known-rules": known_rules}
-    for pattern in rules.get("patternProperties", {}).values():
-        pattern.clear()
-        pattern.update(rules["additionalProperties"])
+    open_map_values(schema["properties"]["fact_rules"], "x-ocdb-known-rules")
+    open_map_values(schema["properties"]["fact_sources"], "x-ocdb-known-sources")
+    vehicle_access = schema["properties"]["facts"]["properties"]["vehicle_access"]
+    vehicle_access.update({"type": "string", "minLength": 1, "x-ocdb-known-values": vehicle_access.pop("enum")})
     return schema
+
+
+def open_map_values(node: dict, known: str) -> None:
+    """Makes each value of a map keyed by fact any string, with the known values listed under `known`."""
+    node["additionalProperties"] = {"type": "string", "minLength": 1, known: node["additionalProperties"]["enum"]}
+    for pattern in node.get("patternProperties", {}).values():
+        pattern.clear()
+        pattern.update(node["additionalProperties"])
 
 
 def write_schemas(out_dir: Path) -> list[str]:
