@@ -250,7 +250,8 @@ every file, applies the chain in one transaction through four calls you write
 over your SQLite library, falls back to the whole database, and says why when
 an update fails. See
 [Keeping the data current](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#10-keeping-the-data-current)
-in the integration guide.
+in the integration guide. The [Swift and Kotlin packages](../../CONNECTING.md)
+update themselves the same way.
 
 ## Search on the device
 

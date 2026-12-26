@@ -16,8 +16,11 @@ If you are changing the Open Camping DB repositories themselves, follow
   the app: on iOS and Android, its SQLite backend with a bundled database,
   and elsewhere a `storage` and a `bundled` release.
   ([places-js](https://github.com/opencampingdb/places-js#readme))
-- In Swift or Kotlin, use the `OpenCampingDBPlace.swift` or
-  `OpenCampingDBPlace.kt` attached to the release for the record types.
+- In Swift or Kotlin, use the native packages the same way, with a release
+  shipped in the app: `OpenCampingDBPlaces`
+  ([ocdb-swift](https://github.com/opencampingdb/ocdb-swift#readme)) or `places`
+  ([ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin#readme)). Both are
+  in beta. For the record types alone, use the file attached to the release.
   ([Types for your language](../../CONNECTING.md#types-for-your-language))
 - Start from the manifest at
   `https://github.com/opencampingdb/data/releases/latest/download/manifest.json`.
@@ -90,7 +93,8 @@ All of these are explained in the [facts reference](facts.md).
 ## Sending feedback
 
 - Use the feedback SDK where the app is JavaScript, TypeScript or React
-  Native. ([Sending feedback](feedback.md))
+  Native, and the native packages where it is Swift or Kotlin.
+  ([Sending feedback](feedback.md))
 - Never commit an app key to source control, and never put one in an
   example. Read it from the app's own configuration.
 - Ask for consent once, in plain words, before the first submission, and

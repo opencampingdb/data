@@ -38,7 +38,18 @@ console.log(places.attribution);
 Its [README](https://github.com/opencampingdb/places-js#readme) covers
 storage, shipping a copy with the app and the Expo setup, and
 [examples/expo](https://github.com/opencampingdb/places-js/tree/main/examples/expo)
-is a working app. In any other language, follow the steps below.
+is a working app.
+
+**In Swift or Kotlin, use the native packages.** They do the same with a
+release's SQLite database, on the phone and offline, and are in beta: calls
+may still change between minor versions.
+
+| App | Package | Install |
+|---|---|---|
+| iPhone, iPad and Mac | [ocdb-swift](https://github.com/opencampingdb/ocdb-swift#readme), product `OpenCampingDBPlaces` | Swift Package Manager: `https://github.com/opencampingdb/ocdb-swift` |
+| Android | [ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin#readme), package `places` | Built from a clone, as its README shows: it is not on Maven Central yet |
+
+In any other language, follow the steps below.
 
 ## 1. Fetch the manifest
 
@@ -161,7 +172,8 @@ checked yet.
 ### Types for your language
 
 - TypeScript: the places package includes the types of a place record.
-- Swift and Kotlin: releases attach `OpenCampingDBPlace.swift` (Codable)
+- Swift and Kotlin: the native packages include them. To read a record
+  without a package, releases attach `OpenCampingDBPlace.swift` (Codable)
   and `OpenCampingDBPlace.kt` (kotlinx.serialization), generated from the
   Connecting-app schema below. Download them from the
   [latest release](https://github.com/opencampingdb/data/releases/latest).
@@ -208,6 +220,7 @@ says where to put it on each kind of screen, and the
 In JavaScript, TypeScript or React Native, the feedback SDK's
 `createReleaseUpdater` keeps the SQLite database current with changesets
 (see [the SQLite database and changesets](docs/connecting/sqlite-and-changesets.md#changesets)).
+The Swift and Kotlin packages keep theirs current by themselves.
 
 ## Where to go next
 
