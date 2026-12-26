@@ -9,19 +9,31 @@ the details.
 about 98,000 files and the pipeline that builds them, which an app never
 needs. Every release is a handful of files listed in one small manifest.
 
-**In JavaScript, TypeScript or React Native, use the places package.** It
-does steps 1 to 3 and step 5 for you: it downloads and checks the release,
-keeps a copy, updates it when a new release is out and finds places near a
-point. In Node it reads the NDJSON files as below. On iOS and Android, use
-its SQLite backend instead, as its README shows.
+## SDKs
+
+Use an SDK if there is one for your app. Each one reads places and sends
+feedback:
+
+| Your app | SDK | Read places | Send feedback |
+| --- | --- | --- | --- |
+| JavaScript, TypeScript, React Native, web | [ocdb-js](https://github.com/opencampingdb/ocdb-js#readme) | [`@opencampingdb/ocdb-js/places`](https://github.com/opencampingdb/ocdb-js/blob/main/docs/places.md) | [`@opencampingdb/ocdb-js/feedback`](https://github.com/opencampingdb/ocdb-js/blob/main/docs/feedback.md) |
+| Swift: iPhone, iPad, Mac | [ocdb-swift](https://github.com/opencampingdb/ocdb-swift#readme) (beta) | [`OpenCampingDBPlaces`](https://github.com/opencampingdb/ocdb-swift#quickstart) | [`OpenCampingDBFeedback`](https://github.com/opencampingdb/ocdb-swift#send-feedback) |
+| Kotlin: Android | [ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin#readme) (beta) | [`places`](https://github.com/opencampingdb/ocdb-kotlin#quickstart) | [`feedback`](https://github.com/opencampingdb/ocdb-kotlin#send-feedback) |
+
+To read, an SDK does steps 1 to 3 and step 5 below for you: it downloads and
+checks the release, keeps a copy, updates it when a new release is out and
+finds places near a point, offline too. A beta may still change its calls
+between minor versions. In any other language, follow the steps below.
+
+In Node:
 
 ```sh
-npm install @opencampingdb/places
+npm install @opencampingdb/ocdb-js
 ```
 
 ```ts
-import { openPlaces } from "@opencampingdb/places";
-import { nodeFileStorage } from "@opencampingdb/places/node";
+import { openPlaces } from "@opencampingdb/ocdb-js/places";
+import { nodeFileStorage } from "@opencampingdb/ocdb-js/places/node";
 
 // Places to stay, less hostels, cabins and motels
 const camping = ["free_camp", "paid_campground", "caravan_park", "national_park_campsite", "state_forest_campsite",
@@ -35,10 +47,13 @@ for (const { place, distanceKm } of places.near(-37.1, 142.4, { radiusKm: 30, ki
 console.log(places.attribution);
 ```
 
-Its [README](https://github.com/opencampingdb/places-js#readme) covers
-storage, shipping a copy with the app and the Expo setup, and
-[examples/expo](https://github.com/opencampingdb/places-js/tree/main/examples/expo)
-is a working app. In any other language, follow the steps below.
+On iOS and Android, open the SQLite database instead.
+[Reading places](https://github.com/opencampingdb/ocdb-js/blob/main/docs/places.md)
+covers that, storage and shipping a copy with the app, and
+[examples/expo](https://github.com/opencampingdb/ocdb-js/tree/main/examples/expo)
+is a working app. An app on `@opencampingdb/places` or
+`@opencampingdb/feedback` changes only its import names:
+[Moving from the two packages](https://github.com/opencampingdb/ocdb-js/blob/main/docs/moving.md).
 
 ## 1. Fetch the manifest
 
@@ -160,8 +175,10 @@ checked yet.
 
 ### Types for your language
 
-- TypeScript: the places package includes the types of a place record.
-- Swift and Kotlin: releases attach `OpenCampingDBPlace.swift` (Codable)
+- TypeScript: `@opencampingdb/ocdb-js/places` includes the types of a place
+  record.
+- Swift and Kotlin: the native packages include them. To read a record
+  without a package, releases attach `OpenCampingDBPlace.swift` (Codable)
   and `OpenCampingDBPlace.kt` (kotlinx.serialization), generated from the
   Connecting-app schema below. Download them from the
   [latest release](https://github.com/opencampingdb/data/releases/latest).
@@ -205,8 +222,9 @@ says where to put it on each kind of screen, and the
   `merged.ndjson.gz` with the id it became. Move anything you stored under
   the old id.
 
-In JavaScript, TypeScript or React Native, the feedback SDK's
-`createReleaseUpdater` keeps the SQLite database current with changesets
+The SDKs keep their copy current by themselves. A JavaScript app with an
+SQLite library of its own can use `createReleaseUpdater` from
+`@opencampingdb/ocdb-js/feedback`, which applies the changesets
 (see [the SQLite database and changesets](docs/connecting/sqlite-and-changesets.md#changesets)).
 
 ## Where to go next
@@ -218,7 +236,7 @@ In JavaScript, TypeScript or React Native, the feedback SDK's
 | [Facts reference](docs/connecting/facts.md) | What each field and fact means and how to show it, with a table of every fact, its type and its OSM tag |
 | [Owners and kinds](docs/connecting/owners-and-kinds.md) | Verified owners, private property and farm stays, and every kind and group |
 | [Attribution](docs/connecting/attribution.md) | The attribution line, where to show it, and photo credits |
-| [Sending feedback](docs/connecting/feedback.md) | The feedback SDK and intake: reports, reviews, checks and recent places |
+| [Sending feedback](docs/connecting/feedback.md) | The SDKs and intake: reports, reviews, checks and recent places |
 | [Licences](docs/connecting/licence.md) | What the licences ask of an app, and when share-alike reaches its own data |
 | [Rules for AI agents](docs/connecting/for-agents.md) | The rules above as a checklist for an AI coding agent building a Connecting app |
 | [llms.txt](llms.txt) | An index of these pages for AI agents |

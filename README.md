@@ -20,6 +20,18 @@ workflows that publish them. App developers should start with
 [CONNECTING.md](CONNECTING.md) and download the releases: there is no need
 to clone this repository, which holds nearly 100,000 files.
 
+## SDKs
+
+Each SDK reads places and sends feedback:
+
+| Your app | SDK | Read places | Send feedback |
+| --- | --- | --- | --- |
+| JavaScript, TypeScript, React Native, web | [ocdb-js](https://github.com/opencampingdb/ocdb-js#readme) | [`@opencampingdb/ocdb-js/places`](https://github.com/opencampingdb/ocdb-js/blob/main/docs/places.md) | [`@opencampingdb/ocdb-js/feedback`](https://github.com/opencampingdb/ocdb-js/blob/main/docs/feedback.md) |
+| Swift: iPhone, iPad, Mac | [ocdb-swift](https://github.com/opencampingdb/ocdb-swift#readme) (beta) | [`OpenCampingDBPlaces`](https://github.com/opencampingdb/ocdb-swift#quickstart) | [`OpenCampingDBFeedback`](https://github.com/opencampingdb/ocdb-swift#send-feedback) |
+| Kotlin: Android | [ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin#readme) (beta) | [`places`](https://github.com/opencampingdb/ocdb-kotlin#quickstart) | [`feedback`](https://github.com/opencampingdb/ocdb-kotlin#send-feedback) |
+
+In any other language, read the release files as below.
+
 ## Download
 
 Each change to `main` is published as a new GitHub Release within minutes.

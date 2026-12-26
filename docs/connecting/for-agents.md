@@ -10,14 +10,19 @@ If you are changing the Open Camping DB repositories themselves, follow
 
 ## Getting the data
 
-- In JavaScript, TypeScript or React Native, use `@opencampingdb/places`
-  (npm) rather than writing the steps below yourself. It follows the rules
-  in this section once it can keep a copy and start from one shipped with
-  the app: on iOS and Android, its SQLite backend with a bundled database,
-  and elsewhere a `storage` and a `bundled` release.
-  ([places-js](https://github.com/opencampingdb/places-js#readme))
-- In Swift or Kotlin, use the `OpenCampingDBPlace.swift` or
-  `OpenCampingDBPlace.kt` attached to the release for the record types.
+- Where there is an SDK for the app, use it rather than writing the steps
+  below yourself: `@opencampingdb/ocdb-js` (npm) in JavaScript, TypeScript
+  or React Native, ocdb-swift in Swift, ocdb-kotlin in Kotlin (both in
+  beta). It follows the rules in this section once it can keep a copy and
+  start from one shipped with the app. In JavaScript that means its SQLite
+  backend with a bundled database on iOS and Android, and a `storage` and a
+  `bundled` release elsewhere. ([SDKs](../../CONNECTING.md#sdks))
+- Do not add `@opencampingdb/places` or `@opencampingdb/feedback` to an app:
+  `@opencampingdb/ocdb-js` replaced both. Where an app has them, only the
+  import names change.
+  ([Moving from the two packages](https://github.com/opencampingdb/ocdb-js/blob/main/docs/moving.md))
+- For the types of a record in Swift or Kotlin without an SDK, use the file
+  attached to the release.
   ([Types for your language](../../CONNECTING.md#types-for-your-language))
 - Start from the manifest at
   `https://github.com/opencampingdb/data/releases/latest/download/manifest.json`.
@@ -89,8 +94,8 @@ All of these are explained in the [facts reference](facts.md).
 
 ## Sending feedback
 
-- Use the feedback SDK where the app is JavaScript, TypeScript or React
-  Native. ([Sending feedback](feedback.md))
+- Use the SDK for the app's language, the same one that reads the data.
+  ([Sending feedback](feedback.md))
 - Never commit an app key to source control, and never put one in an
   example. Read it from the app's own configuration.
 - Ask for consent once, in plain words, before the first submission, and
