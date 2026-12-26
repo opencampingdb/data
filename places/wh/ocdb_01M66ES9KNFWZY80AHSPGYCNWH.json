@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Port Pirie Regional Council",
       "osm_id": 9108160
@@ -27,23 +30,30 @@
     "nearest_major_road": {
       "distance_m": 10,
       "name": "Ellen Street"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES9KNFWZY80AHSPGYCNWH",
   "kind": "public_toilet",
   "location": {
-    "lat": -33.178891,
-    "lon": 138.011287
+    "lat": -33.178892,
+    "lon": 138.01129
   },
+  "merged_osm": [
+    {
+      "id": 1306543429,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 1306543429,
-    "timestamp": "2026-12-23T14:05:48Z",
-    "type": "node",
-    "version": 2
+    "id": 1597264374,
+    "timestamp": "2026-12-24T11:24:06Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-24T02:25:45Z"
+  "updated": "2026-12-26T02:16:01Z"
 }
