@@ -146,6 +146,9 @@ Anything that shows this data must show:
 © OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
+[Attribution](docs/connecting/attribution.md) says where, and when a phone app
+may show a shorter line.
+
 ## How it is built
 
 1. **Daily OSM sync** (`.github/workflows/sync-osm.yml`, 02:00 UTC, or

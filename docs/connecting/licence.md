@@ -34,14 +34,42 @@ OpenStreetMap copyright page and to this repository:
 © OpenStreetMap contributors, Open Camping DB. Addresses: G-NAF and suburb boundaries © Geoscape Australia
 ```
 
-[Attribution](attribution.md) says where on each kind of screen. Beside a
-Commons photo, also show its `credit` and `licence`.
+[Attribution](attribution.md) says where on each kind of screen, and when a
+phone app may show a shorter line. Beside a Commons photo, also show its
+`credit` and `licence`.
 
 This project reads the line, shown with its two links, as meeting the
 notice the ODbL asks for when a work made from the database is shown to the
 public (section 4.3 of the ODbL): it names where the data came from, and the
 pages it links to name the licence. Where a link is not possible, show the
 two addresses as text beside the line.
+
+### Why a phone app may show a short line
+
+Where space is tight, a phone app may show
+`© OpenStreetMap contributors, Open Camping DB`, if tapping it opens a
+credits screen as [Attribution](attribution.md#a-short-line-in-phone-apps)
+describes. This is how this project reads each licence:
+
+- **OpenStreetMap and this database (ODbL, section 4.3)** ask for a notice
+  "reasonably calculated" to make anyone who views the work aware of where it
+  came from and of its licence. The OpenStreetMap Foundation's
+  [attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines)
+  say people should not have to interact with a map to see the credit, so
+  both names show without a tap. The guidelines allow the licence to be
+  reached by a link, and an interactive map's credit to fold away after five
+  seconds if people can still find the licence information, for example from
+  an (i) button.
+- **G-NAF and the suburb boundaries** are under CC BY 4.0, and G-NAF's own
+  agreement is based on it. Section 3(a)(2) lets the credit be given "in any
+  reasonable manner based on the medium, means, and context", and says it may
+  be reasonable to link "to a resource that includes the required
+  information". The licence does not mention phone apps or say how many taps
+  away that may be. This project reads one tap, to a screen inside the app,
+  as reasonable.
+- **The Overture sources (CDLA Permissive 2.0 and Apache 2.0)** ask for their
+  licence texts, and for Apache its notices, with a copy of the data, not for
+  a credit on each screen. See the next section.
 
 ## Shipping a copy of the data
 

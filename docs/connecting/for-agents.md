@@ -83,6 +83,11 @@ All of these are explained in the [facts reference](facts.md).
   shows the data, visible without looking for it, linked to
   `https://www.openstreetmap.org/copyright` and
   `https://github.com/opencampingdb/data`. ([Attribution](attribution.md))
+- In a phone app, a map corner or a bar fixed below a list may show
+  `© OpenStreetMap contributors, Open Camping DB` instead, only if tapping it
+  opens a credits screen in the app with the full line, both links, a link to
+  the ODbL, and NOTICE.
+  ([A short line in phone apps](attribution.md#a-short-line-in-phone-apps))
 - Show each Commons photo's `credit` and `licence` beside it, and load only
   its `thumb` and `full` URLs with a descriptive `User-Agent`.
 - When the app ships a copy of a release, ship `LICENSE`,
