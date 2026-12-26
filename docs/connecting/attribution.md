@@ -27,7 +27,7 @@ addresses as text beside the line.
 | Where the data appears | Where to show the line |
 |---|---|
 | A map | In a corner of the map, on top of it, while the map is on screen. A phone app may use the short line, which may fold as described below |
-| A list or search results | At the foot of the list, or in a header that stays on screen. A phone app may use the short line |
+| A list or search results | At the foot of the list, or in a header that stays on screen. A phone app may use the short line, in a bar or header that stays on screen |
 | A place page | At the foot of the page, or under the place's details |
 | A share card, screenshot or export | On the image or in the file itself |
 | An app's About or licences screen | As well as the above, never instead of it |
