@@ -16,12 +16,12 @@ Start from the release manifest at https://github.com/opencampingdb/data/release
 - [Facts reference](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/facts.md): every field and fact, its type, its meaning and its OSM tag
 - [Owners and kinds](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/owners-and-kinds.md): verified owners, private property, kinds and groups
 - [Attribution](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/attribution.md): what to show and where
-- [Sending feedback](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/feedback.md): the feedback SDK and intake
+- [Sending feedback](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/feedback.md): the SDKs and the intake
 - [Licences](https://raw.githubusercontent.com/opencampingdb/data/main/docs/connecting/licence.md): what the licences ask of an app, and when share-alike applies (not legal advice)
 
 ## Types
 
-- TypeScript: included in @opencampingdb/places
+- TypeScript: included in @opencampingdb/ocdb-js/places
 - Swift and Kotlin: OpenCampingDBPlace.swift and OpenCampingDBPlace.kt, attached to recent releases at https://github.com/opencampingdb/data/releases/latest
 
 ## Schemas
@@ -35,12 +35,14 @@ The `.schema.json` files of the latest release are served at the URL their `$id`
 - [Kinds](https://raw.githubusercontent.com/opencampingdb/data/main/schema/kinds.json): every kind with its group and label
 - [Fact rules](https://raw.githubusercontent.com/opencampingdb/data/main/schema/fact_rules.json): the rules behind facts whose source is rule
 
-## Packages
+## SDKs
 
-- [Places package, @opencampingdb/places](https://github.com/opencampingdb/places-js): reads releases in Node, browsers and React Native. It downloads and checks the files, keeps a stored copy current, finds places near a point and follows merged ids
-- [Feedback SDK, @opencampingdb/feedback](https://github.com/opencampingdb/feedback-engine): sends reports, reviews and checks from JavaScript, TypeScript, React Native and web apps, and keeps the SQLite database current. Its integration guide is https://raw.githubusercontent.com/opencampingdb/feedback-engine/main/docs/integration.md
-- [Swift packages, ocdb-swift](https://github.com/opencampingdb/ocdb-swift): in beta, both of the above for iPhone, iPad and Mac, through Swift Package Manager
-- [Kotlin packages, ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin): in beta, both of the above for Android
+Each one reads releases (it downloads and checks the files, keeps a stored copy current, finds places near a point, by name and along a route, and follows merged ids) and sends reports, reviews, checks and photos.
+
+- [JavaScript, TypeScript, React Native and web: ocdb-js](https://github.com/opencampingdb/ocdb-js): npm install @opencampingdb/ocdb-js, then import @opencampingdb/ocdb-js/places and @opencampingdb/ocdb-js/feedback. It replaces @opencampingdb/places and @opencampingdb/feedback, and an app on those changes only its import names: https://raw.githubusercontent.com/opencampingdb/ocdb-js/main/docs/moving.md
+- [Swift, for iPhone, iPad and Mac: ocdb-swift](https://github.com/opencampingdb/ocdb-swift): in beta, through Swift Package Manager
+- [Kotlin, for Android: ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin): in beta
+- [How feedback works](https://raw.githubusercontent.com/opencampingdb/feedback-engine/main/docs/integration.md): the integration guide of the service that takes it, whose rules hold for every SDK
 
 ## Optional
 
