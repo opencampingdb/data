@@ -75,7 +75,7 @@ knows or lower, whatever its `format_minor`.
 `format_version` rises only when a reader of the previous format would
 misread the records: a field removed or renamed, a field whose meaning
 changes, or a new value in an existing field (such as `fee` gaining
-`"donation"` in format 7). Each rise is announced in an issue labelled
+`"donation"` in format 7), other than the ones listed under `format_minor` below. Each rise is announced in an issue labelled
 [`format-change`](https://github.com/opencampingdb/data/issues?q=label%3Aformat-change)
 on this repository at least 7 days before the first release that carries it,
 so apps can ship a reader first. Watch the repository's issues to hear about
@@ -83,15 +83,17 @@ it.
 
 `format_minor` rises for a change a reader of the same `format_version` can
 read without updating: a new optional field or fact, a new file in the
-manifest, records left out of a release, or a new kind (see [kinds and groups](owners-and-kinds.md#kinds-and-groups)). It
-goes back to 0 when `format_version` rises. To stay readable through these
+manifest, records left out of a release, a new kind (see [kinds and groups](owners-and-kinds.md#kinds-and-groups)), a new
+`fact_sources` value (treat one you do not know as not from OSM) or a new
+`vehicle_access` value (treat one you do not know as a restriction you can't
+explain). It goes back to 0 when `format_version` rises. To stay readable through these
 changes, ignore fields, facts and manifest entries your app does not know.
 The schemas in [schema/](../../schema/) reject unknown fields, which is right for
 checking this repository but wrong for reading a release. To check a release,
 use the Connecting-app place schema,
 [place.connecting.schema.json](https://opencampingdb.github.io/schema/place.connecting.schema.json),
 made from the strict one: it allows unknown fields at every level and any
-`kind`. Each schema is served at the URL its `$id` names, and every release
+`kind`, `fact_sources`, `fact_rules` or `vehicle_access` value. Each schema is served at the URL its `$id` names, and every release
 attaches the schemas. Releases also attach Swift (Codable) and Kotlin
 (kotlinx.serialization) place types generated from the Connecting-app schema,
 except on a night the generator could not run.

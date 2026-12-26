@@ -166,7 +166,10 @@ checked yet.
   Connecting-app schema below. Download them from the
   [latest release](https://github.com/opencampingdb/data/releases/latest).
   A release built on a night the generator could not run has none: take
-  them from an earlier release.
+  them from an earlier release. Older releases' files make the source of a
+  fact and `vehicle_access` closed enums, which refuse a whole record over a
+  value they do not know. Newer files make them strings: compare them with
+  `"osm"` and `"heavy_vehicles_only"`.
 - Any language: `place.connecting.schema.json`, attached to recent
   releases and served at https://opencampingdb.github.io/schema/place.connecting.schema.json,
   checks a record and allows fields your app does not know yet.

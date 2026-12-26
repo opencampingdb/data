@@ -108,9 +108,9 @@ from .common import (
 # source rule for status and the rule's name under fact_rules.status (opencampingdb/data#379).
 # Raise FORMAT_VERSION only when a reader of the previous format would misread the
 # records: a field removed or renamed, a meaning changed, or a new value in an
-# existing field. Announce it in an issue first ("Format versions" in
+# existing field other than kind, fact_sources and vehicle_access. Announce it in an issue first ("Format versions" in
 # docs/connecting/format-and-updates.md). An additive change (a new optional
-# field or file, records left out, a new kind)
+# field or file, records left out, a new kind, fact_sources or vehicle_access value)
 # raises FORMAT_MINOR instead, and FORMAT_MINOR goes back to 0 when FORMAT_VERSION rises.
 FORMAT_VERSION = 13
 FORMAT_MINOR = 8

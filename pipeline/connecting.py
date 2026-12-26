@@ -91,7 +91,8 @@ def connecting_schema(strict: dict | None = None) -> dict:
         + " by pipeline.connecting: every object here also allows properties it does not list, "
         "and kind, each fact_sources value and vehicle_access are any string, so a record from a "
         "later minor format version still validates. Ignore fields and kinds your app does not know, "
-        "and treat a source it does not know as not from OSM."
+        "treat a source it does not know as not from OSM, and a vehicle_access value it does not know "
+        "as a restriction you can't explain."
     )
     kind = schema["properties"]["kind"]
     schema["properties"]["kind"] = {
