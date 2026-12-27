@@ -1,13 +1,16 @@
 {
   "fact_sources": {
     "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "protected_area": "osm",
-    "toilet_type": "osm"
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
+    "fee": false,
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -23,7 +26,8 @@
       "osm_id": 8257202,
       "osm_type": "relation"
     },
-    "toilet_type": "pit"
+    "toilet_type": "pit",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESE94KV5VXX9G7XM72C80",
@@ -35,11 +39,11 @@
   "name": null,
   "osm": {
     "id": 13339608386,
-    "timestamp": "2025-11-29T01:59:24Z",
+    "timestamp": "2026-12-26T02:42:50Z",
     "type": "node",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-27T02:20:00Z"
 }

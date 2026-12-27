@@ -2,6 +2,7 @@
   "fact_sources": {
     "address": "osm",
     "air": "osm",
+    "fuels": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -17,6 +18,12 @@
       "street": "West Gate Freeway"
     },
     "air": true,
+    "fuels": [
+      "diesel",
+      "unleaded_91",
+      "unleaded_98",
+      "e85"
+    ],
     "lga": {
       "name": "City of Melbourne",
       "osm_id": 2404870
@@ -53,11 +60,11 @@
   "name": "United",
   "osm": {
     "id": 631458694,
-    "timestamp": "2026-12-17T13:07:20Z",
+    "timestamp": "2026-12-26T08:27:07Z",
     "type": "node",
-    "version": 14
+    "version": 15
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-18T02:21:28Z"
+  "updated": "2026-12-27T02:20:00Z"
 }

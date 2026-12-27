@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "protected_area": "osm"
+    "protected_area": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "City of Wanneroo",
       "osm_id": 11689642
@@ -27,7 +30,8 @@
       "name": "Yanchep National Park",
       "osm_id": 12949368,
       "osm_type": "relation"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESF48EJEMT612QMWYBYJN",
@@ -39,11 +43,11 @@
   "name": null,
   "osm": {
     "id": 361352099,
-    "timestamp": "2018-07-12T09:36:45Z",
+    "timestamp": "2026-12-26T03:37:10Z",
     "type": "way",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-27T02:20:00Z"
 }
