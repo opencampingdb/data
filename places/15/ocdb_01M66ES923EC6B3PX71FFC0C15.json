@@ -4,14 +4,26 @@
     "website": "2026-11-15T00:00:00Z"
   },
   "fact_sources": {
+    "cabins": "osm",
+    "caravans": "osm",
+    "drinking_water": "osm",
     "facebook": "overture",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
+    "power": "osm",
     "protected_area": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm",
     "website": "overture"
   },
   "facts": {
+    "cabins": false,
+    "caravans": false,
+    "drinking_water": false,
     "facebook": "https://www.facebook.com/209051942784238",
+    "fee": false,
     "lga": {
       "name": "Scenic Rim Regional",
       "osm_id": 11675525
@@ -22,11 +34,15 @@
       "osm_id": 1651178924,
       "type": "village"
     },
+    "power": false,
     "protected_area": {
       "name": "Main Range National Park",
       "osm_id": 8257202,
       "osm_type": "relation"
     },
+    "showers": false,
+    "tents": true,
+    "toilets": false,
     "website": "http://www.nprsr.qld.gov.au/parks/main-range/"
   },
   "group": "overnight",
@@ -39,11 +55,11 @@
   "name": "Spicer's Gap Campground - Main Range NP",
   "osm": {
     "id": 316605036,
-    "timestamp": "2026-08-06T10:09:19Z",
+    "timestamp": "2026-12-26T02:43:59Z",
     "type": "node",
-    "version": 4
+    "version": 12
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-27T02:20:00Z"
 }
