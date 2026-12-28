@@ -1,13 +1,13 @@
 {
   "fact_sources": {
-    "fee": "osm",
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm"
   },
   "facts": {
-    "fee": false,
+    "entry": "public",
     "lga": {
       "name": "Glamorgan-Spring Bay",
       "osm_id": 10621831
@@ -30,17 +30,23 @@
   "id": "ocdb_01M66ESAZT6JXDFAQK5ED0A043",
   "kind": "public_toilet",
   "location": {
-    "lat": -42.509792,
-    "lon": 147.914789
+    "lat": -42.509786,
+    "lon": 147.914767
   },
+  "merged_osm": [
+    {
+      "id": 4020856676,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 4020856676,
-    "timestamp": "2022-06-26T02:31:28Z",
-    "type": "node",
-    "version": 3
+    "id": 1214756160,
+    "timestamp": "2026-12-26T07:05:54Z",
+    "type": "way",
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

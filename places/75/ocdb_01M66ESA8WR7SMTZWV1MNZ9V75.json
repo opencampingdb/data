@@ -1,11 +1,14 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "City of Greater Bendigo",
       "osm_id": 3343791
@@ -26,7 +29,8 @@
     "nearest_major_road": {
       "distance_m": 20,
       "name": "Napier Street"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESA8WR7SMTZWV1MNZ9V75",
@@ -38,11 +42,11 @@
   "name": null,
   "osm": {
     "id": 2128867991,
-    "timestamp": "2018-01-08T00:36:07Z",
+    "timestamp": "2026-12-27T01:26:57Z",
     "type": "node",
-    "version": 2
+    "version": 5
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

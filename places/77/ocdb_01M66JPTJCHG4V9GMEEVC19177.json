@@ -1,38 +1,31 @@
 {
   "fact_dates": {
-    "address": "2026-11-15T00:00:00Z",
-    "name": "2026-11-15T00:00:00Z",
     "phone": "2026-12-01T00:00:00Z",
     "website": "2026-12-01T00:00:00Z"
   },
   "fact_sources": {
-    "address": "overture",
+    "address": "osm",
+    "fuel": "osm",
     "lga": "osm",
     "locality": "osm",
-    "name": "overture",
-    "opening_hours": "osm",
     "phone": "overture",
     "website": "overture"
   },
   "facts": {
     "address": {
-      "housenumber": "100",
-      "postcode": "5290",
-      "state": "SA",
-      "street": "Commercial Street West",
-      "suburb": "Mount Gambier"
+      "street": "Commercial Street West"
     },
+    "fuel": true,
     "lga": {
       "name": "City of Mount Gambier",
       "osm_id": 3395909
     },
     "locality": {
-      "distance_m": 930,
+      "distance_m": 890,
       "name": "Mount Gambier",
       "osm_id": 59609477,
       "type": "city"
     },
-    "opening_hours": "24/7 closed",
     "phone": "+611800656055",
     "website": "https://find.shell.com/au/fuel/10111360-shell-express-mount-gambier/en_AU"
   },
@@ -40,17 +33,23 @@
   "id": "ocdb_01M66JPTJCHG4V9GMEEVC19177",
   "kind": "fuel",
   "location": {
-    "lat": -37.826761,
-    "lon": 140.774578
+    "lat": -37.826382,
+    "lon": 140.775302
   },
+  "merged_osm": [
+    {
+      "id": 426059864,
+      "type": "way"
+    }
+  ],
   "name": "Shell",
   "osm": {
-    "id": 426059864,
-    "timestamp": "2025-03-20T02:41:36Z",
+    "id": 426060127,
+    "timestamp": "2026-12-27T17:48:30Z",
     "type": "way",
     "version": 6
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

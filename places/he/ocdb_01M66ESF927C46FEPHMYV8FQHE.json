@@ -7,8 +7,12 @@
   },
   "fact_sources": {
     "address": "overture",
+    "bbq": "osm",
+    "cabins": "osm",
+    "drinking_water": "osm",
     "entrances": "osm",
     "facebook": "overture",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -16,7 +20,8 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "phone": "overture",
-    "playground": "osm",
+    "showers": "osm",
+    "tents": "osm",
     "toilets": "osm",
     "website": "overture"
   },
@@ -28,15 +33,25 @@
       "street": "Pioneer Rd",
       "suburb": "Fairy Meadow"
     },
+    "bbq": true,
+    "cabins": true,
+    "drinking_water": true,
     "entrances": [
       {
-        "lat": -34.390179,
-        "lon": 150.904276,
+        "lat": -34.390252,
+        "lon": 150.90423,
         "osm_node": 1160952524,
+        "source": "road_join"
+      },
+      {
+        "lat": -34.390204,
+        "lon": 150.904319,
+        "osm_node": 14525467484,
         "source": "road_join"
       }
     ],
     "facebook": "https://www.facebook.com/100179836692844",
+    "fee": true,
     "lga": {
       "name": "Wollongong City Council",
       "osm_id": 6303077
@@ -52,7 +67,7 @@
       "name": "Towradgi Beach"
     },
     "nearest_boat_ramp": {
-      "distance_m": 1080
+      "distance_m": 1090
     },
     "nearest_feature": {
       "distance_m": 220,
@@ -62,11 +77,12 @@
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 170,
+      "distance_m": 180,
       "name": "Pioneer Road"
     },
     "phone": "+61242836999",
-    "playground": true,
+    "showers": true,
+    "tents": true,
     "toilets": true,
     "website": "http://www.wslr.com.au"
   },
@@ -74,17 +90,17 @@
   "id": "ocdb_01M66ESF927C46FEPHMYV8FQHE",
   "kind": "caravan_park",
   "location": {
-    "lat": -34.390104,
-    "lon": 150.906964
+    "lat": -34.390168,
+    "lon": 150.906954
   },
   "name": "Wollongong Surf Leisure Resort",
   "osm": {
     "id": 461514408,
-    "timestamp": "2018-08-19T12:34:22Z",
+    "timestamp": "2026-12-27T13:18:57Z",
     "type": "way",
-    "version": 2
+    "version": 7
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T09:32:17Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

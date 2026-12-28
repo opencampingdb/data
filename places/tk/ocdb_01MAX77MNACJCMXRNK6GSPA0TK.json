@@ -1,0 +1,61 @@
+{
+  "fact_sources": {
+    "address": "osm",
+    "entrances": "osm",
+    "lga": "osm",
+    "locality": "osm",
+    "nearest_feature": "osm",
+    "nearest_major_road": "osm"
+  },
+  "facts": {
+    "address": {
+      "street": "Helen Street"
+    },
+    "entrances": [
+      {
+        "lat": -37.83008,
+        "lon": 140.778394,
+        "osm_node": 14525981321,
+        "source": "road_join"
+      }
+    ],
+    "lga": {
+      "name": "City of Mount Gambier",
+      "osm_id": 3395909
+    },
+    "locality": {
+      "distance_m": 500,
+      "name": "Mount Gambier",
+      "osm_id": 59609477,
+      "type": "city"
+    },
+    "nearest_feature": {
+      "distance_m": 190,
+      "name": "Cave Garden Sink Hole",
+      "osm_id": 3529847288,
+      "osm_type": "node",
+      "type": "cave_entrance"
+    },
+    "nearest_major_road": {
+      "distance_m": 110,
+      "name": "Bay Road"
+    }
+  },
+  "group": "overnight",
+  "id": "ocdb_01MAX77MNACJCMXRNK6GSPA0TK",
+  "kind": "roofed_accommodation",
+  "location": {
+    "lat": -37.829771,
+    "lon": 140.778593
+  },
+  "name": "Grand Central Motel",
+  "osm": {
+    "id": 1597960862,
+    "timestamp": "2026-12-27T17:48:30Z",
+    "type": "way",
+    "version": 1
+  },
+  "rating": null,
+  "status": "open",
+  "updated": "2026-12-28T02:20:42Z"
+}
