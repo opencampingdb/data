@@ -2,11 +2,11 @@
 
 Apps send what their users report to the Open Camping DB intake. The
 [feedback-engine](https://github.com/opencampingdb/feedback-engine)
-repository holds the intake and a client SDK for JavaScript, TypeScript,
-React Native and the web (`@opencampingdb/feedback`). Its
+repository holds the intake, and the [SDKs](../../CONNECTING.md#sdks) for
+JavaScript, Swift and Kotlin send to it. Its
 [integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md) is the full reference: what each submission
-holds, how the client queues and retries, App Attest and Play Integrity, and
-the release updater.
+holds, how a client queues and retries, App Attest and Play Integrity. Its
+examples are in TypeScript, and its rules hold for every SDK.
 
 The intake is at `https://ocdb-feedback-intake.scrytch.workers.dev`. Sending feedback needs an app key: open an
 issue with the **App key** form in
@@ -17,16 +17,14 @@ can try the intake before you have one.
 
 ## Install the SDK
 
-Install it from npm:
+| Your app | Install | Then |
+| --- | --- | --- |
+| JavaScript, TypeScript, React Native, web | `npm install @opencampingdb/ocdb-js` | [Sending feedback](https://github.com/opencampingdb/ocdb-js/blob/main/docs/feedback.md) with `@opencampingdb/ocdb-js/feedback` |
+| Swift | `https://github.com/opencampingdb/ocdb-swift`, product `OpenCampingDBFeedback` (beta) | [Send feedback](https://github.com/opencampingdb/ocdb-swift#send-feedback) |
+| Kotlin | Package `feedback` of [ocdb-kotlin](https://github.com/opencampingdb/ocdb-kotlin#install) (beta) | [Send feedback](https://github.com/opencampingdb/ocdb-kotlin#send-feedback) |
 
-```sh
-npm install @opencampingdb/feedback
-```
-
-Every release from 0.44.1 on is published from a tagged commit of
-feedback-engine with npm provenance, so npm shows the commit and the workflow that built it. To build
-it from source instead, see
-[section 2 of the integration guide](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#2-install).
+An app on the older `@opencampingdb/feedback` changes only the import name:
+[Moving from the two packages](https://github.com/opencampingdb/ocdb-js/blob/main/docs/moving.md).
 
 ## The intake
 

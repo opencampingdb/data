@@ -329,10 +329,13 @@ def test_release_attaches_the_swift_and_kotlin_types(repo, v1_osm, tmp_path, cap
     swift = (out / SWIFT_FILE).read_text(encoding="utf-8")
     assert "public struct Place: Codable" in swift
     assert "public let kind: String" in swift
+    # A closed enum would refuse a whole record over a source it does not know.
+    assert "public let factSources: [String: String]" in swift
     kotlin = (out / KOTLIN_FILE).read_text(encoding="utf-8")
     assert "package io.github.opencampingdb" in kotlin
     assert "@Serializable\ndata class Place" in kotlin
     assert "val kind: String" in kotlin
+    assert "val factSources: Map<String, String>" in kotlin
     # A field mixing true, false and a string is untyped in Kotlin, which quicktype
     # cannot otherwise decode.
     assert "val fee: JsonElement? = null" in kotlin

@@ -199,7 +199,7 @@ Some points to keep in mind:
   | `facebook`, `instagram`, `tiktok`, `x` | https links |
 
 - Charges from OSM are kept as OSM has them, so some are out of the `charge`
-  syntax (`$12`). The feedback SDK's `parseCharge` reads a value and returns
+  syntax (`$12`). The JavaScript SDK's `parseCharge` reads a value and returns
   null for one it can't read: show that one as written.
 - `vehicle_access` says who may use a place when only some vehicles may:
   `heavy_vehicles_only` means only heavy vehicles (trucks) may stop there,

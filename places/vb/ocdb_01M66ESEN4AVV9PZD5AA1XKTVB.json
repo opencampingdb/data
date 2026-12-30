@@ -1,5 +1,7 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,9 +9,12 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "operator": "osm",
     "water_type": "osm"
   },
   "facts": {
+    "entry": "public",
+    "fee": false,
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -43,6 +48,7 @@
       "name": "Tallebudgera Creek",
       "osm_id": 700272738
     },
+    "operator": "City of Gold Coast",
     "water_type": "fountain"
   },
   "group": "utility",
@@ -55,11 +61,11 @@
   "name": null,
   "osm": {
     "id": 14191199539,
-    "timestamp": "2026-09-18T08:21:31Z",
+    "timestamp": "2026-12-24T06:00:54Z",
     "type": "node",
-    "version": 1
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-25T02:17:27Z"
 }

@@ -5,7 +5,8 @@
     "lga": "osm",
     "locality": "osm",
     "nearest_major_road": "osm",
-    "toilet_type": "osm"
+    "toilet_type": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
     "entry": "public",
@@ -24,23 +25,30 @@
       "distance_m": 30,
       "name": "Healesville - Kinglake Road"
     },
-    "toilet_type": "flush"
+    "toilet_type": "flush",
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESABD0AT7DAC69ZC1NYE0",
   "kind": "public_toilet",
   "location": {
-    "lat": -37.526435,
-    "lon": 145.419759
+    "lat": -37.526402,
+    "lon": 145.41979
   },
+  "merged_osm": [
+    {
+      "id": 2330204754,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 2330204754,
-    "timestamp": "2018-12-28T11:03:32Z",
-    "type": "node",
-    "version": 2
+    "id": 1597581935,
+    "timestamp": "2026-12-26T01:10:16Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

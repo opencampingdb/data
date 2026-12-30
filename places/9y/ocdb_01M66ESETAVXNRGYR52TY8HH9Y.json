@@ -1,6 +1,8 @@
 {
   "fact_sources": {
     "address": "osm",
+    "cabins": "osm",
+    "drinking_water": "osm",
     "dump_station": "osm",
     "entrances": "osm",
     "fee": "osm",
@@ -9,12 +11,18 @@
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "power": "osm",
+    "showers": "osm",
+    "tents": "osm",
+    "toilets": "osm"
   },
   "facts": {
     "address": {
       "street": "Andy Poole Drive"
     },
+    "cabins": false,
+    "drinking_water": false,
     "dump_station": false,
     "entrances": [
       {
@@ -52,7 +60,11 @@
     "nearest_major_road": {
       "distance_m": 40,
       "name": "Andy Poole Drive"
-    }
+    },
+    "power": true,
+    "showers": true,
+    "tents": true,
+    "toilets": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESETAVXNRGYR52TY8HH9Y",
@@ -64,11 +76,11 @@
   "name": "Hobbs Corner",
   "osm": {
     "id": 131912813,
-    "timestamp": "2024-12-23T23:19:58Z",
+    "timestamp": "2026-12-26T22:47:28Z",
     "type": "way",
-    "version": 5
+    "version": 11
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T09:32:17Z"
+  "updated": "2026-12-28T02:20:42Z"
 }

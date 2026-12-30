@@ -1,13 +1,20 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm"
   },
   "facts": {
+    "entry": "public",
+    "fee": false,
+    "hot_water": false,
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -35,23 +42,24 @@
     "nearest_major_road": {
       "distance_m": 260,
       "name": "Surfers Paradise Boulevard"
-    }
+    },
+    "opening_hours": "24/7"
   },
   "group": "utility",
   "id": "ocdb_01M66ESDQDY04N2185R82DRWGY",
   "kind": "public_shower",
   "location": {
-    "lat": -28.004154,
-    "lon": 153.431543
+    "lat": -28.004159,
+    "lon": 153.43154
   },
   "name": null,
   "osm": {
     "id": 11985371557,
-    "timestamp": "2024-06-16T12:21:20Z",
+    "timestamp": "2026-12-28T11:32:00Z",
     "type": "node",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-17T02:11:53Z"
+  "updated": "2026-12-29T02:15:02Z"
 }

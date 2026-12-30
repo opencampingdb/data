@@ -244,11 +244,12 @@ A database updated by changesets holds the same rows as the newest
 not by a file hash. If a download, a check or the apply fails, keep the
 database you had (the transaction leaves it unchanged) and try again later.
 
-In JavaScript, TypeScript or React Native, the feedback SDK's
-`createReleaseUpdater` does these steps for you: it finds the path, checks
-every file, applies the chain in one transaction through four calls you write
-over your SQLite library, falls back to the whole database, and says why when
-an update fails. See
+The [SDKs](../../CONNECTING.md#sdks) do all of this for you when they read the
+data. A JavaScript app that keeps the database with an SQLite library of its
+own can use `createReleaseUpdater` from `@opencampingdb/ocdb-js/feedback`:
+it finds the path, checks every file, applies the chain in one transaction
+through four calls you write over that library, falls back to the whole
+database, and says why when an update fails. See
 [Keeping the data current](https://github.com/opencampingdb/feedback-engine/blob/main/docs/integration.md#10-keeping-the-data-current)
 in the integration guide.
 
