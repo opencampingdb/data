@@ -2,6 +2,7 @@
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
+    "nearest_waterway": "osm",
     "protected_area": "osm"
   },
   "facts": {
@@ -14,6 +15,11 @@
       "name": "Dargo",
       "osm_id": 456874812,
       "type": "village"
+    },
+    "nearest_waterway": {
+      "distance_m": 170,
+      "name": "Pat Creek",
+      "osm_id": 1598414343
     },
     "protected_area": {
       "name": "Mitchell and Wonnangatta Rivers Heritage River",
@@ -37,5 +43,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-30T02:12:08Z"
 }
