@@ -1,11 +1,39 @@
 {
+  "fact_dates": {
+    "access": "2026-12-30T09:24:05Z",
+    "camper_trailers": "2026-12-30T09:24:05Z",
+    "caravans": "2026-12-30T09:24:05Z",
+    "charge_conditional": "2026-12-30T09:24:05Z",
+    "entry": "2026-12-30T09:24:05Z",
+    "motorbikes": "2026-12-30T09:24:05Z",
+    "motorhomes": "2026-12-30T09:24:05Z",
+    "operator": "2026-12-30T09:24:05Z",
+    "pets": "2026-12-30T09:24:05Z",
+    "tents": "2026-12-30T09:24:05Z",
+    "wheelchair": "2026-12-30T09:24:05Z"
+  },
   "fact_sources": {
+    "access": "feedback",
+    "camper_trailers": "feedback",
+    "caravans": "feedback",
+    "charge_conditional": "feedback",
     "entrances": "osm",
+    "entry": "feedback",
     "lga": "osm",
     "locality": "osm",
-    "nearest_major_road": "osm"
+    "motorbikes": "feedback",
+    "motorhomes": "feedback",
+    "nearest_major_road": "osm",
+    "operator": "feedback",
+    "pets": "feedback",
+    "tents": "feedback",
+    "wheelchair": "feedback"
   },
   "facts": {
+    "access": "2wd",
+    "camper_trailers": true,
+    "caravans": true,
+    "charge_conditional": "35 AUD/night @ (Dec-Jan)",
     "entrances": [
       {
         "lat": -31.229825,
@@ -14,6 +42,7 @@
         "source": "road_join"
       }
     ],
+    "entry": "public",
     "lga": {
       "name": "Shire of Yilgarn",
       "osm_id": 11690085
@@ -24,10 +53,16 @@
       "osm_id": 31064970,
       "type": "village"
     },
+    "motorbikes": true,
+    "motorhomes": true,
     "nearest_major_road": {
       "distance_m": 90,
       "name": "Great Eastern Highway"
-    }
+    },
+    "operator": "Shire",
+    "pets": "leashed",
+    "tents": true,
+    "wheelchair": true
   },
   "group": "overnight",
   "id": "ocdb_01M66ESEZMQC8B6MDPKY36X48E",
@@ -46,5 +81,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-15T09:32:17Z"
+  "updated": "2026-12-30T09:24:05Z"
 }
