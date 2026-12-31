@@ -1,5 +1,6 @@
 {
   "fact_sources": {
+    "entrances": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,6 +8,15 @@
     "nearest_major_road": "osm"
   },
   "facts": {
+    "entrances": [
+      {
+        "entrance": "main",
+        "lat": -33.951723,
+        "lon": 151.138321,
+        "osm_node": 14534130252,
+        "source": "entrance"
+      }
+    ],
     "lga": {
       "name": "Bayside Council",
       "osm_id": 7038238
@@ -39,11 +49,11 @@
   "name": "Grand Hotel",
   "osm": {
     "id": 560421414,
-    "timestamp": "2025-08-10T13:08:35Z",
+    "timestamp": "2026-12-30T11:54:48Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-01T00:00:00Z"
+  "updated": "2026-12-31T02:16:59Z"
 }

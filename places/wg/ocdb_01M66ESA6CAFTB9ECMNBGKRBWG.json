@@ -1,13 +1,16 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
+    "toilet_type": "osm",
     "wheelchair": "osm"
   },
   "facts": {
+    "entry": "public",
     "fee": false,
     "lga": {
       "name": "Cairns Regional",
@@ -26,23 +29,30 @@
       "distance_m": 3660,
       "name": "Boat Ramp"
     },
+    "toilet_type": "flush",
     "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ESA6CAFTB9ECMNBGKRBWG",
   "kind": "public_toilet",
   "location": {
-    "lat": -16.777482,
-    "lon": 145.683823
+    "lat": -16.777477,
+    "lon": 145.683817
   },
+  "merged_osm": [
+    {
+      "id": 1942539239,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 1942539239,
-    "timestamp": "2024-02-20T22:40:05Z",
-    "type": "node",
-    "version": 5
+    "id": 1598317566,
+    "timestamp": "2026-12-28T23:09:16Z",
+    "type": "way",
+    "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2026-12-31T02:16:59Z"
 }
