@@ -2,7 +2,6 @@
   "fact_sources": {
     "lga": "osm",
     "locality": "osm",
-    "nearest_boat_ramp": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm"
   },
@@ -16,9 +15,6 @@
       "name": "Townsville",
       "osm_id": 31446304,
       "type": "city"
-    },
-    "nearest_boat_ramp": {
-      "distance_m": 0
     },
     "nearest_major_road": {
       "distance_m": 130,
@@ -37,6 +33,12 @@
     "lat": -19.349066,
     "lon": 146.731428
   },
+  "merged_osm": [
+    {
+      "id": 895081348,
+      "type": "way"
+    }
+  ],
   "name": null,
   "osm": {
     "id": 8320019433,
@@ -46,5 +48,5 @@
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2026-12-31T02:16:59Z"
 }
