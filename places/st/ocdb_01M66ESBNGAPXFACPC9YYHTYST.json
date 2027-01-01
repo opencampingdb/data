@@ -1,15 +1,12 @@
 {
   "fact_sources": {
-    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
-    "nearest_waterway": "osm",
-    "operator": "osm"
+    "nearest_waterway": "osm"
   },
   "facts": {
-    "fee": false,
     "lga": {
       "name": "Shire of Hepburn",
       "osm_id": 3327844
@@ -35,24 +32,29 @@
       "distance_m": 130,
       "name": "Creswick Creek",
       "osm_id": 423132563
-    },
-    "operator": "Hepburn Shire"
+    }
   },
   "group": "utility",
   "id": "ocdb_01M66ESBNGAPXFACPC9YYHTYST",
   "kind": "public_toilet",
   "location": {
-    "lat": -37.418539,
-    "lon": 143.89655
+    "lat": -37.418536,
+    "lon": 143.896573
   },
+  "merged_osm": [
+    {
+      "id": 5687843269,
+      "type": "node"
+    }
+  ],
   "name": null,
   "osm": {
-    "id": 5687843269,
-    "timestamp": "2018-06-13T12:49:41Z",
-    "type": "node",
+    "id": 1598655111,
+    "timestamp": "2026-12-30T08:14:38Z",
+    "type": "way",
     "version": 1
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2027-01-01T02:23:49Z"
 }
