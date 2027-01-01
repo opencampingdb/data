@@ -1,5 +1,7 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -9,6 +11,8 @@
     "water_type": "osm"
   },
   "facts": {
+    "entry": "public",
+    "fee": false,
     "lga": {
       "name": "Byron Shire Council",
       "osm_id": 6170304
@@ -20,21 +24,21 @@
       "type": "town"
     },
     "nearest_beach": {
-      "distance_m": 50,
+      "distance_m": 60,
       "name": "Clarkes Beach"
     },
     "nearest_boat_ramp": {
-      "distance_m": 1480
+      "distance_m": 1490
     },
     "nearest_feature": {
-      "distance_m": 50,
+      "distance_m": 60,
       "name": "Clarkes Beach",
       "osm_id": 306312022,
       "osm_type": "way",
       "type": "beach"
     },
     "nearest_major_road": {
-      "distance_m": 180,
+      "distance_m": 170,
       "name": "30"
     },
     "water_type": "fountain"
@@ -43,17 +47,17 @@
   "id": "ocdb_01M66ESB6N7HPX1WGQ3F9Q5K6F",
   "kind": "drinking_water_point",
   "location": {
-    "lat": -28.641207,
-    "lon": 153.613946
+    "lat": -28.641234,
+    "lon": 153.613827
   },
-  "name": "Filtered Water",
+  "name": null,
   "osm": {
     "id": 4638760514,
-    "timestamp": "2017-02-09T23:55:48Z",
+    "timestamp": "2026-12-31T07:49:52Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2027-01-01T02:23:49Z"
 }
