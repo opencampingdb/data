@@ -1,11 +1,18 @@
 {
   "fact_sources": {
+    "address": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "opening_hours": "osm",
+    "website": "osm"
   },
   "facts": {
+    "address": {
+      "housenumber": "2392",
+      "street": "Ballarto Road"
+    },
     "lga": {
       "name": "Shire of Cardinia",
       "osm_id": 3335652
@@ -26,7 +33,9 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Ballarto Road"
-    }
+    },
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa 08:30-16:00",
+    "website": "https://clydetyres.com.au/"
   },
   "group": "services",
   "id": "ocdb_01M66JPWZJZZSBJ5CH4SKZB7WG",
@@ -35,14 +44,14 @@
     "lat": -38.146268,
     "lon": 145.423677
   },
-  "name": null,
+  "name": "Clyde Tyres",
   "osm": {
     "id": 923021456,
-    "timestamp": "2026-06-26T12:29:31Z",
+    "timestamp": "2027-01-01T01:38:48Z",
     "type": "way",
-    "version": 2
+    "version": 3
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-12-16T14:01:44Z"
+  "updated": "2027-01-02T02:19:08Z"
 }

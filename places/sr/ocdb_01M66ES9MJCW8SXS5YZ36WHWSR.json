@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "fee": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_boat_ramp": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "wheelchair": "osm"
   },
   "facts": {
+    "fee": false,
     "lga": {
       "name": "Alexandrina Council",
       "osm_id": 7231567
@@ -26,7 +29,8 @@
     "nearest_major_road": {
       "distance_m": 30,
       "name": "Cadell Street"
-    }
+    },
+    "wheelchair": true
   },
   "group": "utility",
   "id": "ocdb_01M66ES9MJCW8SXS5YZ36WHWSR",
@@ -38,11 +42,11 @@
   "name": null,
   "osm": {
     "id": 1348851272,
-    "timestamp": "2011-07-04T03:07:50Z",
+    "timestamp": "2027-01-01T00:05:49Z",
     "type": "node",
-    "version": 1
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-14T04:44:16Z"
+  "updated": "2027-01-02T02:19:08Z"
 }

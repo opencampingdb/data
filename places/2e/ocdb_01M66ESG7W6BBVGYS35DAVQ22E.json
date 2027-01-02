@@ -1,12 +1,15 @@
 {
   "fact_sources": {
+    "entry": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
     "nearest_feature": "osm",
-    "nearest_major_road": "osm"
+    "nearest_major_road": "osm",
+    "toilet_type": "osm"
   },
   "facts": {
+    "entry": "public",
     "lga": {
       "name": "Copper Coast Council",
       "osm_id": 9108139
@@ -30,7 +33,8 @@
     "nearest_major_road": {
       "distance_m": 70,
       "name": "Verran Terrace"
-    }
+    },
+    "toilet_type": "flush"
   },
   "group": "utility",
   "id": "ocdb_01M66ESG7W6BBVGYS35DAVQ22E",
@@ -42,11 +46,11 @@
   "name": null,
   "osm": {
     "id": 1410023785,
-    "timestamp": "2025-06-27T10:36:23Z",
+    "timestamp": "2027-01-01T04:20:32Z",
     "type": "way",
-    "version": 1
+    "version": 2
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2027-01-02T02:19:08Z"
 }
