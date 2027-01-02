@@ -1,5 +1,8 @@
 {
   "fact_sources": {
+    "entry": "osm",
+    "fee": "osm",
+    "hot_water": "osm",
     "lga": "osm",
     "locality": "osm",
     "nearest_beach": "osm",
@@ -7,9 +10,13 @@
     "nearest_feature": "osm",
     "nearest_major_road": "osm",
     "nearest_waterway": "osm",
+    "opening_hours": "osm",
     "operator": "osm"
   },
   "facts": {
+    "entry": "public",
+    "fee": false,
+    "hot_water": false,
     "lga": {
       "name": "Gold Coast City",
       "osm_id": 11675459
@@ -44,23 +51,24 @@
       "name": "Currumbin Creek",
       "osm_id": 591918250
     },
+    "opening_hours": "24/7",
     "operator": "City of Gold Coast"
   },
   "group": "utility",
   "id": "ocdb_01M66ESBJ49G8E3JY7CGT1XFZ7",
   "kind": "public_shower",
   "location": {
-    "lat": -28.128358,
-    "lon": 153.484365
+    "lat": -28.12835,
+    "lon": 153.484348
   },
   "name": null,
   "osm": {
     "id": 5367434669,
-    "timestamp": "2026-09-22T06:59:37Z",
+    "timestamp": "2027-01-01T09:23:04Z",
     "type": "node",
-    "version": 2
+    "version": 4
   },
   "rating": null,
   "status": "open",
-  "updated": "2026-11-16T21:51:41Z"
+  "updated": "2027-01-02T02:19:08Z"
 }
